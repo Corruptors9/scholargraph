@@ -1,0 +1,16 @@
+[
+  {"id": "iq01", "query": "find recent papers on query expansion", "reference_year": 2026,
+   "expected": {"topic": "query expansion", "year_from": 2024, "year_to": 2026, "sort_by": "publication_date_desc"}},
+  {"id": "iq02", "query": "帮我找最近三年的查询扩展综述", "reference_year": 2026,
+   "expected": {"topic": "query expansion", "year_from": 2024, "year_to": 2026, "document_type": "survey"}},
+  {"id": "iq03", "query": "show survey papers on question answering since 2020", "reference_year": 2026,
+   "expected": {"topic": "question answering", "year_from": 2020, "document_type": "survey"}},
+  {"id": "iq04", "query": "top 5 most cited papers on recommender systems between 2020 and 2024", "reference_year": 2026,
+   "expected": {"topic": "recommender systems", "year_from": 2020, "year_to": 2024, "sort_by": "cited_by_count_desc", "limit": 5}},
+  {"id": "iq05", "query": "papers on question answering by Danqi Chen since 2020", "reference_year": 2026,
+   "expected": {"topic": "question answering", "year_from": 2020, "authors": ["Danqi Chen"]}},
+  {"id": "iq06", "query": "papers on question answering from Stanford University after 2019", "reference_year": 2026,
+   "expected": {"topic": "question answering", "year_from": 2020, "institutions": ["Stanford University"]}},
+  {"id": "iq07", "query": "搜索2020年以来的语义检索论文", "reference_year": 2026,
+   "expected": {"topic": "semantic search", "year_from": 2020}}
+]

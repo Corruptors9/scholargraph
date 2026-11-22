@@ -1,0 +1,30 @@
+# Generated Python files and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local runs, diagnostics, editor files and secrets
+/runtime/
+/tmp/
+/output/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Local reports and course delivery artifacts
+/report*
+/requirements-report.txt
+/submission_manifest.json
+/AI_USAGE.md
+/scripts/build_report.py
+/scripts/package_submission.py
+/scripts/verify_submission.py
+*_PILOT_PROJECT*.zip
+
+# data/ and results/ are intentionally versioned.

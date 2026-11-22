@@ -1,0 +1,103 @@
+{
+  "all_checks_passed": true,
+  "case_count": 7,
+  "distinct_request_keys_used": 21,
+  "evaluation_scope": "Curated functional smoke cases only: parsing matches expected fields; retained metadata satisfy parsed constraints. Not relevance quality, general NLU accuracy or global Acemap coverage.",
+  "graph_sha256": "a50501030566ae9486099c33fffffc098c442cca5385eccbbc3272a26df81321",
+  "nonempty_enhanced_cases": 6,
+  "query_set_sha256": "63939f64ac42c926d191fbf9d5766195a38e93ab8a3cbe4aa392ae874e83203a",
+  "rows": [
+    {
+      "baseline_count": 0,
+      "enhanced_count": 1,
+      "filters_valid": true,
+      "id": "iq01",
+      "intent_matches_expected": true,
+      "query": "find recent papers on query expansion",
+      "retained_candidates": 1,
+      "retrieved_candidates": 145,
+      "sort_valid": true,
+      "status": "ok",
+      "topic": "query expansion"
+    },
+    {
+      "baseline_count": 0,
+      "enhanced_count": 0,
+      "filters_valid": true,
+      "id": "iq02",
+      "intent_matches_expected": true,
+      "query": "帮我找最近三年的查询扩展综述",
+      "retained_candidates": 0,
+      "retrieved_candidates": 145,
+      "sort_valid": true,
+      "status": "ok",
+      "topic": "query expansion"
+    },
+    {
+      "baseline_count": 0,
+      "enhanced_count": 10,
+      "filters_valid": true,
+      "id": "iq03",
+      "intent_matches_expected": true,
+      "query": "show survey papers on question answering since 2020",
+      "retained_candidates": 14,
+      "retrieved_candidates": 189,
+      "sort_valid": true,
+      "status": "ok",
+      "topic": "question answering"
+    },
+    {
+      "baseline_count": 0,
+      "enhanced_count": 5,
+      "filters_valid": true,
+      "id": "iq04",
+      "intent_matches_expected": true,
+      "query": "top 5 most cited papers on recommender systems between 2020 and 2024",
+      "retained_candidates": 86,
+      "retrieved_candidates": 167,
+      "sort_valid": true,
+      "status": "ok",
+      "topic": "recommender systems"
+    },
+    {
+      "baseline_count": 0,
+      "enhanced_count": 1,
+      "filters_valid": true,
+      "id": "iq05",
+      "intent_matches_expected": true,
+      "query": "papers on question answering by Danqi Chen since 2020",
+      "retained_candidates": 1,
+      "retrieved_candidates": 189,
+      "sort_valid": true,
+      "status": "ok",
+      "topic": "question answering"
+    },
+    {
+      "baseline_count": 0,
+      "enhanced_count": 1,
+      "filters_valid": true,
+      "id": "iq06",
+      "intent_matches_expected": true,
+      "query": "papers on question answering from Stanford University after 2019",
+      "retained_candidates": 1,
+      "retrieved_candidates": 189,
+      "sort_valid": true,
+      "status": "ok",
+      "topic": "question answering"
+    },
+    {
+      "baseline_count": 1,
+      "enhanced_count": 10,
+      "filters_valid": true,
+      "id": "iq07",
+      "intent_matches_expected": true,
+      "query": "搜索2020年以来的语义检索论文",
+      "retained_candidates": 57,
+      "retrieved_candidates": 125,
+      "sort_valid": true,
+      "status": "ok",
+      "topic": "semantic search"
+    }
+  ],
+  "schema_version": 1
+}

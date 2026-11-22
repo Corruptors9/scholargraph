@@ -1,0 +1,3825 @@
+{
+  "all_candidates": [
+    {
+      "abstract": "Biomedical text mining is becoming increasingly important as the number of biomedical documents rapidly grows. With the progress in natural language processing (NLP), extracting valuable information from biomedical literature has gained popularity among researchers, and deep learning has boosted the development of effective biomedical text mining models. However, directly applying the advancements in NLP to biomedical text mining often yields unsatisfactory results due to a word distribution shift from general domain corpora to biomedical corpora. In this article, we investigate how the recently introduced pre-trained language model BERT can be adapted for biomedical corpora. We introduce BioBERT (Bidirectional Encoder Representations from Transformers for Biomedical Text Mining), which is a domain-specific language representation model pre-trained on large-scale biomedical corpora. With almost the same architecture across tasks, BioBERT largely outperforms BERT and previous state-of-the-art models in a variety of biomedical text mining tasks when pre-trained on biomedical corpora. While BERT obtains performance comparable to that of previous state-of-the-art models, BioBERT significantly outperforms them on the following three representative biomedical text mining tasks: biomedical named entity recognition (0.62% F1 score improvement), biomedical relation extraction (2.80% F1 score improvement) and biomedical question answering (12.24% MRR improvement). Our analysis results show that pre-training BERT on biomedical corpora helps it to understand complex biomedical texts. We make the pre-trained weights of BioBERT freely available at https://github.com/naver/biobert-pretrained, and the source code for fine-tuning BioBERT available at https://github.com/dmis-lab/biobert.",
+      "acemap_id": "ZDlHODhCRkdDRDk",
+      "authors": [
+        {
+          "id": "SEM3NzlCOEFDRkU",
+          "name": "Jinhyuk Lee"
+        },
+        {
+          "id": "SEM3ODlGN0dDRkQ",
+          "name": "Wonjin Yoon"
+        },
+        {
+          "id": "SEM4N0c4R0RCREc",
+          "name": "Sungdong Kim"
+        },
+        {
+          "id": "SEM4NzdBQUI3R0c",
+          "name": "Donghyeon Kim"
+        },
+        {
+          "id": "SEM3NzdGQzdERkM",
+          "name": "Sunkyu Kim"
+        },
+        {
+          "id": "SEM3QTdFREJENzg",
+          "name": "Chan Ho So"
+        },
+        {
+          "id": "SEM3RURHOEU5RUY",
+          "name": "Jaewoo Kang"
+        }
+      ],
+      "concepts": [
+        "Biomedical text mining",
+        "Computer science",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Language model",
+        "Named-entity recognition",
+        "Relationship extraction",
+        "Text mining",
+        "Text corpus",
+        "Representation (politics)",
+        "F1 score",
+        "Domain (mathematical analysis)",
+        "Source code",
+        "Information extraction",
+        "Mathematical analysis",
+        "Mathematics",
+        "Management",
+        "Politics",
+        "Political science",
+        "Law",
+        "Economics",
+        "Task (project management)",
+        "Operating system"
+      ],
+      "doi": "10.1093/bioinformatics/btz682",
+      "in_original_top_results": true,
+      "key": "doi:10.1093/bioinformatics/btz682",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "BioBERT: a pre-trained biomedical language representation model for biomedical text mining",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1093/bioinformatics/btz682",
+      "year": 2019
+    },
+    {
+      "abstract": "Text mining in big data analytics is emerging as a powerful tool for harnessing the power of unstructured textual data by analyzing it to extract new knowledge and to identify significant patterns and correlations hidden in the data. This study seeks to determine the state of text mining research by examining the developments within published literature over past years and provide valuable insights for practitioners and researchers on the predominant trends, methods, and applications of text mining research. In accordance with this, more than 200 academic journal articles on the subject are included and discussed in this review; the state-of-the-art text mining approaches and techniques used for analyzing transcripts and speeches, meeting transcripts, and academic journal articles, as well as websites, emails, blogs, and social media platforms, across a broad range of application areas are also investigated. Additionally, the benefits and challenges related to text mining are also briefly outlined.",
+      "acemap_id": "ZEE3NzdCREQ5R0E",
+      "authors": [
+        {
+          "id": "SEM3QUVHRDc3QkQ",
+          "name": "Hossein Hassani"
+        },
+        {
+          "id": "SEM3OUY3RUY5QkY",
+          "name": "Christina Beneki"
+        },
+        {
+          "id": "SEM3OTdFR0c4OEE",
+          "name": "Stephan Unger"
+        },
+        {
+          "id": "SEM3QTlERUZBRzc",
+          "name": "Maedeh Taj Mazinani"
+        },
+        {
+          "id": "SEM3OTlHRkI5N0Q",
+          "name": "Mohammad Reza Yeganegi"
+        }
+      ],
+      "concepts": [
+        "Data science",
+        "Social media",
+        "Big data",
+        "Subject (documents)",
+        "Biomedical text mining",
+        "Computer science",
+        "Analytics",
+        "Text mining",
+        "World Wide Web",
+        "Data mining"
+      ],
+      "doi": "10.3390/bdcc4010001",
+      "in_original_top_results": true,
+      "key": "doi:10.3390/bdcc4010001",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Text Mining in Big Data Analytics",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Advanced Text Analysis Techniques",
+        "Complex Network Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.3390/bdcc4010001",
+      "year": 2020
+    },
+    {
+      "abstract": "The explosive growth of online education environments is generating a massive volume of data, specially in text format from forums, chats, social networks, assessments, essays, among others. It produces exciting challenges on how to mine text data in order to find useful knowledge for educational stakeholders. Despite the increasing number of educational applications of text mining published recently, we have not found any paper surveying them. In this line, this work presents a systematic overview of the current status of the Educational Text Mining field. Our final goal is to answer three main research questions: Which are the text mining techniques most used in educational environments? Which are the most used educational resources? And which are the main applications or educational goals? Finally, we outline the conclusions and the more interesting future trends.",
+      "acemap_id": "ZDlHRENHN0NBQzc",
+      "authors": [
+        {
+          "id": "SEM3OUNEQTdCOEM",
+          "name": "Rafael Ferreira Mello"
+        },
+        {
+          "id": "SEM3OTlDR0Q3Q0Q",
+          "name": "M André"
+        },
+        {
+          "id": "SEM4N0dBRkY4ODk",
+          "name": "Anderson Pinheiro"
+        },
+        {
+          "id": "SEM3QUdHRzlGREI",
+          "name": "Evandro Costa"
+        },
+        {
+          "id": "SEM3RENEQjg3QkY",
+          "name": "Cristóbal Romero"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Educational data mining",
+        "Data science",
+        "Field (mathematics)",
+        "Order (exchange)",
+        "Work (physics)",
+        "Knowledge management",
+        "Mechanical engineering",
+        "Mathematics",
+        "Finance",
+        "Pure mathematics",
+        "Engineering",
+        "Economics"
+      ],
+      "doi": "10.1002/widm.1332",
+      "in_original_top_results": true,
+      "key": "doi:10.1002/widm.1332",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Text mining in education",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Online Learning and Analytics",
+        "Software Engineering Research"
+      ],
+      "url": "https://doi.org/10.1002/widm.1332",
+      "year": 2019
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlEOUNHOUJEOUc",
+      "authors": [
+        {
+          "id": "SEM3ODhDQkM4OUQ",
+          "name": "Julia Silge"
+        },
+        {
+          "id": "SEM3QzlCQUNDQkY",
+          "name": "David J. Robinson"
+        }
+      ],
+      "concepts": [
+        "Computer science"
+      ],
+      "doi": null,
+      "in_original_top_results": true,
+      "key": "id:ZDlEOUNHOUJEOUc",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "Text Mining with R: A Tidy Approach",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Computational and Text Analysis Methods",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://cds.cern.ch/record/2269044",
+      "year": 2017
+    },
+    {
+      "abstract": "Recent advances in text mining have provided new methods for capitalizing on the voluminous natural language text data created by organizations, their employees, and their customers. Although often overlooked, decisions made during text preprocessing affect whether the content and/or style of language are captured, the statistical power of subsequent analyses, and the validity of insights derived from text mining. Past methodological articles have described the general process of obtaining and analyzing text data, but recommendations for preprocessing text data were inconsistent. Furthermore, primary studies use and report different preprocessing techniques. To address this, we conduct two complementary reviews of computational linguistics and organizational text mining research to provide empirically grounded text preprocessing decision-making recommendations that account for the type of text mining conducted (i.e., open or closed vocabulary), the research question under investigation, and the data set’s characteristics (i.e., corpus size and average document length). Notably, deviations from these recommendations will be appropriate and, at times, necessary due to the unique characteristics of one’s text data. We also provide recommendations for reporting text mining to promote transparency and reproducibility.",
+      "acemap_id": "ZEE4N0dCOEQ3OEI",
+      "authors": [
+        {
+          "id": "SEM3RThHN0dDNzg",
+          "name": "Louis Hickman"
+        },
+        {
+          "id": "SEM3Q0JHOEJCQUY",
+          "name": "Stuti Thapa"
+        },
+        {
+          "id": "SEM3QzdEQURGRkY",
+          "name": "Louis Tay"
+        },
+        {
+          "id": "SEM3RkU3OEZGN0Y",
+          "name": "Mengyang Cao"
+        },
+        {
+          "id": "SEM3OERGQUdCQ0Q",
+          "name": "Padmini Srinivasan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Preprocessor",
+        "Vocabulary",
+        "Data science",
+        "Natural language processing",
+        "Text mining",
+        "Information retrieval",
+        "Transparency (behavior)",
+        "Data pre-processing",
+        "Set (abstract data type)",
+        "Data mining",
+        "Artificial intelligence",
+        "Linguistics",
+        "Philosophy",
+        "Computer security",
+        "Programming language"
+      ],
+      "doi": "10.1177/1094428120971683",
+      "in_original_top_results": true,
+      "key": "doi:10.1177/1094428120971683",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Text Preprocessing for Text Mining in Organizational Research: Review and Recommendations",
+      "topics": [
+        "Topic Modeling",
+        "Software Engineering Research",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://doi.org/10.1177/1094428120971683",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5ODlGRjg4R0U",
+      "authors": [
+        {
+          "id": "SEM3ODc5RUdEN0U",
+          "name": "Hercules Dalianis"
+        }
+      ],
+      "concepts": [
+        "Coding (social sciences)",
+        "Computer science",
+        "Medical record",
+        "Open source",
+        "Process (computing)",
+        "Information retrieval",
+        "Data science",
+        "Medicine",
+        "Programming language",
+        "Sociology",
+        "Software",
+        "Radiology",
+        "Social science"
+      ],
+      "doi": "10.1007/978-3-319-78503-5",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/978-3-319-78503-5",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Clinical Text Mining",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Machine Learning in Healthcare",
+        "Electronic Health Records Systems"
+      ],
+      "url": "https://doi.org/10.1007/978-3-319-78503-5",
+      "year": 2018
+    },
+    {
+      "abstract": "Despite the ubiquity of textual data, so far few researchers have applied text mining to answer organizational research questions. Text mining, which essentially entails a quantitative approach to the analysis of (usually) voluminous textual data, helps accelerate knowledge discovery by radically increasing the amount data that can be analyzed. This article aims to acquaint organizational researchers with the fundamental logic underpinning text mining, the analytical stages involved, and contemporary techniques that may be used to achieve different types of objectives. The specific analytical techniques reviewed are (a) dimensionality reduction, (b) distance and similarity computing, (c) clustering, (d) topic modeling, and (e) classification. We describe how text mining may extend contemporary organizational research by allowing the testing of existing or new research questions with data that are likely to be rich, contextualized, and ecologically valid. After an exploration of how evidence for the validity of text mining output may be generated, we conclude the article by illustrating the text mining process in a job analysis setting using a dataset composed of job vacancies.",
+      "acemap_id": "ZDlFQkFERThBQjg",
+      "authors": [
+        {
+          "id": "SEM3RDlCQUFCRzc",
+          "name": "Vladimer Kobayashi"
+        },
+        {
+          "id": "SEM3Q0c3RUdBNzg",
+          "name": "Stefan T. Mol"
+        },
+        {
+          "id": "SEM3Qjc5N0Y5RUc",
+          "name": "Hannah A. Berkers"
+        },
+        {
+          "id": "SEM3RkRBODlCOUY",
+          "name": "Gábor Kismihók"
+        },
+        {
+          "id": "SEM3OEU3N0NCRkY",
+          "name": "Deanne N. Den Hartog"
+        }
+      ],
+      "concepts": [
+        "Data science",
+        "Computer science",
+        "Similarity (geometry)",
+        "Cluster analysis",
+        "Process (computing)",
+        "Underpinning",
+        "Information retrieval",
+        "Knowledge management",
+        "Data mining",
+        "Artificial intelligence",
+        "Civil engineering",
+        "Engineering",
+        "Image (mathematics)",
+        "Operating system"
+      ],
+      "doi": "10.1177/1094428117722619",
+      "in_original_top_results": true,
+      "key": "doi:10.1177/1094428117722619",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Text Mining in Organizational Research",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Topic Modeling",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://doi.org/10.1177/1094428117722619",
+      "year": 2017
+    },
+    {
+      "abstract": "VOSviewer is a computer program for creating, visualizing, and exploring bibliometric maps of science. In this report, the new text mining functionality of VOSviewer is presented. A number of examples are given of applications in which VOSviewer is used for analyzing large amounts of text data.",
+      "acemap_id": "ZDhDQjlGN0U4R0U",
+      "authors": [
+        {
+          "id": "SEM3RUc5N0ZCRkE",
+          "name": "Nees Jan van Eck"
+        },
+        {
+          "id": "SEM3OUVCREU3Nzc",
+          "name": "Ludo Waltman"
+        }
+      ],
+      "concepts": [
+        "Visualization",
+        "Computer science",
+        "Data science",
+        "Data mining"
+      ],
+      "doi": "10.48550/arxiv.1109.2058",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.1109.2058",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Text mining and visualization using VOSviewer",
+      "topics": [
+        "Data Visualization and Analytics",
+        "Advanced Text Analysis Techniques",
+        "Data Analysis with R"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1109.2058",
+      "year": 2011
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlCRENFQzdERjk",
+      "authors": [
+        {
+          "id": "SEM3ODhDQkM4OUQ",
+          "name": "Julia Silge"
+        },
+        {
+          "id": "SEM3N0RFODdBRkE",
+          "name": "David M. Robinson"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Data mining"
+      ],
+      "doi": "10.21105/joss.00037",
+      "in_original_top_results": true,
+      "key": "doi:10.21105/joss.00037",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "tidytext: Text Mining and Analysis Using Tidy Data Principles in R",
+      "topics": [
+        "Data Analysis with R",
+        "Data Mining Algorithms and Applications",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.21105/joss.00037",
+      "year": 2016
+    },
+    {
+      "abstract": "Text mining is a new and exciting area of computer science research that tries to solve the crisis of information overload by combining techniques from data mining, machine learning, natural language processing, information retrieval, and knowledge management. Similarly, link detection – a rapidly evolving approach to the analysis of text that shares and builds upon many of the key elements of text mining – also provides new tools for people to better leverage their burgeoning textual data resources. The Text Mining Handbook presents a comprehensive discussion of the state-of-the-art in text mining and link detection. In addition to providing an in-depth examination of core text mining and link detection algorithms and operations, the book examines advanced pre-processing techniques, knowledge representation considerations, and visualization approaches. Finally, the book explores current real-world, mission-critical applications of text mining and link detection in such varied fields as M&amp;A business intelligence, genomics research and counter-terrorism activities.",
+      "acemap_id": "ZEI5QkFEOUQ4Q0M",
+      "authors": [
+        {
+          "id": "SEM4ODhCN0VDRTc",
+          "name": "Ronen Feldman"
+        },
+        {
+          "id": "SEM4ODhFQUFCRkQ",
+          "name": "James R. Sanger"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Data science",
+        "Leverage (statistics)",
+        "Biomedical text mining",
+        "Key (lock)",
+        "Text mining",
+        "Business intelligence",
+        "Information overload",
+        "Representation (politics)",
+        "Text processing",
+        "Information retrieval",
+        "Data mining",
+        "World Wide Web",
+        "Artificial intelligence",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1017/cbo9780511546914",
+      "in_original_top_results": true,
+      "key": "doi:10.1017/cbo9780511546914",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "The Text Mining Handbook",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Big Data and Business Intelligence",
+        "Complex Network Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1017/cbo9780511546914",
+      "year": 2006
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHRUZGN0RHRTc",
+      "authors": [
+        {
+          "id": "SEM3RkNERDhCRDk",
+          "name": "Mudasir Mohd"
+        },
+        {
+          "id": "SEM3RUJFRkRGQ0I",
+          "name": "Rafiya Jan"
+        },
+        {
+          "id": "SEM3RENGOUdBRUM",
+          "name": "Muzaffar Shah"
+        }
+      ],
+      "concepts": [
+        "Automatic summarization",
+        "Computer science",
+        "Word embedding",
+        "Natural language processing",
+        "Semantics (computer science)",
+        "Feature (linguistics)",
+        "Information retrieval",
+        "Focus (optics)",
+        "Word (group theory)",
+        "Meaning (existential)",
+        "Artificial intelligence",
+        "Information overload",
+        "Embedding",
+        "Linguistics",
+        "World Wide Web",
+        "Philosophy",
+        "Psychology",
+        "Physics",
+        "Optics",
+        "Psychotherapist",
+        "Programming language"
+      ],
+      "doi": "10.1016/j.eswa.2019.112958",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.eswa.2019.112958",
+      "rank": 11,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.010655737705,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010655737705,
+      "title": "Text document summarization using word embedding",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1016/j.eswa.2019.112958",
+      "year": 2019
+    },
+    {
+      "abstract": "Natural Language Processing (NLP) is one of the most captivating applications of Deep Learning. In this survey, we consider how the Data Augmentation training strategy can aid in its development. We begin with the major motifs of Data Augmentation summarized into strengthening local decision boundaries, brute force training, causality and counterfactual examples, and the distinction between meaning and form. We follow these motifs with a concrete list of augmentation frameworks that have been developed for text data. Deep Learning generally struggles with the measurement of generalization and characterization of overfitting. We highlight studies that cover how augmentations can construct test sets for generalization. NLP is at an early stage in applying Data Augmentation compared to Computer Vision. We highlight the key differences and promising ideas that have yet to be tested in NLP. For the sake of practical implementation, we describe tools that facilitate Data Augmentation such as the use of consistency regularization, controllers, and offline and online augmentation pipelines, to preview a few. Finally, we discuss interesting topics around Data Augmentation in NLP such as task-specific augmentations, the use of prior knowledge in self-supervised learning versus Data Augmentation, intersections with transfer and multi-task learning, and ideas for AI-GAs (AI-Generating Algorithms). We hope this paper inspires further research interest in Text Data Augmentation.",
+      "acemap_id": "ZEE4RURHOUE4Qkc",
+      "authors": [
+        {
+          "id": "SEM3QzhDRUU4OEU",
+          "name": "Connor Shorten"
+        },
+        {
+          "id": "SEM3Rkc4RTdDRDk",
+          "name": "Taghi M. Khoshgoftaar"
+        },
+        {
+          "id": "SEM3Q0U5RDc3Rkc",
+          "name": "Borko Furht"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Computational Science and Engineering",
+        "Deep learning",
+        "Artificial intelligence",
+        "Data science",
+        "Machine learning"
+      ],
+      "doi": "10.1186/s40537-021-00492-0",
+      "in_original_top_results": false,
+      "key": "doi:10.1186/s40537-021-00492-0",
+      "rank": 12,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.010655737705,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010655737705,
+      "title": "Text Data Augmentation for Deep Learning",
+      "topics": [
+        "Topic Modeling",
+        "Text and Document Classification Technologies",
+        "Machine Learning in Healthcare"
+      ],
+      "url": "https://doi.org/10.1186/s40537-021-00492-0",
+      "year": 2021
+    },
+    {
+      "abstract": "Rapid progress in digital data acquisition tech-niques have led to huge volume of data. More than 80 percent of today’s data is composed of unstructured or semi-structured data. The discovery of appropriate patterns and trends to analyze the text documents from massive volume of data is a big issue. Text mining is a process of extracting interesting and non-trivial patterns from huge amount of text documents. There exist different techniques and tools to mine the text and discover valuable information for future prediction and decision making process. The selection of right and appropriate text mining technique helps to enhance the speed and decreases the time and effort required to extract valuable information. This paper briefly discuss and analyze the text mining techniques and their applications in diverse fields of life. Moreover, the issues in the field of text mining that affect the accuracy and relevance of results are identified.",
+      "acemap_id": "ZDlDQ0ZBOERDOUc",
+      "authors": [
+        {
+          "id": "SEM3Q0JHQzdBOTg",
+          "name": "Ramzan Talib"
+        },
+        {
+          "id": "SEM4N0dEQTk5Qzc",
+          "name": "Muhammad Kashif"
+        },
+        {
+          "id": "SEM3RUc4Q0NGRzg",
+          "name": "Shaeela Ayesha"
+        },
+        {
+          "id": "SEM3QkNHQUdHQ0c",
+          "name": "Fakeeha Fatima"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance (law)",
+        "Process (computing)",
+        "Data science",
+        "Field (mathematics)",
+        "Volume (thermodynamics)",
+        "Selection (genetic algorithm)",
+        "Data mining",
+        "Information retrieval",
+        "Big data",
+        "Text mining",
+        "Artificial intelligence",
+        "Physics",
+        "Mathematics",
+        "Quantum mechanics",
+        "Political science",
+        "Pure mathematics",
+        "Law",
+        "Operating system"
+      ],
+      "doi": "10.14569/ijacsa.2016.071153",
+      "in_original_top_results": false,
+      "key": "doi:10.14569/ijacsa.2016.071153",
+      "rank": 13,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.010655737705,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010655737705,
+      "title": "Text Mining: Techniques, Applications and Issues",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Semantic Web and Ontologies",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.14569/ijacsa.2016.071153",
+      "year": 2016
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlFQ0E3QkY5Qjk",
+      "authors": [
+        {
+          "id": "SEM3N0Q5OURBRkI",
+          "name": "Yang Miang Goh"
+        },
+        {
+          "id": "SEM4N0dBRENEOUU",
+          "name": "Chalani Udhyami Ubeynarayana"
+        }
+      ],
+      "concepts": [
+        "Support vector machine",
+        "Computer science",
+        "Artificial intelligence",
+        "Naive Bayes classifier",
+        "Machine learning",
+        "Random forest",
+        "Accident (philosophy)",
+        "Decision tree",
+        "Hyperparameter optimization",
+        "Precision and recall",
+        "Data mining",
+        "Philosophy",
+        "Epistemology"
+      ],
+      "doi": "10.1016/j.aap.2017.08.026",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.aap.2017.08.026",
+      "rank": 14,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.010483870968,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010483870968,
+      "title": "Construction accident narrative classification: An evaluation of text mining techniques",
+      "topics": [
+        "Occupational Health and Safety Research",
+        "Risk and Safety Analysis",
+        "Knowledge Management and Technology"
+      ],
+      "url": "https://doi.org/10.1016/j.aap.2017.08.026",
+      "year": 2017
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHQkRFRkU5QUQ",
+      "authors": [
+        {
+          "id": "SEM4NzhERDlEQ0I",
+          "name": "R. Janani"
+        },
+        {
+          "id": "SEM4N0dCQkRHRjk",
+          "name": "S. Vijayarani"
+        }
+      ],
+      "concepts": [
+        "Cluster analysis",
+        "Document clustering",
+        "Computer science",
+        "Correlation clustering",
+        "Data mining",
+        "Particle swarm optimization",
+        "CURE data clustering algorithm",
+        "Canopy clustering algorithm",
+        "Data stream clustering",
+        "Benchmark (surveying)",
+        "Clustering high-dimensional data",
+        "Artificial intelligence",
+        "Algorithm",
+        "Geodesy",
+        "Geography"
+      ],
+      "doi": "10.1016/j.eswa.2019.05.030",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.eswa.2019.05.030",
+      "rank": 15,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.010483870968,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010483870968,
+      "title": "Text document clustering using Spectral Clustering algorithm with Particle Swarm Optimization",
+      "topics": [
+        "Face and Expression Recognition",
+        "Advanced Clustering Algorithms Research",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.eswa.2019.05.030",
+      "year": 2019
+    },
+    {
+      "abstract": "An ever-increasing share of human interaction, communication, and culture is recorded as digital text. We provide an introduction to the use of text as an input to economic research. We discuss the features that make text different from other forms of data, offer a practical overview of relevant statistical methods, and survey a variety of applications. (JEL C38, C55, L82, Z13)",
+      "acemap_id": "ZDlENzhFRjc3REE",
+      "authors": [
+        {
+          "id": "SEM3N0ZDQjk5R0U",
+          "name": "Matthew Gentzkow"
+        },
+        {
+          "id": "SEM4NzhCQUNFQUM",
+          "name": "Bryan Kelly"
+        },
+        {
+          "id": "SEM3Q0JDOEQ5Q0Q",
+          "name": "Matt Taddy"
+        }
+      ],
+      "concepts": [
+        "Variety (cybernetics)",
+        "Computer science",
+        "Data science",
+        "Artificial intelligence"
+      ],
+      "doi": "10.1257/jel.20181020",
+      "in_original_top_results": false,
+      "key": "doi:10.1257/jel.20181020",
+      "rank": 16,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.010483870968,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010483870968,
+      "title": "Text as Data",
+      "topics": [
+        "Media Influence and Politics",
+        "Advanced Text Analysis Techniques",
+        "Computational and Text Analysis Methods"
+      ],
+      "url": "https://doi.org/10.1257/jel.20181020",
+      "year": 2019
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5QUQ4OTlCOUc",
+      "authors": [],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Natural language processing"
+      ],
+      "doi": "10.1007/978-1-4614-3223-4",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/978-1-4614-3223-4",
+      "rank": 17,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.010317460317,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010317460317,
+      "title": "Mining Text Data",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Data Mining Algorithms and Applications"
+      ],
+      "url": "https://doi.org/10.1007/978-1-4614-3223-4",
+      "year": 2012
+    },
+    {
+      "abstract": "As there is fast growth in digital data collection techniques it has made way for large amount of data. Greater than 85% of present day data is comprised of unsaturated and unstructured data. Determining the definite patterns and trends to examine a textual data is biggest issue in text mining The various domains associated together in data mining are text mining, web mining, graph mining, and sequencing mining. The selection of proper and correct technique of text mining enhances the hustle and by lowering the period and struggle done to mine important information. Here, we talk about text data mining, various techniques of text data mining and also application of text data mining. Text data mining is used for obtaining stimulating and fascinating designs from the unsaturated texts which are derived from various sources. It changes words, phrases and sentences of an unstructured information into mathematical value linking with the saturated information in the database and analyses it with traditional data mining techniques. Information extraction, information retrieval, summarization, categorization and clustering are the different techniques of text mining.",
+      "acemap_id": "ZDlHQ0FBN0Y3R0M",
+      "authors": [
+        {
+          "id": "SEM3RDg4RzlFQkE",
+          "name": "Sayali Sunil Tandel"
+        },
+        {
+          "id": "SEM3OEVHOEZHRUM",
+          "name": "Abhishek Jamadar"
+        },
+        {
+          "id": "SEM3OEI5N0VEOEc",
+          "name": "Siddharth Dudugu"
+        }
+      ],
+      "concepts": [
+        "Concept mining",
+        "Automatic summarization",
+        "Computer science",
+        "Text mining",
+        "Cluster analysis",
+        "Web mining",
+        "Data stream mining",
+        "Information extraction",
+        "Information retrieval",
+        "Data mining",
+        "Text graph",
+        "Unstructured data",
+        "Data science",
+        "Artificial intelligence",
+        "Big data",
+        "Web page",
+        "World Wide Web"
+      ],
+      "doi": "10.1109/icaccs.2019.8728547",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/icaccs.2019.8728547",
+      "rank": 18,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.010317460317,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010317460317,
+      "title": "A Survey on Text Mining Techniques",
+      "topics": [
+        "Big Data and Business Intelligence",
+        "Data Mining Algorithms and Applications",
+        "Data Quality and Management"
+      ],
+      "url": "https://doi.org/10.1109/icaccs.2019.8728547",
+      "year": 2019
+    },
+    {
+      "abstract": "The fast-growing Internet results in massive amounts of text data. Due to the large volume of the unstructured format of text data, extracting relevant information and its analysis becomes very challenging. Text document clustering is a text-mining process that partitions the set of text-based documents into mutually exclusive clusters in such a way that documents within the same group are similar to each other, while documents from different clusters differ based on the content. One of the biggest challenges in text clustering is partitioning the collection of text data by measuring the relevance of the content in the documents. Addressing this issue, in this work a hybrid swarm intelligence algorithm with a K-means algorithm is proposed for text clustering. First, the hybrid fruit-fly optimization algorithm is tested on ten unconstrained CEC2019 benchmark functions. Next, the proposed method is evaluated on six standard benchmark text datasets. The experimental evaluation on the unconstrained functions, as well as on text-based documents, indicated that the proposed approach is robust and superior to other state-of-the-art methods.",
+      "acemap_id": "ZEE4R0Q5NzlHODk",
+      "authors": [
+        {
+          "id": "SEM3OERCRUM4ODc",
+          "name": "Timea Bezdan"
+        },
+        {
+          "id": "SEM3QkVGQkJHQkE",
+          "name": "Cătălin Stoean"
+        },
+        {
+          "id": "SEM3REZBRERGODc",
+          "name": "Ahmed Al Naamany"
+        },
+        {
+          "id": "SEM3REI3RjhDQzc",
+          "name": "Nebojša Bačanin"
+        },
+        {
+          "id": "SEM3RENGNzhGOUM",
+          "name": "Tarik A. Rashid"
+        },
+        {
+          "id": "SEM3RTlCREdDN0M",
+          "name": "Miodrag Živković"
+        },
+        {
+          "id": "SEM3RUFGQUJGRTk",
+          "name": "K. Venkatachalam"
+        }
+      ],
+      "concepts": [
+        "Cluster analysis",
+        "Computer science",
+        "Document clustering",
+        "Benchmark (surveying)",
+        "Relevance (law)",
+        "Data mining",
+        "Set (abstract data type)",
+        "Information retrieval",
+        "Process (computing)",
+        "Artificial intelligence",
+        "Geodesy",
+        "Political science",
+        "Law",
+        "Programming language",
+        "Geography",
+        "Operating system"
+      ],
+      "doi": "10.3390/math9161929",
+      "in_original_top_results": false,
+      "key": "doi:10.3390/math9161929",
+      "rank": 19,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.010317460317,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010317460317,
+      "title": "Hybrid Fruit-Fly Optimization Algorithm with K-Means for Text Document Clustering",
+      "topics": [
+        "Metaheuristic Optimization Algorithms Research",
+        "Advanced Clustering Algorithms Research",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.3390/math9161929",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDk3RDlCOEZHQkM",
+      "authors": [
+        {
+          "id": "SEM3Qzc4OEZCQ0c",
+          "name": "Yuen‐Hsien Tseng"
+        },
+        {
+          "id": "SEM3RkZHQzdHRkY",
+          "name": "Chi-Jen Lin"
+        },
+        {
+          "id": "SEM3QTdEOUQ3ODg",
+          "name": "Yu-I Lin"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Terminology",
+        "Patent visualisation",
+        "Process (computing)",
+        "Set (abstract data type)",
+        "Identification (biology)",
+        "Information retrieval",
+        "Data mining",
+        "Domain (mathematical analysis)",
+        "Association rule learning",
+        "Segmentation",
+        "Information extraction",
+        "Artificial intelligence",
+        "Data science",
+        "Mathematical analysis",
+        "Philosophy",
+        "Linguistics",
+        "Botany",
+        "Mathematics",
+        "Biology",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1016/j.ipm.2006.11.011",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.ipm.2006.11.011",
+      "rank": 20,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.01015625,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01015625,
+      "title": "Text mining techniques for patent analysis",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Intellectual Property and Patents",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2006.11.011",
+      "year": 2007
+    },
+    {
+      "abstract": "Pre-training techniques have been verified successfully in a variety of NLP tasks in recent years. Despite the widespread use of pre-training models for NLP applications, they almost exclusively focus on text-level manipulation, while neglecting layout and style information that is vital for document image understanding. In this paper, we propose the \\textbf{LayoutLM} to jointly model interactions between text and layout information across scanned document images, which is beneficial for a great number of real-world document image understanding tasks such as information extraction from scanned documents. Furthermore, we also leverage image features to incorporate words' visual information into LayoutLM. To the best of our knowledge, this is the first time that text and layout are jointly learned in a single framework for document-level pre-training. It achieves new state-of-the-art results in several downstream tasks, including form understanding (from 70.72 to 79.27), receipt understanding (from 94.02 to 95.24) and document image classification (from 93.07 to 94.42). The code and pre-trained LayoutLM models are publicly available at \\url{https://aka.ms/layoutlm}.",
+      "acemap_id": "ZEE4N0JHQ0FBOEU",
+      "authors": [
+        {
+          "id": "SEM3Q0dGRkJHN0M",
+          "name": "Yiheng Xu"
+        },
+        {
+          "id": "SEM4NzdBQTc5QkM",
+          "name": "Minghao Li"
+        },
+        {
+          "id": "SEM4NzhDRjhHR0I",
+          "name": "Lei Cui"
+        },
+        {
+          "id": "SEM3RDhEOUI3N0Q",
+          "name": "Shaohan Huang"
+        },
+        {
+          "id": "SEM3OEJERDlHQkU",
+          "name": "Furu Wei"
+        },
+        {
+          "id": "SEM4NzdFNzhDRTk",
+          "name": "Ming Zhou"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Training (meteorology)",
+        "Information retrieval",
+        "Image (mathematics)",
+        "Document layout analysis",
+        "Natural language processing",
+        "Artificial intelligence",
+        "Multimedia",
+        "Meteorology",
+        "Physics"
+      ],
+      "doi": "10.1145/3394486.3403172",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/3394486.3403172",
+      "rank": 21,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.01015625,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01015625,
+      "title": "LayoutLM: Pre-training of Text and Layout for Document Image Understanding",
+      "topics": [
+        "Handwritten Text Recognition Techniques",
+        "Image Processing and 3D Reconstruction",
+        "Digital Media Forensic Detection"
+      ],
+      "url": "https://doi.org/10.1145/3394486.3403172",
+      "year": 2020
+    },
+    {
+      "abstract": "Text data augmentation is an effective strategy for overcoming the challenge of limited sample sizes in many natural language processing (NLP) tasks. This challenge is especially prominent in the few-shot learning scenario, where the data in the target domain is generally much scarcer and of lowered quality. A natural and widely-used strategy to mitigate such challenges is to perform data augmentation to better capture the data invariance and increase the sample size. However, current text data augmentation methods either can't ensure the correct labeling of the generated data (lacking faithfulness) or can't ensure sufficient diversity in the generated data (lacking compactness), or both. Inspired by the recent success of large language models, especially the development of ChatGPT, which demonstrated improved language comprehension abilities, in this work, we propose a text data augmentation approach based on ChatGPT (named AugGPT). AugGPT rephrases each sentence in the training samples into multiple conceptually similar but semantically different samples. The augmented samples can then be used in downstream model training. Experiment results on few-shot learning text classification tasks show the superior performance of the proposed AugGPT approach over state-of-the-art text data augmentation methods in terms of testing accuracy and distribution of the augmented samples.",
+      "acemap_id": "ZEJBOTlFQ0dBRUY",
+      "authors": [
+        {
+          "id": "SEM3Qjg3Q0Y3RUI",
+          "name": "Haixing Dai"
+        },
+        {
+          "id": "SEM4NzhDN0NGRUc",
+          "name": "Zhengliang Liu"
+        },
+        {
+          "id": "SEM3RERBRDk3QUE",
+          "name": "Wenxiong Liao"
+        },
+        {
+          "id": "SEM4NzhFRTdCNzg",
+          "name": "Xiaoke Huang"
+        },
+        {
+          "id": "SEM3REZCRjc5QTc",
+          "name": "Zihao Wu"
+        },
+        {
+          "id": "SEM4NzdBQzhHQUM",
+          "name": "Lin Zhao"
+        },
+        {
+          "id": "SEM4NzdCQThFRzk",
+          "name": "Wei Liu"
+        },
+        {
+          "id": "SEM3N0VCRkc3QUI",
+          "name": "Ninghao Liu"
+        },
+        {
+          "id": "SEM4NzdBQ0dGQUc",
+          "name": "Sheng Li"
+        },
+        {
+          "id": "SEM3QUZDRjlBREQ",
+          "name": "Dajiang Zhu"
+        },
+        {
+          "id": "SEM3QkRBR0Q5Rzg",
+          "name": "Hongmin Cai"
+        },
+        {
+          "id": "SEM3Q0ZCOUdFRTc",
+          "name": "Quanzheng Li"
+        },
+        {
+          "id": "SEM3NzdHQUVCNzg",
+          "name": "Dinggang Shen"
+        },
+        {
+          "id": "SEM4NzdEQkU4Q0Q",
+          "name": "Tianming Liu"
+        },
+        {
+          "id": "SEM4NzdBQTg3R0I",
+          "name": "Xiang Li"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Sample (material)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Training set",
+        "Sentence",
+        "Comprehension",
+        "Natural language",
+        "Machine learning",
+        "Chemistry",
+        "Chromatography",
+        "Programming language"
+      ],
+      "doi": "10.48550/arxiv.2302.13007",
+      "in_original_top_results": false,
+      "key": "doi:10.48550/arxiv.2302.13007",
+      "rank": 22,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.01015625,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01015625,
+      "title": "AugGPT: Leveraging ChatGPT for Text Data Augmentation",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "COVID-19 diagnosis using AI"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2302.13007",
+      "year": 2023
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHN0FDRzc5Qkc",
+      "authors": [
+        {
+          "id": "SEM3OUFCN0FDQ0Q",
+          "name": "Laith Abualigah"
+        }
+      ],
+      "concepts": [
+        "Cluster analysis",
+        "Weighting",
+        "Document clustering",
+        "Computer science",
+        "Selection (genetic algorithm)",
+        "Artificial intelligence",
+        "Feature selection",
+        "Data mining",
+        "Pattern recognition (psychology)",
+        "Feature (linguistics)",
+        "Space (punctuation)",
+        "Algorithm",
+        "Philosophy",
+        "Linguistics",
+        "Medicine",
+        "Radiology",
+        "Operating system"
+      ],
+      "doi": "10.1007/978-3-030-10674-4",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/978-3-030-10674-4",
+      "rank": 23,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.01,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01,
+      "title": "Feature Selection and Enhanced Krill Herd Algorithm for Text Document Clustering",
+      "topics": [
+        "Advanced Computational Techniques and Applications",
+        "Advanced Clustering Algorithms Research",
+        "Advanced Algorithms and Applications"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-10674-4",
+      "year": 2018
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4REI3OUc3Nzk",
+      "authors": [
+        {
+          "id": "SEM3OENFRkNCQUc",
+          "name": "Chengqing Zong"
+        },
+        {
+          "id": "SEM4NzhEQjdDOEM",
+          "name": "Rui Xia"
+        },
+        {
+          "id": "SEM4NzdBOEdDRTk",
+          "name": "Jiajun Zhang"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Data science"
+      ],
+      "doi": "10.1007/978-981-16-0100-2",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/978-981-16-0100-2",
+      "rank": 24,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.01,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01,
+      "title": "Text Data Mining",
+      "topics": [
+        "Text and Document Classification Technologies",
+        "Data Mining Algorithms and Applications"
+      ],
+      "url": "https://doi.org/10.1007/978-981-16-0100-2",
+      "year": 2021
+    },
+    {
+      "abstract": "Text Mining has become an important research area. Text Mining is the discovery by computer of new, previously unknown information, by automatically extracting information from different written resources. In this paper, a Survey of Text Mining techniques and applications have been s presented.",
+      "acemap_id": "ZDk3RDhHQjg4QTc",
+      "authors": [
+        {
+          "id": "SEM4N0FGQzc4RkQ",
+          "name": "Vishal Gupta"
+        },
+        {
+          "id": "SEM3OUNCQjlCQ0E",
+          "name": "Gurpreet Singh Lehal"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Data mining",
+        "Information retrieval",
+        "Data science",
+        "Artificial intelligence"
+      ],
+      "doi": "10.4304/jetwi.1.1.60-76",
+      "in_original_top_results": false,
+      "key": "doi:10.4304/jetwi.1.1.60-76",
+      "rank": 25,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.01,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01,
+      "title": "A Survey of Text Mining Techniques and Applications",
+      "topics": [
+        "Web Data Mining and Analysis",
+        "Advanced Text Analysis Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.4304/jetwi.1.1.60-76",
+      "year": 2009
+    },
+    {
+      "abstract": "Text summarization is the process of reducing text size while preserving its key points. Thanks to this process, the reading time of the text is also reduced which contributes to reaching the desired information quickly, especially in today's world where time is much more important. In addition, summarization can be used to create a solution to extract outstanding information from the text. In this study, we focus on abstract summarization, which can draw more human like conclusions from the text. A summarization study was carried out on the data set that was collected from online Turkish news sources. Rouge and Bert-score performance metrics were used to compare the performance of this study using the text to text transfer transformer (T5) method. The precision values ​​of the Rouge-1, Rouge-2, Rouge-L and Bert-score performance metrics obtained in this study were found to be 0.6913, 0.6623, 0.7528 and 0.8718, respectively. Recall values ​​were 0.9210, 0.8917, 0.9183 and 0.9138, respectively. F measure values ​​were 0.7649, 0.7338, 0.8084 and 0.8913 respectively. Considering the success of the results obtained in the study, a method that can obtain successful results for Turkish text summarization is presented and the original dataset is made available to other researchers.",
+      "acemap_id": "ZEJBOEFGQ0M5OUI",
+      "authors": [
+        {
+          "id": "SEM3OEFHR0JFOEE",
+          "name": "Betül Ay"
+        },
+        {
+          "id": "SEM3QkVERTlGREI",
+          "name": "Fatih Ertam"
+        },
+        {
+          "id": "SEM4ODk5QTg4R0Q",
+          "name": "Guven Fidan"
+        },
+        {
+          "id": "SEM3RTk3REM4N0M",
+          "name": "Galip Aydın"
+        }
+      ],
+      "concepts": [
+        "Automatic summarization",
+        "Computer science",
+        "Turkish",
+        "ROUGE",
+        "Natural language processing",
+        "Transformer",
+        "Multi-document summarization",
+        "Information retrieval",
+        "Text graph",
+        "Artificial intelligence",
+        "Source text",
+        "Linguistics",
+        "Engineering",
+        "Voltage",
+        "Electrical engineering",
+        "Philosophy"
+      ],
+      "doi": "10.1016/j.aej.2023.01.008",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.aej.2023.01.008",
+      "rank": 26,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.009848484848,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009848484848,
+      "title": "Turkish abstractive text document summarization using text to text transfer transformer",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.aej.2023.01.008",
+      "year": 2023
+    },
+    {
+      "abstract": "This work presents an overview of the text mining area, considering the most common techniques, and including proposals based on the application of fuzzy sets. Besides, some of the most frequent text mining applications are mentioned. We discuss the existing approaches, which we call text data mining, in relation to the recently proposed paradigm of text knowledge mining, and we conclude that both are different and complementary, in the sense that they are able to extract different knowledge pieces from text by using different reasoning mechanisms. Future challenges related to text knowledge mining are also briefly outlined.",
+      "acemap_id": "ZDlGN0dERkJBRjg",
+      "authors": [
+        {
+          "id": "SEM3QThGNzdBRzg",
+          "name": "C. Justicia de la Torre"
+        },
+        {
+          "id": "SEM3QzhDRkQ4ODc",
+          "name": "Daniel Sánchez"
+        },
+        {
+          "id": "SEM3OTlGOEFCQkQ",
+          "name": "Ignacio J. Blanco"
+        },
+        {
+          "id": "SEM3NzdCRUM3Qjc",
+          "name": "Marı́a J. Martı́n-Bautista"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Concept mining",
+        "Biomedical text mining",
+        "Knowledge extraction",
+        "Data science",
+        "Text mining",
+        "Relation (database)",
+        "Information retrieval",
+        "Data mining",
+        "Web mining",
+        "World Wide Web",
+        "Web service"
+      ],
+      "doi": "10.1142/s0218488518500265",
+      "in_original_top_results": false,
+      "key": "doi:10.1142/s0218488518500265",
+      "rank": 27,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.009848484848,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009848484848,
+      "title": "Text Mining: Techniques, Applications, and Challenges",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Rough Sets and Fuzzy Logic",
+        "Semantic Web and Ontologies"
+      ],
+      "url": "https://doi.org/10.1142/s0218488518500265",
+      "year": 2018
+    },
+    {
+      "abstract": "Background Clinical narratives represent the main form of communication within health care, providing a personalized account of patient history and assessments, and offering rich information for clinical decision making. Natural language processing (NLP) has repeatedly demonstrated its feasibility to unlock evidence buried in clinical narratives. Machine learning can facilitate rapid development of NLP tools by leveraging large amounts of text data. Objective The main aim of this study was to provide systematic evidence on the properties of text data used to train machine learning approaches to clinical NLP. We also investigated the types of NLP tasks that have been supported by machine learning and how they can be applied in clinical practice. Methods Our methodology was based on the guidelines for performing systematic reviews. In August 2018, we used PubMed, a multifaceted interface, to perform a literature search against MEDLINE. We identified 110 relevant studies and extracted information about text data used to support machine learning, NLP tasks supported, and their clinical applications. The data properties considered included their size, provenance, collection methods, annotation, and any relevant statistics. Results The majority of datasets used to train machine learning models included only hundreds or thousands of documents. Only 10 studies used tens of thousands of documents, with a handful of studies utilizing more. Relatively small datasets were utilized for training even when much larger datasets were available. The main reason for such poor data utilization is the annotation bottleneck faced by supervised machine learning algorithms. Active learning was explored to iteratively sample a subset of data for manual annotation as a strategy for minimizing the annotation effort while maximizing the predictive performance of the model. Supervised learning was successfully used where clinical codes integrated with free-text notes into electronic health records were utilized as class labels. Similarly, distant supervision was used to utilize an existing knowledge base to automatically annotate raw text. Where manual annotation was unavoidable, crowdsourcing was explored, but it remains unsuitable because of the sensitive nature of data considered. Besides the small volume, training data were typically sourced from a small number of institutions, thus offering no hard evidence about the transferability of machine learning models. The majority of studies focused on text classification. Most commonly, the classification results were used to support phenotyping, prognosis, care improvement, resource management, and surveillance. Conclusions We identified the data annotation bottleneck as one of the key obstacles to machine learning approaches in clinical NLP. Active learning and distant supervision were explored as a way of saving the annotation efforts. Future research in this field would benefit from alternatives such as data augmentation and transfer learning, or unsupervised learning, which do not require data annotation.",
+      "acemap_id": "ZEE3OEFEN0NHQ0I",
+      "authors": [
+        {
+          "id": "SEM3OERBQkNFQkM",
+          "name": "‪Irena Spasić"
+        },
+        {
+          "id": "SEM3N0NHODk3RDc",
+          "name": "Goran Nenadić"
+        }
+      ],
+      "concepts": [
+        "Machine learning",
+        "Computer science",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Bottleneck",
+        "Information retrieval",
+        "Embedded system"
+      ],
+      "doi": "10.2196/17984",
+      "in_original_top_results": false,
+      "key": "doi:10.2196/17984",
+      "rank": 28,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.009848484848,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009848484848,
+      "title": "Clinical Text Data in Machine Learning: Systematic Review",
+      "topics": [
+        "Machine Learning in Healthcare",
+        "Biomedical Text Mining and Ontologies",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.2196/17984",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlFREZHQjk5RkI",
+      "authors": [
+        {
+          "id": "SEM3QUNGQzlDQjk",
+          "name": "Said A. Salloum"
+        },
+        {
+          "id": "SEM3N0RHRUc4N0Y",
+          "name": "Mostafa Al‐Emran"
+        },
+        {
+          "id": "SEM3OTdEQzlBRkE",
+          "name": "Azza Abdel Monem"
+        },
+        {
+          "id": "SEM3RERHQkNBN0c",
+          "name": "Khaled Shaalan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Field (mathematics)",
+        "Ambiguity",
+        "Context (archaeology)",
+        "Biomedical text mining",
+        "Data science",
+        "Similarity (geometry)",
+        "Information retrieval",
+        "Meaning (existential)",
+        "Text mining",
+        "Data mining",
+        "Artificial intelligence",
+        "Geography",
+        "Psychology",
+        "Image (mathematics)",
+        "Mathematics",
+        "Archaeology",
+        "Pure mathematics",
+        "Psychotherapist",
+        "Programming language"
+      ],
+      "doi": "10.1007/978-3-319-67056-0_18",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/978-3-319-67056-0_18",
+      "rank": 29,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.009701492537,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009701492537,
+      "title": "Using Text Mining Techniques for Extracting Information from Research Articles",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Text and Document Classification Technologies",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1007/978-3-319-67056-0_18",
+      "year": 2017
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5OUM4QURHRjg",
+      "authors": [
+        {
+          "id": "SEM3OUFCN0FDQ0Q",
+          "name": "Laith Abualigah"
+        },
+        {
+          "id": "SEM3OEFGN0Y3Q0Y",
+          "name": "Khaled H. Almotairi"
+        },
+        {
+          "id": "SEM3REVEOUJBQTk",
+          "name": "Mohammed A. A. Al‐qaness"
+        },
+        {
+          "id": "SEM3RUZDOEdBQ0c",
+          "name": "Ahmed A. Ewees"
+        },
+        {
+          "id": "SEM3RDhDRUE4Qkc",
+          "name": "Dalia Yousri"
+        },
+        {
+          "id": "SEM3Q0U5OEU5N0I",
+          "name": "Mohamed Abd Elaziz"
+        },
+        {
+          "id": "SEM3OUVCOENDR0Q",
+          "name": "Mohammad H. Nadimi-Shahraki"
+        }
+      ],
+      "concepts": [
+        "Cluster analysis",
+        "Computer science",
+        "Benchmark (surveying)",
+        "Global optimization",
+        "Set (abstract data type)",
+        "Optimization problem",
+        "Heuristic",
+        "Algorithm",
+        "Document clustering",
+        "Data mining",
+        "Artificial intelligence",
+        "Geodesy",
+        "Programming language",
+        "Geography"
+      ],
+      "doi": "10.1016/j.knosys.2022.108833",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.knosys.2022.108833",
+      "rank": 30,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.009701492537,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009701492537,
+      "title": "Efficient text document clustering approach using multi-search Arithmetic Optimization Algorithm",
+      "topics": [
+        "Metaheuristic Optimization Algorithms Research",
+        "Text and Document Classification Technologies",
+        "Data Stream Mining Techniques"
+      ],
+      "url": "https://doi.org/10.1016/j.knosys.2022.108833",
+      "year": 2022
+    },
+    {
+      "abstract": "We propose Make-A-Video -- an approach for directly translating the tremendous recent progress in Text-to-Image (T2I) generation to Text-to-Video (T2V). Our intuition is simple: learn what the world looks like and how it is described from paired text-image data, and learn how the world moves from unsupervised video footage. Make-A-Video has three advantages: (1) it accelerates training of the T2V model (it does not need to learn visual and multimodal representations from scratch), (2) it does not require paired text-video data, and (3) the generated videos inherit the vastness (diversity in aesthetic, fantastical depictions, etc.) of today's image generation models. We design a simple yet effective way to build on T2I models with novel and effective spatial-temporal modules. First, we decompose the full temporal U-Net and attention tensors and approximate them in space and time. Second, we design a spatial temporal pipeline to generate high resolution and frame rate videos with a video decoder, interpolation model and two super resolution models that can enable various applications besides T2V. In all aspects, spatial and temporal resolution, faithfulness to text, and quality, Make-A-Video sets the new state-of-the-art in text-to-video generation, as determined by both qualitative and quantitative measures.",
+      "acemap_id": "ZEI5R0Y4RkNHOEc",
+      "authors": [
+        {
+          "id": "SEM3RUdCRTc5REc",
+          "name": "Uriel Singer"
+        },
+        {
+          "id": "SEM3QUY3OEU3R0Y",
+          "name": "Adam Polyak"
+        },
+        {
+          "id": "SEM3RkdBOUNBREE",
+          "name": "Thomas Hayes"
+        },
+        {
+          "id": "SEM3ODlDQjdBQjg",
+          "name": "Xi Yin"
+        },
+        {
+          "id": "SEM3OEZGQzlHQUc",
+          "name": "Jie An"
+        },
+        {
+          "id": "SEM4NzdFQkVFR0I",
+          "name": "Songyang Zhang"
+        },
+        {
+          "id": "SEM3Q0ZCODdHN0Q",
+          "name": "Qiyuan Hu"
+        },
+        {
+          "id": "SEM4N0ZCOTdER0E",
+          "name": "Harry Yang"
+        },
+        {
+          "id": "SEM3Q0ZEN0ZGOEI",
+          "name": "Oron Ashual"
+        },
+        {
+          "id": "SEM3Rjg4N0NHRUI",
+          "name": "Oran Gafni"
+        },
+        {
+          "id": "SEM3QzdBQjlBQkE",
+          "name": "Devi Parikh"
+        },
+        {
+          "id": "SEM4NzhCOUNFR0I",
+          "name": "Sonal Gupta"
+        },
+        {
+          "id": "SEM3RTdDREFERkI",
+          "name": "Yaniv Taigman"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Video post-processing",
+        "Pipeline (software)",
+        "Artificial intelligence",
+        "Video processing",
+        "Interpolation (computer graphics)",
+        "Computer vision",
+        "Video compression picture types",
+        "Video tracking",
+        "Multimedia",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.48550/arxiv.2209.14792",
+      "in_original_top_results": false,
+      "key": "doi:10.48550/arxiv.2209.14792",
+      "rank": 31,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.009701492537,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009701492537,
+      "title": "Make-A-Video: Text-to-Video Generation without Text-Video Data",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Generative Adversarial Networks and Image Synthesis",
+        "Video Analysis and Summarization"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2209.14792",
+      "year": 2022
+    },
+    {
+      "abstract": "We address the problem of how to \"obfuscate\" texts by removing stylistic clues which can identify authorship, whilst preserving (as much as possible) the content of the text. In this paper we combine ideas from \"generalised differential privacy\" and machine learning techniques for text processing to model privacy for text documents. We define a privacy mechanism that operates at the level of text documents represented as \"bags-of-words\"—these representations are typical in machine learning and contain sufficient information to carry out many kinds of classification tasks including topic identification and authorship attribution (of the original documents). We show that our mechanism satisfies privacy with respect to a metric for semantic similarity, thereby providing a balance between utility, defined by the semantic content of texts, with the obfuscation of stylistic clues. We demonstrate our implementation on a \"fan fiction\" dataset, confirming that it is indeed possible to disguise writing style effectively whilst preserving enough information and variation for accurate content classification tasks. We refer the reader to our complete paper [15] which contains full proofs and further experimentation details.",
+      "acemap_id": "ZDlHNzg4QkVCQkY",
+      "authors": [
+        {
+          "id": "SEM3Rjg4QjhCRzc",
+          "name": "Natasha Fernandes"
+        },
+        {
+          "id": "SEM3OTk5OERGQUY",
+          "name": "Mark Dras"
+        },
+        {
+          "id": "SEM3QUM4N0VGRjc",
+          "name": "Annabelle McIver"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Differential privacy",
+        "Information retrieval",
+        "Data mining"
+      ],
+      "doi": "10.1007/978-3-030-17138-4_6",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/978-3-030-17138-4_6",
+      "rank": 32,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.009558823529,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009558823529,
+      "title": "Generalised Differential Privacy for Text Document Processing",
+      "topics": [
+        "Privacy-Preserving Technologies in Data",
+        "Cryptography and Data Security",
+        "Privacy, Security, and Data Protection"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-17138-4_6",
+      "year": 2019
+    },
+    {
+      "abstract": "Secondary crashes, roadway clearance time, and incident clearance time are three primary performance measures for traffic incident management. Crash databases, which are the main source of information on secondary crashes, often fail to identify or misidentify secondary crashes. Manual reviews of crash reports can improve the accuracy of crash classification, but they are expensive and time consuming. To improve the identification of secondary crashes, this study developed a text mining approach to distinguish secondary crashes based on crash narratives. To deal with the unstructured nature of crash narratives, a four-step process involving tokenization, counting, vectorization, and normalization was implemented to transform their content into numeric vectors suitable for machine learning. Next, an evaluation of several classification models found the logistic regression model produced the most accurate classifications. A single-word representation of the narratives offered the best performance compared to more complicated schemes and is recommended for future implementation. A review of classification results showed the model is effective at identifying keywords which characterize secondary crashes. Some false classifications may be a consequence of subjective reviewer interpretations and potential mislabeling. The findings demonstrate that the text mining approach provides satisfactory performance and has great potential for identifying secondary crashes.",
+      "acemap_id": "ZDlHQThFRkdDNzk",
+      "authors": [
+        {
+          "id": "SEM3RENHOUJDQkI",
+          "name": "Xu Zhang"
+        },
+        {
+          "id": "SEM3QUFDQUQ4Rzk",
+          "name": "Eric Green"
+        },
+        {
+          "id": "SEM4NzdBRDdGQUU",
+          "name": "Mei Chen"
+        },
+        {
+          "id": "SEM3N0JBN0VGN0M",
+          "name": "Reginald R. Souleyrette"
+        }
+      ],
+      "concepts": [
+        "Crash",
+        "Computer science",
+        "Identification (biology)",
+        "Normalization (sociology)",
+        "Logistic regression",
+        "Data mining",
+        "Machine learning",
+        "Natural language processing",
+        "Artificial intelligence",
+        "Botany",
+        "Sociology",
+        "Anthropology",
+        "Biology",
+        "Programming language"
+      ],
+      "doi": "10.1080/19439962.2019.1597795",
+      "in_original_top_results": false,
+      "key": "doi:10.1080/19439962.2019.1597795",
+      "rank": 33,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.009558823529,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009558823529,
+      "title": "Identifying secondary crashes using text mining techniques",
+      "topics": [
+        "Traffic Prediction and Management Techniques",
+        "Advanced Text Analysis Techniques",
+        "Traffic and Road Safety"
+      ],
+      "url": "https://doi.org/10.1080/19439962.2019.1597795",
+      "year": 2019
+    },
+    {
+      "abstract": "With the growth of online social networks platforms and applications, large amounts of textual user-generated content are created daily in the form of comments, reviews, and short text messages. As a result, users often find it challenging to discover useful information or more on the topic being discussed from such content. Machine learning and natural language processing algorithms are used to analyze the massive amount of textual social media data available online, including topic modeling techniques that have gained popularity in recent years. This paper investigates the topic modeling subject and its common application areas, methods and tools. Also, we examine and compare five frequently used topic modeling methods, as applied to short textual social data, to show their benefits practically in detecting important topics. These methods are Latent Semantic Analysis, Latent Dirichlet Allocation, Non-negative Matrix Factorization, Random Projection, and Principal Component Analysis. Two textual datasets were selected to evaluate the performance of included topic modeling methods based on the topic quality and some standard statistical evaluation metrics, like recall, precision, F-score and topic coherence. As a result, Latent Dirichlet Allocation and Non-negative Matrix Factorization methods delivered more meaningful extracted topics and obtained good results. The paper sheds light on some common topic modeling methods in a short text context and provides direction for researchers who seek to apply these methods.",
+      "acemap_id": "ZEE3QkE5OTlHODk",
+      "authors": [
+        {
+          "id": "SEM3QUU5R0RGOUM",
+          "name": "Rania Albalawi"
+        },
+        {
+          "id": "SEM3RDhDRkJCQjg",
+          "name": "Tet Yeap"
+        },
+        {
+          "id": "SEM4N0FHQkdENzg",
+          "name": "Morad Benyoucef"
+        }
+      ],
+      "concepts": [
+        "Latent Dirichlet allocation",
+        "Topic model",
+        "Computer science",
+        "Latent semantic analysis",
+        "Popularity",
+        "Information retrieval",
+        "Social media",
+        "Matrix decomposition",
+        "Context (archaeology)",
+        "Artificial intelligence",
+        "Precision and recall",
+        "Natural language processing",
+        "Data science",
+        "Machine learning",
+        "Data mining",
+        "World Wide Web",
+        "Psychology",
+        "Social psychology",
+        "Paleontology",
+        "Eigenvalues and eigenvectors",
+        "Physics",
+        "Quantum mechanics",
+        "Biology"
+      ],
+      "doi": "10.3389/frai.2020.00042",
+      "in_original_top_results": false,
+      "key": "doi:10.3389/frai.2020.00042",
+      "rank": 34,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.009558823529,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009558823529,
+      "title": "Using Topic Modeling Methods for Short-Text Data: A Comparative Analysis",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.3389/frai.2020.00042",
+      "year": 2020
+    },
+    {
+      "abstract": "The increasing availability of online information has triggered an intensive research in the area of automatic text summarization within the Natural Language Processing (NLP). Text summarization reduces the text by removing the less useful information which helps the reader to find the required information quickly. There are many kinds of algorithms that can be used to summarize the text. One of them is TF-IDF (TermFrequency-Inverse Document Frequency). This research aimed to produce an automatic text summarizer implemented with TF-IDF algorithm and to compare it with other various online source of automatic text summarizer. To evaluate the summary produced from each summarizer, The F-Measure as the standard comparison value had been used. The result of this research produces 67% of accuracy with three data samples which are higher compared to the other online summarizers.",
+      "acemap_id": "ZDlEN0dHOUE3QkY",
+      "authors": [
+        {
+          "id": "SEM3QkM5QzlGOUc",
+          "name": "Hans Christian"
+        },
+        {
+          "id": "SEM3Q0dFQ0c4RUM",
+          "name": "Mikhael Pramodana Agus"
+        },
+        {
+          "id": "SEM3RjdEQzc3Rkc",
+          "name": "Derwin Suhartono"
+        }
+      ],
+      "concepts": [
+        "Automatic summarization",
+        "tf–idf",
+        "Computer science",
+        "Information retrieval",
+        "Term (time)",
+        "Multi-document summarization",
+        "Natural language processing",
+        "Text graph",
+        "Artificial intelligence",
+        "Measure (data warehouse)",
+        "Data mining",
+        "Physics",
+        "Quantum mechanics"
+      ],
+      "doi": "10.21512/comtech.v7i4.3746",
+      "in_original_top_results": false,
+      "key": "doi:10.21512/comtech.v7i4.3746",
+      "rank": 35,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.009420289855,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009420289855,
+      "title": "Single Document Automatic Text Summarization using Term Frequency-Inverse Document Frequency (TF-IDF)",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.21512/comtech.v7i4.3746",
+      "year": 2016
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEJBR0dEQkZDQUQ",
+      "authors": [
+        {
+          "id": "SEM3OEQ4RUNBQUc",
+          "name": "Hadley Wickham"
+        },
+        {
+          "id": "SEM3RThGQkQ5RUY",
+          "name": "Jim Hester"
+        },
+        {
+          "id": "SEM3N0Q4RjhFODc",
+          "name": "Jennifer Bryan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Natural language processing",
+        "Computer graphics (images)"
+      ],
+      "doi": "10.32614/cran.package.readr",
+      "in_original_top_results": false,
+      "key": "doi:10.32614/cran.package.readr",
+      "rank": 36,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.009420289855,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009420289855,
+      "title": "readr: Read Rectangular Text Data",
+      "topics": [],
+      "url": "https://doi.org/10.32614/cran.package.readr",
+      "year": 2015
+    },
+    {
+      "abstract": "In recent years growth of digital data is increasing, knowledge discovery and data mining have attracted great attention with coming up need for turning such data into useful information and knowledge.The use of the information and knowledge extracted from a large amount of data benefits many applications like market analysis and business management.In many applications database stores information in text form so text mining is the one of the most resent area for research.To extract user required information is the challenging issue.Text Mining is an important step of knowledge discovery process.Text mining extracts hidden information from notstructured to semi-structured data.Text mining is the discovery by automatically extracting information from different written resources and also by computer for extracting new, previously unknown information.This survey paper tries to cover the text mining techniques and methods that solve these challenges.In this survey paper we discuss such successful techniques and methods to give effectiveness over information retrieval in text mining.The types of situations where each technology may be useful in order to help users are also discussed.",
+      "acemap_id": "ZDk4OUFHQjc3Rzg",
+      "authors": [
+        {
+          "id": "SEM4N0ZDOEJDOUQ",
+          "name": "Sonali VijayGaikwad"
+        },
+        {
+          "id": "SEM3NzlEQkM4QkE",
+          "name": "Archana Chaugule"
+        },
+        {
+          "id": "SEM4NzhDQkdDQkU",
+          "name": "Pramod Patil"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Data science",
+        "Information retrieval",
+        "Data mining"
+      ],
+      "doi": "10.5120/14937-3507",
+      "in_original_top_results": false,
+      "key": "doi:10.5120/14937-3507",
+      "rank": 37,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.009420289855,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009420289855,
+      "title": "Text Mining Methods and Techniques",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Text and Document Classification Technologies",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.5120/14937-3507",
+      "year": 2014
+    },
+    {
+      "abstract": "In recent years, the amount of digital text contents or documents in the Bengali language has increased enormously on online platforms due to the effortless access of the Internet via electronic gadgets. As a result, an enormous amount of unstructured data is created that demands much time and effort to organize, search or manipulate. To manage such a massive number of documents effectively, an intelligent text document classification system is proposed in this paper. Intelligent classification of text document in a resource-constrained language (like Bengali) is challenging due to unavailability of linguistic resources, intelligent NLP tools, and larger text corpora. Moreover, Bengali texts are available in two morphological variants (i.e., Sadhu-bhasha and Cholito-bhasha) making the classification task more complicated. The proposed intelligent text classification model comprises GloVe embedding and Very Deep Convolution Neural Network (VDCNN) classifier. Due to the unavailability of standard corpus, this work develops a large Embedding Corpus (EC) containing 969,000 unlabelled texts and Bengali Text Classification Corpus (BDTC) containing 156,207 labelled documents arranged into 13 categories. Moreover, this work proposes the Embedding Parameters Identification (EPI) Algorithm, which selects the best embedding parameters for low-resource languages (including Bengali). Evaluation of 165 embedding models with intrinsic evaluators (semantic & syntactic similarity measures) shows that the GloVe model is more suitable (regarding Spearman & Pearson correlation) than other embeddings (Word2Vec, FastText, m-BERT) in Bengali text. Experimental results on the test dataset confirm that the proposed GloVe + VDCNN model outperformed (achieving the highest 96.96% accuracy) the other classification models and existing methods to perform the Bengali text classification task.",
+      "acemap_id": "ZEE4RjdGR0RGOUQ",
+      "authors": [
+        {
+          "id": "SEM3OEdGOEREN0Q",
+          "name": "Md. Rajib Hossain"
+        },
+        {
+          "id": "SEM3RzhFRjdGRkc",
+          "name": "Mohammed Moshiul Hoque"
+        },
+        {
+          "id": "SEM3ODlGRzc4QTc",
+          "name": "Nazmul Siddique"
+        },
+        {
+          "id": "SEM3Q0NBODk5OUc",
+          "name": "Iqbal H. Sarker"
+        }
+      ],
+      "concepts": [
+        "Bengali",
+        "Computer science",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Unavailability",
+        "Word2vec",
+        "Convolutional neural network",
+        "Categorization",
+        "Document classification",
+        "Embedding",
+        "WordNet",
+        "Deep learning",
+        "Artificial neural network",
+        "Information retrieval",
+        "Classifier (UML)",
+        "Machine learning",
+        "Engineering",
+        "Reliability engineering"
+      ],
+      "doi": "10.1016/j.eswa.2021.115394",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.eswa.2021.115394",
+      "rank": 38,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 991,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "to_label": "text document",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+            "traversal": "forward"
+          },
+          "keyword": "text document",
+          "kind": "narrower",
+          "rrf_contribution": 0.009285714286,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009285714286,
+      "title": "Bengali text document categorization based on very deep convolution neural network",
+      "topics": [
+        "Text and Document Classification Technologies",
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1016/j.eswa.2021.115394",
+      "year": 2021
+    },
+    {
+      "abstract": "A vast amount of published scholarly literature is generated every day. Today, it is one of the biggest challenges for organisations to extract knowledge embedded in published scholarly literature for business and research applications. Application of text mining is gaining popularity among researchers and applications are growing exponentially in different research areas. This study investigates the variety of text mining tools, techniques, sample sizes, domains and sections of the documents preferred by the text mining researchers through a systematic and structured literature review of conceptual and empirical studies. The significant findings depict that LDA and R package is the most extensively used tool and technique among the authors, most of the researchers prefer the sample size of 1000 articles for analysis, literature belonging to the domain of ICT, and related disciplines are frequently analysed in the text mining studies and abstracts constitute the corpus of the majority of text mining studies.",
+      "acemap_id": "ZEE4RDlGQkFDRUc",
+      "authors": [
+        {
+          "id": "SEM3QkVERkJCRTc",
+          "name": "Khusbu Thakur"
+        },
+        {
+          "id": "SEM3Q0RCN0VHQ0U",
+          "name": "Vinit Kumar"
+        }
+      ],
+      "concepts": [
+        "Popularity",
+        "Data science",
+        "Computer science",
+        "Sample (material)",
+        "Variety (cybernetics)",
+        "Domain (mathematical analysis)",
+        "Empirical research",
+        "Information retrieval",
+        "Knowledge management",
+        "Psychology",
+        "Artificial intelligence",
+        "Statistics",
+        "Mathematics",
+        "Social psychology",
+        "Mathematical analysis",
+        "Chemistry",
+        "Chromatography"
+      ],
+      "doi": "10.1080/13614533.2021.1918190",
+      "in_original_top_results": false,
+      "key": "doi:10.1080/13614533.2021.1918190",
+      "rank": 39,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 990,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "to_label": "text mining techniques",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+            "traversal": "forward"
+          },
+          "keyword": "text mining techniques",
+          "kind": "narrower",
+          "rrf_contribution": 0.009285714286,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009285714286,
+      "title": "Application of Text Mining Techniques on Scholarly Research Articles: Methods and Tools",
+      "topics": [
+        "Big Data and Business Intelligence",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1080/13614533.2021.1918190",
+      "year": 2021
+    },
+    {
+      "abstract": "<title>Abstract</title> Natural Language Processing (NLP) is one of the most captivating applications of Deep Learning. In this survey, we consider how the Data Augmentation training strategy can aid in its development. We begin with the major motifs of Data Augmentation summarized into strengthening local decision boundaries, brute force training, causality and counterfactual examples, and the distinction between meaning and form. We follow these motifs with a concrete list of augmentation frameworks that have been developed for text data. Deep Learning generally struggles with the measurement of generalization and characterization of overfitting. We highlight studies that cover how augmentations can construct test sets for generalization. NLP is at an early stage in applying Data Augmentation compared to Computer Vision. We highlight the key differences and promising ideas that have yet to be tested in NLP. For the sake of practical implementation, we describe tools that facilitate Data Augmentation such as the use of consistency regularization, controllers, and offline and online augmentation pipelines, to preview a few. Finally, we discuss interesting topics around Data Augmentation in NLP such as task-specific augmentations, the use of prior knowledge in self-supervised learning versus Data Augmentation, intersections with transfer and multi-task learning, and ideas for AI-GAs (AI-Generating Algorithms). We hope this paper inspires further research interest in Text Data Augmentation.",
+      "acemap_id": "ZEI5QkRFOUQ4RUY",
+      "authors": [
+        {
+          "id": "SEM3QzhDRUU4OEU",
+          "name": "Connor Shorten"
+        },
+        {
+          "id": "SEM3Rkc4RTdDRDk",
+          "name": "Taghi M. Khoshgoftaar"
+        },
+        {
+          "id": "SEM3Q0U5RDc3Rkc",
+          "name": "Borko Furht"
+        }
+      ],
+      "concepts": [
+        "Deep learning",
+        "Computer science",
+        "Artificial intelligence",
+        "Psychology",
+        "Data science",
+        "Natural language processing"
+      ],
+      "doi": "10.21203/rs.3.rs-650804/v1",
+      "in_original_top_results": false,
+      "key": "doi:10.21203/rs.3.rs-650804/v1",
+      "rank": 40,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+          "graph_evidence": {
+            "from_label": "text mining",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "source_row": 994,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "to_label": "text data",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "traversal": "forward"
+          },
+          "keyword": "text data",
+          "kind": "narrower",
+          "rrf_contribution": 0.009285714286,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009285714286,
+      "title": "Text Data Augmentation for Deep Learning",
+      "topics": [
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.21203/rs.3.rs-650804/v1",
+      "year": 2021
+    }
+  ],
+  "baseline": [
+    {
+      "abstract": "Biomedical text mining is becoming increasingly important as the number of biomedical documents rapidly grows. With the progress in natural language processing (NLP), extracting valuable information from biomedical literature has gained popularity among researchers, and deep learning has boosted the development of effective biomedical text mining models. However, directly applying the advancements in NLP to biomedical text mining often yields unsatisfactory results due to a word distribution shift from general domain corpora to biomedical corpora. In this article, we investigate how the recently introduced pre-trained language model BERT can be adapted for biomedical corpora. We introduce BioBERT (Bidirectional Encoder Representations from Transformers for Biomedical Text Mining), which is a domain-specific language representation model pre-trained on large-scale biomedical corpora. With almost the same architecture across tasks, BioBERT largely outperforms BERT and previous state-of-the-art models in a variety of biomedical text mining tasks when pre-trained on biomedical corpora. While BERT obtains performance comparable to that of previous state-of-the-art models, BioBERT significantly outperforms them on the following three representative biomedical text mining tasks: biomedical named entity recognition (0.62% F1 score improvement), biomedical relation extraction (2.80% F1 score improvement) and biomedical question answering (12.24% MRR improvement). Our analysis results show that pre-training BERT on biomedical corpora helps it to understand complex biomedical texts. We make the pre-trained weights of BioBERT freely available at https://github.com/naver/biobert-pretrained, and the source code for fine-tuning BioBERT available at https://github.com/dmis-lab/biobert.",
+      "acemap_id": "ZDlHODhCRkdDRDk",
+      "authors": [
+        {
+          "id": "SEM3NzlCOEFDRkU",
+          "name": "Jinhyuk Lee"
+        },
+        {
+          "id": "SEM3ODlGN0dDRkQ",
+          "name": "Wonjin Yoon"
+        },
+        {
+          "id": "SEM4N0c4R0RCREc",
+          "name": "Sungdong Kim"
+        },
+        {
+          "id": "SEM4NzdBQUI3R0c",
+          "name": "Donghyeon Kim"
+        },
+        {
+          "id": "SEM3NzdGQzdERkM",
+          "name": "Sunkyu Kim"
+        },
+        {
+          "id": "SEM3QTdFREJENzg",
+          "name": "Chan Ho So"
+        },
+        {
+          "id": "SEM3RURHOEU5RUY",
+          "name": "Jaewoo Kang"
+        }
+      ],
+      "concepts": [
+        "Biomedical text mining",
+        "Computer science",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Language model",
+        "Named-entity recognition",
+        "Relationship extraction",
+        "Text mining",
+        "Text corpus",
+        "Representation (politics)",
+        "F1 score",
+        "Domain (mathematical analysis)",
+        "Source code",
+        "Information extraction",
+        "Mathematical analysis",
+        "Mathematics",
+        "Management",
+        "Politics",
+        "Political science",
+        "Law",
+        "Economics",
+        "Task (project management)",
+        "Operating system"
+      ],
+      "doi": "10.1093/bioinformatics/btz682",
+      "key": "doi:10.1093/bioinformatics/btz682",
+      "rank": 1,
+      "title": "BioBERT: a pre-trained biomedical language representation model for biomedical text mining",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1093/bioinformatics/btz682",
+      "year": 2019
+    },
+    {
+      "abstract": "Text mining in big data analytics is emerging as a powerful tool for harnessing the power of unstructured textual data by analyzing it to extract new knowledge and to identify significant patterns and correlations hidden in the data. This study seeks to determine the state of text mining research by examining the developments within published literature over past years and provide valuable insights for practitioners and researchers on the predominant trends, methods, and applications of text mining research. In accordance with this, more than 200 academic journal articles on the subject are included and discussed in this review; the state-of-the-art text mining approaches and techniques used for analyzing transcripts and speeches, meeting transcripts, and academic journal articles, as well as websites, emails, blogs, and social media platforms, across a broad range of application areas are also investigated. Additionally, the benefits and challenges related to text mining are also briefly outlined.",
+      "acemap_id": "ZEE3NzdCREQ5R0E",
+      "authors": [
+        {
+          "id": "SEM3QUVHRDc3QkQ",
+          "name": "Hossein Hassani"
+        },
+        {
+          "id": "SEM3OUY3RUY5QkY",
+          "name": "Christina Beneki"
+        },
+        {
+          "id": "SEM3OTdFR0c4OEE",
+          "name": "Stephan Unger"
+        },
+        {
+          "id": "SEM3QTlERUZBRzc",
+          "name": "Maedeh Taj Mazinani"
+        },
+        {
+          "id": "SEM3OTlHRkI5N0Q",
+          "name": "Mohammad Reza Yeganegi"
+        }
+      ],
+      "concepts": [
+        "Data science",
+        "Social media",
+        "Big data",
+        "Subject (documents)",
+        "Biomedical text mining",
+        "Computer science",
+        "Analytics",
+        "Text mining",
+        "World Wide Web",
+        "Data mining"
+      ],
+      "doi": "10.3390/bdcc4010001",
+      "key": "doi:10.3390/bdcc4010001",
+      "rank": 2,
+      "title": "Text Mining in Big Data Analytics",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Advanced Text Analysis Techniques",
+        "Complex Network Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.3390/bdcc4010001",
+      "year": 2020
+    },
+    {
+      "abstract": "The explosive growth of online education environments is generating a massive volume of data, specially in text format from forums, chats, social networks, assessments, essays, among others. It produces exciting challenges on how to mine text data in order to find useful knowledge for educational stakeholders. Despite the increasing number of educational applications of text mining published recently, we have not found any paper surveying them. In this line, this work presents a systematic overview of the current status of the Educational Text Mining field. Our final goal is to answer three main research questions: Which are the text mining techniques most used in educational environments? Which are the most used educational resources? And which are the main applications or educational goals? Finally, we outline the conclusions and the more interesting future trends.",
+      "acemap_id": "ZDlHRENHN0NBQzc",
+      "authors": [
+        {
+          "id": "SEM3OUNEQTdCOEM",
+          "name": "Rafael Ferreira Mello"
+        },
+        {
+          "id": "SEM3OTlDR0Q3Q0Q",
+          "name": "M André"
+        },
+        {
+          "id": "SEM4N0dBRkY4ODk",
+          "name": "Anderson Pinheiro"
+        },
+        {
+          "id": "SEM3QUdHRzlGREI",
+          "name": "Evandro Costa"
+        },
+        {
+          "id": "SEM3RENEQjg3QkY",
+          "name": "Cristóbal Romero"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Educational data mining",
+        "Data science",
+        "Field (mathematics)",
+        "Order (exchange)",
+        "Work (physics)",
+        "Knowledge management",
+        "Mechanical engineering",
+        "Mathematics",
+        "Finance",
+        "Pure mathematics",
+        "Engineering",
+        "Economics"
+      ],
+      "doi": "10.1002/widm.1332",
+      "key": "doi:10.1002/widm.1332",
+      "rank": 3,
+      "title": "Text mining in education",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Online Learning and Analytics",
+        "Software Engineering Research"
+      ],
+      "url": "https://doi.org/10.1002/widm.1332",
+      "year": 2019
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlEOUNHOUJEOUc",
+      "authors": [
+        {
+          "id": "SEM3ODhDQkM4OUQ",
+          "name": "Julia Silge"
+        },
+        {
+          "id": "SEM3QzlCQUNDQkY",
+          "name": "David J. Robinson"
+        }
+      ],
+      "concepts": [
+        "Computer science"
+      ],
+      "doi": null,
+      "key": "id:ZDlEOUNHOUJEOUc",
+      "rank": 4,
+      "title": "Text Mining with R: A Tidy Approach",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Computational and Text Analysis Methods",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://cds.cern.ch/record/2269044",
+      "year": 2017
+    },
+    {
+      "abstract": "Recent advances in text mining have provided new methods for capitalizing on the voluminous natural language text data created by organizations, their employees, and their customers. Although often overlooked, decisions made during text preprocessing affect whether the content and/or style of language are captured, the statistical power of subsequent analyses, and the validity of insights derived from text mining. Past methodological articles have described the general process of obtaining and analyzing text data, but recommendations for preprocessing text data were inconsistent. Furthermore, primary studies use and report different preprocessing techniques. To address this, we conduct two complementary reviews of computational linguistics and organizational text mining research to provide empirically grounded text preprocessing decision-making recommendations that account for the type of text mining conducted (i.e., open or closed vocabulary), the research question under investigation, and the data set’s characteristics (i.e., corpus size and average document length). Notably, deviations from these recommendations will be appropriate and, at times, necessary due to the unique characteristics of one’s text data. We also provide recommendations for reporting text mining to promote transparency and reproducibility.",
+      "acemap_id": "ZEE4N0dCOEQ3OEI",
+      "authors": [
+        {
+          "id": "SEM3RThHN0dDNzg",
+          "name": "Louis Hickman"
+        },
+        {
+          "id": "SEM3Q0JHOEJCQUY",
+          "name": "Stuti Thapa"
+        },
+        {
+          "id": "SEM3QzdEQURGRkY",
+          "name": "Louis Tay"
+        },
+        {
+          "id": "SEM3RkU3OEZGN0Y",
+          "name": "Mengyang Cao"
+        },
+        {
+          "id": "SEM3OERGQUdCQ0Q",
+          "name": "Padmini Srinivasan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Preprocessor",
+        "Vocabulary",
+        "Data science",
+        "Natural language processing",
+        "Text mining",
+        "Information retrieval",
+        "Transparency (behavior)",
+        "Data pre-processing",
+        "Set (abstract data type)",
+        "Data mining",
+        "Artificial intelligence",
+        "Linguistics",
+        "Philosophy",
+        "Computer security",
+        "Programming language"
+      ],
+      "doi": "10.1177/1094428120971683",
+      "key": "doi:10.1177/1094428120971683",
+      "rank": 5,
+      "title": "Text Preprocessing for Text Mining in Organizational Research: Review and Recommendations",
+      "topics": [
+        "Topic Modeling",
+        "Software Engineering Research",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://doi.org/10.1177/1094428120971683",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5ODlGRjg4R0U",
+      "authors": [
+        {
+          "id": "SEM3ODc5RUdEN0U",
+          "name": "Hercules Dalianis"
+        }
+      ],
+      "concepts": [
+        "Coding (social sciences)",
+        "Computer science",
+        "Medical record",
+        "Open source",
+        "Process (computing)",
+        "Information retrieval",
+        "Data science",
+        "Medicine",
+        "Programming language",
+        "Sociology",
+        "Software",
+        "Radiology",
+        "Social science"
+      ],
+      "doi": "10.1007/978-3-319-78503-5",
+      "key": "doi:10.1007/978-3-319-78503-5",
+      "rank": 6,
+      "title": "Clinical Text Mining",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Machine Learning in Healthcare",
+        "Electronic Health Records Systems"
+      ],
+      "url": "https://doi.org/10.1007/978-3-319-78503-5",
+      "year": 2018
+    },
+    {
+      "abstract": "Despite the ubiquity of textual data, so far few researchers have applied text mining to answer organizational research questions. Text mining, which essentially entails a quantitative approach to the analysis of (usually) voluminous textual data, helps accelerate knowledge discovery by radically increasing the amount data that can be analyzed. This article aims to acquaint organizational researchers with the fundamental logic underpinning text mining, the analytical stages involved, and contemporary techniques that may be used to achieve different types of objectives. The specific analytical techniques reviewed are (a) dimensionality reduction, (b) distance and similarity computing, (c) clustering, (d) topic modeling, and (e) classification. We describe how text mining may extend contemporary organizational research by allowing the testing of existing or new research questions with data that are likely to be rich, contextualized, and ecologically valid. After an exploration of how evidence for the validity of text mining output may be generated, we conclude the article by illustrating the text mining process in a job analysis setting using a dataset composed of job vacancies.",
+      "acemap_id": "ZDlFQkFERThBQjg",
+      "authors": [
+        {
+          "id": "SEM3RDlCQUFCRzc",
+          "name": "Vladimer Kobayashi"
+        },
+        {
+          "id": "SEM3Q0c3RUdBNzg",
+          "name": "Stefan T. Mol"
+        },
+        {
+          "id": "SEM3Qjc5N0Y5RUc",
+          "name": "Hannah A. Berkers"
+        },
+        {
+          "id": "SEM3RkRBODlCOUY",
+          "name": "Gábor Kismihók"
+        },
+        {
+          "id": "SEM3OEU3N0NCRkY",
+          "name": "Deanne N. Den Hartog"
+        }
+      ],
+      "concepts": [
+        "Data science",
+        "Computer science",
+        "Similarity (geometry)",
+        "Cluster analysis",
+        "Process (computing)",
+        "Underpinning",
+        "Information retrieval",
+        "Knowledge management",
+        "Data mining",
+        "Artificial intelligence",
+        "Civil engineering",
+        "Engineering",
+        "Image (mathematics)",
+        "Operating system"
+      ],
+      "doi": "10.1177/1094428117722619",
+      "key": "doi:10.1177/1094428117722619",
+      "rank": 7,
+      "title": "Text Mining in Organizational Research",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Topic Modeling",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://doi.org/10.1177/1094428117722619",
+      "year": 2017
+    },
+    {
+      "abstract": "VOSviewer is a computer program for creating, visualizing, and exploring bibliometric maps of science. In this report, the new text mining functionality of VOSviewer is presented. A number of examples are given of applications in which VOSviewer is used for analyzing large amounts of text data.",
+      "acemap_id": "ZDhDQjlGN0U4R0U",
+      "authors": [
+        {
+          "id": "SEM3RUc5N0ZCRkE",
+          "name": "Nees Jan van Eck"
+        },
+        {
+          "id": "SEM3OUVCREU3Nzc",
+          "name": "Ludo Waltman"
+        }
+      ],
+      "concepts": [
+        "Visualization",
+        "Computer science",
+        "Data science",
+        "Data mining"
+      ],
+      "doi": "10.48550/arxiv.1109.2058",
+      "key": "doi:10.48550/arxiv.1109.2058",
+      "rank": 8,
+      "title": "Text mining and visualization using VOSviewer",
+      "topics": [
+        "Data Visualization and Analytics",
+        "Advanced Text Analysis Techniques",
+        "Data Analysis with R"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1109.2058",
+      "year": 2011
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlCRENFQzdERjk",
+      "authors": [
+        {
+          "id": "SEM3ODhDQkM4OUQ",
+          "name": "Julia Silge"
+        },
+        {
+          "id": "SEM3N0RFODdBRkE",
+          "name": "David M. Robinson"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Data mining"
+      ],
+      "doi": "10.21105/joss.00037",
+      "key": "doi:10.21105/joss.00037",
+      "rank": 9,
+      "title": "tidytext: Text Mining and Analysis Using Tidy Data Principles in R",
+      "topics": [
+        "Data Analysis with R",
+        "Data Mining Algorithms and Applications",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.21105/joss.00037",
+      "year": 2016
+    },
+    {
+      "abstract": "Text mining is a new and exciting area of computer science research that tries to solve the crisis of information overload by combining techniques from data mining, machine learning, natural language processing, information retrieval, and knowledge management. Similarly, link detection – a rapidly evolving approach to the analysis of text that shares and builds upon many of the key elements of text mining – also provides new tools for people to better leverage their burgeoning textual data resources. The Text Mining Handbook presents a comprehensive discussion of the state-of-the-art in text mining and link detection. In addition to providing an in-depth examination of core text mining and link detection algorithms and operations, the book examines advanced pre-processing techniques, knowledge representation considerations, and visualization approaches. Finally, the book explores current real-world, mission-critical applications of text mining and link detection in such varied fields as M&amp;A business intelligence, genomics research and counter-terrorism activities.",
+      "acemap_id": "ZEI5QkFEOUQ4Q0M",
+      "authors": [
+        {
+          "id": "SEM4ODhCN0VDRTc",
+          "name": "Ronen Feldman"
+        },
+        {
+          "id": "SEM4ODhFQUFCRkQ",
+          "name": "James R. Sanger"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Data science",
+        "Leverage (statistics)",
+        "Biomedical text mining",
+        "Key (lock)",
+        "Text mining",
+        "Business intelligence",
+        "Information overload",
+        "Representation (politics)",
+        "Text processing",
+        "Information retrieval",
+        "Data mining",
+        "World Wide Web",
+        "Artificial intelligence",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1017/cbo9780511546914",
+      "key": "doi:10.1017/cbo9780511546914",
+      "rank": 10,
+      "title": "The Text Mining Handbook",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Big Data and Business Intelligence",
+        "Complex Network Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1017/cbo9780511546914",
+      "year": 2006
+    }
+  ],
+  "benchmark": {
+    "id": "q04",
+    "purpose": "text analysis",
+    "query": "text mining"
+  },
+  "enhanced": [
+    {
+      "abstract": "Biomedical text mining is becoming increasingly important as the number of biomedical documents rapidly grows. With the progress in natural language processing (NLP), extracting valuable information from biomedical literature has gained popularity among researchers, and deep learning has boosted the development of effective biomedical text mining models. However, directly applying the advancements in NLP to biomedical text mining often yields unsatisfactory results due to a word distribution shift from general domain corpora to biomedical corpora. In this article, we investigate how the recently introduced pre-trained language model BERT can be adapted for biomedical corpora. We introduce BioBERT (Bidirectional Encoder Representations from Transformers for Biomedical Text Mining), which is a domain-specific language representation model pre-trained on large-scale biomedical corpora. With almost the same architecture across tasks, BioBERT largely outperforms BERT and previous state-of-the-art models in a variety of biomedical text mining tasks when pre-trained on biomedical corpora. While BERT obtains performance comparable to that of previous state-of-the-art models, BioBERT significantly outperforms them on the following three representative biomedical text mining tasks: biomedical named entity recognition (0.62% F1 score improvement), biomedical relation extraction (2.80% F1 score improvement) and biomedical question answering (12.24% MRR improvement). Our analysis results show that pre-training BERT on biomedical corpora helps it to understand complex biomedical texts. We make the pre-trained weights of BioBERT freely available at https://github.com/naver/biobert-pretrained, and the source code for fine-tuning BioBERT available at https://github.com/dmis-lab/biobert.",
+      "acemap_id": "ZDlHODhCRkdDRDk",
+      "authors": [
+        {
+          "id": "SEM3NzlCOEFDRkU",
+          "name": "Jinhyuk Lee"
+        },
+        {
+          "id": "SEM3ODlGN0dDRkQ",
+          "name": "Wonjin Yoon"
+        },
+        {
+          "id": "SEM4N0c4R0RCREc",
+          "name": "Sungdong Kim"
+        },
+        {
+          "id": "SEM4NzdBQUI3R0c",
+          "name": "Donghyeon Kim"
+        },
+        {
+          "id": "SEM3NzdGQzdERkM",
+          "name": "Sunkyu Kim"
+        },
+        {
+          "id": "SEM3QTdFREJENzg",
+          "name": "Chan Ho So"
+        },
+        {
+          "id": "SEM3RURHOEU5RUY",
+          "name": "Jaewoo Kang"
+        }
+      ],
+      "concepts": [
+        "Biomedical text mining",
+        "Computer science",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Language model",
+        "Named-entity recognition",
+        "Relationship extraction",
+        "Text mining",
+        "Text corpus",
+        "Representation (politics)",
+        "F1 score",
+        "Domain (mathematical analysis)",
+        "Source code",
+        "Information extraction",
+        "Mathematical analysis",
+        "Mathematics",
+        "Management",
+        "Politics",
+        "Political science",
+        "Law",
+        "Economics",
+        "Task (project management)",
+        "Operating system"
+      ],
+      "doi": "10.1093/bioinformatics/btz682",
+      "in_original_top_results": true,
+      "key": "doi:10.1093/bioinformatics/btz682",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "BioBERT: a pre-trained biomedical language representation model for biomedical text mining",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1093/bioinformatics/btz682",
+      "year": 2019
+    },
+    {
+      "abstract": "Text mining in big data analytics is emerging as a powerful tool for harnessing the power of unstructured textual data by analyzing it to extract new knowledge and to identify significant patterns and correlations hidden in the data. This study seeks to determine the state of text mining research by examining the developments within published literature over past years and provide valuable insights for practitioners and researchers on the predominant trends, methods, and applications of text mining research. In accordance with this, more than 200 academic journal articles on the subject are included and discussed in this review; the state-of-the-art text mining approaches and techniques used for analyzing transcripts and speeches, meeting transcripts, and academic journal articles, as well as websites, emails, blogs, and social media platforms, across a broad range of application areas are also investigated. Additionally, the benefits and challenges related to text mining are also briefly outlined.",
+      "acemap_id": "ZEE3NzdCREQ5R0E",
+      "authors": [
+        {
+          "id": "SEM3QUVHRDc3QkQ",
+          "name": "Hossein Hassani"
+        },
+        {
+          "id": "SEM3OUY3RUY5QkY",
+          "name": "Christina Beneki"
+        },
+        {
+          "id": "SEM3OTdFR0c4OEE",
+          "name": "Stephan Unger"
+        },
+        {
+          "id": "SEM3QTlERUZBRzc",
+          "name": "Maedeh Taj Mazinani"
+        },
+        {
+          "id": "SEM3OTlHRkI5N0Q",
+          "name": "Mohammad Reza Yeganegi"
+        }
+      ],
+      "concepts": [
+        "Data science",
+        "Social media",
+        "Big data",
+        "Subject (documents)",
+        "Biomedical text mining",
+        "Computer science",
+        "Analytics",
+        "Text mining",
+        "World Wide Web",
+        "Data mining"
+      ],
+      "doi": "10.3390/bdcc4010001",
+      "in_original_top_results": true,
+      "key": "doi:10.3390/bdcc4010001",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Text Mining in Big Data Analytics",
+      "topics": [
+        "Sentiment Analysis and Opinion Mining",
+        "Advanced Text Analysis Techniques",
+        "Complex Network Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.3390/bdcc4010001",
+      "year": 2020
+    },
+    {
+      "abstract": "The explosive growth of online education environments is generating a massive volume of data, specially in text format from forums, chats, social networks, assessments, essays, among others. It produces exciting challenges on how to mine text data in order to find useful knowledge for educational stakeholders. Despite the increasing number of educational applications of text mining published recently, we have not found any paper surveying them. In this line, this work presents a systematic overview of the current status of the Educational Text Mining field. Our final goal is to answer three main research questions: Which are the text mining techniques most used in educational environments? Which are the most used educational resources? And which are the main applications or educational goals? Finally, we outline the conclusions and the more interesting future trends.",
+      "acemap_id": "ZDlHRENHN0NBQzc",
+      "authors": [
+        {
+          "id": "SEM3OUNEQTdCOEM",
+          "name": "Rafael Ferreira Mello"
+        },
+        {
+          "id": "SEM3OTlDR0Q3Q0Q",
+          "name": "M André"
+        },
+        {
+          "id": "SEM4N0dBRkY4ODk",
+          "name": "Anderson Pinheiro"
+        },
+        {
+          "id": "SEM3QUdHRzlGREI",
+          "name": "Evandro Costa"
+        },
+        {
+          "id": "SEM3RENEQjg3QkY",
+          "name": "Cristóbal Romero"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Educational data mining",
+        "Data science",
+        "Field (mathematics)",
+        "Order (exchange)",
+        "Work (physics)",
+        "Knowledge management",
+        "Mechanical engineering",
+        "Mathematics",
+        "Finance",
+        "Pure mathematics",
+        "Engineering",
+        "Economics"
+      ],
+      "doi": "10.1002/widm.1332",
+      "in_original_top_results": true,
+      "key": "doi:10.1002/widm.1332",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Text mining in education",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Online Learning and Analytics",
+        "Software Engineering Research"
+      ],
+      "url": "https://doi.org/10.1002/widm.1332",
+      "year": 2019
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlEOUNHOUJEOUc",
+      "authors": [
+        {
+          "id": "SEM3ODhDQkM4OUQ",
+          "name": "Julia Silge"
+        },
+        {
+          "id": "SEM3QzlCQUNDQkY",
+          "name": "David J. Robinson"
+        }
+      ],
+      "concepts": [
+        "Computer science"
+      ],
+      "doi": null,
+      "in_original_top_results": true,
+      "key": "id:ZDlEOUNHOUJEOUc",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "Text Mining with R: A Tidy Approach",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Computational and Text Analysis Methods",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://cds.cern.ch/record/2269044",
+      "year": 2017
+    },
+    {
+      "abstract": "Recent advances in text mining have provided new methods for capitalizing on the voluminous natural language text data created by organizations, their employees, and their customers. Although often overlooked, decisions made during text preprocessing affect whether the content and/or style of language are captured, the statistical power of subsequent analyses, and the validity of insights derived from text mining. Past methodological articles have described the general process of obtaining and analyzing text data, but recommendations for preprocessing text data were inconsistent. Furthermore, primary studies use and report different preprocessing techniques. To address this, we conduct two complementary reviews of computational linguistics and organizational text mining research to provide empirically grounded text preprocessing decision-making recommendations that account for the type of text mining conducted (i.e., open or closed vocabulary), the research question under investigation, and the data set’s characteristics (i.e., corpus size and average document length). Notably, deviations from these recommendations will be appropriate and, at times, necessary due to the unique characteristics of one’s text data. We also provide recommendations for reporting text mining to promote transparency and reproducibility.",
+      "acemap_id": "ZEE4N0dCOEQ3OEI",
+      "authors": [
+        {
+          "id": "SEM3RThHN0dDNzg",
+          "name": "Louis Hickman"
+        },
+        {
+          "id": "SEM3Q0JHOEJCQUY",
+          "name": "Stuti Thapa"
+        },
+        {
+          "id": "SEM3QzdEQURGRkY",
+          "name": "Louis Tay"
+        },
+        {
+          "id": "SEM3RkU3OEZGN0Y",
+          "name": "Mengyang Cao"
+        },
+        {
+          "id": "SEM3OERGQUdCQ0Q",
+          "name": "Padmini Srinivasan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Preprocessor",
+        "Vocabulary",
+        "Data science",
+        "Natural language processing",
+        "Text mining",
+        "Information retrieval",
+        "Transparency (behavior)",
+        "Data pre-processing",
+        "Set (abstract data type)",
+        "Data mining",
+        "Artificial intelligence",
+        "Linguistics",
+        "Philosophy",
+        "Computer security",
+        "Programming language"
+      ],
+      "doi": "10.1177/1094428120971683",
+      "in_original_top_results": true,
+      "key": "doi:10.1177/1094428120971683",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Text Preprocessing for Text Mining in Organizational Research: Review and Recommendations",
+      "topics": [
+        "Topic Modeling",
+        "Software Engineering Research",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://doi.org/10.1177/1094428120971683",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5ODlGRjg4R0U",
+      "authors": [
+        {
+          "id": "SEM3ODc5RUdEN0U",
+          "name": "Hercules Dalianis"
+        }
+      ],
+      "concepts": [
+        "Coding (social sciences)",
+        "Computer science",
+        "Medical record",
+        "Open source",
+        "Process (computing)",
+        "Information retrieval",
+        "Data science",
+        "Medicine",
+        "Programming language",
+        "Sociology",
+        "Software",
+        "Radiology",
+        "Social science"
+      ],
+      "doi": "10.1007/978-3-319-78503-5",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/978-3-319-78503-5",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Clinical Text Mining",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Machine Learning in Healthcare",
+        "Electronic Health Records Systems"
+      ],
+      "url": "https://doi.org/10.1007/978-3-319-78503-5",
+      "year": 2018
+    },
+    {
+      "abstract": "Despite the ubiquity of textual data, so far few researchers have applied text mining to answer organizational research questions. Text mining, which essentially entails a quantitative approach to the analysis of (usually) voluminous textual data, helps accelerate knowledge discovery by radically increasing the amount data that can be analyzed. This article aims to acquaint organizational researchers with the fundamental logic underpinning text mining, the analytical stages involved, and contemporary techniques that may be used to achieve different types of objectives. The specific analytical techniques reviewed are (a) dimensionality reduction, (b) distance and similarity computing, (c) clustering, (d) topic modeling, and (e) classification. We describe how text mining may extend contemporary organizational research by allowing the testing of existing or new research questions with data that are likely to be rich, contextualized, and ecologically valid. After an exploration of how evidence for the validity of text mining output may be generated, we conclude the article by illustrating the text mining process in a job analysis setting using a dataset composed of job vacancies.",
+      "acemap_id": "ZDlFQkFERThBQjg",
+      "authors": [
+        {
+          "id": "SEM3RDlCQUFCRzc",
+          "name": "Vladimer Kobayashi"
+        },
+        {
+          "id": "SEM3Q0c3RUdBNzg",
+          "name": "Stefan T. Mol"
+        },
+        {
+          "id": "SEM3Qjc5N0Y5RUc",
+          "name": "Hannah A. Berkers"
+        },
+        {
+          "id": "SEM3RkRBODlCOUY",
+          "name": "Gábor Kismihók"
+        },
+        {
+          "id": "SEM3OEU3N0NCRkY",
+          "name": "Deanne N. Den Hartog"
+        }
+      ],
+      "concepts": [
+        "Data science",
+        "Computer science",
+        "Similarity (geometry)",
+        "Cluster analysis",
+        "Process (computing)",
+        "Underpinning",
+        "Information retrieval",
+        "Knowledge management",
+        "Data mining",
+        "Artificial intelligence",
+        "Civil engineering",
+        "Engineering",
+        "Image (mathematics)",
+        "Operating system"
+      ],
+      "doi": "10.1177/1094428117722619",
+      "in_original_top_results": true,
+      "key": "doi:10.1177/1094428117722619",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Text Mining in Organizational Research",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Topic Modeling",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://doi.org/10.1177/1094428117722619",
+      "year": 2017
+    },
+    {
+      "abstract": "VOSviewer is a computer program for creating, visualizing, and exploring bibliometric maps of science. In this report, the new text mining functionality of VOSviewer is presented. A number of examples are given of applications in which VOSviewer is used for analyzing large amounts of text data.",
+      "acemap_id": "ZDhDQjlGN0U4R0U",
+      "authors": [
+        {
+          "id": "SEM3RUc5N0ZCRkE",
+          "name": "Nees Jan van Eck"
+        },
+        {
+          "id": "SEM3OUVCREU3Nzc",
+          "name": "Ludo Waltman"
+        }
+      ],
+      "concepts": [
+        "Visualization",
+        "Computer science",
+        "Data science",
+        "Data mining"
+      ],
+      "doi": "10.48550/arxiv.1109.2058",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.1109.2058",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Text mining and visualization using VOSviewer",
+      "topics": [
+        "Data Visualization and Analytics",
+        "Advanced Text Analysis Techniques",
+        "Data Analysis with R"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1109.2058",
+      "year": 2011
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlCRENFQzdERjk",
+      "authors": [
+        {
+          "id": "SEM3ODhDQkM4OUQ",
+          "name": "Julia Silge"
+        },
+        {
+          "id": "SEM3N0RFODdBRkE",
+          "name": "David M. Robinson"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Data mining"
+      ],
+      "doi": "10.21105/joss.00037",
+      "in_original_top_results": true,
+      "key": "doi:10.21105/joss.00037",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "tidytext: Text Mining and Analysis Using Tidy Data Principles in R",
+      "topics": [
+        "Data Analysis with R",
+        "Data Mining Algorithms and Applications",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.21105/joss.00037",
+      "year": 2016
+    },
+    {
+      "abstract": "Text mining is a new and exciting area of computer science research that tries to solve the crisis of information overload by combining techniques from data mining, machine learning, natural language processing, information retrieval, and knowledge management. Similarly, link detection – a rapidly evolving approach to the analysis of text that shares and builds upon many of the key elements of text mining – also provides new tools for people to better leverage their burgeoning textual data resources. The Text Mining Handbook presents a comprehensive discussion of the state-of-the-art in text mining and link detection. In addition to providing an in-depth examination of core text mining and link detection algorithms and operations, the book examines advanced pre-processing techniques, knowledge representation considerations, and visualization approaches. Finally, the book explores current real-world, mission-critical applications of text mining and link detection in such varied fields as M&amp;A business intelligence, genomics research and counter-terrorism activities.",
+      "acemap_id": "ZEI5QkFEOUQ4Q0M",
+      "authors": [
+        {
+          "id": "SEM4ODhCN0VDRTc",
+          "name": "Ronen Feldman"
+        },
+        {
+          "id": "SEM4ODhFQUFCRkQ",
+          "name": "James R. Sanger"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Data science",
+        "Leverage (statistics)",
+        "Biomedical text mining",
+        "Key (lock)",
+        "Text mining",
+        "Business intelligence",
+        "Information overload",
+        "Representation (politics)",
+        "Text processing",
+        "Information retrieval",
+        "Data mining",
+        "World Wide Web",
+        "Artificial intelligence",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1017/cbo9780511546914",
+      "in_original_top_results": true,
+      "key": "doi:10.1017/cbo9780511546914",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+          "graph_evidence": null,
+          "keyword": "text mining",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "The Text Mining Handbook",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Big Data and Business Intelligence",
+        "Complex Network Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1017/cbo9780511546914",
+      "year": 2006
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "baseline_count": 10,
+    "extra_candidates_vs_original_top_results": 30,
+    "new_in_enhanced_top_k": 0,
+    "planned_searches": 4,
+    "successful_searches": 4,
+    "unique_candidates": 40
+  },
+  "plan": {
+    "match_type": "exact",
+    "matched_topic": {
+      "depth": 2,
+      "id": "https://cso.kmi.open.ac.uk/topics/text_mining",
+      "label": "text mining"
+    },
+    "query": "text mining",
+    "searches": [
+      {
+        "evidence": null,
+        "keyword": "text mining",
+        "kind": "original",
+        "weight": 1.0
+      },
+      {
+        "evidence": {
+          "from_label": "text mining",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+          "relation": "superTopicOf",
+          "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+          "source_row": 990,
+          "target": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+          "to_label": "text mining techniques",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/text_mining_techniques",
+          "traversal": "forward"
+        },
+        "keyword": "text mining techniques",
+        "kind": "narrower",
+        "weight": 0.65
+      },
+      {
+        "evidence": {
+          "from_label": "text mining",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+          "relation": "superTopicOf",
+          "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+          "source_row": 994,
+          "target": "https://cso.kmi.open.ac.uk/topics/text_data",
+          "to_label": "text data",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/text_data",
+          "traversal": "forward"
+        },
+        "keyword": "text data",
+        "kind": "narrower",
+        "weight": 0.65
+      },
+      {
+        "evidence": {
+          "from_label": "text mining",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/text_mining",
+          "relation": "superTopicOf",
+          "source": "https://cso.kmi.open.ac.uk/topics/text_mining",
+          "source_row": 991,
+          "target": "https://cso.kmi.open.ac.uk/topics/text_document",
+          "to_label": "text document",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/text_document",
+          "traversal": "forward"
+        },
+        "keyword": "text document",
+        "kind": "narrower",
+        "weight": 0.65
+      }
+    ]
+  },
+  "ranking": {
+    "formula": "sum(weight / (rrf_k + api_rank))",
+    "method": "weighted reciprocal rank fusion",
+    "rrf_k": 60,
+    "top_k": 10
+  },
+  "requests": [
+    {
+      "cache_key": "c1e34ec2c68b8e5563007ec417e8f9fadcb19959cb581103d94a1b3deda1d2d9",
+      "keyword": "text mining",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "40b567d378e2e3af46bd4f06030ab130c2d01fba4b570a4ffa37dba948ecb90d",
+      "keyword": "text mining techniques",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe",
+      "keyword": "text data",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "4e39c7dfbb59de1171e59141ba53a2a1b560b46f2880faa9203eda82188baca1",
+      "keyword": "text document",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    }
+  ],
+  "schema_version": 1,
+  "status": "ok"
+}

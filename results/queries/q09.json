@@ -1,0 +1,2614 @@
+{
+  "all_candidates": [
+    {
+      "abstract": "Pseudo-relevance feedback mechanisms, from Rocchio to the relevance models, have shown the usefulness of expanding and reweighting the users' initial queries using information occurring in an initial set of retrieved documents, known as the pseudo-relevant set. Recently, dense retrieval -- through the use of neural contextual language models such as BERT for analysing the documents' and queries' contents and computing their relevance scores -- has shown a promising performance on several information retrieval tasks still relying on the traditional inverted index for identifying documents relevant to a query. Two different dense retrieval families have emerged: the use of single embedded representations for each passage and query (e.g. using BERT's [CLS] token), or via multiple representations (e.g. using an embedding for each token of the query and document). In this work, we conduct the first study into the potential for multiple representation dense retrieval to be enhanced using pseudo-relevance feedback. In particular, based on the pseudo-relevant set of documents identified using a first-pass dense retrieval, we extract representative feedback embeddings (using KMeans clustering) -- while ensuring that these embeddings discriminate among passages (based on IDF) -- which are then added to the query representation. These additional feedback embeddings are shown to both enhance the effectiveness of a reranking as well as an additional dense retrieval operation. Indeed, experiments on the MSMARCO passage ranking dataset show that MAP can be improved by upto 26% on the TREC 2019 query set and 10% on the TREC 2020 query set by the application of our proposed ColBERT-PRF method on a ColBERT dense retrieval approach.",
+      "acemap_id": "ZEE4R0VCREJBNzg",
+      "authors": [
+        {
+          "id": "SEM4NzdCODhCRUI",
+          "name": "Xiao Wang"
+        },
+        {
+          "id": "SEM3Q0VEQkFDRDc",
+          "name": "Craig Macdonald"
+        },
+        {
+          "id": "SEM3OEZGR0JGQkE",
+          "name": "Nicola Tonellotto"
+        },
+        {
+          "id": "SEM3RUc3QkREN0E",
+          "name": "Iadh Ounis"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance (law)",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Relevance feedback",
+        "Security token",
+        "Set (abstract data type)",
+        "Query expansion",
+        "Representation (politics)",
+        "Result set",
+        "Cluster analysis",
+        "Document retrieval",
+        "Embedding",
+        "Data mining",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1145/3471158.3472250",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3471158.3472250",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 1,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.010655737705,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.026784769963,
+      "title": "Pseudo-Relevance Feedback for Multiple Representation Dense Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1145/3471158.3472250",
+      "year": 2021
+    },
+    {
+      "abstract": "Dense retrieval systems conduct first-stage retrieval using embedded representations and simple similarity metrics to match a query to documents. Its effectiveness depends on encoded embeddings to capture the semantics of queries and documents, a challenging task due to the shortness and ambiguity of search queries. This paper proposes ANCE-PRF, a new query encoder that uses pseudo relevance feedback (PRF) to improve query representations for dense retrieval. ANCE-PRF uses a BERT encoder that consumes the query and the top retrieved documents from a dense retrieval model, ANCE, and it learns to produce better query embeddings directly from relevance labels. It also keeps the document index unchanged to reduce overhead. ANCE-PRF significantly outperforms ANCE and other recent dense retrieval systems on several datasets. Analysis shows that the PRF encoder effectively captures the relevant and complementary information from PRF documents, while ignoring the noise with its learned attention mechanism.",
+      "acemap_id": "ZEE5ODdHREY5Qjg",
+      "authors": [
+        {
+          "id": "SEM3RURCREVBRkU",
+          "name": "HongChien Yu"
+        },
+        {
+          "id": "SEM4NzlBREFGRkE",
+          "name": "Chenyan Xiong"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Relevance feedback",
+        "Relevance (law)",
+        "Encoder",
+        "Overhead (engineering)",
+        "Similarity (geometry)",
+        "Query language",
+        "Document retrieval",
+        "Task (project management)",
+        "Semantics (computer science)",
+        "Ambiguity",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Programming language",
+        "Management",
+        "Political science",
+        "Law",
+        "Economics",
+        "Image (mathematics)",
+        "Operating system"
+      ],
+      "doi": "10.1145/3459637.3482124",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3459637.3482124",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 2,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.010483870968,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.026108870968,
+      "title": "Improving Query Representations for Dense Retrieval with Pseudo Relevance Feedback",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3459637.3482124",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3QUU3RkI4Q0I",
+      "authors": [
+        {
+          "id": "SEM4NzdEQkE3Qzg",
+          "name": "Junmei Wang"
+        },
+        {
+          "id": "SEM4NzhFOUVHQjc",
+          "name": "Min Pan"
+        },
+        {
+          "id": "SEM3QUdENzk4R0I",
+          "name": "Tingting He"
+        },
+        {
+          "id": "SEM3N0JDRzdDRUE",
+          "name": "Xiang Huang"
+        },
+        {
+          "id": "SEM4NzdBRzdCOEE",
+          "name": "Xueyan Wang"
+        },
+        {
+          "id": "SEM3N0FFQ0M4ODk",
+          "name": "Xinhui Tu"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance feedback",
+        "Information retrieval",
+        "Relevance (law)",
+        "Matching (statistics)",
+        "Semantic matching",
+        "Encoder",
+        "Semantic similarity",
+        "Representation (politics)",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Mathematics",
+        "Statistics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Operating system",
+        "Politics"
+      ],
+      "doi": "10.1016/j.ipm.2020.102342",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.ipm.2020.102342",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 3,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.010317460317,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.025702075702,
+      "title": "A Pseudo-relevance feedback framework combining relevance matching and semantic matching for information retrieval",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2020.102342",
+      "year": 2020
+    },
+    {
+      "abstract": "Pseudo-relevance feedback mechanisms, from Rocchio to the relevance models, have shown the usefulness of expanding and reweighting the users’ initial queries using information occurring in an initial set of retrieved documents, known as the pseudo-relevant set. Recently, dense retrieval – through the use of neural contextual language models such as BERT for analysing the documents’ and queries’ contents and computing their relevance scores – has shown a promising performance on several information retrieval tasks still relying on the traditional inverted index for identifying documents relevant to a query. Two different dense retrieval families have emerged: the use of single embedded representations for each passage and query, e.g., using BERT’s [CLS] token, or via multiple representations, e.g., using an embedding for each token of the query and document (exemplified by ColBERT). In this work, we conduct the first study into the potential for multiple representation dense retrieval to be enhanced using pseudo-relevance feedback and present our proposed approach ColBERT-PRF. In particular, based on the pseudo-relevant set of documents identified using a first-pass dense retrieval, ColBERT-PRF extracts the representative feedback embeddings from the document embeddings of the pseudo-relevant set. Among the representative feedback embeddings, the embeddings that most highly discriminate among documents are employed as the expansion embeddings, which are then added to the original query representation. We show that these additional expansion embeddings both enhance the effectiveness of a reranking of the initial query results as well as an additional dense retrieval operation. Indeed, experiments on the MSMARCO passage ranking dataset show that MAP can be improved by up to 26% on the TREC 2019 query set and 10% on the TREC 2020 query set by the application of our proposed ColBERT-PRF method on a ColBERT dense retrieval approach.We further validate the effectiveness of our proposed pseudo-relevance feedback technique for a dense retrieval model on MSMARCO document ranking and TREC Robust04 document ranking tasks. For instance, ColBERT-PRF exhibits up to 21% and 14% improvement in MAP over the ColBERT E2E model on the MSMARCO document ranking TREC 2019 and TREC 2020 query sets, respectively. Additionally, we study the effectiveness of variants of the ColBERT-PRF model with different weighting methods. Finally, we show that ColBERT-PRF can be made more efficient, attaining up to 4.54× speedup over the default ColBERT-PRF model, and with little impact on effectiveness, through the application of approximate scoring and different clustering methods.",
+      "acemap_id": "ZEJBN0dER0ZBQTk",
+      "authors": [
+        {
+          "id": "SEM4NzdCODhCRUI",
+          "name": "Xiao Wang"
+        },
+        {
+          "id": "SEM3Q0VEQkFDRDc",
+          "name": "Craig Macdonald"
+        },
+        {
+          "id": "SEM3OEZGR0JGQkE",
+          "name": "Nicola Tonellotto"
+        },
+        {
+          "id": "SEM3RUc3QkREN0E",
+          "name": "Iadh Ounis"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance (law)",
+        "Relevance feedback",
+        "Information retrieval",
+        "Security token",
+        "Set (abstract data type)",
+        "Query expansion",
+        "Representation (politics)",
+        "Embedding",
+        "Document retrieval",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1145/3572405",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3572405",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 4,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.01015625,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.024441964286,
+      "title": "ColBERT-PRF: Semantic Pseudo-Relevance Feedback for Dense Passage and Document Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3572405",
+      "year": 2022
+    },
+    {
+      "abstract": "Day by day need for a continuous assessment on effectiveness and its accuracy of the recovery algorithm increased. Several sketch-based recovery algorithms exist in the world, but they are not optimal. In the existing work, file structures are applied to enormous databases and data warehouses to acknowledge the recovery process. The process can be sensible and may get affected by quantization blunders. However, the ambiguousness of client models exhibits inappropriate information when using customary picture recovery strategies. So the proposed method, the Sketch-based picture recovery (SBIR) approach, works with recoding and testing. Our methodology utilizes the semantics in inquiry outlines and the top positioned pictures of the essential outcomes. The proposed work applied criticism to find progressively significant information from the sketch-based image. The efficiency of the proposed method is evaluated on QMUL-Shoe dataset and Saavedra dataset. Results show that proposed algorithm improves the accuracy of the sketch-based recovery algorithm.",
+      "acemap_id": "ZEI5N0RBRUM4R0Y",
+      "authors": [
+        {
+          "id": "SEM3RThCN0JFREU",
+          "name": "Sandeep Kumar"
+        },
+        {
+          "id": "SEM3RUNBQkJHN0E",
+          "name": "Arpit Jain"
+        },
+        {
+          "id": "SEM3RkM4RTdEOUU",
+          "name": "Shilpa Rani"
+        },
+        {
+          "id": "SEM4OEE5Q0dGQUE",
+          "name": "Deepika Ghai"
+        },
+        {
+          "id": "SEM3Q0NBN0U3ODg",
+          "name": "Swathi Achampeta"
+        },
+        {
+          "id": "SEM4N0Y5R0dHR0c",
+          "name": "P. Raja"
+        }
+      ],
+      "concepts": [
+        "Sketch",
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Relevance (law)",
+        "Data mining",
+        "Quantization (signal processing)",
+        "Process (computing)",
+        "Information retrieval",
+        "Semantics (computer science)",
+        "Database",
+        "Algorithm",
+        "Artificial intelligence",
+        "Machine learning",
+        "Programming language",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1109/smart52563.2021.9676245",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/smart52563.2021.9676245",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "Enhanced SBIR based Re-Ranking and Relevance Feedback",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Image Retrieval and Classification Techniques",
+        "Image Enhancement Techniques"
+      ],
+      "url": "https://doi.org/10.1109/smart52563.2021.9676245",
+      "year": 2021
+    },
+    {
+      "abstract": "Current query expansion models use pseudo-relevance feedback to improve first-pass retrieval effectiveness; however, this fails when the initial results are not relevant. Instead of building a language model from retrieved results, we propose Generative Relevance Feedback (GRF) that builds probabilistic feedback models from long-form text generated from Large Language Models. We study the effective methods for generating text by varying the zero-shot generation subtasks: queries, entities, facts, news articles, documents, and essays. We evaluate GRF on document retrieval benchmarks covering a diverse set of queries and document collections, and the results show that GRF methods significantly outperform previous PRF methods. Specifically, we improve MAP between 5-19% and NDCG@10 17-24% compared to RM3 expansion, and achieve state-of-the-art recall across all datasets.",
+      "acemap_id": "ZEJBREU4RkdEOEE",
+      "authors": [
+        {
+          "id": "SEM3RkM4RkVDOTk",
+          "name": "Iain Mackie"
+        },
+        {
+          "id": "SEM3N0I5OUFEQ0I",
+          "name": "Shubham Chatterjee"
+        },
+        {
+          "id": "SEM3RThGQjlDREc",
+          "name": "Jeff Dalton"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Computer science",
+        "Relevance (law)",
+        "Language model",
+        "Generative grammar",
+        "Set (abstract data type)",
+        "Artificial intelligence",
+        "Probabilistic logic",
+        "Ranking (information retrieval)",
+        "Generative model",
+        "Precision and recall",
+        "Information retrieval",
+        "Topic model",
+        "Recall",
+        "Natural language processing",
+        "Learning to rank",
+        "Machine learning",
+        "Image retrieval",
+        "Image (mathematics)",
+        "Linguistics",
+        "Philosophy",
+        "Political science",
+        "Law",
+        "Programming language"
+      ],
+      "doi": "10.1145/3539618.3591992",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3539618.3591992",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Generative Relevance Feedback with Large Language Models",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.1145/3539618.3591992",
+      "year": 2023
+    },
+    {
+      "abstract": "We present RML, the first known general reinforcement learning framework for relevance feedback that directly optimizes any desired retrieval metric, including precision-oriented, recall-oriented, and even diversity metrics: RML can be easily extended to directly optimize any arbitrary user satisfaction signal. Using the RML framework, we can select effective feedback terms and weight them appropriately, improving on past methods that fit parameters to feedback algorithms using heuristic approaches or methods that do not directly optimize for retrieval performance. Learning an effective relevance feedback model is not trivial since the true feedback distribution is unknown. Experiments on standard TREC collections compare RML to existing feedback algorithms, demonstrate the effectiveness of RML at optimizing for MAP and α-n DCG, and show the impact on related measures.",
+      "acemap_id": "ZEE3QUJBOUc4REU",
+      "authors": [
+        {
+          "id": "SEM3N0RHRjhBQUM",
+          "name": "Ali Montazeralghaem"
+        },
+        {
+          "id": "SEM4NzhCQ0VFOEE",
+          "name": "Hamed Zamani"
+        },
+        {
+          "id": "SEM3QUI3RTc5OEY",
+          "name": "James Allan"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Computer science",
+        "Reinforcement learning",
+        "Relevance (law)",
+        "Metric (unit)",
+        "Heuristic",
+        "Machine learning",
+        "Precision and recall",
+        "Artificial intelligence",
+        "Performance metric",
+        "Data mining",
+        "Image retrieval",
+        "Operations management",
+        "Management",
+        "Law",
+        "Economics",
+        "Image (mathematics)",
+        "Political science"
+      ],
+      "doi": "10.1145/3397271.3401099",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3397271.3401099",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "A Reinforcement Learning Framework for Relevance Feedback",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Information Retrieval and Search Behavior",
+        "Recommender Systems and Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3397271.3401099",
+      "year": 2020
+    },
+    {
+      "abstract": "The Relevance Feedback (RF) process relies on accurate and real-time relevance estimation of feedback documents to improve retrieval performance. Since collecting explicit relevance annotations imposes an extra burden on the user, extensive studies have explored using pseudo-relevance signals and implicit feedback signals as substitutes. However, such signals are indirect indicators of relevance and suffer from complex search scenarios where user interactions are absent or biased. Recently, the advances in portable and high-precision brain-computer interface (BCI) devices have shown the possibility to monitor user’s brain activities during search process. Brain signals can directly reflect user’s psychological responses to search results and thus it can act as additional and unbiased RF signals. To explore the effectiveness of brain signals in the context of RF, we propose a novel RF framework that combines BCI-based RF with pseudo-relevance signals and implicit signals to improve the performance of document re-ranking. The experimental results on the user study dataset show that incorporating brain signals leads to significant performance improvement in our RF framework. Besides, we observe that brain signals perform particularly well in several hard search scenarios, especially when implicit signals as feedback are missing or noisy. This reveals when and how to exploit brain signals in the context of RF.",
+      "acemap_id": "ZEJBRkdHOEJDQjg",
+      "authors": [
+        {
+          "id": "SEM3OEVFRUFEOUY",
+          "name": "Ziyi Ye"
+        },
+        {
+          "id": "SEM4NzhHRUVEQ0Y",
+          "name": "Xiaohui Xie"
+        },
+        {
+          "id": "SEM3RkdEQ0NBRzg",
+          "name": "Qingyao Ai"
+        },
+        {
+          "id": "SEM4NzdEREY4OTg",
+          "name": "Yiqun Liu"
+        },
+        {
+          "id": "SEM4NzdCRDg3ODk",
+          "name": "Zhihong Wang"
+        },
+        {
+          "id": "SEM3OEdERDlEQUU",
+          "name": "Weihang Su"
+        },
+        {
+          "id": "SEM4NzdCNzlHR0Q",
+          "name": "Min Zhang"
+        }
+      ],
+      "concepts": [
+        "Relevance (law)",
+        "Computer science",
+        "Relevance feedback",
+        "Context (archaeology)",
+        "Ranking (information retrieval)",
+        "Process (computing)",
+        "SIGNAL (programming language)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Human–computer interaction",
+        "Machine learning",
+        "Image retrieval",
+        "Paleontology",
+        "Programming language",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1145/3637874",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3637874",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Relevance Feedback with Brain Signals",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Personal Information Management and User Behavior",
+        "EEG and Brain-Computer Interfaces"
+      ],
+      "url": "https://doi.org/10.1145/3637874",
+      "year": 2023
+    },
+    {
+      "abstract": "Content-based image medical retrieval (CBMIR) is a technique for retrieving medical images on the basis of automatically derived image features such as colour, texture and shape. There are many applications of CBMIR, such as teaching, research, diagnosis and electronic patient records. The retrieval performance of a CBMIR system depends mainly on the representation of image features, which researchers have studied extensively for decades. Although a number of methods and approaches have been suggested, it remains one of the most challenging problems in current (CBMIR) studies, largely due to the well-known \"semantic gap\" issue that exists between machine-captured low-level image features and human-perceived high-level semantic concepts. There have been many techniques proposed to bridge this gap. This study proposes a novel relevance feedback retrieval method (RFRM) for CBMIR. The feedback implemented here is based on voting values performed by each class in the image repository. Here, eighteen using colour moments and GLCM texture features were extracted to represent each image and eight common similarity coefficients were used as similarity measures. After briefly researching using a single random image query, the top images retrieved from each class are used as voters to select the most effective similarity coefficient that will be used for the final searching process. Our proposed method is implemented on the Kvasir dataset, which has 4,000 images divided into eight classes and was recently widely used for gastrointestinal disease detection. Intensive statistical analysis of the results shows that our proposed RFRM method has the best performance for enhancing both recall and precision when it uses any group of similarity coefficients.",
+      "acemap_id": "ZEE3OUE3N0FEQ0I",
+      "authors": [
+        {
+          "id": "SEM4NzhGOERGRzg",
+          "name": "Ali Ahmed"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Image retrieval",
+        "Relevance feedback",
+        "Semantic gap",
+        "Automatic image annotation",
+        "Similarity (geometry)",
+        "Artificial intelligence",
+        "Relevance (law)",
+        "Information retrieval",
+        "Image (mathematics)",
+        "Image texture",
+        "Content-based image retrieval",
+        "Pattern recognition (psychology)",
+        "Visual Word",
+        "Process (computing)",
+        "Voting",
+        "Image processing",
+        "Politics",
+        "Political science",
+        "Law",
+        "Operating system"
+      ],
+      "doi": "10.1109/access.2020.2990557",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/access.2020.2990557",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Implementing Relevance Feedback for Content-Based Medical Image Retrieval",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques",
+        "Colorectal Cancer Screening and Detection"
+      ],
+      "url": "https://doi.org/10.1109/access.2020.2990557",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5OTdGRjlCRUY",
+      "authors": [
+        {
+          "id": "SEM3ODdFOUNER0c",
+          "name": "Jakub Lokoč"
+        },
+        {
+          "id": "SEM3N0c5R0I4Q0I",
+          "name": "František Mejzlík"
+        },
+        {
+          "id": "SEM4OEJDQkdCR0Y",
+          "name": "Tomáš Souček"
+        },
+        {
+          "id": "SEM3QkNBQzdGQ0U",
+          "name": "Patrik Dokoupil"
+        },
+        {
+          "id": "SEM3N0ZGOEM4Qjk",
+          "name": "Ladislav Peška"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance feedback",
+        "Relevance (law)",
+        "Focus (optics)",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Context (archaeology)",
+        "Embedding",
+        "Image retrieval",
+        "Artificial intelligence",
+        "Image (mathematics)",
+        "Physics",
+        "Optics",
+        "Biology",
+        "Political science",
+        "Law",
+        "Paleontology"
+      ],
+      "doi": "10.1007/978-3-030-98355-0_46",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/978-3-030-98355-0_46",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "Video Search with Context-Aware Ranker and Relevance Feedback",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Video Analysis and Summarization"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-98355-0_46",
+      "year": 2022
+    },
+    {
+      "abstract": "Pseudo-relevance feedback assumes that most frequent terms in the pseudo-feedback documents are useful for the retrieval. In this study, we re-examine this assumption and show that it does not hold in reality - many expansion terms identified in traditional approaches are indeed unrelated to the query and harmful to the retrieval. We also show that good expansion terms cannot be distinguished from bad ones merely on their distributions in the feedback documents and in the whole collection. We then propose to integrate a term classification process to predict the usefulness of expansion terms. Multiple additional features can be integrated in this process. Our experiments on three TREC collections show that retrieval effectiveness can be much improved when term classification is used. In addition, we also demonstrate that good terms should be identified directly according to their possible impact on the retrieval effectiveness, i.e. using supervised learning, instead of unsupervised learning.",
+      "acemap_id": "ZDk4N0I3QkdDODc",
+      "authors": [
+        {
+          "id": "SEM4ODdERDc5QUU",
+          "name": "Guihong Cao"
+        },
+        {
+          "id": "SEM3OEZHRUU4RkE",
+          "name": "Jian‐Yun Nie"
+        },
+        {
+          "id": "SEM3QkU5QUFBRTg",
+          "name": "Jianfeng Gao"
+        },
+        {
+          "id": "SEM3RjhHOUNHQ0Q",
+          "name": "Stephen Robertson"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Relevance (law)",
+        "Computer science",
+        "Term (time)",
+        "Query expansion",
+        "Process (computing)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Machine learning",
+        "Image retrieval",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Physics",
+        "Quantum mechanics",
+        "Operating system"
+      ],
+      "doi": "10.1145/1390334.1390377",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/1390334.1390377",
+      "rank": 11,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.01,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01,
+      "title": "Selecting good expansion terms for pseudo-relevance feedback",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1145/1390334.1390377",
+      "year": 2008
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4QUE5REQ5ODg",
+      "authors": [
+        {
+          "id": "SEM3RkE5QkZDQ0E",
+          "name": "Imran Rasheed"
+        },
+        {
+          "id": "SEM3QkI3N0dHOEE",
+          "name": "Haider Banka"
+        },
+        {
+          "id": "SEM3OEM5OEY5QkI",
+          "name": "Hamaid Mahmood Khan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Relevance feedback",
+        "Query optimization",
+        "Boosting (machine learning)",
+        "Web search query",
+        "Sargable",
+        "Web query classification",
+        "Data mining",
+        "Information retrieval",
+        "Term (time)",
+        "Relevance (law)",
+        "Algorithm",
+        "Search engine",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Image (mathematics)",
+        "Physics",
+        "Quantum mechanics",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1007/s10462-021-09972-4",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10462-021-09972-4",
+      "rank": 12,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009848484848,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009848484848,
+      "title": "Pseudo-relevance feedback based query expansion using boosting algorithm",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Data Management and Algorithms",
+        "Image Retrieval and Classification Techniques"
+      ],
+      "url": "https://doi.org/10.1007/s10462-021-09972-4",
+      "year": 2021
+    },
+    {
+      "abstract": "In information retrieval, pseudo-relevance feedback (PRF) refers to a strategy for updating the query model using the top retrieved documents. PRF has been proven to be highly effective in improving the retrieval performance. In this paper, we look at the PRF task as a recommendation problem: the goal is to recommend a number of terms for a given query along with weights, such that the final weights of terms in the updated query model better reflect the terms' contributions in the query. To do so, we propose RFMF, a PRF framework based on matrix factorization which is a state-of-the-art technique in collaborative recommender systems. Our purpose is to predict the weight of terms that have not appeared in the query and matrix factorization techniques are used to predict these weights. In RFMF, we first create a matrix whose elements are computed using a weight function that shows how much a term discriminates the query or the top retrieved documents from the collection. Then, we re-estimate the created matrix using a matrix factorization technique. Finally, the query model is updated using the re-estimated matrix. RFMF is a general framework that can be employed with any retrieval model. In this paper, we implement this framework for two widely used document retrieval frameworks: language modeling and the vector space model. Extensive experiments over several TREC collections demonstrate that the RFMF framework significantly outperforms competitive baselines. These results indicate the potential of using other recommendation techniques in this task.",
+      "acemap_id": "ZDlDQUc4N0I4QTc",
+      "authors": [
+        {
+          "id": "SEM4NzhCQ0VFOEE",
+          "name": "Hamed Zamani"
+        },
+        {
+          "id": "SEM3REc5QUFDRjc",
+          "name": "Javid Dadashkarimi"
+        },
+        {
+          "id": "SEM3Q0NCR0JCOUY",
+          "name": "Azadeh Shakery"
+        },
+        {
+          "id": "SEM4N0NEQ0dER0Y",
+          "name": "W. Bruce Croft"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance feedback",
+        "Matrix decomposition",
+        "Query expansion",
+        "Information retrieval",
+        "Recommender system",
+        "Relevance (law)",
+        "Vector space model",
+        "Term (time)",
+        "Factorization",
+        "Task (project management)",
+        "Matrix (chemical analysis)",
+        "Data mining",
+        "Artificial intelligence",
+        "Algorithm",
+        "Image retrieval",
+        "Physics",
+        "Materials science",
+        "Management",
+        "Quantum mechanics",
+        "Composite material",
+        "Political science",
+        "Law",
+        "Economics",
+        "Image (mathematics)",
+        "Eigenvalues and eigenvectors"
+      ],
+      "doi": "10.1145/2983323.2983844",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/2983323.2983844",
+      "rank": 13,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009701492537,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009701492537,
+      "title": "Pseudo-Relevance Feedback Based on Matrix Factorization",
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1145/2983323.2983844",
+      "year": 2016
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE5NzlHOUdHOTc",
+      "authors": [
+        {
+          "id": "SEM4NzhFOUVHQjc",
+          "name": "Min Pan"
+        },
+        {
+          "id": "SEM4NzdEQkE3Qzg",
+          "name": "Junmei Wang"
+        },
+        {
+          "id": "SEM3NzdCN0dCQUc",
+          "name": "Jimmy Xiangji Huang"
+        },
+        {
+          "id": "SEM3RTdHREVEQkI",
+          "name": "Angela J. Huang"
+        },
+        {
+          "id": "SEM4NzhFRUNGRjk",
+          "name": "Qi Chen"
+        },
+        {
+          "id": "SEM4NzhCREdEQUE",
+          "name": "Jinguang Chen"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Sentence",
+        "Encoder",
+        "Semantics (computer science)",
+        "Natural language processing",
+        "Probabilistic logic",
+        "ENCODE",
+        "Relevance (law)",
+        "Artificial intelligence",
+        "Query expansion",
+        "Information retrieval",
+        "Term (time)",
+        "Relevance feedback",
+        "Biochemistry",
+        "Chemistry",
+        "Political science",
+        "Law",
+        "Gene",
+        "Programming language",
+        "Operating system",
+        "Physics",
+        "Image retrieval",
+        "Quantum mechanics",
+        "Image (mathematics)"
+      ],
+      "doi": "10.1016/j.ipm.2021.102734",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.ipm.2021.102734",
+      "rank": 14,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009558823529,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009558823529,
+      "title": "A probabilistic framework for integrating sentence-level semantics via BERT into pseudo-relevance feedback",
+      "topics": [
+        "Topic Modeling",
+        "Text and Document Classification Technologies",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2021.102734",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4QzhEOTdBODc",
+      "authors": [
+        {
+          "id": "SEM3RURCREVBRkU",
+          "name": "HongChien Yu"
+        },
+        {
+          "id": "SEM3RDlEQUFFQUQ",
+          "name": "Zhuyun Dai"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Transformer",
+        "Relevance feedback",
+        "Probabilistic logic",
+        "Graph",
+        "Theoretical computer science",
+        "Artificial intelligence",
+        "Electrical engineering",
+        "Voltage",
+        "Engineering",
+        "Image (mathematics)",
+        "Image retrieval"
+      ],
+      "doi": "10.1007/978-3-030-72240-1_46",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/978-3-030-72240-1_46",
+      "rank": 15,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009420289855,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009420289855,
+      "title": "PGT: Pseudo Relevance Feedback Using a Graph-Based Transformer",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Image and Video Retrieval Techniques",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-72240-1_46",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4REJBRkU3Qzk",
+      "authors": [
+        {
+          "id": "SEM3Q0ZGRzg4QkI",
+          "name": "Avi Arampatzis"
+        },
+        {
+          "id": "SEM3QkY4N0FDRDc",
+          "name": "Georgios Peikos"
+        },
+        {
+          "id": "SEM3OEQ3Qjg3OEE",
+          "name": "Symeon Symeonidis"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Computer science",
+        "Query optimization",
+        "Query expansion",
+        "Relevance (law)",
+        "Pipeline (software)",
+        "Set (abstract data type)",
+        "Data mining",
+        "Contrast (vision)",
+        "Web search query",
+        "Information retrieval",
+        "Grid",
+        "Search engine",
+        "Artificial intelligence",
+        "Mathematics",
+        "Image retrieval",
+        "Geometry",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1007/s10791-021-09393-5",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10791-021-09393-5",
+      "rank": 16,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009285714286,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009285714286,
+      "title": "Pseudo relevance feedback optimization",
+      "topics": [
+        "Web Data Mining and Analysis",
+        "Semantic Web and Ontologies",
+        "Data Management and Algorithms"
+      ],
+      "url": "https://doi.org/10.1007/s10791-021-09393-5",
+      "year": 2021
+    }
+  ],
+  "baseline": [
+    {
+      "abstract": "Day by day need for a continuous assessment on effectiveness and its accuracy of the recovery algorithm increased. Several sketch-based recovery algorithms exist in the world, but they are not optimal. In the existing work, file structures are applied to enormous databases and data warehouses to acknowledge the recovery process. The process can be sensible and may get affected by quantization blunders. However, the ambiguousness of client models exhibits inappropriate information when using customary picture recovery strategies. So the proposed method, the Sketch-based picture recovery (SBIR) approach, works with recoding and testing. Our methodology utilizes the semantics in inquiry outlines and the top positioned pictures of the essential outcomes. The proposed work applied criticism to find progressively significant information from the sketch-based image. The efficiency of the proposed method is evaluated on QMUL-Shoe dataset and Saavedra dataset. Results show that proposed algorithm improves the accuracy of the sketch-based recovery algorithm.",
+      "acemap_id": "ZEI5N0RBRUM4R0Y",
+      "authors": [
+        {
+          "id": "SEM3RThCN0JFREU",
+          "name": "Sandeep Kumar"
+        },
+        {
+          "id": "SEM3RUNBQkJHN0E",
+          "name": "Arpit Jain"
+        },
+        {
+          "id": "SEM3RkM4RTdEOUU",
+          "name": "Shilpa Rani"
+        },
+        {
+          "id": "SEM4OEE5Q0dGQUE",
+          "name": "Deepika Ghai"
+        },
+        {
+          "id": "SEM3Q0NBN0U3ODg",
+          "name": "Swathi Achampeta"
+        },
+        {
+          "id": "SEM4N0Y5R0dHR0c",
+          "name": "P. Raja"
+        }
+      ],
+      "concepts": [
+        "Sketch",
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Relevance (law)",
+        "Data mining",
+        "Quantization (signal processing)",
+        "Process (computing)",
+        "Information retrieval",
+        "Semantics (computer science)",
+        "Database",
+        "Algorithm",
+        "Artificial intelligence",
+        "Machine learning",
+        "Programming language",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1109/smart52563.2021.9676245",
+      "key": "doi:10.1109/smart52563.2021.9676245",
+      "rank": 1,
+      "title": "Enhanced SBIR based Re-Ranking and Relevance Feedback",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Image Retrieval and Classification Techniques",
+        "Image Enhancement Techniques"
+      ],
+      "url": "https://doi.org/10.1109/smart52563.2021.9676245",
+      "year": 2021
+    },
+    {
+      "abstract": "Pseudo-relevance feedback mechanisms, from Rocchio to the relevance models, have shown the usefulness of expanding and reweighting the users' initial queries using information occurring in an initial set of retrieved documents, known as the pseudo-relevant set. Recently, dense retrieval -- through the use of neural contextual language models such as BERT for analysing the documents' and queries' contents and computing their relevance scores -- has shown a promising performance on several information retrieval tasks still relying on the traditional inverted index for identifying documents relevant to a query. Two different dense retrieval families have emerged: the use of single embedded representations for each passage and query (e.g. using BERT's [CLS] token), or via multiple representations (e.g. using an embedding for each token of the query and document). In this work, we conduct the first study into the potential for multiple representation dense retrieval to be enhanced using pseudo-relevance feedback. In particular, based on the pseudo-relevant set of documents identified using a first-pass dense retrieval, we extract representative feedback embeddings (using KMeans clustering) -- while ensuring that these embeddings discriminate among passages (based on IDF) -- which are then added to the query representation. These additional feedback embeddings are shown to both enhance the effectiveness of a reranking as well as an additional dense retrieval operation. Indeed, experiments on the MSMARCO passage ranking dataset show that MAP can be improved by upto 26% on the TREC 2019 query set and 10% on the TREC 2020 query set by the application of our proposed ColBERT-PRF method on a ColBERT dense retrieval approach.",
+      "acemap_id": "ZEE4R0VCREJBNzg",
+      "authors": [
+        {
+          "id": "SEM4NzdCODhCRUI",
+          "name": "Xiao Wang"
+        },
+        {
+          "id": "SEM3Q0VEQkFDRDc",
+          "name": "Craig Macdonald"
+        },
+        {
+          "id": "SEM3OEZGR0JGQkE",
+          "name": "Nicola Tonellotto"
+        },
+        {
+          "id": "SEM3RUc3QkREN0E",
+          "name": "Iadh Ounis"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance (law)",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Relevance feedback",
+        "Security token",
+        "Set (abstract data type)",
+        "Query expansion",
+        "Representation (politics)",
+        "Result set",
+        "Cluster analysis",
+        "Document retrieval",
+        "Embedding",
+        "Data mining",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1145/3471158.3472250",
+      "key": "doi:10.1145/3471158.3472250",
+      "rank": 2,
+      "title": "Pseudo-Relevance Feedback for Multiple Representation Dense Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1145/3471158.3472250",
+      "year": 2021
+    },
+    {
+      "abstract": "Current query expansion models use pseudo-relevance feedback to improve first-pass retrieval effectiveness; however, this fails when the initial results are not relevant. Instead of building a language model from retrieved results, we propose Generative Relevance Feedback (GRF) that builds probabilistic feedback models from long-form text generated from Large Language Models. We study the effective methods for generating text by varying the zero-shot generation subtasks: queries, entities, facts, news articles, documents, and essays. We evaluate GRF on document retrieval benchmarks covering a diverse set of queries and document collections, and the results show that GRF methods significantly outperform previous PRF methods. Specifically, we improve MAP between 5-19% and NDCG@10 17-24% compared to RM3 expansion, and achieve state-of-the-art recall across all datasets.",
+      "acemap_id": "ZEJBREU4RkdEOEE",
+      "authors": [
+        {
+          "id": "SEM3RkM4RkVDOTk",
+          "name": "Iain Mackie"
+        },
+        {
+          "id": "SEM3N0I5OUFEQ0I",
+          "name": "Shubham Chatterjee"
+        },
+        {
+          "id": "SEM3RThGQjlDREc",
+          "name": "Jeff Dalton"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Computer science",
+        "Relevance (law)",
+        "Language model",
+        "Generative grammar",
+        "Set (abstract data type)",
+        "Artificial intelligence",
+        "Probabilistic logic",
+        "Ranking (information retrieval)",
+        "Generative model",
+        "Precision and recall",
+        "Information retrieval",
+        "Topic model",
+        "Recall",
+        "Natural language processing",
+        "Learning to rank",
+        "Machine learning",
+        "Image retrieval",
+        "Image (mathematics)",
+        "Linguistics",
+        "Philosophy",
+        "Political science",
+        "Law",
+        "Programming language"
+      ],
+      "doi": "10.1145/3539618.3591992",
+      "key": "doi:10.1145/3539618.3591992",
+      "rank": 3,
+      "title": "Generative Relevance Feedback with Large Language Models",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.1145/3539618.3591992",
+      "year": 2023
+    },
+    {
+      "abstract": "Dense retrieval systems conduct first-stage retrieval using embedded representations and simple similarity metrics to match a query to documents. Its effectiveness depends on encoded embeddings to capture the semantics of queries and documents, a challenging task due to the shortness and ambiguity of search queries. This paper proposes ANCE-PRF, a new query encoder that uses pseudo relevance feedback (PRF) to improve query representations for dense retrieval. ANCE-PRF uses a BERT encoder that consumes the query and the top retrieved documents from a dense retrieval model, ANCE, and it learns to produce better query embeddings directly from relevance labels. It also keeps the document index unchanged to reduce overhead. ANCE-PRF significantly outperforms ANCE and other recent dense retrieval systems on several datasets. Analysis shows that the PRF encoder effectively captures the relevant and complementary information from PRF documents, while ignoring the noise with its learned attention mechanism.",
+      "acemap_id": "ZEE5ODdHREY5Qjg",
+      "authors": [
+        {
+          "id": "SEM3RURCREVBRkU",
+          "name": "HongChien Yu"
+        },
+        {
+          "id": "SEM4NzlBREFGRkE",
+          "name": "Chenyan Xiong"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Relevance feedback",
+        "Relevance (law)",
+        "Encoder",
+        "Overhead (engineering)",
+        "Similarity (geometry)",
+        "Query language",
+        "Document retrieval",
+        "Task (project management)",
+        "Semantics (computer science)",
+        "Ambiguity",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Programming language",
+        "Management",
+        "Political science",
+        "Law",
+        "Economics",
+        "Image (mathematics)",
+        "Operating system"
+      ],
+      "doi": "10.1145/3459637.3482124",
+      "key": "doi:10.1145/3459637.3482124",
+      "rank": 4,
+      "title": "Improving Query Representations for Dense Retrieval with Pseudo Relevance Feedback",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3459637.3482124",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3QUU3RkI4Q0I",
+      "authors": [
+        {
+          "id": "SEM4NzdEQkE3Qzg",
+          "name": "Junmei Wang"
+        },
+        {
+          "id": "SEM4NzhFOUVHQjc",
+          "name": "Min Pan"
+        },
+        {
+          "id": "SEM3QUdENzk4R0I",
+          "name": "Tingting He"
+        },
+        {
+          "id": "SEM3N0JDRzdDRUE",
+          "name": "Xiang Huang"
+        },
+        {
+          "id": "SEM4NzdBRzdCOEE",
+          "name": "Xueyan Wang"
+        },
+        {
+          "id": "SEM3N0FFQ0M4ODk",
+          "name": "Xinhui Tu"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance feedback",
+        "Information retrieval",
+        "Relevance (law)",
+        "Matching (statistics)",
+        "Semantic matching",
+        "Encoder",
+        "Semantic similarity",
+        "Representation (politics)",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Mathematics",
+        "Statistics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Operating system",
+        "Politics"
+      ],
+      "doi": "10.1016/j.ipm.2020.102342",
+      "key": "doi:10.1016/j.ipm.2020.102342",
+      "rank": 5,
+      "title": "A Pseudo-relevance feedback framework combining relevance matching and semantic matching for information retrieval",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2020.102342",
+      "year": 2020
+    },
+    {
+      "abstract": "We present RML, the first known general reinforcement learning framework for relevance feedback that directly optimizes any desired retrieval metric, including precision-oriented, recall-oriented, and even diversity metrics: RML can be easily extended to directly optimize any arbitrary user satisfaction signal. Using the RML framework, we can select effective feedback terms and weight them appropriately, improving on past methods that fit parameters to feedback algorithms using heuristic approaches or methods that do not directly optimize for retrieval performance. Learning an effective relevance feedback model is not trivial since the true feedback distribution is unknown. Experiments on standard TREC collections compare RML to existing feedback algorithms, demonstrate the effectiveness of RML at optimizing for MAP and α-n DCG, and show the impact on related measures.",
+      "acemap_id": "ZEE3QUJBOUc4REU",
+      "authors": [
+        {
+          "id": "SEM3N0RHRjhBQUM",
+          "name": "Ali Montazeralghaem"
+        },
+        {
+          "id": "SEM4NzhCQ0VFOEE",
+          "name": "Hamed Zamani"
+        },
+        {
+          "id": "SEM3QUI3RTc5OEY",
+          "name": "James Allan"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Computer science",
+        "Reinforcement learning",
+        "Relevance (law)",
+        "Metric (unit)",
+        "Heuristic",
+        "Machine learning",
+        "Precision and recall",
+        "Artificial intelligence",
+        "Performance metric",
+        "Data mining",
+        "Image retrieval",
+        "Operations management",
+        "Management",
+        "Law",
+        "Economics",
+        "Image (mathematics)",
+        "Political science"
+      ],
+      "doi": "10.1145/3397271.3401099",
+      "key": "doi:10.1145/3397271.3401099",
+      "rank": 6,
+      "title": "A Reinforcement Learning Framework for Relevance Feedback",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Information Retrieval and Search Behavior",
+        "Recommender Systems and Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3397271.3401099",
+      "year": 2020
+    },
+    {
+      "abstract": "The Relevance Feedback (RF) process relies on accurate and real-time relevance estimation of feedback documents to improve retrieval performance. Since collecting explicit relevance annotations imposes an extra burden on the user, extensive studies have explored using pseudo-relevance signals and implicit feedback signals as substitutes. However, such signals are indirect indicators of relevance and suffer from complex search scenarios where user interactions are absent or biased. Recently, the advances in portable and high-precision brain-computer interface (BCI) devices have shown the possibility to monitor user’s brain activities during search process. Brain signals can directly reflect user’s psychological responses to search results and thus it can act as additional and unbiased RF signals. To explore the effectiveness of brain signals in the context of RF, we propose a novel RF framework that combines BCI-based RF with pseudo-relevance signals and implicit signals to improve the performance of document re-ranking. The experimental results on the user study dataset show that incorporating brain signals leads to significant performance improvement in our RF framework. Besides, we observe that brain signals perform particularly well in several hard search scenarios, especially when implicit signals as feedback are missing or noisy. This reveals when and how to exploit brain signals in the context of RF.",
+      "acemap_id": "ZEJBRkdHOEJDQjg",
+      "authors": [
+        {
+          "id": "SEM3OEVFRUFEOUY",
+          "name": "Ziyi Ye"
+        },
+        {
+          "id": "SEM4NzhHRUVEQ0Y",
+          "name": "Xiaohui Xie"
+        },
+        {
+          "id": "SEM3RkdEQ0NBRzg",
+          "name": "Qingyao Ai"
+        },
+        {
+          "id": "SEM4NzdEREY4OTg",
+          "name": "Yiqun Liu"
+        },
+        {
+          "id": "SEM4NzdCRDg3ODk",
+          "name": "Zhihong Wang"
+        },
+        {
+          "id": "SEM3OEdERDlEQUU",
+          "name": "Weihang Su"
+        },
+        {
+          "id": "SEM4NzdCNzlHR0Q",
+          "name": "Min Zhang"
+        }
+      ],
+      "concepts": [
+        "Relevance (law)",
+        "Computer science",
+        "Relevance feedback",
+        "Context (archaeology)",
+        "Ranking (information retrieval)",
+        "Process (computing)",
+        "SIGNAL (programming language)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Human–computer interaction",
+        "Machine learning",
+        "Image retrieval",
+        "Paleontology",
+        "Programming language",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1145/3637874",
+      "key": "doi:10.1145/3637874",
+      "rank": 7,
+      "title": "Relevance Feedback with Brain Signals",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Personal Information Management and User Behavior",
+        "EEG and Brain-Computer Interfaces"
+      ],
+      "url": "https://doi.org/10.1145/3637874",
+      "year": 2023
+    },
+    {
+      "abstract": "Content-based image medical retrieval (CBMIR) is a technique for retrieving medical images on the basis of automatically derived image features such as colour, texture and shape. There are many applications of CBMIR, such as teaching, research, diagnosis and electronic patient records. The retrieval performance of a CBMIR system depends mainly on the representation of image features, which researchers have studied extensively for decades. Although a number of methods and approaches have been suggested, it remains one of the most challenging problems in current (CBMIR) studies, largely due to the well-known \"semantic gap\" issue that exists between machine-captured low-level image features and human-perceived high-level semantic concepts. There have been many techniques proposed to bridge this gap. This study proposes a novel relevance feedback retrieval method (RFRM) for CBMIR. The feedback implemented here is based on voting values performed by each class in the image repository. Here, eighteen using colour moments and GLCM texture features were extracted to represent each image and eight common similarity coefficients were used as similarity measures. After briefly researching using a single random image query, the top images retrieved from each class are used as voters to select the most effective similarity coefficient that will be used for the final searching process. Our proposed method is implemented on the Kvasir dataset, which has 4,000 images divided into eight classes and was recently widely used for gastrointestinal disease detection. Intensive statistical analysis of the results shows that our proposed RFRM method has the best performance for enhancing both recall and precision when it uses any group of similarity coefficients.",
+      "acemap_id": "ZEE3OUE3N0FEQ0I",
+      "authors": [
+        {
+          "id": "SEM4NzhGOERGRzg",
+          "name": "Ali Ahmed"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Image retrieval",
+        "Relevance feedback",
+        "Semantic gap",
+        "Automatic image annotation",
+        "Similarity (geometry)",
+        "Artificial intelligence",
+        "Relevance (law)",
+        "Information retrieval",
+        "Image (mathematics)",
+        "Image texture",
+        "Content-based image retrieval",
+        "Pattern recognition (psychology)",
+        "Visual Word",
+        "Process (computing)",
+        "Voting",
+        "Image processing",
+        "Politics",
+        "Political science",
+        "Law",
+        "Operating system"
+      ],
+      "doi": "10.1109/access.2020.2990557",
+      "key": "doi:10.1109/access.2020.2990557",
+      "rank": 8,
+      "title": "Implementing Relevance Feedback for Content-Based Medical Image Retrieval",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques",
+        "Colorectal Cancer Screening and Detection"
+      ],
+      "url": "https://doi.org/10.1109/access.2020.2990557",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5OTdGRjlCRUY",
+      "authors": [
+        {
+          "id": "SEM3ODdFOUNER0c",
+          "name": "Jakub Lokoč"
+        },
+        {
+          "id": "SEM3N0c5R0I4Q0I",
+          "name": "František Mejzlík"
+        },
+        {
+          "id": "SEM4OEJDQkdCR0Y",
+          "name": "Tomáš Souček"
+        },
+        {
+          "id": "SEM3QkNBQzdGQ0U",
+          "name": "Patrik Dokoupil"
+        },
+        {
+          "id": "SEM3N0ZGOEM4Qjk",
+          "name": "Ladislav Peška"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance feedback",
+        "Relevance (law)",
+        "Focus (optics)",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Context (archaeology)",
+        "Embedding",
+        "Image retrieval",
+        "Artificial intelligence",
+        "Image (mathematics)",
+        "Physics",
+        "Optics",
+        "Biology",
+        "Political science",
+        "Law",
+        "Paleontology"
+      ],
+      "doi": "10.1007/978-3-030-98355-0_46",
+      "key": "doi:10.1007/978-3-030-98355-0_46",
+      "rank": 9,
+      "title": "Video Search with Context-Aware Ranker and Relevance Feedback",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Video Analysis and Summarization"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-98355-0_46",
+      "year": 2022
+    },
+    {
+      "abstract": "Pseudo-relevance feedback mechanisms, from Rocchio to the relevance models, have shown the usefulness of expanding and reweighting the users’ initial queries using information occurring in an initial set of retrieved documents, known as the pseudo-relevant set. Recently, dense retrieval – through the use of neural contextual language models such as BERT for analysing the documents’ and queries’ contents and computing their relevance scores – has shown a promising performance on several information retrieval tasks still relying on the traditional inverted index for identifying documents relevant to a query. Two different dense retrieval families have emerged: the use of single embedded representations for each passage and query, e.g., using BERT’s [CLS] token, or via multiple representations, e.g., using an embedding for each token of the query and document (exemplified by ColBERT). In this work, we conduct the first study into the potential for multiple representation dense retrieval to be enhanced using pseudo-relevance feedback and present our proposed approach ColBERT-PRF. In particular, based on the pseudo-relevant set of documents identified using a first-pass dense retrieval, ColBERT-PRF extracts the representative feedback embeddings from the document embeddings of the pseudo-relevant set. Among the representative feedback embeddings, the embeddings that most highly discriminate among documents are employed as the expansion embeddings, which are then added to the original query representation. We show that these additional expansion embeddings both enhance the effectiveness of a reranking of the initial query results as well as an additional dense retrieval operation. Indeed, experiments on the MSMARCO passage ranking dataset show that MAP can be improved by up to 26% on the TREC 2019 query set and 10% on the TREC 2020 query set by the application of our proposed ColBERT-PRF method on a ColBERT dense retrieval approach.We further validate the effectiveness of our proposed pseudo-relevance feedback technique for a dense retrieval model on MSMARCO document ranking and TREC Robust04 document ranking tasks. For instance, ColBERT-PRF exhibits up to 21% and 14% improvement in MAP over the ColBERT E2E model on the MSMARCO document ranking TREC 2019 and TREC 2020 query sets, respectively. Additionally, we study the effectiveness of variants of the ColBERT-PRF model with different weighting methods. Finally, we show that ColBERT-PRF can be made more efficient, attaining up to 4.54× speedup over the default ColBERT-PRF model, and with little impact on effectiveness, through the application of approximate scoring and different clustering methods.",
+      "acemap_id": "ZEJBN0dER0ZBQTk",
+      "authors": [
+        {
+          "id": "SEM4NzdCODhCRUI",
+          "name": "Xiao Wang"
+        },
+        {
+          "id": "SEM3Q0VEQkFDRDc",
+          "name": "Craig Macdonald"
+        },
+        {
+          "id": "SEM3OEZGR0JGQkE",
+          "name": "Nicola Tonellotto"
+        },
+        {
+          "id": "SEM3RUc3QkREN0E",
+          "name": "Iadh Ounis"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance (law)",
+        "Relevance feedback",
+        "Information retrieval",
+        "Security token",
+        "Set (abstract data type)",
+        "Query expansion",
+        "Representation (politics)",
+        "Embedding",
+        "Document retrieval",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1145/3572405",
+      "key": "doi:10.1145/3572405",
+      "rank": 10,
+      "title": "ColBERT-PRF: Semantic Pseudo-Relevance Feedback for Dense Passage and Document Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3572405",
+      "year": 2022
+    }
+  ],
+  "benchmark": {
+    "id": "q09",
+    "purpose": "feedback-driven retrieval",
+    "query": "relevance feedback"
+  },
+  "enhanced": [
+    {
+      "abstract": "Pseudo-relevance feedback mechanisms, from Rocchio to the relevance models, have shown the usefulness of expanding and reweighting the users' initial queries using information occurring in an initial set of retrieved documents, known as the pseudo-relevant set. Recently, dense retrieval -- through the use of neural contextual language models such as BERT for analysing the documents' and queries' contents and computing their relevance scores -- has shown a promising performance on several information retrieval tasks still relying on the traditional inverted index for identifying documents relevant to a query. Two different dense retrieval families have emerged: the use of single embedded representations for each passage and query (e.g. using BERT's [CLS] token), or via multiple representations (e.g. using an embedding for each token of the query and document). In this work, we conduct the first study into the potential for multiple representation dense retrieval to be enhanced using pseudo-relevance feedback. In particular, based on the pseudo-relevant set of documents identified using a first-pass dense retrieval, we extract representative feedback embeddings (using KMeans clustering) -- while ensuring that these embeddings discriminate among passages (based on IDF) -- which are then added to the query representation. These additional feedback embeddings are shown to both enhance the effectiveness of a reranking as well as an additional dense retrieval operation. Indeed, experiments on the MSMARCO passage ranking dataset show that MAP can be improved by upto 26% on the TREC 2019 query set and 10% on the TREC 2020 query set by the application of our proposed ColBERT-PRF method on a ColBERT dense retrieval approach.",
+      "acemap_id": "ZEE4R0VCREJBNzg",
+      "authors": [
+        {
+          "id": "SEM4NzdCODhCRUI",
+          "name": "Xiao Wang"
+        },
+        {
+          "id": "SEM3Q0VEQkFDRDc",
+          "name": "Craig Macdonald"
+        },
+        {
+          "id": "SEM3OEZGR0JGQkE",
+          "name": "Nicola Tonellotto"
+        },
+        {
+          "id": "SEM3RUc3QkREN0E",
+          "name": "Iadh Ounis"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance (law)",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Relevance feedback",
+        "Security token",
+        "Set (abstract data type)",
+        "Query expansion",
+        "Representation (politics)",
+        "Result set",
+        "Cluster analysis",
+        "Document retrieval",
+        "Embedding",
+        "Data mining",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1145/3471158.3472250",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3471158.3472250",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 1,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.010655737705,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.026784769963,
+      "title": "Pseudo-Relevance Feedback for Multiple Representation Dense Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1145/3471158.3472250",
+      "year": 2021
+    },
+    {
+      "abstract": "Dense retrieval systems conduct first-stage retrieval using embedded representations and simple similarity metrics to match a query to documents. Its effectiveness depends on encoded embeddings to capture the semantics of queries and documents, a challenging task due to the shortness and ambiguity of search queries. This paper proposes ANCE-PRF, a new query encoder that uses pseudo relevance feedback (PRF) to improve query representations for dense retrieval. ANCE-PRF uses a BERT encoder that consumes the query and the top retrieved documents from a dense retrieval model, ANCE, and it learns to produce better query embeddings directly from relevance labels. It also keeps the document index unchanged to reduce overhead. ANCE-PRF significantly outperforms ANCE and other recent dense retrieval systems on several datasets. Analysis shows that the PRF encoder effectively captures the relevant and complementary information from PRF documents, while ignoring the noise with its learned attention mechanism.",
+      "acemap_id": "ZEE5ODdHREY5Qjg",
+      "authors": [
+        {
+          "id": "SEM3RURCREVBRkU",
+          "name": "HongChien Yu"
+        },
+        {
+          "id": "SEM4NzlBREFGRkE",
+          "name": "Chenyan Xiong"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Relevance feedback",
+        "Relevance (law)",
+        "Encoder",
+        "Overhead (engineering)",
+        "Similarity (geometry)",
+        "Query language",
+        "Document retrieval",
+        "Task (project management)",
+        "Semantics (computer science)",
+        "Ambiguity",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Programming language",
+        "Management",
+        "Political science",
+        "Law",
+        "Economics",
+        "Image (mathematics)",
+        "Operating system"
+      ],
+      "doi": "10.1145/3459637.3482124",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3459637.3482124",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 2,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.010483870968,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.026108870968,
+      "title": "Improving Query Representations for Dense Retrieval with Pseudo Relevance Feedback",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3459637.3482124",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3QUU3RkI4Q0I",
+      "authors": [
+        {
+          "id": "SEM4NzdEQkE3Qzg",
+          "name": "Junmei Wang"
+        },
+        {
+          "id": "SEM4NzhFOUVHQjc",
+          "name": "Min Pan"
+        },
+        {
+          "id": "SEM3QUdENzk4R0I",
+          "name": "Tingting He"
+        },
+        {
+          "id": "SEM3N0JDRzdDRUE",
+          "name": "Xiang Huang"
+        },
+        {
+          "id": "SEM4NzdBRzdCOEE",
+          "name": "Xueyan Wang"
+        },
+        {
+          "id": "SEM3N0FFQ0M4ODk",
+          "name": "Xinhui Tu"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance feedback",
+        "Information retrieval",
+        "Relevance (law)",
+        "Matching (statistics)",
+        "Semantic matching",
+        "Encoder",
+        "Semantic similarity",
+        "Representation (politics)",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Mathematics",
+        "Statistics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Operating system",
+        "Politics"
+      ],
+      "doi": "10.1016/j.ipm.2020.102342",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.ipm.2020.102342",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 3,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.010317460317,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.025702075702,
+      "title": "A Pseudo-relevance feedback framework combining relevance matching and semantic matching for information retrieval",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2020.102342",
+      "year": 2020
+    },
+    {
+      "abstract": "Pseudo-relevance feedback mechanisms, from Rocchio to the relevance models, have shown the usefulness of expanding and reweighting the users’ initial queries using information occurring in an initial set of retrieved documents, known as the pseudo-relevant set. Recently, dense retrieval – through the use of neural contextual language models such as BERT for analysing the documents’ and queries’ contents and computing their relevance scores – has shown a promising performance on several information retrieval tasks still relying on the traditional inverted index for identifying documents relevant to a query. Two different dense retrieval families have emerged: the use of single embedded representations for each passage and query, e.g., using BERT’s [CLS] token, or via multiple representations, e.g., using an embedding for each token of the query and document (exemplified by ColBERT). In this work, we conduct the first study into the potential for multiple representation dense retrieval to be enhanced using pseudo-relevance feedback and present our proposed approach ColBERT-PRF. In particular, based on the pseudo-relevant set of documents identified using a first-pass dense retrieval, ColBERT-PRF extracts the representative feedback embeddings from the document embeddings of the pseudo-relevant set. Among the representative feedback embeddings, the embeddings that most highly discriminate among documents are employed as the expansion embeddings, which are then added to the original query representation. We show that these additional expansion embeddings both enhance the effectiveness of a reranking of the initial query results as well as an additional dense retrieval operation. Indeed, experiments on the MSMARCO passage ranking dataset show that MAP can be improved by up to 26% on the TREC 2019 query set and 10% on the TREC 2020 query set by the application of our proposed ColBERT-PRF method on a ColBERT dense retrieval approach.We further validate the effectiveness of our proposed pseudo-relevance feedback technique for a dense retrieval model on MSMARCO document ranking and TREC Robust04 document ranking tasks. For instance, ColBERT-PRF exhibits up to 21% and 14% improvement in MAP over the ColBERT E2E model on the MSMARCO document ranking TREC 2019 and TREC 2020 query sets, respectively. Additionally, we study the effectiveness of variants of the ColBERT-PRF model with different weighting methods. Finally, we show that ColBERT-PRF can be made more efficient, attaining up to 4.54× speedup over the default ColBERT-PRF model, and with little impact on effectiveness, through the application of approximate scoring and different clustering methods.",
+      "acemap_id": "ZEJBN0dER0ZBQTk",
+      "authors": [
+        {
+          "id": "SEM4NzdCODhCRUI",
+          "name": "Xiao Wang"
+        },
+        {
+          "id": "SEM3Q0VEQkFDRDc",
+          "name": "Craig Macdonald"
+        },
+        {
+          "id": "SEM3OEZGR0JGQkE",
+          "name": "Nicola Tonellotto"
+        },
+        {
+          "id": "SEM3RUc3QkREN0E",
+          "name": "Iadh Ounis"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance (law)",
+        "Relevance feedback",
+        "Information retrieval",
+        "Security token",
+        "Set (abstract data type)",
+        "Query expansion",
+        "Representation (politics)",
+        "Embedding",
+        "Document retrieval",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1145/3572405",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3572405",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 4,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "relevance feedback",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "source_row": 34206,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.01015625,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.024441964286,
+      "title": "ColBERT-PRF: Semantic Pseudo-Relevance Feedback for Dense Passage and Document Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3572405",
+      "year": 2022
+    },
+    {
+      "abstract": "Day by day need for a continuous assessment on effectiveness and its accuracy of the recovery algorithm increased. Several sketch-based recovery algorithms exist in the world, but they are not optimal. In the existing work, file structures are applied to enormous databases and data warehouses to acknowledge the recovery process. The process can be sensible and may get affected by quantization blunders. However, the ambiguousness of client models exhibits inappropriate information when using customary picture recovery strategies. So the proposed method, the Sketch-based picture recovery (SBIR) approach, works with recoding and testing. Our methodology utilizes the semantics in inquiry outlines and the top positioned pictures of the essential outcomes. The proposed work applied criticism to find progressively significant information from the sketch-based image. The efficiency of the proposed method is evaluated on QMUL-Shoe dataset and Saavedra dataset. Results show that proposed algorithm improves the accuracy of the sketch-based recovery algorithm.",
+      "acemap_id": "ZEI5N0RBRUM4R0Y",
+      "authors": [
+        {
+          "id": "SEM3RThCN0JFREU",
+          "name": "Sandeep Kumar"
+        },
+        {
+          "id": "SEM3RUNBQkJHN0E",
+          "name": "Arpit Jain"
+        },
+        {
+          "id": "SEM3RkM4RTdEOUU",
+          "name": "Shilpa Rani"
+        },
+        {
+          "id": "SEM4OEE5Q0dGQUE",
+          "name": "Deepika Ghai"
+        },
+        {
+          "id": "SEM3Q0NBN0U3ODg",
+          "name": "Swathi Achampeta"
+        },
+        {
+          "id": "SEM4N0Y5R0dHR0c",
+          "name": "P. Raja"
+        }
+      ],
+      "concepts": [
+        "Sketch",
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Relevance (law)",
+        "Data mining",
+        "Quantization (signal processing)",
+        "Process (computing)",
+        "Information retrieval",
+        "Semantics (computer science)",
+        "Database",
+        "Algorithm",
+        "Artificial intelligence",
+        "Machine learning",
+        "Programming language",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1109/smart52563.2021.9676245",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/smart52563.2021.9676245",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "Enhanced SBIR based Re-Ranking and Relevance Feedback",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Image Retrieval and Classification Techniques",
+        "Image Enhancement Techniques"
+      ],
+      "url": "https://doi.org/10.1109/smart52563.2021.9676245",
+      "year": 2021
+    },
+    {
+      "abstract": "Current query expansion models use pseudo-relevance feedback to improve first-pass retrieval effectiveness; however, this fails when the initial results are not relevant. Instead of building a language model from retrieved results, we propose Generative Relevance Feedback (GRF) that builds probabilistic feedback models from long-form text generated from Large Language Models. We study the effective methods for generating text by varying the zero-shot generation subtasks: queries, entities, facts, news articles, documents, and essays. We evaluate GRF on document retrieval benchmarks covering a diverse set of queries and document collections, and the results show that GRF methods significantly outperform previous PRF methods. Specifically, we improve MAP between 5-19% and NDCG@10 17-24% compared to RM3 expansion, and achieve state-of-the-art recall across all datasets.",
+      "acemap_id": "ZEJBREU4RkdEOEE",
+      "authors": [
+        {
+          "id": "SEM3RkM4RkVDOTk",
+          "name": "Iain Mackie"
+        },
+        {
+          "id": "SEM3N0I5OUFEQ0I",
+          "name": "Shubham Chatterjee"
+        },
+        {
+          "id": "SEM3RThGQjlDREc",
+          "name": "Jeff Dalton"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Computer science",
+        "Relevance (law)",
+        "Language model",
+        "Generative grammar",
+        "Set (abstract data type)",
+        "Artificial intelligence",
+        "Probabilistic logic",
+        "Ranking (information retrieval)",
+        "Generative model",
+        "Precision and recall",
+        "Information retrieval",
+        "Topic model",
+        "Recall",
+        "Natural language processing",
+        "Learning to rank",
+        "Machine learning",
+        "Image retrieval",
+        "Image (mathematics)",
+        "Linguistics",
+        "Philosophy",
+        "Political science",
+        "Law",
+        "Programming language"
+      ],
+      "doi": "10.1145/3539618.3591992",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3539618.3591992",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Generative Relevance Feedback with Large Language Models",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.1145/3539618.3591992",
+      "year": 2023
+    },
+    {
+      "abstract": "We present RML, the first known general reinforcement learning framework for relevance feedback that directly optimizes any desired retrieval metric, including precision-oriented, recall-oriented, and even diversity metrics: RML can be easily extended to directly optimize any arbitrary user satisfaction signal. Using the RML framework, we can select effective feedback terms and weight them appropriately, improving on past methods that fit parameters to feedback algorithms using heuristic approaches or methods that do not directly optimize for retrieval performance. Learning an effective relevance feedback model is not trivial since the true feedback distribution is unknown. Experiments on standard TREC collections compare RML to existing feedback algorithms, demonstrate the effectiveness of RML at optimizing for MAP and α-n DCG, and show the impact on related measures.",
+      "acemap_id": "ZEE3QUJBOUc4REU",
+      "authors": [
+        {
+          "id": "SEM3N0RHRjhBQUM",
+          "name": "Ali Montazeralghaem"
+        },
+        {
+          "id": "SEM4NzhCQ0VFOEE",
+          "name": "Hamed Zamani"
+        },
+        {
+          "id": "SEM3QUI3RTc5OEY",
+          "name": "James Allan"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Computer science",
+        "Reinforcement learning",
+        "Relevance (law)",
+        "Metric (unit)",
+        "Heuristic",
+        "Machine learning",
+        "Precision and recall",
+        "Artificial intelligence",
+        "Performance metric",
+        "Data mining",
+        "Image retrieval",
+        "Operations management",
+        "Management",
+        "Law",
+        "Economics",
+        "Image (mathematics)",
+        "Political science"
+      ],
+      "doi": "10.1145/3397271.3401099",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3397271.3401099",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "A Reinforcement Learning Framework for Relevance Feedback",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Information Retrieval and Search Behavior",
+        "Recommender Systems and Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3397271.3401099",
+      "year": 2020
+    },
+    {
+      "abstract": "The Relevance Feedback (RF) process relies on accurate and real-time relevance estimation of feedback documents to improve retrieval performance. Since collecting explicit relevance annotations imposes an extra burden on the user, extensive studies have explored using pseudo-relevance signals and implicit feedback signals as substitutes. However, such signals are indirect indicators of relevance and suffer from complex search scenarios where user interactions are absent or biased. Recently, the advances in portable and high-precision brain-computer interface (BCI) devices have shown the possibility to monitor user’s brain activities during search process. Brain signals can directly reflect user’s psychological responses to search results and thus it can act as additional and unbiased RF signals. To explore the effectiveness of brain signals in the context of RF, we propose a novel RF framework that combines BCI-based RF with pseudo-relevance signals and implicit signals to improve the performance of document re-ranking. The experimental results on the user study dataset show that incorporating brain signals leads to significant performance improvement in our RF framework. Besides, we observe that brain signals perform particularly well in several hard search scenarios, especially when implicit signals as feedback are missing or noisy. This reveals when and how to exploit brain signals in the context of RF.",
+      "acemap_id": "ZEJBRkdHOEJDQjg",
+      "authors": [
+        {
+          "id": "SEM3OEVFRUFEOUY",
+          "name": "Ziyi Ye"
+        },
+        {
+          "id": "SEM4NzhHRUVEQ0Y",
+          "name": "Xiaohui Xie"
+        },
+        {
+          "id": "SEM3RkdEQ0NBRzg",
+          "name": "Qingyao Ai"
+        },
+        {
+          "id": "SEM4NzdEREY4OTg",
+          "name": "Yiqun Liu"
+        },
+        {
+          "id": "SEM4NzdCRDg3ODk",
+          "name": "Zhihong Wang"
+        },
+        {
+          "id": "SEM3OEdERDlEQUU",
+          "name": "Weihang Su"
+        },
+        {
+          "id": "SEM4NzdCNzlHR0Q",
+          "name": "Min Zhang"
+        }
+      ],
+      "concepts": [
+        "Relevance (law)",
+        "Computer science",
+        "Relevance feedback",
+        "Context (archaeology)",
+        "Ranking (information retrieval)",
+        "Process (computing)",
+        "SIGNAL (programming language)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Human–computer interaction",
+        "Machine learning",
+        "Image retrieval",
+        "Paleontology",
+        "Programming language",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1145/3637874",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3637874",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Relevance Feedback with Brain Signals",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Personal Information Management and User Behavior",
+        "EEG and Brain-Computer Interfaces"
+      ],
+      "url": "https://doi.org/10.1145/3637874",
+      "year": 2023
+    },
+    {
+      "abstract": "Content-based image medical retrieval (CBMIR) is a technique for retrieving medical images on the basis of automatically derived image features such as colour, texture and shape. There are many applications of CBMIR, such as teaching, research, diagnosis and electronic patient records. The retrieval performance of a CBMIR system depends mainly on the representation of image features, which researchers have studied extensively for decades. Although a number of methods and approaches have been suggested, it remains one of the most challenging problems in current (CBMIR) studies, largely due to the well-known \"semantic gap\" issue that exists between machine-captured low-level image features and human-perceived high-level semantic concepts. There have been many techniques proposed to bridge this gap. This study proposes a novel relevance feedback retrieval method (RFRM) for CBMIR. The feedback implemented here is based on voting values performed by each class in the image repository. Here, eighteen using colour moments and GLCM texture features were extracted to represent each image and eight common similarity coefficients were used as similarity measures. After briefly researching using a single random image query, the top images retrieved from each class are used as voters to select the most effective similarity coefficient that will be used for the final searching process. Our proposed method is implemented on the Kvasir dataset, which has 4,000 images divided into eight classes and was recently widely used for gastrointestinal disease detection. Intensive statistical analysis of the results shows that our proposed RFRM method has the best performance for enhancing both recall and precision when it uses any group of similarity coefficients.",
+      "acemap_id": "ZEE3OUE3N0FEQ0I",
+      "authors": [
+        {
+          "id": "SEM4NzhGOERGRzg",
+          "name": "Ali Ahmed"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Image retrieval",
+        "Relevance feedback",
+        "Semantic gap",
+        "Automatic image annotation",
+        "Similarity (geometry)",
+        "Artificial intelligence",
+        "Relevance (law)",
+        "Information retrieval",
+        "Image (mathematics)",
+        "Image texture",
+        "Content-based image retrieval",
+        "Pattern recognition (psychology)",
+        "Visual Word",
+        "Process (computing)",
+        "Voting",
+        "Image processing",
+        "Politics",
+        "Political science",
+        "Law",
+        "Operating system"
+      ],
+      "doi": "10.1109/access.2020.2990557",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/access.2020.2990557",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Implementing Relevance Feedback for Content-Based Medical Image Retrieval",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques",
+        "Colorectal Cancer Screening and Detection"
+      ],
+      "url": "https://doi.org/10.1109/access.2020.2990557",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5OTdGRjlCRUY",
+      "authors": [
+        {
+          "id": "SEM3ODdFOUNER0c",
+          "name": "Jakub Lokoč"
+        },
+        {
+          "id": "SEM3N0c5R0I4Q0I",
+          "name": "František Mejzlík"
+        },
+        {
+          "id": "SEM4OEJDQkdCR0Y",
+          "name": "Tomáš Souček"
+        },
+        {
+          "id": "SEM3QkNBQzdGQ0U",
+          "name": "Patrik Dokoupil"
+        },
+        {
+          "id": "SEM3N0ZGOEM4Qjk",
+          "name": "Ladislav Peška"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance feedback",
+        "Relevance (law)",
+        "Focus (optics)",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Context (archaeology)",
+        "Embedding",
+        "Image retrieval",
+        "Artificial intelligence",
+        "Image (mathematics)",
+        "Physics",
+        "Optics",
+        "Biology",
+        "Political science",
+        "Law",
+        "Paleontology"
+      ],
+      "doi": "10.1007/978-3-030-98355-0_46",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/978-3-030-98355-0_46",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+          "graph_evidence": null,
+          "keyword": "relevance feedback",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "Video Search with Context-Aware Ranker and Relevance Feedback",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Video Analysis and Summarization"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-98355-0_46",
+      "year": 2022
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "baseline_count": 10,
+    "extra_candidates_vs_original_top_results": 6,
+    "new_in_enhanced_top_k": 0,
+    "planned_searches": 2,
+    "successful_searches": 2,
+    "unique_candidates": 16
+  },
+  "plan": {
+    "match_type": "exact",
+    "matched_topic": {
+      "depth": 3,
+      "id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+      "label": "relevance feedback"
+    },
+    "query": "relevance feedback",
+    "searches": [
+      {
+        "evidence": null,
+        "keyword": "relevance feedback",
+        "kind": "original",
+        "weight": 1.0
+      },
+      {
+        "evidence": {
+          "from_label": "relevance feedback",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+          "relation": "superTopicOf",
+          "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+          "source_row": 34206,
+          "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+          "to_label": "pseudo relevance feedback",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+          "traversal": "forward"
+        },
+        "keyword": "pseudo relevance feedback",
+        "kind": "narrower",
+        "weight": 0.65
+      }
+    ]
+  },
+  "ranking": {
+    "formula": "sum(weight / (rrf_k + api_rank))",
+    "method": "weighted reciprocal rank fusion",
+    "rrf_k": 60,
+    "top_k": 10
+  },
+  "requests": [
+    {
+      "cache_key": "29ded263ab54451a593992ee78fa1ad3e8766f3436a47af90dd67bc9edee2f94",
+      "keyword": "relevance feedback",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+      "keyword": "pseudo relevance feedback",
+      "reported_total": 2938,
+      "returned": 10,
+      "status": "ok"
+    }
+  ],
+  "schema_version": 1,
+  "status": "ok"
+}

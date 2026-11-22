@@ -1,0 +1,30 @@
+DATA ATTRIBUTION AND DERIVATION
+
+Computer Science Ontology (CSO), version 3.5, released 29 July 2025.
+Creators: Angelo A. Salatino, Thiviyan Thanapalasingam, Andrea Mannocci,
+Francesco Osborne and Enrico Motta, and the CSO research team.
+Reference: The Computer Science Ontology: A Large-Scale Taxonomy of Research
+Areas. International Semantic Web Conference (ISWC), 2018.
+Official portal: https://cso.kmi.open.ac.uk/
+Download: https://cso.kmi.open.ac.uk/downloads
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+License text: https://creativecommons.org/licenses/by/4.0/
+License statement: https://cso.kmi.open.ac.uk/faq
+
+data/source/CSO.3.5.csv.zip is the unchanged official public archive.
+data/graph.json is a subset automatically extracted for information-retrieval
+research. URI brackets and CSV language tags were parsed; topic labels and
+original semantic edge direction were retained. Each edge records its original
+CSV record number. No claim of endorsement by the original creators is made.
+
+Acemap scholarly metadata was obtained from the public endpoint: https://acemap.info/api/v1/work/search . The response snapshots are
+preserved for reproducibility, with request URLs, UTC collection times
+and SHA-256 checksums in data/acemap_cache/manifest.json. Original scholarly
+metadata and linked papers remain attributable to their respective sources.
+No full-text PDFs were downloaded; no additional license is asserted for the
+Acemap snapshots or linked publications.
+
+data/intent_cache contains 21 additional real responses for seven English and
+Chinese intent smoke cases (raw queries at size 10; topic/expansion requests at
+size 50). Original metadata, UTC timestamps and SHA-256 checksums are recorded
+in its manifest. Intent filtering does not modify the preserved API responses.

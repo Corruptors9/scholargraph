@@ -1,0 +1,3163 @@
+{
+  "all_candidates": [
+    {
+      "abstract": "Semantic code search is the task of retrieving relevant code given a natural language query. While related to other information retrieval tasks, it requires bridging the gap between the language used in code (often abbreviated and highly technical) and natural language more suitable to describe vague concepts and ideas. To enable evaluation of progress on code search, we are releasing the CodeSearchNet Corpus and are presenting the CodeSearchNet Challenge, which consists of 99 natural language queries with about 4k expert relevance annotations of likely results from CodeSearchNet Corpus. The corpus contains about 6 million functions from open-source code spanning six programming languages (Go, Java, JavaScript, PHP, Python, and Ruby). The CodeSearchNet Corpus also contains automatically generated query-like natural language for 2 million functions, obtained from mechanically scraping and preprocessing associated function documentation. In this article, we describe the methodology used to obtain the corpus and expert labels, as well as a number of simple baseline solutions for the task. We hope that CodeSearchNet Challenge encourages researchers and practitioners to study this interesting task further and will host a competition and leaderboard to track the progress on the challenge. We are also keen on extending CodeSearchNet Challenge to more queries and programming languages in the future.",
+      "acemap_id": "ZEJBR0JEQUY5R0U",
+      "authors": [
+        {
+          "id": "SEM3ODhFQ0VBRjc",
+          "name": "Hamel Husain"
+        },
+        {
+          "id": "SEM3QUNEQkFEQkU",
+          "name": "Ho-Hsiang Wu"
+        },
+        {
+          "id": "SEM3REJGQjhDRTc",
+          "name": "Tiferet Gazit"
+        },
+        {
+          "id": "SEM3Rjc5OTg5OEI",
+          "name": "Miltiadis Allamanis"
+        },
+        {
+          "id": "SEM3Qjc5N0VEREE",
+          "name": "Marc Brockschmidt"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "JavaScript",
+        "Natural language",
+        "Natural language processing",
+        "Programming language",
+        "Information retrieval",
+        "Python (programming language)",
+        "Artificial intelligence",
+        "Natural language user interface",
+        "Semantic search",
+        "Source code",
+        "Documentation",
+        "Code (set theory)",
+        "Task (project management)",
+        "Semantic Web",
+        "Management",
+        "Economics",
+        "Set (abstract data type)"
+      ],
+      "doi": "10.48550/arxiv.1909.09436",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.1909.09436",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 7,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.029826278444,
+      "title": "CodeSearchNet Challenge: Evaluating the State of Semantic Code Search",
+      "topics": [
+        "Software Engineering Research",
+        "Software Testing and Debugging Techniques",
+        "Software Reliability and Analysis Research"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1909.09436",
+      "year": 2019
+    },
+    {
+      "abstract": "Abstract Summary Although the publication rate of the biomedical literature has been growing steadily during the last decades, the accessibility of pertinent research publications for biologist and medical practitioners remains a challenge. This article describes Thalia, which is a semantic search engine that can recognize eight different types of concepts occurring in biomedical abstracts. Thalia is available via a web-based interface or a RESTful API. A key aspect of our search engine is that it is updated from PubMed on a daily basis. We describe here the main building blocks of our tool as well as an evaluation of the retrieval capabilities of Thalia in the context of a precision medicine dataset. Availability and implementation Thalia is available at http://nactem.ac.uk/Thalia_BI/. Supplementary information Supplementary data are available at Bioinformatics online.",
+      "acemap_id": "ZDlGR0VFRjk5N0Y",
+      "authors": [
+        {
+          "id": "SEM3RUI3REZGQUI",
+          "name": "Axel J. Soto"
+        },
+        {
+          "id": "SEM3OUI4RjhHQkM",
+          "name": "Piotr Przybyła"
+        },
+        {
+          "id": "SEM3RUVHRURBQkE",
+          "name": "Sophia Ananiadou"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "World Wide Web",
+        "Context (archaeology)",
+        "Information retrieval",
+        "Search engine",
+        "Key (lock)",
+        "Interface (matter)",
+        "Semantic search",
+        "Biology",
+        "Paleontology",
+        "Computer security",
+        "Bubble",
+        "Maximum bubble pressure method",
+        "Parallel computing"
+      ],
+      "doi": "10.1093/bioinformatics/bty871",
+      "in_original_top_results": true,
+      "key": "doi:10.1093/bioinformatics/bty871",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 1,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.029246851984,
+      "title": "Thalia: semantic search engine for biomedical abstracts",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Scientific Computing and Data Management",
+        "Genomics and Rare Diseases"
+      ],
+      "url": "https://doi.org/10.1093/bioinformatics/bty871",
+      "year": 2018
+    },
+    {
+      "abstract": "We study the problem of semantic matching in product search, that is, given a customer query, retrieve all semantically related products from the catalog. Pure lexical matching via an inverted index falls short in this respect due to several factors: a) lack of understanding of hypernyms, synonyms, and antonyms, b) fragility to morphological variants (e.g. \"woman\" vs. \"women\"), and c) sensitivity to spelling errors. To address these issues, we train a deep learning model for semantic matching using customer behavior data. Much of the recent work on large-scale semantic search using deep learning focuses on ranking for web search. In contrast, semantic matching for product search presents several novel challenges, which we elucidate in this paper. We address these challenges by a) developing a new loss function that has an inbuilt threshold to differentiate between random negative examples, impressed but not purchased examples, and positive examples (purchased items), b) using average pooling in conjunction with n-grams to capture short-range linguistic patterns, c) using hashing to handle out of vocabulary tokens, and d) using a model parallel training architecture to scale across 8 GPUs. We present compelling offline results that demonstrate at least 4.7% improvement in [email protected] and 14.5% improvement in mean average precision (MAP) over baseline state-of-the-art semantic search methods using the same tokenization method. Moreover, we present results and discuss learnings from online A/B tests which demonstrate the efficacy of our method.",
+      "acemap_id": "ZDlHREJBREdDQTc",
+      "authors": [
+        {
+          "id": "SEM3N0U5Nzk4R0Y",
+          "name": "Priyanka Nigam"
+        },
+        {
+          "id": "SEM4NzhGREE3N0Q",
+          "name": "Yiwei Song"
+        },
+        {
+          "id": "SEM3RUJDQzhDRDg",
+          "name": "Vijai Mohan"
+        },
+        {
+          "id": "SEM3N0JGOEJGQUE",
+          "name": "Vihan Lakshman"
+        },
+        {
+          "id": "SEM3OEE5RkNHOEU",
+          "name": "Weitian Ding"
+        },
+        {
+          "id": "SEM3N0Q3N0E3OUM",
+          "name": "Ankit Shingavi"
+        },
+        {
+          "id": "SEM3OUc5QzlFQTg",
+          "name": "Choon Hui Teo"
+        },
+        {
+          "id": "SEM3QzdBQUFEREU",
+          "name": "Hao Gu"
+        },
+        {
+          "id": "SEM3RkNDOEc5RUE",
+          "name": "Bing Yin"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Artificial intelligence",
+        "Semantic matching",
+        "Information retrieval",
+        "Semantic search",
+        "Natural language processing",
+        "Deep learning",
+        "Vocabulary",
+        "Matching (statistics)",
+        "Learning to rank",
+        "Search engine indexing",
+        "Ranking (information retrieval)",
+        "Machine learning",
+        "Semantic Web",
+        "Linguistics",
+        "Statistics",
+        "Philosophy",
+        "Mathematics"
+      ],
+      "doi": "10.1145/3292500.3330759",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3292500.3330759",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 10,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.012857142857,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.02873015873,
+      "title": "Semantic Product Search",
+      "topics": [
+        "Text and Document Classification Technologies",
+        "Topic Modeling",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1145/3292500.3330759",
+      "year": 2019
+    },
+    {
+      "abstract": "Recently, Neural Architecture Search (NAS) has successfully identified neural network architectures that exceed human designed ones on large-scale image classification. In this paper, we study NAS for semantic image segmentation. Existing works often focus on searching the repeatable cell structure, while hand-designing the outer network structure that controls the spatial resolution changes. This choice simplifies the search space, but becomes increasingly problematic for dense image prediction which exhibits a lot more network level architectural variations. Therefore, we propose to search the network level structure in addition to the cell level structure, which forms a hierarchical architecture search space. We present a network level search space that includes many popular designs, and develop a formulation that allows efficient gradient-based architecture search (3 P100 GPU days on Cityscapes images). We demonstrate the effectiveness of the proposed method on the challenging Cityscapes, PASCAL VOC 2012, and ADE20K datasets. Auto-DeepLab, our architecture searched specifically for semantic image segmentation, attains state-of-the-art performance without any ImageNet pretraining.",
+      "acemap_id": "ZDlHREE4QURDRUY",
+      "authors": [
+        {
+          "id": "SEM4NzhGRUNCRTc",
+          "name": "Chenxi Liu"
+        },
+        {
+          "id": "SEM4N0E5RUFCREQ",
+          "name": "Liang-Chieh Chen"
+        },
+        {
+          "id": "SEM3QkZEOUdGRTg",
+          "name": "Florian Schroff"
+        },
+        {
+          "id": "SEM3QTdCNzlDQ0Q",
+          "name": "Hartwig Adam"
+        },
+        {
+          "id": "SEM4NzdFRUVFREU",
+          "name": "Wei Hua"
+        },
+        {
+          "id": "SEM3RkRFN0Q5OUI",
+          "name": "Alan Yuille"
+        },
+        {
+          "id": "SEM4NzdCQzdCRDk",
+          "name": "Li Fei-Fei"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Pascal (unit)",
+        "Artificial intelligence",
+        "Segmentation",
+        "Artificial neural network",
+        "Architecture",
+        "Image segmentation",
+        "Image (mathematics)",
+        "Network architecture",
+        "Pattern recognition (psychology)",
+        "Machine learning",
+        "Art",
+        "Computer security",
+        "Visual arts",
+        "Programming language"
+      ],
+      "doi": "10.1109/cvpr.2019.00017",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2019.00017",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 9,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013043478261,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.028428093645,
+      "title": "Auto-DeepLab: Hierarchical Neural Architecture Search for Semantic Image Segmentation",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2019.00017",
+      "year": 2019
+    },
+    {
+      "abstract": "Decoder transformers have continued increasing in scale reaching hundreds of billions of parameters. Due to their scale the same decoder sets state-of-the-art results on various language tasks via prompting or fine-tuning. Yet, these large foundation models remain unusable for the related fields of semantic search and sentence embeddings. This prevents possibly new state-of-the-art results and forces organizations to train and maintain separate models. To this end, we propose SGPT to use decoders for sentence embeddings and semantic search via prompting or fine-tuning. At 5.8 billion parameters SGPT improves on the previously best sentence embeddings by a margin of 7% and outperforms a concurrent method with 175 billion parameters as measured on the BEIR search benchmark. Code, models and result files are freely available at https://github.com/Muennighoff/sgpt.",
+      "acemap_id": "ZEI5OUNEQThDRUM",
+      "authors": [
+        {
+          "id": "SEM3Nzc3QkE5QUU",
+          "name": "Niklas Muennighoff"
+        }
+      ],
+      "concepts": [
+        "Sentence",
+        "Margin (machine learning)",
+        "Computer science",
+        "Benchmark (surveying)",
+        "Transformer",
+        "Code (set theory)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Programming language",
+        "Machine learning",
+        "Engineering",
+        "Geodesy",
+        "Set (abstract data type)",
+        "Voltage",
+        "Electrical engineering",
+        "Geography"
+      ],
+      "doi": "10.48550/arxiv.2202.08904",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.2202.08904",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "SGPT: GPT Sentence Embeddings for Semantic Search",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text Readability and Simplification"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2202.08904",
+      "year": 2022
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlEOTk3QkdGQ0Q",
+      "authors": [
+        {
+          "id": "SEM3Nzc5QkdHRUI",
+          "name": "Richard W. Hass"
+        }
+      ],
+      "concepts": [
+        "Psychology",
+        "Cognitive psychology",
+        "Cognitive science"
+      ],
+      "doi": "10.1016/j.cognition.2017.05.039",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.cognition.2017.05.039",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "Semantic search during divergent thinking",
+      "topics": [
+        "Creativity in Education and Neuroscience",
+        "Neuroscience, Education and Cognitive Function",
+        "Cognitive Science and Mapping"
+      ],
+      "url": "https://doi.org/10.1016/j.cognition.2017.05.039",
+      "year": 2017
+    },
+    {
+      "abstract": "Activities such as Web Services and the Semantic Web are working to create a web of distributed machine understandable data. In this paper we present an application called 'Semantic Search' which is built on these supporting technologies and is designed to improve traditional web searching. We provide an overview of TAP, the application framework upon which the Semantic Search is built. We describe two implemented Semantic Search systems which, based on the denotation of the search query, augment traditional search results with relevant data aggregated from distributed sources. We also discuss some general issues related to searching and the Semantic Web and outline how an understanding of the semantics of the search terms can be used to provide better results.",
+      "acemap_id": "ZDk5R0Q4Q0U5RkI",
+      "authors": [
+        {
+          "id": "SEM3Q0FEOEdGR0E",
+          "name": "R. Guha"
+        },
+        {
+          "id": "SEM3RkZDNzhBODk",
+          "name": "Rob McCool"
+        },
+        {
+          "id": "SEM3N0JCRjdHQ0U",
+          "name": "Éric Miller"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Semantic search",
+        "Social Semantic Web",
+        "Semantic Web Stack",
+        "Information retrieval",
+        "Semantic Web",
+        "Semantic analytics",
+        "Data Web",
+        "World Wide Web",
+        "Semantic computing",
+        "Web search query",
+        "Semantic grid",
+        "Semantics (computer science)",
+        "Web standards",
+        "Denotation (semiotics)",
+        "Search engine",
+        "Web service",
+        "Programming language",
+        "Linguistics",
+        "Philosophy",
+        "Semiotics"
+      ],
+      "doi": "10.1145/775152.775250",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/775152.775250",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Semantic search",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Advanced Database Systems and Queries",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1145/775152.775250",
+      "year": 2003
+    },
+    {
+      "abstract": "Searching through large structured data is a crucial task in enterprise as well as online search. Existing keyword-based search methods were mostly designed for web document search, and support a limited variety of query types suitable for structured data. Their main underlying drawback is the lack of semantic understanding of the data and users' natural language queries, resulting in a fundamental disconnect. In this paper, we bridge that gap through effective semantic type discovery and indexing of structured data. We demonstrate S3D (Semantic Search over Structured Data), a novel system that supports queries such as finding related tables, rows or columns, amongst others, on a large scale of structured data from multiple heterogeneous sources.",
+      "acemap_id": "ZEE3R0JBOUZDQzc",
+      "authors": [
+        {
+          "id": "SEM3QUZDQTlHQUI",
+          "name": "Sainyam Galhotra"
+        },
+        {
+          "id": "SEM3OEFCQ0M3R0Y",
+          "name": "Udayan Khurana"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Semantic search",
+        "Information retrieval",
+        "Search engine indexing",
+        "Variety (cybernetics)",
+        "Semi-structured data",
+        "Bridge (graph theory)",
+        "Semantic computing",
+        "Task (project management)",
+        "Semantic Web",
+        "Artificial intelligence",
+        "Relational database",
+        "Medicine",
+        "Management",
+        "Internal medicine",
+        "Economics"
+      ],
+      "doi": "10.1145/3340531.3417426",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3340531.3417426",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Semantic Search over Structured Data",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Advanced Database Systems and Queries",
+        "Data Quality and Management"
+      ],
+      "url": "https://doi.org/10.1145/3340531.3417426",
+      "year": 2020
+    },
+    {
+      "abstract": "Semantic Search is a search technique that improves searching precision by understanding the purpose of the search and the contextual significance of words as they appear in the searchable data space, whether on the web to generate more relevant result. We highlight here about Semantic Search, Semantic Web and discuss about different type of Semantic search engine and differences between keyword base search and Semantic Search and the advantage of Semantic Search. We also give a brief overview of the history of semantic search and its feature scope in the world.",
+      "acemap_id": "ZEE3RkRFOUdCOTk",
+      "authors": [
+        {
+          "id": "SEM3Q0RHOEVBQTg",
+          "name": "Subham Roy"
+        },
+        {
+          "id": "SEM3REJDREc5OUY",
+          "name": "Akshay Modak"
+        },
+        {
+          "id": "SEM3QThDQ0VFRTk",
+          "name": "Debabrata Barik"
+        }
+      ],
+      "concepts": [
+        "Semantic search",
+        "Information retrieval",
+        "Computer science",
+        "Semantic computing",
+        "Semantic Web Stack",
+        "Search engine",
+        "Semantic Web",
+        "Scope (computer science)",
+        "Concept search",
+        "Social Semantic Web",
+        "Search analytics",
+        "Semantic similarity",
+        "World Wide Web",
+        "Semantic grid",
+        "Semantic analytics",
+        "Web search query",
+        "Programming language"
+      ],
+      "doi": null,
+      "in_original_top_results": false,
+      "key": "id:ZEE3RkRFOUdCOTk",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014754098361,
+      "title": "An Overview of Semantic Search Engines",
+      "topics": [
+        "Semantic Web and Ontologies"
+      ],
+      "url": "https://www.ijrrjournal.com/IJRR_Vol.6_Issue.10_Oct2019/IJRR0012.pdf",
+      "year": 2019
+    },
+    {
+      "abstract": "In this paper, we propose a Customizable Architecture Search (CAS) approach to automatically generate a network architecture for semantic image segmentation. The generated network consists of a sequence of stacked computation cells. A computation cell is represented as a directed acyclic graph, in which each node is a hidden representation (i.e., feature map) and each edge is associated with an operation (e.g., convolution and pooling), which transforms data to a new layer. During the training, the CAS algorithm explores the search space for an optimized computation cell to build a network. The cells of the same type share one architecture but with different weights. In real applications, however, an optimization may need to be conducted under some constraints such as GPU time and model size. To this end, a cost corresponding to the constraint will be assigned to each operation. When an operation is selected during the search, its associated cost will be added to the objective. As a result, our CAS is able to search an optimized architecture with customized constraints. The approach has been thoroughly evaluated on Cityscapes and CamVid datasets, and demonstrates superior performance over several state-of-the-art techniques. More remarkably, our CAS achieves 72.3% mIoU on the Cityscapes dataset with speed of 108 FPS on an Nvidia TitanXp GPU.",
+      "acemap_id": "ZDlHRDhEREQ3REQ",
+      "authors": [
+        {
+          "id": "SEM4NzhEOUJCQTk",
+          "name": "Yiheng Zhang"
+        },
+        {
+          "id": "SEM3OUJGQUE4RUU",
+          "name": "Zhaofan Qiu"
+        },
+        {
+          "id": "SEM3QTlDQzlDN0Q",
+          "name": "Jingen Liu"
+        },
+        {
+          "id": "SEM3RkZFRDc3R0U",
+          "name": "Ting Yao"
+        },
+        {
+          "id": "SEM4NzdCN0VBRjg",
+          "name": "Dong Liu"
+        },
+        {
+          "id": "SEM3OEVDR0VDQUU",
+          "name": "Tao Mei"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Computation",
+        "Convolution (computer science)",
+        "Architecture",
+        "Pooling",
+        "Network architecture",
+        "Representation (politics)",
+        "Segmentation",
+        "Feature (linguistics)",
+        "Graph",
+        "Node (physics)",
+        "Constraint (computer-aided design)",
+        "Theoretical computer science",
+        "Parallel computing",
+        "Artificial intelligence",
+        "Algorithm",
+        "Artificial neural network",
+        "Politics",
+        "Political science",
+        "Law",
+        "Engineering",
+        "Art",
+        "Visual arts",
+        "Mechanical engineering",
+        "Linguistics",
+        "Philosophy",
+        "Computer security",
+        "Structural engineering"
+      ],
+      "doi": "10.1109/cvpr.2019.01191",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2019.01191",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Customizable Architecture Search for Semantic Segmentation",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Visual Attention and Saliency Detection"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2019.01191",
+      "year": 2019
+    },
+    {
+      "abstract": "The identification and interpretation of genomic variants play a key role in the diagnosis of genetic diseases and related research. These tasks increasingly rely on accessing relevant manually curated information from domain databases (e.g. SwissProt or ClinVar). However, due to the sheer volume of medical literature and high cost of expert curation, curated variant information in existing databases are often incomplete and out-of-date. In addition, the same genetic variant can be mentioned in publications with various names (e.g. 'A146T' versus 'c.436G>A' versus 'rs121913527'). A search in PubMed using only one name usually cannot retrieve all relevant articles for the variant of interest. Hence, to help scientists, healthcare professionals, and database curators find the most up-to-date published variant research, we have developed LitVar for the search and retrieval of standardized variant information. In addition, LitVar uses advanced text mining techniques to compute and extract relationships between variants and other associated entities such as diseases and chemicals/drugs. LitVar is publicly available at https://www.ncbi.nlm.nih.gov/CBBresearch/Lu/Demo/LitVar.",
+      "acemap_id": "ZDlGN0JCOUNFOUU",
+      "authors": [
+        {
+          "id": "SEM3OTk4RkJGN0M",
+          "name": "Alexis Allot"
+        },
+        {
+          "id": "SEM3RkM4OEFGQUE",
+          "name": "Yifan Peng"
+        },
+        {
+          "id": "SEM3Q0ZHOEZCRjk",
+          "name": "Chih-Hsuan Wei"
+        },
+        {
+          "id": "SEM3N0JEOUc4REQ",
+          "name": "Kyubum Lee"
+        },
+        {
+          "id": "SEM4N0E5OUJDRkU",
+          "name": "Lon Phan"
+        },
+        {
+          "id": "SEM4NzhHREU5Qzc",
+          "name": "Zhiyong Lu"
+        }
+      ],
+      "concepts": [
+        "Identification (biology)",
+        "Information retrieval",
+        "Data curation",
+        "Computer science",
+        "MEDLINE",
+        "Biology",
+        "Bioinformatics",
+        "World Wide Web",
+        "Data science",
+        "Computational biology",
+        "Biochemistry",
+        "Botany"
+      ],
+      "doi": "10.1093/nar/gky355",
+      "in_original_top_results": false,
+      "key": "doi:10.1093/nar/gky355",
+      "rank": 11,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014516129032,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014516129032,
+      "title": "LitVar: a semantic search engine for linking genomic variant data in PubMed and PMC",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Genomics and Rare Diseases",
+        "Bioinformatics and Genomic Networks"
+      ],
+      "url": "https://doi.org/10.1093/nar/gky355",
+      "year": 2018
+    },
+    {
+      "abstract": "Semantic Search is a search technique that improves looking precision through perception the reason of the search and the contextual magnitude of phrases as they show up in the searchable statistics space, whether or not on the net to generate greater applicable result. We spotlight right here about Semantic Search, Semantic Web and talk about about exceptional kind of Semantic search engine and variations between key-word base search and Semantic Search and the benefit of Semantic Search. We additionally provide a short overview of the records of semantic search and its function scope in the world.",
+      "acemap_id": "ZEI5QUc5Q0dDQ0c",
+      "authors": [
+        {
+          "id": "SEM4N0dDREJDQUU",
+          "name": "Upasana Sinha"
+        },
+        {
+          "id": "SEM3R0FCQzlBRUc",
+          "name": "Mr. Vikas Dubey"
+        }
+      ],
+      "concepts": [
+        "Semantic search",
+        "Computer science",
+        "Information retrieval",
+        "Semantic computing",
+        "Search engine",
+        "Semantic analytics",
+        "Semantic similarity",
+        "Semantic grid",
+        "Semantic Web Stack",
+        "Search analytics",
+        "Phrase search",
+        "Semantic Web",
+        "World Wide Web",
+        "Web search query"
+      ],
+      "doi": "10.35940/ijrte.a2249.059120",
+      "in_original_top_results": false,
+      "key": "doi:10.35940/ijrte.a2249.059120",
+      "rank": 12,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014516129032,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014516129032,
+      "title": "The Technique of Different Semantic Search Engines",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Advanced Text Analysis Techniques",
+        "Advanced Computational Techniques and Applications"
+      ],
+      "url": "https://doi.org/10.35940/ijrte.a2249.059120",
+      "year": 2020
+    },
+    {
+      "abstract": "Abstract Summary VarSome.com is a search engine, aggregator and impact analysis tool for human genetic variation and a community-driven project aiming at sharing global expertise on human variants. Availability and implementation VarSome is freely available at http://varsome.com. Supplementary information Supplementary data are available at Bioinformatics online.",
+      "acemap_id": "ZDlHQkdGQ0VEOEY",
+      "authors": [
+        {
+          "id": "SEM3RkFHOTlDQkI",
+          "name": "Christos Kopanos"
+        },
+        {
+          "id": "SEM3OEJBQkVBN0I",
+          "name": "Vasilis Tsiolkas"
+        },
+        {
+          "id": "SEM3REZCQkc3QUI",
+          "name": "Alexandros Kouris"
+        },
+        {
+          "id": "SEM3NzlBQkRBQUQ",
+          "name": "Charles E. Chapple"
+        },
+        {
+          "id": "SEM3N0ZDREZBOEM",
+          "name": "Monica Albarca Aguilera"
+        },
+        {
+          "id": "SEM4ODdEOEZFQkQ",
+          "name": "Richard J. Meyer"
+        },
+        {
+          "id": "SEM3RUI4QjlBQUY",
+          "name": "Andreas Massouras"
+        }
+      ],
+      "concepts": [
+        "Human genetic variation",
+        "News aggregator",
+        "Computer science",
+        "Variation (astronomy)",
+        "Search engine",
+        "Data mining",
+        "Data science",
+        "Information retrieval",
+        "World Wide Web",
+        "Human genome",
+        "Biology",
+        "Gene",
+        "Genetics",
+        "Physics",
+        "Genome",
+        "Astrophysics"
+      ],
+      "doi": "10.1093/bioinformatics/bty897",
+      "in_original_top_results": false,
+      "key": "doi:10.1093/bioinformatics/bty897",
+      "rank": 13,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014285714286,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "VarSome: the human genomic variant search engine",
+      "topics": [
+        "Genomics and Rare Diseases",
+        "Biomedical Text Mining and Ontologies",
+        "Genomics and Phylogenetic Studies"
+      ],
+      "url": "https://doi.org/10.1093/bioinformatics/bty897",
+      "year": 2018
+    },
+    {
+      "abstract": "Latent semantic models, such as LSA, intend to map a query to its relevant documents at the semantic level where keyword-based matching often fails. In this study we strive to develop a series of new latent semantic models with a deep structure that project queries and documents into a common low-dimensional space where the relevance of a document given a query is readily computed as the distance between them. The proposed deep structured semantic models are discriminatively trained by maximizing the conditional likelihood of the clicked documents given a query using the clickthrough data. To make our models applicable to large-scale Web search applications, we also use a technique called word hashing, which is shown to effectively scale up our semantic models to handle large vocabularies which are common in such tasks. The new models are evaluated on a Web document ranking task using a real-world data set. Results show that our best model significantly outperforms other latent semantic models, which were considered state-of-the-art in the performance prior to the work presented in this paper.",
+      "acemap_id": "ZDk4QUQ4RkdHRkI",
+      "authors": [
+        {
+          "id": "SEM3RURCRUI4Q0Q",
+          "name": "Po-Sen Huang"
+        },
+        {
+          "id": "SEM4NzhFOUU5N0M",
+          "name": "Xiaodong He"
+        },
+        {
+          "id": "SEM3QkU5QUFBRTg",
+          "name": "Jianfeng Gao"
+        },
+        {
+          "id": "SEM4NzdERThBOUI",
+          "name": "Li Deng"
+        },
+        {
+          "id": "SEM4ODhHQ0VCRkI",
+          "name": "Alex Acero"
+        },
+        {
+          "id": "SEM3N0FERUc3ODc",
+          "name": "Larry Heck"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Probabilistic latent semantic analysis",
+        "Ranking (information retrieval)",
+        "Semantic search",
+        "Artificial intelligence",
+        "Task (project management)",
+        "Semantic computing",
+        "Semantic matching",
+        "Relevance (law)",
+        "Semantic Web",
+        "Natural language processing",
+        "Matching (statistics)",
+        "Statistics",
+        "Mathematics",
+        "Management",
+        "Political science",
+        "Law",
+        "Economics"
+      ],
+      "doi": "10.1145/2505515.2505665",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/2505515.2505665",
+      "rank": 14,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "Learning deep structured semantic models for web search using clickthrough data",
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1145/2505515.2505665",
+      "year": 2013
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHRTlHQjdHQkQ",
+      "authors": [
+        {
+          "id": "SEM3OUU5QUdCOTk",
+          "name": "Anis Rahman"
+        }
+      ],
+      "concepts": [
+        "Oppression",
+        "Racism",
+        "Sociology",
+        "Computer science",
+        "Gender studies",
+        "Political science",
+        "Politics",
+        "Law"
+      ],
+      "doi": "10.1177/1461444819876115",
+      "in_original_top_results": false,
+      "key": "doi:10.1177/1461444819876115",
+      "rank": 15,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014285714286,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "Algorithms of oppression: How search engines reinforce racism",
+      "topics": [
+        "Social Media and Politics"
+      ],
+      "url": "https://doi.org/10.1177/1461444819876115",
+      "year": 2019
+    },
+    {
+      "abstract": "Algorithms are everywhere, yet their presence and workings remain obscured.It is only recently that the discriminatory effects of algorithmic (machine learning, artificial intelligence) classification and decision-making are being exposed.Safiya Umoja Noble's Algorithms of Oppression is a ground-breaking book which declares that '...artificial intelligence will become a major human rights issue in the twenty-first century' (p.1).The author's argument -with a critical focus on the ubiquitous Google search enginedemolishes any beliefs that algorithms are benign or neutral in their operations and practices.Noble situates algorithms as integral to the socio-technical (re)production of digital and 'real-world' inequalities.She attests to how algorithms '...reinforce oppressive social relationships and enact new modes of racial profiling' (p.1).After reading this book, the quotidian call \"Just Google it\" will acquire an entirely different meaning.Noble's book can be located in the emergence of a 'critical algorithm studies'.It sits alongside other significant texts such as Weapons of Maths Destruction (O'Neal) and Automating Inequality (Eubanks).What makes Noble's work stand out is an interdisciplinary approach that centres race in studying the effects of commercial search platforms.Across",
+      "acemap_id": "ZEE3Nzg4OUZEQkM",
+      "authors": [
+        {
+          "id": "SEM4NzhERUdCREI",
+          "name": "Sanjay Sharma"
+        }
+      ],
+      "concepts": [
+        "Oppression",
+        "Racism",
+        "Computer science",
+        "Artificial intelligence",
+        "Sociology",
+        "Machine learning",
+        "Political science",
+        "Gender studies",
+        "Law",
+        "Politics"
+      ],
+      "doi": "10.1080/01419870.2019.1635260",
+      "in_original_top_results": false,
+      "key": "doi:10.1080/01419870.2019.1635260",
+      "rank": 16,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.0140625,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.0140625,
+      "title": "Algorithms of oppression: how search engines reinforce racism",
+      "topics": [
+        "Migration, Refugees, and Integration"
+      ],
+      "url": "https://doi.org/10.1080/01419870.2019.1635260",
+      "year": 2019
+    },
+    {
+      "abstract": "Background/Objectives: Traditional keyword-based search engines retrieve web pages by matching the exact tokens or words in the user query with the tokens or words in the web documents. This approach has many drawbacks. Synonyms or terms similar to tokens or words in the user query are not taken into consideration to search web pages. The keyword based search engine gives equal importance to all keywords whereas when user will enter query, he may have different levels of importance for different keywords in his opinion. To get the correct relevant result, users may need to enter several synonyms on his own to get the desired information which may otherwise result into the omission of many valuable web pages. Another problem is of information overloading. The traditional keyword based search engines make it very tedious for end user to locate the really useful information from a huge list of search results. Existing web is dominated by keyword based Search Engines which does not provide an appropriate mechanism to classify and locate the relevant search results. This leads to wastage of precious time of end user if he does not know the key terms which are utilized to index preferred correct pages. To resolve the above mentioned issues that the users face, in this paper we have proposed search techniques to develop Ontology based semantic search engine. Methods/Statistical Analysis: Ontology based Semantic Search Engine for the tourism domain is developed that understands the meaning of the user query and relatively provides the direct, precise and relevant result. Not only the user entered keyword based pages would be returned but also the pages that are appropriate enough with the meaning of the user entered keyword were also be returned by using the Ontological synonym dataset developed by using WordNet. Findings: Firstly, the Ontology Synonym set is constructed using WordNet and then the ontology synonym set parser is used to map the user defined query with the query prototype. By comparing the Query Similarity for every prototype, the service/sub domain with maximum query similarity is identified and the respective service is invoked. Also if the similarity is 100% the extra keywords are also considered to provide the relevant and precise results to the end user. Meta-processor will provide meta information about the URL. Application/ Improvements: The proposed Ontology based semantic search engine in tourism domain is an enhanced model. This model can be used by search engines, tourism industry professional and customers in getting better results of the searches undertaken. After testing in real world, the improvements can be worked out. Keywords: Keyword Based Search Engine, Ontology, Semantic Search Engine, Query Controller, Web Search",
+      "acemap_id": "ZDlFN0RFRUQ3RUM",
+      "authors": [
+        {
+          "id": "SEM3N0VER0REREE",
+          "name": "Shilpa Laddha"
+        },
+        {
+          "id": "SEM3Q0Q4N0FBRUE",
+          "name": "Pradip M. Jawandhiya"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Semantic search",
+        "Search engine",
+        "Phrase search",
+        "Web search query",
+        "Web search engine",
+        "Web query classification",
+        "Search analytics",
+        "World Wide Web",
+        "Web page",
+        "Search-oriented architecture",
+        "Ontology",
+        "Keyword density",
+        "Spamdexing",
+        "Philosophy",
+        "Epistemology"
+      ],
+      "doi": "10.17485/ijst/2017/v10i23/115568",
+      "in_original_top_results": false,
+      "key": "doi:10.17485/ijst/2017/v10i23/115568",
+      "rank": 17,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.0140625,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.0140625,
+      "title": "Semantic Search Engine",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Web Data Mining and Analysis",
+        "Biomedical Text Mining and Ontologies"
+      ],
+      "url": "https://doi.org/10.17485/ijst/2017/v10i23/115568",
+      "year": 2017
+    },
+    {
+      "abstract": "Abstract preVIEW is a freely available semantic search engine for Coronavirus disease (COVID-19)-related preprint publications. Currently, it contains &amp;gt;43 800 documents indexed with &amp;gt;4000 semantic concepts, annotated automatically. During the last 2 years, the dynamic situation of the corona crisis has demanded dynamic development. Whereas new semantic concepts have been added over time—such as the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) variants of interest—the service has been also extended with several features improving the usability and user friendliness. Most importantly, the user is now able to give feedback on detected semantic concepts, i.e. a user can mark annotations as true positives or false positives. In addition, we expanded our methods to construct search queries. The presented version of preVIEW also includes links to the peer-reviewed journal articles, if available. With the described system, we participated in the BioCreative VII interactive text-mining track and retrieved promising user-in-the-loop feedback. Additionally, as the occurrence of long-term symptoms after an infection with the virus SARS-CoV-2—called long COVID—is getting more and more attention, we have recently developed and incorporated a long COVID classifier based on state-of-the-art methods and manually curated data by experts. The service is freely accessible under https://preview.zbmed.de",
+      "acemap_id": "ZEI5RkFFRUVEOUY",
+      "authors": [
+        {
+          "id": "SEM4N0ZGRTg5QUQ",
+          "name": "Lisa Langnickel"
+        },
+        {
+          "id": "SEM3RUVEN0FCOEc",
+          "name": "Johannes Darms"
+        },
+        {
+          "id": "SEM3QThCODhDOEY",
+          "name": "Katharina Heldt"
+        },
+        {
+          "id": "SEM3Qjk4QkU4RkU",
+          "name": "Denise Ducks"
+        },
+        {
+          "id": "SEM3RUVBRUY4OEI",
+          "name": "Juliane Fluck"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Coronavirus disease 2019 (COVID-19)",
+        "False positive paradox",
+        "Information retrieval",
+        "Classifier (UML)",
+        "Usability",
+        "World Wide Web",
+        "Search engine",
+        "Construct (python library)",
+        "Artificial intelligence",
+        "Human–computer interaction",
+        "Medicine",
+        "Disease",
+        "Pathology",
+        "Infectious disease (medical specialty)",
+        "Programming language"
+      ],
+      "doi": "10.1093/database/baac048",
+      "in_original_top_results": false,
+      "key": "doi:10.1093/database/baac048",
+      "rank": 18,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013846153846,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013846153846,
+      "title": "Continuous development of the semantic search engine <i>preVIEW</i>: from COVID-19 to long COVID",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Misinformation and Its Impacts",
+        "Machine Learning in Bioinformatics"
+      ],
+      "url": "https://doi.org/10.1093/database/baac048",
+      "year": 2022
+    },
+    {
+      "abstract": "Generative search engines directly generate responses to user queries, along with in-line citations. A prerequisite trait of a trustworthy generative search engine is verifiability, i.e., systems should cite comprehensively (high citation recall; all statements are fully supported by citations) and accurately (high citation precision; every cite supports its associated statement). We conduct human evaluation to audit four popular generative search engines—Bing Chat, NeevaAI, perplexity.ai, and YouChat—across a diverse set of queries from a variety of sources (e.g., historical Google user queries, dynamically-collected open-ended questions on Reddit, etc.). We find that responses from existing generative search engines are fluent and appear informative, but frequently contain unsupported statements and inaccurate citations: on average, a mere 51.5% of generated sentences are fully supported by citations and only 74.5% of citations support their associated sentence. We believe that these results are concerningly low for systems that may serve as a primary tool for information-seeking users, especially given their facade of trustworthiness. We hope that our results further motivate the development of trustworthy generative search engines and help researchers and users better understand the shortcomings of existing commercial systems.",
+      "acemap_id": "ZEJBRkdDOEZHQ0I",
+      "authors": [
+        {
+          "id": "SEM3QThHRjhDOEE",
+          "name": "Nelson F. Liu"
+        },
+        {
+          "id": "SEM4NzdCQUVCRDg",
+          "name": "Tianyi Zhang"
+        },
+        {
+          "id": "SEM3OUM5Q0NFRjk",
+          "name": "Percy Liang"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Sentence",
+        "Generative grammar",
+        "Semantic search",
+        "World Wide Web",
+        "Citation",
+        "Generative model",
+        "Set (abstract data type)",
+        "Perplexity",
+        "Search engine",
+        "Artificial intelligence",
+        "Language model",
+        "Programming language"
+      ],
+      "doi": "10.18653/v1/2023.findings-emnlp.467",
+      "in_original_top_results": false,
+      "key": "doi:10.18653/v1/2023.findings-emnlp.467",
+      "rank": 19,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013846153846,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013846153846,
+      "title": "Evaluating Verifiability in Generative Search Engines",
+      "topics": [
+        "Misinformation and Its Impacts",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.18653/v1/2023.findings-emnlp.467",
+      "year": 2023
+    },
+    {
+      "abstract": "What can possibly be more mundane than a Google search? We use the search engine countless times day in day out, allowing it to classify, retrieve, rank and order the information we request. Trusti...",
+      "acemap_id": "ZDlHOUM4OTc4Rjg",
+      "authors": [
+        {
+          "id": "SEM3QTdENzlDN0c",
+          "name": "Kinga Polynczuk‐Alenius"
+        }
+      ],
+      "concepts": [
+        "Oppression",
+        "Racism",
+        "Sociology",
+        "Computer science",
+        "Political science",
+        "Gender studies",
+        "Politics",
+        "Law"
+      ],
+      "doi": "10.1080/1369118x.2019.1593485",
+      "in_original_top_results": false,
+      "key": "doi:10.1080/1369118x.2019.1593485",
+      "rank": 20,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013636363636,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013636363636,
+      "title": "Algorithms of oppression: how search engines reinforce racism",
+      "topics": [
+        "Critical Race Theory in Education"
+      ],
+      "url": "https://doi.org/10.1080/1369118x.2019.1593485",
+      "year": 2019
+    },
+    {
+      "abstract": "Search engine symbolizes an extremely powerful and valuable tool for fetching any sort of information from Internet. There has been numerous researches carried on search engines techniques, the major ones are syntactic and semantic. Referring to the Syntactic web, the results obtained are purely as per the keyword match. That is the query outputs numerous web pages against the keyword match that may not even be relevant or meaningful. Whereas, unlike the syntactic web, the semantic web is a revised or upgraded version of the web which produces quiet meaningful and specific output as it has the potential to comprehend the query effectively. Few examples of Semantic based search engines include Kosmix, Hakia, Cognition, Swoogle and Lexxe. Whereas syntactic based search engines are Google, Yahoo, Ask. The work performs a comparison amidst the performance of semantic and syntactic based search engine and evaluates them by employing certain queries.",
+      "acemap_id": "ZDlHR0FHOEZDRUQ",
+      "authors": [
+        {
+          "id": "SEM3QUI4Q0NFQkI",
+          "name": "A. C. Santha Sheela"
+        },
+        {
+          "id": "SEM3OEJFRjlGQUI",
+          "name": "C. Jayakumar"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Search engine",
+        "Information retrieval",
+        "Semantic search",
+        "Natural language processing",
+        "Artificial intelligence"
+      ],
+      "doi": "10.1109/iconstem.2019.8918837",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/iconstem.2019.8918837",
+      "rank": 21,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013636363636,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013636363636,
+      "title": "Comparative Study of Syntactic Search Engine and Semantic Search Engine: A Survey",
+      "topics": [
+        "Web Data Mining and Analysis",
+        "Data Quality and Management",
+        "Semantic Web and Ontologies"
+      ],
+      "url": "https://doi.org/10.1109/iconstem.2019.8918837",
+      "year": 2019
+    },
+    {
+      "abstract": "As we know, World Wide Web (WWW) has been developing and it's performance growth is increasing since last few years. So, it requires the need of fast and precise method to reach the information. Ranking is playing an important role to achieve the goal of receiving relevant information. Search Engines have an important component as ranking. It helps user to retrieve the pages that relates to his/her query. Semantic Web (SW) is the extension of WWW. It is a great technology, which helps search engines to retrieve most relevant pages. So, the concept of SW approach is satisfied, only if the results of retrieval are extremely related to user query. Than only, we can consider that due to best ranking schemes user expectations are increasing. Because by accurate result as per the query the scope of knowledge searching increases and make user to view the relevant need for query on top most.",
+      "acemap_id": "ZEE3N0I3OEJEOUE",
+      "authors": [
+        {
+          "id": "SEM3QURERkM3N0Y",
+          "name": "Neera Chaudhary"
+        },
+        {
+          "id": "SEM4NzdEQzhEQUM",
+          "name": "Suresh Kumar"
+        },
+        {
+          "id": "SEM3QkdDRTlBRUM",
+          "name": "Ashok Kumar Yadav"
+        },
+        {
+          "id": "SEM3QzlGOThCQkU",
+          "name": "Sugandha Chakraverti"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Search engine",
+        "Query expansion",
+        "Ontology",
+        "Web search query",
+        "Scope (computer science)",
+        "Web query classification",
+        "Semantic search",
+        "Metasearch engine",
+        "World Wide Web",
+        "Philosophy",
+        "Epistemology",
+        "Programming language"
+      ],
+      "doi": "10.1109/icict46931.2019.8977705",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/icict46931.2019.8977705",
+      "rank": 22,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013432835821,
+      "title": "Novel Ranking Approach using Pattern Recognition for Ontology in Semantic Search Engine",
+      "topics": [
+        "Web Data Mining and Analysis",
+        "Information Retrieval and Search Behavior",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1109/icict46931.2019.8977705",
+      "year": 2019
+    },
+    {
+      "abstract": "Abstract A very large number of historical manuscript collections are available in image formats and require extensive manual processing in order to search through them. So, we propose and build a search engine for automatically storing, indexing and efficiently searching the manuscript images. Firstly, a handwritten text recognition technique is used to convert the images into textual representations. In the next steps, we apply the named entity recognition and historical knowledge graph to build a semantic search model, which can understand the user’s intent in the query and the contextual meaning of concepts in documents, to return correctly the transcriptions and their corresponding images for users.",
+      "acemap_id": "ZEE4R0VDREVBRkM",
+      "authors": [
+        {
+          "id": "SEM3QkFDR0VGQkY",
+          "name": "Vuong M. Ngo"
+        },
+        {
+          "id": "SEM3RUZEQkNCQUY",
+          "name": "Gary Munnelly"
+        },
+        {
+          "id": "SEM3Qjk3QkVDN0E",
+          "name": "Fabrizio Orlandi"
+        },
+        {
+          "id": "SEM3QUM5R0JGOUY",
+          "name": "Peter Crooks"
+        },
+        {
+          "id": "SEM3OTdGRThHRDk",
+          "name": "Declan O’Sullivan"
+        },
+        {
+          "id": "SEM3OENBOENBQkM",
+          "name": "Owen Conlan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Search engine indexing",
+        "Information retrieval",
+        "Graph",
+        "Semantic search",
+        "Document processing",
+        "Search engine",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Theoretical computer science"
+      ],
+      "doi": "10.1007/978-3-030-86324-1_7",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/978-3-030-86324-1_7",
+      "rank": 23,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013235294118,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013235294118,
+      "title": "A Semantic Search Engine for Historical Handwritten Document Images",
+      "topics": [
+        "Handwritten Text Recognition Techniques",
+        "Image Retrieval and Classification Techniques",
+        "Image Processing and 3D Reconstruction"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-86324-1_7",
+      "year": 2021
+    },
+    {
+      "abstract": "Invisible Search and Online Search Engines considers the use of search engines in contemporary everyday life and the challenges this poses for media and information literacy.Looking for mediated information is mostly done online and arbitrated by the various tools and devices that people carry with them on a daily basis.Because of this, search engines have a significant impact on the structure of our lives, and personal and public memories.Haider and Sundin consider what this means for society, while also uniting research on information retrieval with research on how people actually look for and encounter information.Search engines are now one of society's key infrastructures for knowing and becoming informed.While their use is dispersed across myriads of social practices, where they have acquired close to naturalised positions, they are commercially and technically centralised.Arguing that search, searching, and search engines have become so widely used that we have stopped noticing them, Haider and Sundin consider what it means to be so reliant on this all-encompassing and increasingly invisible information infrastructure.Invisible Search and Online Search Engines is the first book to approach search and search engines from a perspective that combines insights from the technical expertise of information science research with a social science and humanities approach.As such, the book should be essential reading for academics, researchers, and students working on and studying information science, library and information science (LIS), media studies, journalism, digital cultures, and educational sciences.",
+      "acemap_id": "ZEI5ODdHRkVHRUI",
+      "authors": [
+        {
+          "id": "SEM3RUNCN0dDOUc",
+          "name": "Jutta Haider"
+        },
+        {
+          "id": "SEM3N0ZHN0I5Nzc",
+          "name": "Olof Sundin"
+        }
+      ],
+      "concepts": [
+        "Search engine",
+        "Information retrieval",
+        "Computer science",
+        "Online search",
+        "Metasearch engine",
+        "World Wide Web",
+        "Web search query"
+      ],
+      "doi": "10.4324/9780429448546",
+      "in_original_top_results": false,
+      "key": "doi:10.4324/9780429448546",
+      "rank": 24,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013235294118,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013235294118,
+      "title": "Invisible Search and Online Search Engines",
+      "topics": [
+        "Web Data Mining and Analysis",
+        "Spam and Phishing Detection",
+        "Digital Marketing and Social Media"
+      ],
+      "url": "https://doi.org/10.4324/9780429448546",
+      "year": 2019
+    },
+    {
+      "abstract": "The information retrieval of digital library has always been one of the major research topics in the field of library. The ranking of search results directly leads to the efficiency of readers searching for the information that they want to find. Now, there are mainly two general ranking algorithms based on semantic search engines (SSE), that are ranking algorithms for OntoKhoj and AKTiveRank. However, these are not ideal for two sorts of sorting results, which mainly due to the rather one-sided sorting idea; and the coefficients in the formula were difficult to determine. To solve this problem by combining the two algorithms advantages of OntoKhoj and AKTiveRank, a new algorithm, which named Mellom algorithm, was proposed, and its coefficients were optimized by applying genetic algorithm (GA).",
+      "acemap_id": "ZEE3QTc5Qzk5Rzc",
+      "authors": [
+        {
+          "id": "SEM3OUZCOThGREE",
+          "name": "Zhen Pan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Sorting",
+        "Ranking (information retrieval)",
+        "Information retrieval",
+        "Search engine",
+        "Digital library",
+        "Sorting algorithm",
+        "Field (mathematics)",
+        "Ideal (ethics)",
+        "Ranking SVM",
+        "Algorithm",
+        "Genetic algorithm",
+        "Data mining",
+        "Theoretical computer science",
+        "Machine learning",
+        "Mathematics",
+        "Art",
+        "Literature",
+        "Poetry",
+        "Philosophy",
+        "Epistemology",
+        "Pure mathematics"
+      ],
+      "doi": "10.1109/iccea50009.2020.00085",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/iccea50009.2020.00085",
+      "rank": 25,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013043478261,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013043478261,
+      "title": "Optimization of Information Retrieval Algorithm for Digital Library Based on Semantic Search Engine",
+      "topics": [
+        "Algorithms and Data Compression",
+        "Web Data Mining and Analysis",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1109/iccea50009.2020.00085",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE5OEU5R0dBQ0M",
+      "authors": [
+        {
+          "id": "SEM3N0dHR0Y4R0M",
+          "name": "Hiteshwar Kumar Azad"
+        },
+        {
+          "id": "SEM3QjlHN0FBN0I",
+          "name": "Akshay Deepak"
+        },
+        {
+          "id": "SEM3RUNFRURBQTk",
+          "name": "Amisha Azad"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Linked data",
+        "Information retrieval",
+        "Semantic search",
+        "Search engine",
+        "RDF",
+        "Ranking (information retrieval)",
+        "Search analytics",
+        "Semantic Web",
+        "Web crawler",
+        "Web search query",
+        "Web search engine",
+        "World Wide Web"
+      ],
+      "doi": "10.1007/s10844-021-00687-0",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10844-021-00687-0",
+      "rank": 26,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.012857142857,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.012857142857,
+      "title": "LOD search engine: A semantic search over linked data",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Data Quality and Management",
+        "Service-Oriented Architecture and Web Services"
+      ],
+      "url": "https://doi.org/10.1007/s10844-021-00687-0",
+      "year": 2021
+    }
+  ],
+  "baseline": [
+    {
+      "abstract": "Semantic code search is the task of retrieving relevant code given a natural language query. While related to other information retrieval tasks, it requires bridging the gap between the language used in code (often abbreviated and highly technical) and natural language more suitable to describe vague concepts and ideas. To enable evaluation of progress on code search, we are releasing the CodeSearchNet Corpus and are presenting the CodeSearchNet Challenge, which consists of 99 natural language queries with about 4k expert relevance annotations of likely results from CodeSearchNet Corpus. The corpus contains about 6 million functions from open-source code spanning six programming languages (Go, Java, JavaScript, PHP, Python, and Ruby). The CodeSearchNet Corpus also contains automatically generated query-like natural language for 2 million functions, obtained from mechanically scraping and preprocessing associated function documentation. In this article, we describe the methodology used to obtain the corpus and expert labels, as well as a number of simple baseline solutions for the task. We hope that CodeSearchNet Challenge encourages researchers and practitioners to study this interesting task further and will host a competition and leaderboard to track the progress on the challenge. We are also keen on extending CodeSearchNet Challenge to more queries and programming languages in the future.",
+      "acemap_id": "ZEJBR0JEQUY5R0U",
+      "authors": [
+        {
+          "id": "SEM3ODhFQ0VBRjc",
+          "name": "Hamel Husain"
+        },
+        {
+          "id": "SEM3QUNEQkFEQkU",
+          "name": "Ho-Hsiang Wu"
+        },
+        {
+          "id": "SEM3REJGQjhDRTc",
+          "name": "Tiferet Gazit"
+        },
+        {
+          "id": "SEM3Rjc5OTg5OEI",
+          "name": "Miltiadis Allamanis"
+        },
+        {
+          "id": "SEM3Qjc5N0VEREE",
+          "name": "Marc Brockschmidt"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "JavaScript",
+        "Natural language",
+        "Natural language processing",
+        "Programming language",
+        "Information retrieval",
+        "Python (programming language)",
+        "Artificial intelligence",
+        "Natural language user interface",
+        "Semantic search",
+        "Source code",
+        "Documentation",
+        "Code (set theory)",
+        "Task (project management)",
+        "Semantic Web",
+        "Management",
+        "Economics",
+        "Set (abstract data type)"
+      ],
+      "doi": "10.48550/arxiv.1909.09436",
+      "key": "doi:10.48550/arxiv.1909.09436",
+      "rank": 1,
+      "title": "CodeSearchNet Challenge: Evaluating the State of Semantic Code Search",
+      "topics": [
+        "Software Engineering Research",
+        "Software Testing and Debugging Techniques",
+        "Software Reliability and Analysis Research"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1909.09436",
+      "year": 2019
+    },
+    {
+      "abstract": "Decoder transformers have continued increasing in scale reaching hundreds of billions of parameters. Due to their scale the same decoder sets state-of-the-art results on various language tasks via prompting or fine-tuning. Yet, these large foundation models remain unusable for the related fields of semantic search and sentence embeddings. This prevents possibly new state-of-the-art results and forces organizations to train and maintain separate models. To this end, we propose SGPT to use decoders for sentence embeddings and semantic search via prompting or fine-tuning. At 5.8 billion parameters SGPT improves on the previously best sentence embeddings by a margin of 7% and outperforms a concurrent method with 175 billion parameters as measured on the BEIR search benchmark. Code, models and result files are freely available at https://github.com/Muennighoff/sgpt.",
+      "acemap_id": "ZEI5OUNEQThDRUM",
+      "authors": [
+        {
+          "id": "SEM3Nzc3QkE5QUU",
+          "name": "Niklas Muennighoff"
+        }
+      ],
+      "concepts": [
+        "Sentence",
+        "Margin (machine learning)",
+        "Computer science",
+        "Benchmark (surveying)",
+        "Transformer",
+        "Code (set theory)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Programming language",
+        "Machine learning",
+        "Engineering",
+        "Geodesy",
+        "Set (abstract data type)",
+        "Voltage",
+        "Electrical engineering",
+        "Geography"
+      ],
+      "doi": "10.48550/arxiv.2202.08904",
+      "key": "doi:10.48550/arxiv.2202.08904",
+      "rank": 2,
+      "title": "SGPT: GPT Sentence Embeddings for Semantic Search",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text Readability and Simplification"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2202.08904",
+      "year": 2022
+    },
+    {
+      "abstract": "We study the problem of semantic matching in product search, that is, given a customer query, retrieve all semantically related products from the catalog. Pure lexical matching via an inverted index falls short in this respect due to several factors: a) lack of understanding of hypernyms, synonyms, and antonyms, b) fragility to morphological variants (e.g. \"woman\" vs. \"women\"), and c) sensitivity to spelling errors. To address these issues, we train a deep learning model for semantic matching using customer behavior data. Much of the recent work on large-scale semantic search using deep learning focuses on ranking for web search. In contrast, semantic matching for product search presents several novel challenges, which we elucidate in this paper. We address these challenges by a) developing a new loss function that has an inbuilt threshold to differentiate between random negative examples, impressed but not purchased examples, and positive examples (purchased items), b) using average pooling in conjunction with n-grams to capture short-range linguistic patterns, c) using hashing to handle out of vocabulary tokens, and d) using a model parallel training architecture to scale across 8 GPUs. We present compelling offline results that demonstrate at least 4.7% improvement in [email protected] and 14.5% improvement in mean average precision (MAP) over baseline state-of-the-art semantic search methods using the same tokenization method. Moreover, we present results and discuss learnings from online A/B tests which demonstrate the efficacy of our method.",
+      "acemap_id": "ZDlHREJBREdDQTc",
+      "authors": [
+        {
+          "id": "SEM3N0U5Nzk4R0Y",
+          "name": "Priyanka Nigam"
+        },
+        {
+          "id": "SEM4NzhGREE3N0Q",
+          "name": "Yiwei Song"
+        },
+        {
+          "id": "SEM3RUJDQzhDRDg",
+          "name": "Vijai Mohan"
+        },
+        {
+          "id": "SEM3N0JGOEJGQUE",
+          "name": "Vihan Lakshman"
+        },
+        {
+          "id": "SEM3OEE5RkNHOEU",
+          "name": "Weitian Ding"
+        },
+        {
+          "id": "SEM3N0Q3N0E3OUM",
+          "name": "Ankit Shingavi"
+        },
+        {
+          "id": "SEM3OUc5QzlFQTg",
+          "name": "Choon Hui Teo"
+        },
+        {
+          "id": "SEM3QzdBQUFEREU",
+          "name": "Hao Gu"
+        },
+        {
+          "id": "SEM3RkNDOEc5RUE",
+          "name": "Bing Yin"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Artificial intelligence",
+        "Semantic matching",
+        "Information retrieval",
+        "Semantic search",
+        "Natural language processing",
+        "Deep learning",
+        "Vocabulary",
+        "Matching (statistics)",
+        "Learning to rank",
+        "Search engine indexing",
+        "Ranking (information retrieval)",
+        "Machine learning",
+        "Semantic Web",
+        "Linguistics",
+        "Statistics",
+        "Philosophy",
+        "Mathematics"
+      ],
+      "doi": "10.1145/3292500.3330759",
+      "key": "doi:10.1145/3292500.3330759",
+      "rank": 3,
+      "title": "Semantic Product Search",
+      "topics": [
+        "Text and Document Classification Technologies",
+        "Topic Modeling",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1145/3292500.3330759",
+      "year": 2019
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlEOTk3QkdGQ0Q",
+      "authors": [
+        {
+          "id": "SEM3Nzc5QkdHRUI",
+          "name": "Richard W. Hass"
+        }
+      ],
+      "concepts": [
+        "Psychology",
+        "Cognitive psychology",
+        "Cognitive science"
+      ],
+      "doi": "10.1016/j.cognition.2017.05.039",
+      "key": "doi:10.1016/j.cognition.2017.05.039",
+      "rank": 4,
+      "title": "Semantic search during divergent thinking",
+      "topics": [
+        "Creativity in Education and Neuroscience",
+        "Neuroscience, Education and Cognitive Function",
+        "Cognitive Science and Mapping"
+      ],
+      "url": "https://doi.org/10.1016/j.cognition.2017.05.039",
+      "year": 2017
+    },
+    {
+      "abstract": "Recently, Neural Architecture Search (NAS) has successfully identified neural network architectures that exceed human designed ones on large-scale image classification. In this paper, we study NAS for semantic image segmentation. Existing works often focus on searching the repeatable cell structure, while hand-designing the outer network structure that controls the spatial resolution changes. This choice simplifies the search space, but becomes increasingly problematic for dense image prediction which exhibits a lot more network level architectural variations. Therefore, we propose to search the network level structure in addition to the cell level structure, which forms a hierarchical architecture search space. We present a network level search space that includes many popular designs, and develop a formulation that allows efficient gradient-based architecture search (3 P100 GPU days on Cityscapes images). We demonstrate the effectiveness of the proposed method on the challenging Cityscapes, PASCAL VOC 2012, and ADE20K datasets. Auto-DeepLab, our architecture searched specifically for semantic image segmentation, attains state-of-the-art performance without any ImageNet pretraining.",
+      "acemap_id": "ZDlHREE4QURDRUY",
+      "authors": [
+        {
+          "id": "SEM4NzhGRUNCRTc",
+          "name": "Chenxi Liu"
+        },
+        {
+          "id": "SEM4N0E5RUFCREQ",
+          "name": "Liang-Chieh Chen"
+        },
+        {
+          "id": "SEM3QkZEOUdGRTg",
+          "name": "Florian Schroff"
+        },
+        {
+          "id": "SEM3QTdCNzlDQ0Q",
+          "name": "Hartwig Adam"
+        },
+        {
+          "id": "SEM4NzdFRUVFREU",
+          "name": "Wei Hua"
+        },
+        {
+          "id": "SEM3RkRFN0Q5OUI",
+          "name": "Alan Yuille"
+        },
+        {
+          "id": "SEM4NzdCQzdCRDk",
+          "name": "Li Fei-Fei"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Pascal (unit)",
+        "Artificial intelligence",
+        "Segmentation",
+        "Artificial neural network",
+        "Architecture",
+        "Image segmentation",
+        "Image (mathematics)",
+        "Network architecture",
+        "Pattern recognition (psychology)",
+        "Machine learning",
+        "Art",
+        "Computer security",
+        "Visual arts",
+        "Programming language"
+      ],
+      "doi": "10.1109/cvpr.2019.00017",
+      "key": "doi:10.1109/cvpr.2019.00017",
+      "rank": 5,
+      "title": "Auto-DeepLab: Hierarchical Neural Architecture Search for Semantic Image Segmentation",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2019.00017",
+      "year": 2019
+    },
+    {
+      "abstract": "Activities such as Web Services and the Semantic Web are working to create a web of distributed machine understandable data. In this paper we present an application called 'Semantic Search' which is built on these supporting technologies and is designed to improve traditional web searching. We provide an overview of TAP, the application framework upon which the Semantic Search is built. We describe two implemented Semantic Search systems which, based on the denotation of the search query, augment traditional search results with relevant data aggregated from distributed sources. We also discuss some general issues related to searching and the Semantic Web and outline how an understanding of the semantics of the search terms can be used to provide better results.",
+      "acemap_id": "ZDk5R0Q4Q0U5RkI",
+      "authors": [
+        {
+          "id": "SEM3Q0FEOEdGR0E",
+          "name": "R. Guha"
+        },
+        {
+          "id": "SEM3RkZDNzhBODk",
+          "name": "Rob McCool"
+        },
+        {
+          "id": "SEM3N0JCRjdHQ0U",
+          "name": "Éric Miller"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Semantic search",
+        "Social Semantic Web",
+        "Semantic Web Stack",
+        "Information retrieval",
+        "Semantic Web",
+        "Semantic analytics",
+        "Data Web",
+        "World Wide Web",
+        "Semantic computing",
+        "Web search query",
+        "Semantic grid",
+        "Semantics (computer science)",
+        "Web standards",
+        "Denotation (semiotics)",
+        "Search engine",
+        "Web service",
+        "Programming language",
+        "Linguistics",
+        "Philosophy",
+        "Semiotics"
+      ],
+      "doi": "10.1145/775152.775250",
+      "key": "doi:10.1145/775152.775250",
+      "rank": 6,
+      "title": "Semantic search",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Advanced Database Systems and Queries",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1145/775152.775250",
+      "year": 2003
+    },
+    {
+      "abstract": "Searching through large structured data is a crucial task in enterprise as well as online search. Existing keyword-based search methods were mostly designed for web document search, and support a limited variety of query types suitable for structured data. Their main underlying drawback is the lack of semantic understanding of the data and users' natural language queries, resulting in a fundamental disconnect. In this paper, we bridge that gap through effective semantic type discovery and indexing of structured data. We demonstrate S3D (Semantic Search over Structured Data), a novel system that supports queries such as finding related tables, rows or columns, amongst others, on a large scale of structured data from multiple heterogeneous sources.",
+      "acemap_id": "ZEE3R0JBOUZDQzc",
+      "authors": [
+        {
+          "id": "SEM3QUZDQTlHQUI",
+          "name": "Sainyam Galhotra"
+        },
+        {
+          "id": "SEM3OEFCQ0M3R0Y",
+          "name": "Udayan Khurana"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Semantic search",
+        "Information retrieval",
+        "Search engine indexing",
+        "Variety (cybernetics)",
+        "Semi-structured data",
+        "Bridge (graph theory)",
+        "Semantic computing",
+        "Task (project management)",
+        "Semantic Web",
+        "Artificial intelligence",
+        "Relational database",
+        "Medicine",
+        "Management",
+        "Internal medicine",
+        "Economics"
+      ],
+      "doi": "10.1145/3340531.3417426",
+      "key": "doi:10.1145/3340531.3417426",
+      "rank": 7,
+      "title": "Semantic Search over Structured Data",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Advanced Database Systems and Queries",
+        "Data Quality and Management"
+      ],
+      "url": "https://doi.org/10.1145/3340531.3417426",
+      "year": 2020
+    },
+    {
+      "abstract": "In this paper, we propose a Customizable Architecture Search (CAS) approach to automatically generate a network architecture for semantic image segmentation. The generated network consists of a sequence of stacked computation cells. A computation cell is represented as a directed acyclic graph, in which each node is a hidden representation (i.e., feature map) and each edge is associated with an operation (e.g., convolution and pooling), which transforms data to a new layer. During the training, the CAS algorithm explores the search space for an optimized computation cell to build a network. The cells of the same type share one architecture but with different weights. In real applications, however, an optimization may need to be conducted under some constraints such as GPU time and model size. To this end, a cost corresponding to the constraint will be assigned to each operation. When an operation is selected during the search, its associated cost will be added to the objective. As a result, our CAS is able to search an optimized architecture with customized constraints. The approach has been thoroughly evaluated on Cityscapes and CamVid datasets, and demonstrates superior performance over several state-of-the-art techniques. More remarkably, our CAS achieves 72.3% mIoU on the Cityscapes dataset with speed of 108 FPS on an Nvidia TitanXp GPU.",
+      "acemap_id": "ZDlHRDhEREQ3REQ",
+      "authors": [
+        {
+          "id": "SEM4NzhEOUJCQTk",
+          "name": "Yiheng Zhang"
+        },
+        {
+          "id": "SEM3OUJGQUE4RUU",
+          "name": "Zhaofan Qiu"
+        },
+        {
+          "id": "SEM3QTlDQzlDN0Q",
+          "name": "Jingen Liu"
+        },
+        {
+          "id": "SEM3RkZFRDc3R0U",
+          "name": "Ting Yao"
+        },
+        {
+          "id": "SEM4NzdCN0VBRjg",
+          "name": "Dong Liu"
+        },
+        {
+          "id": "SEM3OEVDR0VDQUU",
+          "name": "Tao Mei"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Computation",
+        "Convolution (computer science)",
+        "Architecture",
+        "Pooling",
+        "Network architecture",
+        "Representation (politics)",
+        "Segmentation",
+        "Feature (linguistics)",
+        "Graph",
+        "Node (physics)",
+        "Constraint (computer-aided design)",
+        "Theoretical computer science",
+        "Parallel computing",
+        "Artificial intelligence",
+        "Algorithm",
+        "Artificial neural network",
+        "Politics",
+        "Political science",
+        "Law",
+        "Engineering",
+        "Art",
+        "Visual arts",
+        "Mechanical engineering",
+        "Linguistics",
+        "Philosophy",
+        "Computer security",
+        "Structural engineering"
+      ],
+      "doi": "10.1109/cvpr.2019.01191",
+      "key": "doi:10.1109/cvpr.2019.01191",
+      "rank": 8,
+      "title": "Customizable Architecture Search for Semantic Segmentation",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Visual Attention and Saliency Detection"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2019.01191",
+      "year": 2019
+    },
+    {
+      "abstract": "Abstract Summary Although the publication rate of the biomedical literature has been growing steadily during the last decades, the accessibility of pertinent research publications for biologist and medical practitioners remains a challenge. This article describes Thalia, which is a semantic search engine that can recognize eight different types of concepts occurring in biomedical abstracts. Thalia is available via a web-based interface or a RESTful API. A key aspect of our search engine is that it is updated from PubMed on a daily basis. We describe here the main building blocks of our tool as well as an evaluation of the retrieval capabilities of Thalia in the context of a precision medicine dataset. Availability and implementation Thalia is available at http://nactem.ac.uk/Thalia_BI/. Supplementary information Supplementary data are available at Bioinformatics online.",
+      "acemap_id": "ZDlGR0VFRjk5N0Y",
+      "authors": [
+        {
+          "id": "SEM3RUI3REZGQUI",
+          "name": "Axel J. Soto"
+        },
+        {
+          "id": "SEM3OUI4RjhHQkM",
+          "name": "Piotr Przybyła"
+        },
+        {
+          "id": "SEM3RUVHRURBQkE",
+          "name": "Sophia Ananiadou"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "World Wide Web",
+        "Context (archaeology)",
+        "Information retrieval",
+        "Search engine",
+        "Key (lock)",
+        "Interface (matter)",
+        "Semantic search",
+        "Biology",
+        "Paleontology",
+        "Computer security",
+        "Bubble",
+        "Maximum bubble pressure method",
+        "Parallel computing"
+      ],
+      "doi": "10.1093/bioinformatics/bty871",
+      "key": "doi:10.1093/bioinformatics/bty871",
+      "rank": 9,
+      "title": "Thalia: semantic search engine for biomedical abstracts",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Scientific Computing and Data Management",
+        "Genomics and Rare Diseases"
+      ],
+      "url": "https://doi.org/10.1093/bioinformatics/bty871",
+      "year": 2018
+    },
+    {
+      "abstract": "Latent semantic models, such as LSA, intend to map a query to its relevant documents at the semantic level where keyword-based matching often fails. In this study we strive to develop a series of new latent semantic models with a deep structure that project queries and documents into a common low-dimensional space where the relevance of a document given a query is readily computed as the distance between them. The proposed deep structured semantic models are discriminatively trained by maximizing the conditional likelihood of the clicked documents given a query using the clickthrough data. To make our models applicable to large-scale Web search applications, we also use a technique called word hashing, which is shown to effectively scale up our semantic models to handle large vocabularies which are common in such tasks. The new models are evaluated on a Web document ranking task using a real-world data set. Results show that our best model significantly outperforms other latent semantic models, which were considered state-of-the-art in the performance prior to the work presented in this paper.",
+      "acemap_id": "ZDk4QUQ4RkdHRkI",
+      "authors": [
+        {
+          "id": "SEM3RURCRUI4Q0Q",
+          "name": "Po-Sen Huang"
+        },
+        {
+          "id": "SEM4NzhFOUU5N0M",
+          "name": "Xiaodong He"
+        },
+        {
+          "id": "SEM3QkU5QUFBRTg",
+          "name": "Jianfeng Gao"
+        },
+        {
+          "id": "SEM4NzdERThBOUI",
+          "name": "Li Deng"
+        },
+        {
+          "id": "SEM4ODhHQ0VCRkI",
+          "name": "Alex Acero"
+        },
+        {
+          "id": "SEM3N0FERUc3ODc",
+          "name": "Larry Heck"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Probabilistic latent semantic analysis",
+        "Ranking (information retrieval)",
+        "Semantic search",
+        "Artificial intelligence",
+        "Task (project management)",
+        "Semantic computing",
+        "Semantic matching",
+        "Relevance (law)",
+        "Semantic Web",
+        "Natural language processing",
+        "Matching (statistics)",
+        "Statistics",
+        "Mathematics",
+        "Management",
+        "Political science",
+        "Law",
+        "Economics"
+      ],
+      "doi": "10.1145/2505515.2505665",
+      "key": "doi:10.1145/2505515.2505665",
+      "rank": 10,
+      "title": "Learning deep structured semantic models for web search using clickthrough data",
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1145/2505515.2505665",
+      "year": 2013
+    }
+  ],
+  "benchmark": {
+    "id": "q03",
+    "purpose": "semantic retrieval",
+    "query": "semantic search"
+  },
+  "enhanced": [
+    {
+      "abstract": "Semantic code search is the task of retrieving relevant code given a natural language query. While related to other information retrieval tasks, it requires bridging the gap between the language used in code (often abbreviated and highly technical) and natural language more suitable to describe vague concepts and ideas. To enable evaluation of progress on code search, we are releasing the CodeSearchNet Corpus and are presenting the CodeSearchNet Challenge, which consists of 99 natural language queries with about 4k expert relevance annotations of likely results from CodeSearchNet Corpus. The corpus contains about 6 million functions from open-source code spanning six programming languages (Go, Java, JavaScript, PHP, Python, and Ruby). The CodeSearchNet Corpus also contains automatically generated query-like natural language for 2 million functions, obtained from mechanically scraping and preprocessing associated function documentation. In this article, we describe the methodology used to obtain the corpus and expert labels, as well as a number of simple baseline solutions for the task. We hope that CodeSearchNet Challenge encourages researchers and practitioners to study this interesting task further and will host a competition and leaderboard to track the progress on the challenge. We are also keen on extending CodeSearchNet Challenge to more queries and programming languages in the future.",
+      "acemap_id": "ZEJBR0JEQUY5R0U",
+      "authors": [
+        {
+          "id": "SEM3ODhFQ0VBRjc",
+          "name": "Hamel Husain"
+        },
+        {
+          "id": "SEM3QUNEQkFEQkU",
+          "name": "Ho-Hsiang Wu"
+        },
+        {
+          "id": "SEM3REJGQjhDRTc",
+          "name": "Tiferet Gazit"
+        },
+        {
+          "id": "SEM3Rjc5OTg5OEI",
+          "name": "Miltiadis Allamanis"
+        },
+        {
+          "id": "SEM3Qjc5N0VEREE",
+          "name": "Marc Brockschmidt"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "JavaScript",
+        "Natural language",
+        "Natural language processing",
+        "Programming language",
+        "Information retrieval",
+        "Python (programming language)",
+        "Artificial intelligence",
+        "Natural language user interface",
+        "Semantic search",
+        "Source code",
+        "Documentation",
+        "Code (set theory)",
+        "Task (project management)",
+        "Semantic Web",
+        "Management",
+        "Economics",
+        "Set (abstract data type)"
+      ],
+      "doi": "10.48550/arxiv.1909.09436",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.1909.09436",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 7,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.029826278444,
+      "title": "CodeSearchNet Challenge: Evaluating the State of Semantic Code Search",
+      "topics": [
+        "Software Engineering Research",
+        "Software Testing and Debugging Techniques",
+        "Software Reliability and Analysis Research"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1909.09436",
+      "year": 2019
+    },
+    {
+      "abstract": "Abstract Summary Although the publication rate of the biomedical literature has been growing steadily during the last decades, the accessibility of pertinent research publications for biologist and medical practitioners remains a challenge. This article describes Thalia, which is a semantic search engine that can recognize eight different types of concepts occurring in biomedical abstracts. Thalia is available via a web-based interface or a RESTful API. A key aspect of our search engine is that it is updated from PubMed on a daily basis. We describe here the main building blocks of our tool as well as an evaluation of the retrieval capabilities of Thalia in the context of a precision medicine dataset. Availability and implementation Thalia is available at http://nactem.ac.uk/Thalia_BI/. Supplementary information Supplementary data are available at Bioinformatics online.",
+      "acemap_id": "ZDlGR0VFRjk5N0Y",
+      "authors": [
+        {
+          "id": "SEM3RUI3REZGQUI",
+          "name": "Axel J. Soto"
+        },
+        {
+          "id": "SEM3OUI4RjhHQkM",
+          "name": "Piotr Przybyła"
+        },
+        {
+          "id": "SEM3RUVHRURBQkE",
+          "name": "Sophia Ananiadou"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "World Wide Web",
+        "Context (archaeology)",
+        "Information retrieval",
+        "Search engine",
+        "Key (lock)",
+        "Interface (matter)",
+        "Semantic search",
+        "Biology",
+        "Paleontology",
+        "Computer security",
+        "Bubble",
+        "Maximum bubble pressure method",
+        "Parallel computing"
+      ],
+      "doi": "10.1093/bioinformatics/bty871",
+      "in_original_top_results": true,
+      "key": "doi:10.1093/bioinformatics/bty871",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 1,
+          "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134204,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "to_label": "semantic search engine",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "traversal": "reverse"
+          },
+          "keyword": "semantic search engine",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.029246851984,
+      "title": "Thalia: semantic search engine for biomedical abstracts",
+      "topics": [
+        "Biomedical Text Mining and Ontologies",
+        "Scientific Computing and Data Management",
+        "Genomics and Rare Diseases"
+      ],
+      "url": "https://doi.org/10.1093/bioinformatics/bty871",
+      "year": 2018
+    },
+    {
+      "abstract": "We study the problem of semantic matching in product search, that is, given a customer query, retrieve all semantically related products from the catalog. Pure lexical matching via an inverted index falls short in this respect due to several factors: a) lack of understanding of hypernyms, synonyms, and antonyms, b) fragility to morphological variants (e.g. \"woman\" vs. \"women\"), and c) sensitivity to spelling errors. To address these issues, we train a deep learning model for semantic matching using customer behavior data. Much of the recent work on large-scale semantic search using deep learning focuses on ranking for web search. In contrast, semantic matching for product search presents several novel challenges, which we elucidate in this paper. We address these challenges by a) developing a new loss function that has an inbuilt threshold to differentiate between random negative examples, impressed but not purchased examples, and positive examples (purchased items), b) using average pooling in conjunction with n-grams to capture short-range linguistic patterns, c) using hashing to handle out of vocabulary tokens, and d) using a model parallel training architecture to scale across 8 GPUs. We present compelling offline results that demonstrate at least 4.7% improvement in [email protected] and 14.5% improvement in mean average precision (MAP) over baseline state-of-the-art semantic search methods using the same tokenization method. Moreover, we present results and discuss learnings from online A/B tests which demonstrate the efficacy of our method.",
+      "acemap_id": "ZDlHREJBREdDQTc",
+      "authors": [
+        {
+          "id": "SEM3N0U5Nzk4R0Y",
+          "name": "Priyanka Nigam"
+        },
+        {
+          "id": "SEM4NzhGREE3N0Q",
+          "name": "Yiwei Song"
+        },
+        {
+          "id": "SEM3RUJDQzhDRDg",
+          "name": "Vijai Mohan"
+        },
+        {
+          "id": "SEM3N0JGOEJGQUE",
+          "name": "Vihan Lakshman"
+        },
+        {
+          "id": "SEM3OEE5RkNHOEU",
+          "name": "Weitian Ding"
+        },
+        {
+          "id": "SEM3N0Q3N0E3OUM",
+          "name": "Ankit Shingavi"
+        },
+        {
+          "id": "SEM3OUc5QzlFQTg",
+          "name": "Choon Hui Teo"
+        },
+        {
+          "id": "SEM3QzdBQUFEREU",
+          "name": "Hao Gu"
+        },
+        {
+          "id": "SEM3RkNDOEc5RUE",
+          "name": "Bing Yin"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Artificial intelligence",
+        "Semantic matching",
+        "Information retrieval",
+        "Semantic search",
+        "Natural language processing",
+        "Deep learning",
+        "Vocabulary",
+        "Matching (statistics)",
+        "Learning to rank",
+        "Search engine indexing",
+        "Ranking (information retrieval)",
+        "Machine learning",
+        "Semantic Web",
+        "Linguistics",
+        "Statistics",
+        "Philosophy",
+        "Mathematics"
+      ],
+      "doi": "10.1145/3292500.3330759",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3292500.3330759",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 10,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.012857142857,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.02873015873,
+      "title": "Semantic Product Search",
+      "topics": [
+        "Text and Document Classification Technologies",
+        "Topic Modeling",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1145/3292500.3330759",
+      "year": 2019
+    },
+    {
+      "abstract": "Recently, Neural Architecture Search (NAS) has successfully identified neural network architectures that exceed human designed ones on large-scale image classification. In this paper, we study NAS for semantic image segmentation. Existing works often focus on searching the repeatable cell structure, while hand-designing the outer network structure that controls the spatial resolution changes. This choice simplifies the search space, but becomes increasingly problematic for dense image prediction which exhibits a lot more network level architectural variations. Therefore, we propose to search the network level structure in addition to the cell level structure, which forms a hierarchical architecture search space. We present a network level search space that includes many popular designs, and develop a formulation that allows efficient gradient-based architecture search (3 P100 GPU days on Cityscapes images). We demonstrate the effectiveness of the proposed method on the challenging Cityscapes, PASCAL VOC 2012, and ADE20K datasets. Auto-DeepLab, our architecture searched specifically for semantic image segmentation, attains state-of-the-art performance without any ImageNet pretraining.",
+      "acemap_id": "ZDlHREE4QURDRUY",
+      "authors": [
+        {
+          "id": "SEM4NzhGRUNCRTc",
+          "name": "Chenxi Liu"
+        },
+        {
+          "id": "SEM4N0E5RUFCREQ",
+          "name": "Liang-Chieh Chen"
+        },
+        {
+          "id": "SEM3QkZEOUdGRTg",
+          "name": "Florian Schroff"
+        },
+        {
+          "id": "SEM3QTdCNzlDQ0Q",
+          "name": "Hartwig Adam"
+        },
+        {
+          "id": "SEM4NzdFRUVFREU",
+          "name": "Wei Hua"
+        },
+        {
+          "id": "SEM3RkRFN0Q5OUI",
+          "name": "Alan Yuille"
+        },
+        {
+          "id": "SEM4NzdCQzdCRDk",
+          "name": "Li Fei-Fei"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Pascal (unit)",
+        "Artificial intelligence",
+        "Segmentation",
+        "Artificial neural network",
+        "Architecture",
+        "Image segmentation",
+        "Image (mathematics)",
+        "Network architecture",
+        "Pattern recognition (psychology)",
+        "Machine learning",
+        "Art",
+        "Computer security",
+        "Visual arts",
+        "Programming language"
+      ],
+      "doi": "10.1109/cvpr.2019.00017",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2019.00017",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 9,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013043478261,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.028428093645,
+      "title": "Auto-DeepLab: Hierarchical Neural Architecture Search for Semantic Image Segmentation",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2019.00017",
+      "year": 2019
+    },
+    {
+      "abstract": "Decoder transformers have continued increasing in scale reaching hundreds of billions of parameters. Due to their scale the same decoder sets state-of-the-art results on various language tasks via prompting or fine-tuning. Yet, these large foundation models remain unusable for the related fields of semantic search and sentence embeddings. This prevents possibly new state-of-the-art results and forces organizations to train and maintain separate models. To this end, we propose SGPT to use decoders for sentence embeddings and semantic search via prompting or fine-tuning. At 5.8 billion parameters SGPT improves on the previously best sentence embeddings by a margin of 7% and outperforms a concurrent method with 175 billion parameters as measured on the BEIR search benchmark. Code, models and result files are freely available at https://github.com/Muennighoff/sgpt.",
+      "acemap_id": "ZEI5OUNEQThDRUM",
+      "authors": [
+        {
+          "id": "SEM3Nzc3QkE5QUU",
+          "name": "Niklas Muennighoff"
+        }
+      ],
+      "concepts": [
+        "Sentence",
+        "Margin (machine learning)",
+        "Computer science",
+        "Benchmark (surveying)",
+        "Transformer",
+        "Code (set theory)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Programming language",
+        "Machine learning",
+        "Engineering",
+        "Geodesy",
+        "Set (abstract data type)",
+        "Voltage",
+        "Electrical engineering",
+        "Geography"
+      ],
+      "doi": "10.48550/arxiv.2202.08904",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.2202.08904",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "SGPT: GPT Sentence Embeddings for Semantic Search",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text Readability and Simplification"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2202.08904",
+      "year": 2022
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlEOTk3QkdGQ0Q",
+      "authors": [
+        {
+          "id": "SEM3Nzc5QkdHRUI",
+          "name": "Richard W. Hass"
+        }
+      ],
+      "concepts": [
+        "Psychology",
+        "Cognitive psychology",
+        "Cognitive science"
+      ],
+      "doi": "10.1016/j.cognition.2017.05.039",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.cognition.2017.05.039",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "Semantic search during divergent thinking",
+      "topics": [
+        "Creativity in Education and Neuroscience",
+        "Neuroscience, Education and Cognitive Function",
+        "Cognitive Science and Mapping"
+      ],
+      "url": "https://doi.org/10.1016/j.cognition.2017.05.039",
+      "year": 2017
+    },
+    {
+      "abstract": "Activities such as Web Services and the Semantic Web are working to create a web of distributed machine understandable data. In this paper we present an application called 'Semantic Search' which is built on these supporting technologies and is designed to improve traditional web searching. We provide an overview of TAP, the application framework upon which the Semantic Search is built. We describe two implemented Semantic Search systems which, based on the denotation of the search query, augment traditional search results with relevant data aggregated from distributed sources. We also discuss some general issues related to searching and the Semantic Web and outline how an understanding of the semantics of the search terms can be used to provide better results.",
+      "acemap_id": "ZDk5R0Q4Q0U5RkI",
+      "authors": [
+        {
+          "id": "SEM3Q0FEOEdGR0E",
+          "name": "R. Guha"
+        },
+        {
+          "id": "SEM3RkZDNzhBODk",
+          "name": "Rob McCool"
+        },
+        {
+          "id": "SEM3N0JCRjdHQ0U",
+          "name": "Éric Miller"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Semantic search",
+        "Social Semantic Web",
+        "Semantic Web Stack",
+        "Information retrieval",
+        "Semantic Web",
+        "Semantic analytics",
+        "Data Web",
+        "World Wide Web",
+        "Semantic computing",
+        "Web search query",
+        "Semantic grid",
+        "Semantics (computer science)",
+        "Web standards",
+        "Denotation (semiotics)",
+        "Search engine",
+        "Web service",
+        "Programming language",
+        "Linguistics",
+        "Philosophy",
+        "Semiotics"
+      ],
+      "doi": "10.1145/775152.775250",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/775152.775250",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Semantic search",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Advanced Database Systems and Queries",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1145/775152.775250",
+      "year": 2003
+    },
+    {
+      "abstract": "Searching through large structured data is a crucial task in enterprise as well as online search. Existing keyword-based search methods were mostly designed for web document search, and support a limited variety of query types suitable for structured data. Their main underlying drawback is the lack of semantic understanding of the data and users' natural language queries, resulting in a fundamental disconnect. In this paper, we bridge that gap through effective semantic type discovery and indexing of structured data. We demonstrate S3D (Semantic Search over Structured Data), a novel system that supports queries such as finding related tables, rows or columns, amongst others, on a large scale of structured data from multiple heterogeneous sources.",
+      "acemap_id": "ZEE3R0JBOUZDQzc",
+      "authors": [
+        {
+          "id": "SEM3QUZDQTlHQUI",
+          "name": "Sainyam Galhotra"
+        },
+        {
+          "id": "SEM3OEFCQ0M3R0Y",
+          "name": "Udayan Khurana"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Semantic search",
+        "Information retrieval",
+        "Search engine indexing",
+        "Variety (cybernetics)",
+        "Semi-structured data",
+        "Bridge (graph theory)",
+        "Semantic computing",
+        "Task (project management)",
+        "Semantic Web",
+        "Artificial intelligence",
+        "Relational database",
+        "Medicine",
+        "Management",
+        "Internal medicine",
+        "Economics"
+      ],
+      "doi": "10.1145/3340531.3417426",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3340531.3417426",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Semantic Search over Structured Data",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Advanced Database Systems and Queries",
+        "Data Quality and Management"
+      ],
+      "url": "https://doi.org/10.1145/3340531.3417426",
+      "year": 2020
+    },
+    {
+      "abstract": "Semantic Search is a search technique that improves searching precision by understanding the purpose of the search and the contextual significance of words as they appear in the searchable data space, whether on the web to generate more relevant result. We highlight here about Semantic Search, Semantic Web and discuss about different type of Semantic search engine and differences between keyword base search and Semantic Search and the advantage of Semantic Search. We also give a brief overview of the history of semantic search and its feature scope in the world.",
+      "acemap_id": "ZEE3RkRFOUdCOTk",
+      "authors": [
+        {
+          "id": "SEM3Q0RHOEVBQTg",
+          "name": "Subham Roy"
+        },
+        {
+          "id": "SEM3REJDREc5OUY",
+          "name": "Akshay Modak"
+        },
+        {
+          "id": "SEM3QThDQ0VFRTk",
+          "name": "Debabrata Barik"
+        }
+      ],
+      "concepts": [
+        "Semantic search",
+        "Information retrieval",
+        "Computer science",
+        "Semantic computing",
+        "Semantic Web Stack",
+        "Search engine",
+        "Semantic Web",
+        "Scope (computer science)",
+        "Concept search",
+        "Social Semantic Web",
+        "Search analytics",
+        "Semantic similarity",
+        "World Wide Web",
+        "Semantic grid",
+        "Semantic analytics",
+        "Web search query",
+        "Programming language"
+      ],
+      "doi": null,
+      "in_original_top_results": false,
+      "key": "id:ZEE3RkRFOUdCOTk",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+          "graph_evidence": {
+            "from_label": "semantic search",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "to_label": "semantic search engines",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "forward"
+          },
+          "keyword": "semantic search engines",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014754098361,
+      "title": "An Overview of Semantic Search Engines",
+      "topics": [
+        "Semantic Web and Ontologies"
+      ],
+      "url": "https://www.ijrrjournal.com/IJRR_Vol.6_Issue.10_Oct2019/IJRR0012.pdf",
+      "year": 2019
+    },
+    {
+      "abstract": "In this paper, we propose a Customizable Architecture Search (CAS) approach to automatically generate a network architecture for semantic image segmentation. The generated network consists of a sequence of stacked computation cells. A computation cell is represented as a directed acyclic graph, in which each node is a hidden representation (i.e., feature map) and each edge is associated with an operation (e.g., convolution and pooling), which transforms data to a new layer. During the training, the CAS algorithm explores the search space for an optimized computation cell to build a network. The cells of the same type share one architecture but with different weights. In real applications, however, an optimization may need to be conducted under some constraints such as GPU time and model size. To this end, a cost corresponding to the constraint will be assigned to each operation. When an operation is selected during the search, its associated cost will be added to the objective. As a result, our CAS is able to search an optimized architecture with customized constraints. The approach has been thoroughly evaluated on Cityscapes and CamVid datasets, and demonstrates superior performance over several state-of-the-art techniques. More remarkably, our CAS achieves 72.3% mIoU on the Cityscapes dataset with speed of 108 FPS on an Nvidia TitanXp GPU.",
+      "acemap_id": "ZDlHRDhEREQ3REQ",
+      "authors": [
+        {
+          "id": "SEM4NzhEOUJCQTk",
+          "name": "Yiheng Zhang"
+        },
+        {
+          "id": "SEM3OUJGQUE4RUU",
+          "name": "Zhaofan Qiu"
+        },
+        {
+          "id": "SEM3QTlDQzlDN0Q",
+          "name": "Jingen Liu"
+        },
+        {
+          "id": "SEM3RkZFRDc3R0U",
+          "name": "Ting Yao"
+        },
+        {
+          "id": "SEM4NzdCN0VBRjg",
+          "name": "Dong Liu"
+        },
+        {
+          "id": "SEM3OEVDR0VDQUU",
+          "name": "Tao Mei"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Computation",
+        "Convolution (computer science)",
+        "Architecture",
+        "Pooling",
+        "Network architecture",
+        "Representation (politics)",
+        "Segmentation",
+        "Feature (linguistics)",
+        "Graph",
+        "Node (physics)",
+        "Constraint (computer-aided design)",
+        "Theoretical computer science",
+        "Parallel computing",
+        "Artificial intelligence",
+        "Algorithm",
+        "Artificial neural network",
+        "Politics",
+        "Political science",
+        "Law",
+        "Engineering",
+        "Art",
+        "Visual arts",
+        "Mechanical engineering",
+        "Linguistics",
+        "Philosophy",
+        "Computer security",
+        "Structural engineering"
+      ],
+      "doi": "10.1109/cvpr.2019.01191",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2019.01191",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+          "graph_evidence": null,
+          "keyword": "semantic search",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Customizable Architecture Search for Semantic Segmentation",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Visual Attention and Saliency Detection"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2019.01191",
+      "year": 2019
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "baseline_count": 10,
+    "extra_candidates_vs_original_top_results": 16,
+    "new_in_enhanced_top_k": 1,
+    "planned_searches": 3,
+    "successful_searches": 3,
+    "unique_candidates": 26
+  },
+  "plan": {
+    "match_type": "exact",
+    "matched_topic": {
+      "depth": 0,
+      "id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+      "label": "semantic search"
+    },
+    "query": "semantic search",
+    "searches": [
+      {
+        "evidence": null,
+        "keyword": "semantic search",
+        "kind": "original",
+        "weight": 1.0
+      },
+      {
+        "evidence": {
+          "from_label": "semantic search",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+          "relation": "relatedEquivalent",
+          "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+          "source_row": 134204,
+          "target": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+          "to_label": "semantic search engine",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+          "traversal": "reverse"
+        },
+        "keyword": "semantic search engine",
+        "kind": "equivalent",
+        "weight": 0.9
+      },
+      {
+        "evidence": {
+          "from_label": "semantic search",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+          "relation": "relatedEquivalent",
+          "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+          "source_row": 132781,
+          "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+          "to_label": "semantic search engines",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+          "traversal": "forward"
+        },
+        "keyword": "semantic search engines",
+        "kind": "equivalent",
+        "weight": 0.9
+      }
+    ]
+  },
+  "ranking": {
+    "formula": "sum(weight / (rrf_k + api_rank))",
+    "method": "weighted reciprocal rank fusion",
+    "rrf_k": 60,
+    "top_k": 10
+  },
+  "requests": [
+    {
+      "cache_key": "9990b6855c3dd6ea95cd3f5a558cc6ec516eb2b699e07e0890dcd7a4bcc66919",
+      "keyword": "semantic search",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "db3bc5f09affa18c88c06212b18135683cbf143b84bf42e4ebe4a4a4141cc531",
+      "keyword": "semantic search engine",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "87ea280797c9cad021ed9ed962c670ce226699a20e5735d09014d0f1d2a4d829",
+      "keyword": "semantic search engines",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    }
+  ],
+  "schema_version": 1,
+  "status": "ok"
+}

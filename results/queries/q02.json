@@ -1,0 +1,3291 @@
+{
+  "all_candidates": [
+    {
+      "abstract": "",
+      "acemap_id": "ZDlFQjhBN0U3Nzk",
+      "authors": [
+        {
+          "id": "SEM3N0dHR0Y4R0M",
+          "name": "Hiteshwar Kumar Azad"
+        },
+        {
+          "id": "SEM3QjlHN0FBN0I",
+          "name": "Akshay Deepak"
+        }
+      ],
+      "concepts": [
+        "Clef",
+        "Query expansion",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Computer science",
+        "Weighting",
+        "The Internet",
+        "Field (mathematics)",
+        "Web search query",
+        "Web query classification",
+        "World Wide Web",
+        "Query language",
+        "Search engine",
+        "Mathematics",
+        "Management",
+        "Radiology",
+        "Medicine",
+        "Pure mathematics",
+        "Economics",
+        "Task (project management)"
+      ],
+      "doi": "10.1016/j.ipm.2019.05.009",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.ipm.2019.05.009",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "Query expansion techniques for information retrieval: A survey",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2019.05.009",
+      "year": 2019
+    },
+    {
+      "abstract": "This paper introduces a simple yet effective query expansion approach, denoted as query2doc, to improve both sparse and dense retrieval systems. The proposed method first generates pseudo-documents by few-shot prompting large language models (LLMs), and then expands the query with generated pseudo documents. LLMs are trained on web-scale text corpora and are adept at knowledge memorization. The pseudo-documents from LLMs often contain highly relevant information that can aid in query disambiguation and guide the retrievers. Experimental results demonstrate that query2doc boosts the performance of BM25 by 3% to 15% on ad-hoc IR datasets, such as MS-MARCO and TREC DL, without any model fine-tuning. Furthermore, our method also benefits state-of-the-art dense retrievers in terms of both in-domain and out-of-domain results.",
+      "acemap_id": "ZEJBRkdDOTdFQ0Y",
+      "authors": [
+        {
+          "id": "SEM4NzdCQ0RCRzc",
+          "name": "Liang Wang"
+        },
+        {
+          "id": "SEM4NzdERjdHR0E",
+          "name": "Nan Yang"
+        },
+        {
+          "id": "SEM3OEJERDlHQkU",
+          "name": "Furu Wei"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Query language",
+        "Domain (mathematical analysis)",
+        "Memorization",
+        "Language model",
+        "Natural language processing",
+        "Simple (philosophy)",
+        "Artificial intelligence",
+        "Web search query",
+        "Search engine",
+        "Linguistics",
+        "Mathematical analysis",
+        "Philosophy",
+        "Mathematics",
+        "Epistemology"
+      ],
+      "doi": "10.18653/v1/2023.emnlp-main.585",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2023.emnlp-main.585",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Query2doc: Query Expansion with Large Language Models",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.585",
+      "year": 2023
+    },
+    {
+      "abstract": "One technique to improve the retrieval effectiveness of a search engine is to expand documents with terms that are related or representative of the documents' content.From the perspective of a question answering system, this might comprise questions the document can potentially answer. Following this observation, we propose a simple method that predicts which queries will be issued for a given document and then expands it with those predictions with a vanilla sequence-to-sequence model, trained using datasets consisting of pairs of query and relevant documents. By combining our method with a highly-effective re-ranking component, we achieve the state of the art in two retrieval tasks. In a latency-critical regime, retrieval results alone (without re-ranking) approach the effectiveness of more computationally expensive neural re-rankers but are much faster.",
+      "acemap_id": "ZDlHQUU3QUQ3Qzg",
+      "authors": [
+        {
+          "id": "SEM3QTdEQkU5Rjg",
+          "name": "Rodrigo Nogueira"
+        },
+        {
+          "id": "SEM4NzhGRERENzg",
+          "name": "Wei Yang"
+        },
+        {
+          "id": "SEM3RjlHR0VHRUM",
+          "name": "Jimmy Lin"
+        },
+        {
+          "id": "SEM3Rzg4RUNFRkM",
+          "name": "Kyunghyun Cho"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Information retrieval",
+        "Query expansion",
+        "Document retrieval",
+        "Perspective (graphical)",
+        "Search engine",
+        "Sequence (biology)",
+        "Question answering",
+        "Simple (philosophy)",
+        "Data mining",
+        "Artificial intelligence",
+        "Philosophy",
+        "Epistemology",
+        "Biology",
+        "Genetics"
+      ],
+      "doi": "10.48550/arxiv.1904.08375",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.1904.08375",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Document Expansion by Query Prediction",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1904.08375",
+      "year": 2019
+    },
+    {
+      "abstract": "The relative ineffectiveness of information retrieval systems is largely caused by the inaccuracy with which a query formed by a few keywords models the actual user information need. One well known method to overcome this limitation is automatic query expansion (AQE), whereby the user’s original query is augmented by new features with a similar meaning. AQE has a long history in the information retrieval community but it is only in the last years that it has reached a level of scientific and experimental maturity, especially in laboratory settings such as TREC. This survey presents a unified view of a large number of recent approaches to AQE that leverage various data sources and employ very different principles and techniques. The following questions are addressed. Why is query expansion so important to improve search effectiveness? What are the main steps involved in the design and implementation of an AQE component? What approaches to AQE are available and how do they compare? Which issues must still be resolved before AQE becomes a standard component of large operational information retrieval systems (e.g., search engines)?",
+      "acemap_id": "ZDhHR0FERzk4REM",
+      "authors": [
+        {
+          "id": "SEM3Rkc3QUI4Qkc",
+          "name": "Claudio Carpineto"
+        },
+        {
+          "id": "SEM3QURCQTlDQ0I",
+          "name": "Giovanni Romano"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Leverage (statistics)",
+        "Query optimization",
+        "Query language",
+        "Search engine",
+        "Component (thermodynamics)",
+        "Web search query",
+        "Data mining",
+        "Machine learning",
+        "Physics",
+        "Thermodynamics"
+      ],
+      "doi": "10.1145/2071389.2071390",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/2071389.2071390",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "A Survey of Automatic Query Expansion in Information Retrieval",
+      "topics": [
+        "Data Management and Algorithms",
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1145/2071389.2071390",
+      "year": 2012
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4QUNHQTdBR0U",
+      "authors": [
+        {
+          "id": "SEM3Rjk4Rzg5RkQ",
+          "name": "Dilip Kumar Sharma"
+        },
+        {
+          "id": "SEM3OUE4N0U3RkY",
+          "name": "Rajendra Pamula"
+        },
+        {
+          "id": "SEM3OThDOEZHRzk",
+          "name": "Devendra Singh Chauhan"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Information retrieval",
+        "Query optimization",
+        "Query language",
+        "Sargable",
+        "Web query classification",
+        "Semantic query",
+        "Web search query",
+        "RDF query language",
+        "Semantic computing",
+        "Ambiguity",
+        "Search engine",
+        "Semantic Web",
+        "Programming language"
+      ],
+      "doi": "10.1007/s12065-020-00554-x",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/s12065-020-00554-x",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Semantic approaches for query expansion",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Data Quality and Management",
+        "Data Management and Algorithms"
+      ],
+      "url": "https://doi.org/10.1007/s12065-020-00554-x",
+      "year": 2021
+    },
+    {
+      "abstract": "Searching repositories of existing source code for code snippets is a key task in software engineering. Over the years, many approaches to this problem have been proposed. One recent tool called NCS, takes in a natural language query and outputs relevant code snippets, often being able to correctly answer Stack Overflow questions. But what happens when the developer doesn't provide a query with a clear intent? What if shorter queries are used to demonstrate a more vague intent?",
+      "acemap_id": "ZDlHQ0JEOUZCQ0Y",
+      "authors": [
+        {
+          "id": "SEM3RkE4R0E5QTk",
+          "name": "Jason Liu"
+        },
+        {
+          "id": "SEM4OEJGRDdFOUc",
+          "name": "Seohyun Kim"
+        },
+        {
+          "id": "SEM3QzhDQkNHRTg",
+          "name": "Vijayaraghavan Murali"
+        },
+        {
+          "id": "SEM3Q0VBQjhHRjk",
+          "name": "Swarat Chaudhuri"
+        },
+        {
+          "id": "SEM4NzhHREM4OEY",
+          "name": "Satish Chandra"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Code (set theory)",
+        "Query expansion",
+        "Web search query",
+        "Information retrieval",
+        "Task (project management)",
+        "Source code",
+        "Key (lock)",
+        "Web query classification",
+        "Query language",
+        "Sargable",
+        "Query optimization",
+        "Programming language",
+        "Query by Example",
+        "Natural language",
+        "World Wide Web",
+        "Search engine",
+        "Artificial intelligence",
+        "Operating system",
+        "Set (abstract data type)",
+        "Management",
+        "Economics"
+      ],
+      "doi": "10.1145/3315508.3329975",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3315508.3329975",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Neural query expansion for code search",
+      "topics": [
+        "Software Engineering Research",
+        "Scientific Computing and Data Management",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3315508.3329975",
+      "year": 2019
+    },
+    {
+      "abstract": "We present a suite of query expansion methods that are based on word embeddings. Using Word2Vec's CBOW embedding approach, applied over the entire corpus on which search is performed, we select terms that are semantically related to the query. Our methods either use the terms to expand the original query or integrate them with the effective pseudo-feedback-based relevance model. In the former case, retrieval performance is significantly better than that of using only the query, and in the latter case the performance is significantly better than that of the relevance model.",
+      "acemap_id": "ZDlDQUVDOENCQzc",
+      "authors": [
+        {
+          "id": "SEM3RTdCQ0Q4QUM",
+          "name": "Saar Kuzi"
+        },
+        {
+          "id": "SEM3RDhCQ0Y4RUE",
+          "name": "Anna Shtok"
+        },
+        {
+          "id": "SEM3Qjg5ODdHN0I",
+          "name": "Oren Kurland"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Word2vec",
+        "Relevance feedback",
+        "Web search query",
+        "Sargable",
+        "Relevance (law)",
+        "Information retrieval",
+        "Web query classification",
+        "Query optimization",
+        "Word (group theory)",
+        "Query language",
+        "Word embedding",
+        "Embedding",
+        "Query by Example",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Search engine",
+        "Image retrieval",
+        "Mathematics",
+        "Geometry",
+        "Political science",
+        "Law",
+        "Image (mathematics)"
+      ],
+      "doi": "10.1145/2983323.2983876",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/2983323.2983876",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Query Expansion Using Word Embeddings",
+      "topics": [
+        "Topic Modeling",
+        "Web Data Mining and Analysis",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1145/2983323.2983876",
+      "year": 2016
+    },
+    {
+      "abstract": "Query expansion aims to mitigate the mismatch between the language used in a query and in a document. However, query expansion methods can suffer from introducing non-relevant information when expanding the query. To bridge this gap, inspired by recent advances in applying contextualized models like BERT to the document retrieval task, this paper proposes a novel query expansion model that leverages the strength of the BERT model to select relevant document chunks for expansion. In evaluation on the standard TREC Robust04 and GOV2 test collections, the proposed BERT-QE model significantly outperforms BERT-Large models.",
+      "acemap_id": "ZEE4NzlBRUZBQUE",
+      "authors": [
+        {
+          "id": "SEM3QjdFRDlGRkE",
+          "name": "Zhi Zheng"
+        },
+        {
+          "id": "SEM3OEVFRUNEQTk",
+          "name": "Kai Hui"
+        },
+        {
+          "id": "SEM4N0dGRkZEQUc",
+          "name": "Ben He"
+        },
+        {
+          "id": "SEM4NzdEOTdBNzc",
+          "name": "Xianpei Han"
+        },
+        {
+          "id": "SEM3QUJDQUQ5OTk",
+          "name": "Le Sun"
+        },
+        {
+          "id": "SEM3Q0dCRkdHRjg",
+          "name": "Andrew Yates"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Query optimization",
+        "Information retrieval",
+        "Sargable",
+        "Query language",
+        "Bridge (graph theory)",
+        "Task (project management)",
+        "Web search query",
+        "Web query classification",
+        "Search engine",
+        "Medicine",
+        "Management",
+        "Internal medicine",
+        "Economics"
+      ],
+      "doi": "10.18653/v1/2020.findings-emnlp.424",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2020.findings-emnlp.424",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "BERT-QE: Contextualized Query Expansion for Document Re-ranking",
+      "topics": [
+        "Topic Modeling",
+        "Semantic Web and Ontologies",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.18653/v1/2020.findings-emnlp.424",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4N0dEQTdFREQ",
+      "authors": [
+        {
+          "id": "SEM3QjlHQ0dFNzc",
+          "name": "Albert Gordo"
+        },
+        {
+          "id": "SEM3QUZHQUc4R0U",
+          "name": "Filip Radenović"
+        },
+        {
+          "id": "SEM3N0ZBN0dGRjc",
+          "name": "Tamara L. Berg"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Query optimization",
+        "Sargable",
+        "Web query classification",
+        "Discriminative model",
+        "Web search query",
+        "Query language",
+        "Information retrieval",
+        "Data mining",
+        "Artificial intelligence",
+        "Search engine"
+      ],
+      "doi": "10.1007/978-3-030-58604-1_11",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/978-3-030-58604-1_11",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "Attention-Based Query Expansion Learning",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-58604-1_11",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHODlFODg4RkM",
+      "authors": [
+        {
+          "id": "SEM3N0dHR0Y4R0M",
+          "name": "Hiteshwar Kumar Azad"
+        },
+        {
+          "id": "SEM3QjlHN0FBN0I",
+          "name": "Akshay Deepak"
+        }
+      ],
+      "concepts": [
+        "WordNet",
+        "Weighting",
+        "Query expansion",
+        "Computer science",
+        "Phrase",
+        "Information retrieval",
+        "Scheme (mathematics)",
+        "Artificial intelligence",
+        "Mathematics",
+        "Medicine",
+        "Mathematical analysis",
+        "Radiology"
+      ],
+      "doi": "10.1016/j.ins.2019.04.019",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.ins.2019.04.019",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "A new approach for query expansion using Wikipedia and WordNet",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1016/j.ins.2019.04.019",
+      "year": 2019
+    },
+    {
+      "abstract": "In Web discussions, which have become mainstream with COVID-19, the amount of information possessed and the level of understanding of the discussion differ among participants. As a result, some participants may not be able to speak up satisfactorily, and this can hinder consensus building in the discussion as a whole. Therefore, we develop an agent that automatically recommends information related to the discussion as information that facilitates participants to speak up. The agent first obtains necessary discussion data from on-going Web discussions. The information to be recommended is determined by real-time search. Query words for the search are generated using a pre-trained query-term-generation model. When selecting information to recommend from the information obtained in the search, a model that classifies the acquired information according to the discussion phase is used. The results of a discussion experiment in which an agent intervened in a Web-based discussion showed many results indicating the effectiveness of the agent, although there are some points that need to be improved. However, since the scale of the discussion experiment was small, it will be necessary to validate the agent in large-scale discussions in the future.",
+      "acemap_id": "ZEJBOEE5RkZFRjk",
+      "authors": [
+        {
+          "id": "SEM4OEE4RDk4REc",
+          "name": "Ryosuke Kinoshita"
+        },
+        {
+          "id": "SEM3ODhHRkJDOTc",
+          "name": "Shun Shiramatsu"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Mainstream",
+        "Web search query",
+        "Scale (ratio)",
+        "Information needs",
+        "Web query classification",
+        "World Wide Web",
+        "Search engine",
+        "Philosophy",
+        "Physics",
+        "Theology",
+        "Quantum mechanics"
+      ],
+      "doi": "10.1109/ica55837.2022.00011",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/ica55837.2022.00011",
+      "rank": 11,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.010655737705,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010655737705,
+      "title": "Agent for Recommending Information Relevant to Web-based Discussion by Generating Query Terms using GPT-3",
+      "topics": [
+        "Topic Modeling",
+        "Multi-Agent Systems and Negotiation",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.1109/ica55837.2022.00011",
+      "year": 2022
+    },
+    {
+      "abstract": "Pseudo-relevance feedback mechanisms, from Rocchio to the relevance models, have shown the usefulness of expanding and reweighting the users' initial queries using information occurring in an initial set of retrieved documents, known as the pseudo-relevant set. Recently, dense retrieval -- through the use of neural contextual language models such as BERT for analysing the documents' and queries' contents and computing their relevance scores -- has shown a promising performance on several information retrieval tasks still relying on the traditional inverted index for identifying documents relevant to a query. Two different dense retrieval families have emerged: the use of single embedded representations for each passage and query (e.g. using BERT's [CLS] token), or via multiple representations (e.g. using an embedding for each token of the query and document). In this work, we conduct the first study into the potential for multiple representation dense retrieval to be enhanced using pseudo-relevance feedback. In particular, based on the pseudo-relevant set of documents identified using a first-pass dense retrieval, we extract representative feedback embeddings (using KMeans clustering) -- while ensuring that these embeddings discriminate among passages (based on IDF) -- which are then added to the query representation. These additional feedback embeddings are shown to both enhance the effectiveness of a reranking as well as an additional dense retrieval operation. Indeed, experiments on the MSMARCO passage ranking dataset show that MAP can be improved by upto 26% on the TREC 2019 query set and 10% on the TREC 2020 query set by the application of our proposed ColBERT-PRF method on a ColBERT dense retrieval approach.",
+      "acemap_id": "ZEE4R0VCREJBNzg",
+      "authors": [
+        {
+          "id": "SEM4NzdCODhCRUI",
+          "name": "Xiao Wang"
+        },
+        {
+          "id": "SEM3Q0VEQkFDRDc",
+          "name": "Craig Macdonald"
+        },
+        {
+          "id": "SEM3OEZGR0JGQkE",
+          "name": "Nicola Tonellotto"
+        },
+        {
+          "id": "SEM3RUc3QkREN0E",
+          "name": "Iadh Ounis"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance (law)",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Relevance feedback",
+        "Security token",
+        "Set (abstract data type)",
+        "Query expansion",
+        "Representation (politics)",
+        "Result set",
+        "Cluster analysis",
+        "Document retrieval",
+        "Embedding",
+        "Data mining",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1145/3471158.3472250",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/3471158.3472250",
+      "rank": 12,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.010655737705,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010655737705,
+      "title": "Pseudo-Relevance Feedback for Multiple Representation Dense Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1145/3471158.3472250",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDk5QUFEQ0VHQjc",
+      "authors": [
+        {
+          "id": "SEM3OThGR0VGRkM",
+          "name": "Fei Cai"
+        },
+        {
+          "id": "SEM3QThCQUc5R0I",
+          "name": "Maarten de Rijke"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query optimization",
+        "Information retrieval",
+        "Sargable",
+        "Natural language processing",
+        "Query language",
+        "Web search query",
+        "Artificial intelligence",
+        "Search engine"
+      ],
+      "doi": "10.1016/j.ipm.2015.12.008",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.ipm.2015.12.008",
+      "rank": 13,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.010483870968,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010483870968,
+      "title": "Learning from homologous queries and semantically related terms for query auto completion",
+      "topics": [
+        "Topic Modeling",
+        "Semantic Web and Ontologies",
+        "Advanced Database Systems and Queries"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2015.12.008",
+      "year": 2016
+    },
+    {
+      "abstract": "Dense retrieval systems conduct first-stage retrieval using embedded representations and simple similarity metrics to match a query to documents. Its effectiveness depends on encoded embeddings to capture the semantics of queries and documents, a challenging task due to the shortness and ambiguity of search queries. This paper proposes ANCE-PRF, a new query encoder that uses pseudo relevance feedback (PRF) to improve query representations for dense retrieval. ANCE-PRF uses a BERT encoder that consumes the query and the top retrieved documents from a dense retrieval model, ANCE, and it learns to produce better query embeddings directly from relevance labels. It also keeps the document index unchanged to reduce overhead. ANCE-PRF significantly outperforms ANCE and other recent dense retrieval systems on several datasets. Analysis shows that the PRF encoder effectively captures the relevant and complementary information from PRF documents, while ignoring the noise with its learned attention mechanism.",
+      "acemap_id": "ZEE5ODdHREY5Qjg",
+      "authors": [
+        {
+          "id": "SEM3RURCREVBRkU",
+          "name": "HongChien Yu"
+        },
+        {
+          "id": "SEM4NzlBREFGRkE",
+          "name": "Chenyan Xiong"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Relevance feedback",
+        "Relevance (law)",
+        "Encoder",
+        "Overhead (engineering)",
+        "Similarity (geometry)",
+        "Query language",
+        "Document retrieval",
+        "Task (project management)",
+        "Semantics (computer science)",
+        "Ambiguity",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Programming language",
+        "Management",
+        "Political science",
+        "Law",
+        "Economics",
+        "Image (mathematics)",
+        "Operating system"
+      ],
+      "doi": "10.1145/3459637.3482124",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/3459637.3482124",
+      "rank": 14,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.010483870968,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010483870968,
+      "title": "Improving Query Representations for Dense Retrieval with Pseudo Relevance Feedback",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3459637.3482124",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHN0JFOEJDREY",
+      "authors": [
+        {
+          "id": "SEM3OEY3R0c5OUc",
+          "name": "Ahmet Arslan"
+        },
+        {
+          "id": "SEM3QzhBQkQ5OEI",
+          "name": "Bekir Taner Dinçer"
+        }
+      ],
+      "concepts": [
+        "Weighting",
+        "Computer science",
+        "Robustness (evolution)",
+        "Information retrieval",
+        "Query expansion",
+        "Statistic",
+        "Term (time)",
+        "Data mining",
+        "Information needs",
+        "Term Discrimination",
+        "Search engine",
+        "Web search query",
+        "Statistics",
+        "Mathematics",
+        "Concept search",
+        "Medicine",
+        "Physics",
+        "Radiology",
+        "Quantum mechanics",
+        "World Wide Web",
+        "Biochemistry",
+        "Chemistry",
+        "Gene"
+      ],
+      "doi": "10.1007/s10791-018-9347-9",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10791-018-9347-9",
+      "rank": 15,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.010317460317,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010317460317,
+      "title": "A selective approach to index term weighting for robust information retrieval based on the frequency distributions of query terms",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Data Management and Algorithms",
+        "Recommender Systems and Techniques"
+      ],
+      "url": "https://doi.org/10.1007/s10791-018-9347-9",
+      "year": 2018
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3QUU3RkI4Q0I",
+      "authors": [
+        {
+          "id": "SEM4NzdEQkE3Qzg",
+          "name": "Junmei Wang"
+        },
+        {
+          "id": "SEM4NzhFOUVHQjc",
+          "name": "Min Pan"
+        },
+        {
+          "id": "SEM3QUdENzk4R0I",
+          "name": "Tingting He"
+        },
+        {
+          "id": "SEM3N0JDRzdDRUE",
+          "name": "Xiang Huang"
+        },
+        {
+          "id": "SEM4NzdBRzdCOEE",
+          "name": "Xueyan Wang"
+        },
+        {
+          "id": "SEM3N0FFQ0M4ODk",
+          "name": "Xinhui Tu"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance feedback",
+        "Information retrieval",
+        "Relevance (law)",
+        "Matching (statistics)",
+        "Semantic matching",
+        "Encoder",
+        "Semantic similarity",
+        "Representation (politics)",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Mathematics",
+        "Statistics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Operating system",
+        "Politics"
+      ],
+      "doi": "10.1016/j.ipm.2020.102342",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.ipm.2020.102342",
+      "rank": 16,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.010317460317,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010317460317,
+      "title": "A Pseudo-relevance feedback framework combining relevance matching and semantic matching for information retrieval",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2020.102342",
+      "year": 2020
+    },
+    {
+      "abstract": "We present in this paper a novel denoising training method to speedup DETR (DEtection TRansformer) training and offer a deepened understanding of the slow convergence issue of DETR-like methods. We show that the slow convergence results from the instability of bipartite graph matching which causes inconsistent optimization goals in early training stages. To address this issue, except for the Hungarian loss, our method additionally feeds ground-truth bounding boxes with noises into Transformer decoder and trains the model to reconstruct the original boxes, which effectively reduces the bipartite graph matching difficulty and leads to a faster convergence. Our method is universal and can be easily plugged into any DETR-like methods by adding dozens of lines of code to achieve a remarkable improvement. As a result, our DN-DETR results in a remarkable improvement (+1.9AP) under the same setting and achieves the best result (AP 43.4 and 48.6 with 12 and 50 epochs of training respectively) among DETR-like methods with ResNet-50 backbone. Compared with the baseline under the same setting, DN-DETR achieves comparable performance with 50% training epochs. Code is available at https://github.com/FengLi-ust/DN-DETR.",
+      "acemap_id": "ZEJBODlBODlDRkY",
+      "authors": [
+        {
+          "id": "SEM4NzdFRkQ3N0U",
+          "name": "Feng Li"
+        },
+        {
+          "id": "SEM4NzdBR0RGOEE",
+          "name": "Hao Zhang"
+        },
+        {
+          "id": "SEM4OEM3RURFRkE",
+          "name": "Shilong Liu"
+        },
+        {
+          "id": "SEM4OEM3RUREOTk",
+          "name": "Jian Guo"
+        },
+        {
+          "id": "SEM3OThBQ0U3REM",
+          "name": "Lionel M. Ni"
+        },
+        {
+          "id": "SEM4NzdCQUFGOUI",
+          "name": "Lei Zhang"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Bipartite graph",
+        "Matching (statistics)",
+        "Data mining",
+        "Graph",
+        "Artificial intelligence",
+        "Theoretical computer science",
+        "Mathematics",
+        "Statistics"
+      ],
+      "doi": "10.1109/cvpr52688.2022.01325",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/cvpr52688.2022.01325",
+      "rank": 17,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.01015625,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01015625,
+      "title": "DN-DETR: Accelerate DETR Training by Introducing Query DeNoising",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Network Packet Processing and Optimization",
+        "Machine Learning and Data Classification"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52688.2022.01325",
+      "year": 2022
+    },
+    {
+      "abstract": "Pseudo-relevance feedback mechanisms, from Rocchio to the relevance models, have shown the usefulness of expanding and reweighting the users’ initial queries using information occurring in an initial set of retrieved documents, known as the pseudo-relevant set. Recently, dense retrieval – through the use of neural contextual language models such as BERT for analysing the documents’ and queries’ contents and computing their relevance scores – has shown a promising performance on several information retrieval tasks still relying on the traditional inverted index for identifying documents relevant to a query. Two different dense retrieval families have emerged: the use of single embedded representations for each passage and query, e.g., using BERT’s [CLS] token, or via multiple representations, e.g., using an embedding for each token of the query and document (exemplified by ColBERT). In this work, we conduct the first study into the potential for multiple representation dense retrieval to be enhanced using pseudo-relevance feedback and present our proposed approach ColBERT-PRF. In particular, based on the pseudo-relevant set of documents identified using a first-pass dense retrieval, ColBERT-PRF extracts the representative feedback embeddings from the document embeddings of the pseudo-relevant set. Among the representative feedback embeddings, the embeddings that most highly discriminate among documents are employed as the expansion embeddings, which are then added to the original query representation. We show that these additional expansion embeddings both enhance the effectiveness of a reranking of the initial query results as well as an additional dense retrieval operation. Indeed, experiments on the MSMARCO passage ranking dataset show that MAP can be improved by up to 26% on the TREC 2019 query set and 10% on the TREC 2020 query set by the application of our proposed ColBERT-PRF method on a ColBERT dense retrieval approach.We further validate the effectiveness of our proposed pseudo-relevance feedback technique for a dense retrieval model on MSMARCO document ranking and TREC Robust04 document ranking tasks. For instance, ColBERT-PRF exhibits up to 21% and 14% improvement in MAP over the ColBERT E2E model on the MSMARCO document ranking TREC 2019 and TREC 2020 query sets, respectively. Additionally, we study the effectiveness of variants of the ColBERT-PRF model with different weighting methods. Finally, we show that ColBERT-PRF can be made more efficient, attaining up to 4.54× speedup over the default ColBERT-PRF model, and with little impact on effectiveness, through the application of approximate scoring and different clustering methods.",
+      "acemap_id": "ZEJBN0dER0ZBQTk",
+      "authors": [
+        {
+          "id": "SEM4NzdCODhCRUI",
+          "name": "Xiao Wang"
+        },
+        {
+          "id": "SEM3Q0VEQkFDRDc",
+          "name": "Craig Macdonald"
+        },
+        {
+          "id": "SEM3OEZGR0JGQkE",
+          "name": "Nicola Tonellotto"
+        },
+        {
+          "id": "SEM3RUc3QkREN0E",
+          "name": "Iadh Ounis"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance (law)",
+        "Relevance feedback",
+        "Information retrieval",
+        "Security token",
+        "Set (abstract data type)",
+        "Query expansion",
+        "Representation (politics)",
+        "Embedding",
+        "Document retrieval",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Computer security",
+        "Politics",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1145/3572405",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/3572405",
+      "rank": 18,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.01015625,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01015625,
+      "title": "ColBERT-PRF: Semantic Pseudo-Relevance Feedback for Dense Passage and Document Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3572405",
+      "year": 2022
+    },
+    {
+      "abstract": "The goal of a decision-based adversarial attack on a trained model is to generate adversarial examples based solely on observing output labels returned by the targeted model. We develop HopSkipJumpAttack, a family of algorithms based on a novel estimate of the gradient direction using binary information at the decision boundary. The proposed family includes both untargeted and targeted attacks optimized for ℓ and ℓ <sub xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">∞</sub> similarity metrics respectively. Theoretical analysis is provided for the proposed algorithms and the gradient direction estimate. Experiments show HopSkipJumpAttack requires significantly fewer model queries than several state-of-the-art decision-based adversarial attacks. It also achieves competitive performance in attacking several widely-used defense mechanisms.",
+      "acemap_id": "ZEE3OENEOUNCQUQ",
+      "authors": [
+        {
+          "id": "SEM4NzdERENEQzk",
+          "name": "Jianbo Chen"
+        },
+        {
+          "id": "SEM3QkdGODlDOUU",
+          "name": "Michael I. Jordan"
+        },
+        {
+          "id": "SEM3QUZBRUdDRDk",
+          "name": "Martin J. Wainwright"
+        }
+      ],
+      "concepts": [
+        "Adversarial system",
+        "Computer science",
+        "Similarity (geometry)",
+        "Decision boundary",
+        "Boundary (topology)",
+        "Binary number",
+        "Artificial intelligence",
+        "State (computer science)",
+        "Data mining",
+        "Machine learning",
+        "Algorithm",
+        "Mathematics",
+        "Image (mathematics)",
+        "Support vector machine",
+        "Mathematical analysis",
+        "Arithmetic"
+      ],
+      "doi": "10.1109/sp40000.2020.00045",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/sp40000.2020.00045",
+      "rank": 19,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.01,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01,
+      "title": "HopSkipJumpAttack: A Query-Efficient Decision-Based Attack",
+      "topics": [
+        "Adversarial Robustness in Machine Learning",
+        "Domain Adaptation and Few-Shot Learning",
+        "Anomaly Detection Techniques and Applications"
+      ],
+      "url": "https://doi.org/10.1109/sp40000.2020.00045",
+      "year": 2020
+    },
+    {
+      "abstract": "Pseudo-relevance feedback assumes that most frequent terms in the pseudo-feedback documents are useful for the retrieval. In this study, we re-examine this assumption and show that it does not hold in reality - many expansion terms identified in traditional approaches are indeed unrelated to the query and harmful to the retrieval. We also show that good expansion terms cannot be distinguished from bad ones merely on their distributions in the feedback documents and in the whole collection. We then propose to integrate a term classification process to predict the usefulness of expansion terms. Multiple additional features can be integrated in this process. Our experiments on three TREC collections show that retrieval effectiveness can be much improved when term classification is used. In addition, we also demonstrate that good terms should be identified directly according to their possible impact on the retrieval effectiveness, i.e. using supervised learning, instead of unsupervised learning.",
+      "acemap_id": "ZDk4N0I3QkdDODc",
+      "authors": [
+        {
+          "id": "SEM4ODdERDc5QUU",
+          "name": "Guihong Cao"
+        },
+        {
+          "id": "SEM3OEZHRUU4RkE",
+          "name": "Jian‐Yun Nie"
+        },
+        {
+          "id": "SEM3QkU5QUFBRTg",
+          "name": "Jianfeng Gao"
+        },
+        {
+          "id": "SEM3RjhHOUNHQ0Q",
+          "name": "Stephen Robertson"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Relevance (law)",
+        "Computer science",
+        "Term (time)",
+        "Query expansion",
+        "Process (computing)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Machine learning",
+        "Image retrieval",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Physics",
+        "Quantum mechanics",
+        "Operating system"
+      ],
+      "doi": "10.1145/1390334.1390377",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/1390334.1390377",
+      "rank": 20,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.01,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01,
+      "title": "Selecting good expansion terms for pseudo-relevance feedback",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Image Retrieval and Classification Techniques",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1145/1390334.1390377",
+      "year": 2008
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4QUE5REQ5ODg",
+      "authors": [
+        {
+          "id": "SEM3RkE5QkZDQ0E",
+          "name": "Imran Rasheed"
+        },
+        {
+          "id": "SEM3QkI3N0dHOEE",
+          "name": "Haider Banka"
+        },
+        {
+          "id": "SEM3OEM5OEY5QkI",
+          "name": "Hamaid Mahmood Khan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Relevance feedback",
+        "Query optimization",
+        "Boosting (machine learning)",
+        "Web search query",
+        "Sargable",
+        "Web query classification",
+        "Data mining",
+        "Information retrieval",
+        "Term (time)",
+        "Relevance (law)",
+        "Algorithm",
+        "Search engine",
+        "Artificial intelligence",
+        "Image retrieval",
+        "Image (mathematics)",
+        "Physics",
+        "Quantum mechanics",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1007/s10462-021-09972-4",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10462-021-09972-4",
+      "rank": 21,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009848484848,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009848484848,
+      "title": "Pseudo-relevance feedback based query expansion using boosting algorithm",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Data Management and Algorithms",
+        "Image Retrieval and Classification Techniques"
+      ],
+      "url": "https://doi.org/10.1007/s10462-021-09972-4",
+      "year": 2021
+    },
+    {
+      "abstract": "In this paper, we propose a novel query design for the transformer-based object detection. In previous transformer-based detectors, the object queries are a set of learned embeddings. However, each learned embedding does not have an explicit physical meaning and we cannot explain where it will focus on. It is difficult to optimize as the prediction slot of each object query does not have a specific mode. In other words, each object query will not focus on a specific region. To solve these problems, in our query design, object queries are based on anchor points, which are widely used in CNN-based detectors. So each object query focuses on the objects near the anchor point. Moreover, our query design can predict multiple objects at one position to solve the difficulty: ``one region, multiple objects''. In addition, we design an attention variant, which can reduce the memory cost while achieving similar or better performance than the standard attention in DETR. Thanks to the query design and the attention variant, the proposed detector that we called Anchor DETR, can achieve better performance and run faster than the DETR with 10x fewer training epochs. For example, it achieves 44.2 AP with 19 FPS on the MSCOCO dataset when using the ResNet50-DC5 feature for training 50 epochs. Extensive experiments on the MSCOCO benchmark prove the effectiveness of the proposed methods. Code is available at https://github.com/megvii-research/AnchorDETR.",
+      "acemap_id": "ZEE4R0c3R0FDQzk",
+      "authors": [
+        {
+          "id": "SEM4NzdFREFDN0c",
+          "name": "Ying‐Ming Wang"
+        },
+        {
+          "id": "SEM4NzdBRDlCREM",
+          "name": "Xiangyu Zhang"
+        },
+        {
+          "id": "SEM4N0E3RzdHRkI",
+          "name": "Tong Yang"
+        },
+        {
+          "id": "SEM4NzdFRkM3OEM",
+          "name": "Jian Sun"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Transformer",
+        "Benchmark (surveying)",
+        "Query optimization",
+        "Detector",
+        "Query expansion",
+        "Object detection",
+        "Set (abstract data type)",
+        "Object (grammar)",
+        "Sargable",
+        "Data mining",
+        "Focus (optics)",
+        "Embedding",
+        "Query language",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Web search query",
+        "Pattern recognition (psychology)",
+        "Search engine",
+        "Programming language",
+        "Telecommunications",
+        "Physics",
+        "Geodesy",
+        "Quantum mechanics",
+        "Voltage",
+        "Optics",
+        "Geography"
+      ],
+      "doi": "10.1609/aaai.v36i3.20158",
+      "in_original_top_results": false,
+      "key": "doi:10.1609/aaai.v36i3.20158",
+      "rank": 22,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.009848484848,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009848484848,
+      "title": "Anchor DETR: Query Design for Transformer-Based Detector",
+      "topics": [
+        "Advanced Neural Network Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1609/aaai.v36i3.20158",
+      "year": 2022
+    },
+    {
+      "abstract": "Search engines store users' queries in a query log for performing personalized information retrieval. However, query logs cause privacy concerns and reveal a lot of information about individuals if used against them. Private web search (PWS) provides a privacy-preserving information retrieval (IR) facility which allows users to retrieve information from an IR system without revealing true search queries. Current PWS techniques that are explored in the domain of web search are query obfuscation-based private web search (OB-PWS). These techniques achieve web privacy by injecting cover queries into the user profiles. However, existing OB-PWS techniques submit true queries along with cover queries and achieve query obfuscation in an isolated manner without considering the similarity between consecutive queries. In this article, we propose a proxy-terms based query obfuscation technique that allows users to retrieve information from an IR system through proxy queries without submitting true queries. IR system automatically generates cover queries and true queries from the proxy queries and cannot differentiate whether the user is trying to retrieve information for the cover queries or true query. We analyzed the effectiveness of the proposed technique on test queries, and develop a similarity metric for testing the accuracy of the proposed technique. Promising results of experiments confirm the effectiveness of the proposed technique.",
+      "acemap_id": "ZEI5ODdGQUREODg",
+      "authors": [
+        {
+          "id": "SEM3OEY3N0Q4REE",
+          "name": "Shariq Bashir"
+        },
+        {
+          "id": "SEM4ODc4Rzc4OTk",
+          "name": "Daphne Teck Ching Lai"
+        },
+        {
+          "id": "SEM3N0VFRjhGQ0Q",
+          "name": "Owais Ahmed Malik"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Obfuscation",
+        "Web search query",
+        "Proxy (statistics)",
+        "Query optimization",
+        "Web query classification",
+        "Information retrieval",
+        "Data mining",
+        "Search engine",
+        "Computer security",
+        "Machine learning"
+      ],
+      "doi": "10.1109/access.2022.3149929",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/access.2022.3149929",
+      "rank": 23,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.009701492537,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009701492537,
+      "title": "Proxy-Terms Based Query Obfuscation Technique for Private Web Search",
+      "topics": [
+        "Web Data Mining and Analysis",
+        "Internet Traffic Analysis and Secure E-voting",
+        "Spam and Phishing Detection"
+      ],
+      "url": "https://doi.org/10.1109/access.2022.3149929",
+      "year": 2022
+    },
+    {
+      "abstract": "In information retrieval, pseudo-relevance feedback (PRF) refers to a strategy for updating the query model using the top retrieved documents. PRF has been proven to be highly effective in improving the retrieval performance. In this paper, we look at the PRF task as a recommendation problem: the goal is to recommend a number of terms for a given query along with weights, such that the final weights of terms in the updated query model better reflect the terms' contributions in the query. To do so, we propose RFMF, a PRF framework based on matrix factorization which is a state-of-the-art technique in collaborative recommender systems. Our purpose is to predict the weight of terms that have not appeared in the query and matrix factorization techniques are used to predict these weights. In RFMF, we first create a matrix whose elements are computed using a weight function that shows how much a term discriminates the query or the top retrieved documents from the collection. Then, we re-estimate the created matrix using a matrix factorization technique. Finally, the query model is updated using the re-estimated matrix. RFMF is a general framework that can be employed with any retrieval model. In this paper, we implement this framework for two widely used document retrieval frameworks: language modeling and the vector space model. Extensive experiments over several TREC collections demonstrate that the RFMF framework significantly outperforms competitive baselines. These results indicate the potential of using other recommendation techniques in this task.",
+      "acemap_id": "ZDlDQUc4N0I4QTc",
+      "authors": [
+        {
+          "id": "SEM4NzhCQ0VFOEE",
+          "name": "Hamed Zamani"
+        },
+        {
+          "id": "SEM3REc5QUFDRjc",
+          "name": "Javid Dadashkarimi"
+        },
+        {
+          "id": "SEM3Q0NCR0JCOUY",
+          "name": "Azadeh Shakery"
+        },
+        {
+          "id": "SEM4N0NEQ0dER0Y",
+          "name": "W. Bruce Croft"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Relevance feedback",
+        "Matrix decomposition",
+        "Query expansion",
+        "Information retrieval",
+        "Recommender system",
+        "Relevance (law)",
+        "Vector space model",
+        "Term (time)",
+        "Factorization",
+        "Task (project management)",
+        "Matrix (chemical analysis)",
+        "Data mining",
+        "Artificial intelligence",
+        "Algorithm",
+        "Image retrieval",
+        "Physics",
+        "Materials science",
+        "Management",
+        "Quantum mechanics",
+        "Composite material",
+        "Political science",
+        "Law",
+        "Economics",
+        "Image (mathematics)",
+        "Eigenvalues and eigenvectors"
+      ],
+      "doi": "10.1145/2983323.2983844",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/2983323.2983844",
+      "rank": 24,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009701492537,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009701492537,
+      "title": "Pseudo-Relevance Feedback Based on Matrix Factorization",
+      "topics": [
+        "Recommender Systems and Techniques",
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1145/2983323.2983844",
+      "year": 2016
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE5NzlHOUdHOTc",
+      "authors": [
+        {
+          "id": "SEM4NzhFOUVHQjc",
+          "name": "Min Pan"
+        },
+        {
+          "id": "SEM4NzdEQkE3Qzg",
+          "name": "Junmei Wang"
+        },
+        {
+          "id": "SEM3NzdCN0dCQUc",
+          "name": "Jimmy Xiangji Huang"
+        },
+        {
+          "id": "SEM3RTdHREVEQkI",
+          "name": "Angela J. Huang"
+        },
+        {
+          "id": "SEM4NzhFRUNGRjk",
+          "name": "Qi Chen"
+        },
+        {
+          "id": "SEM4NzhCREdEQUE",
+          "name": "Jinguang Chen"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Sentence",
+        "Encoder",
+        "Semantics (computer science)",
+        "Natural language processing",
+        "Probabilistic logic",
+        "ENCODE",
+        "Relevance (law)",
+        "Artificial intelligence",
+        "Query expansion",
+        "Information retrieval",
+        "Term (time)",
+        "Relevance feedback",
+        "Biochemistry",
+        "Chemistry",
+        "Political science",
+        "Law",
+        "Gene",
+        "Programming language",
+        "Operating system",
+        "Physics",
+        "Image retrieval",
+        "Quantum mechanics",
+        "Image (mathematics)"
+      ],
+      "doi": "10.1016/j.ipm.2021.102734",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.ipm.2021.102734",
+      "rank": 25,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009558823529,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009558823529,
+      "title": "A probabilistic framework for integrating sentence-level semantics via BERT into pseudo-relevance feedback",
+      "topics": [
+        "Topic Modeling",
+        "Text and Document Classification Technologies",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2021.102734",
+      "year": 2021
+    },
+    {
+      "abstract": "This paper focuses on temporal localization of actions in untrimmed videos. Existing methods typically train classifiers for a pre-defined list of actions and apply them in a sliding window fashion. However, activities in the wild consist of a wide combination of actors, actions and objects; it is difficult to design a proper activity list that meets users' needs. We propose to localize activities by natural language queries. Temporal Activity Localization via Language (TALL) is challenging as it requires: (1) suitable design of text and video representations to allow cross-modal matching of actions and language queries; (2) ability to locate actions accurately given features from sliding windows of limited granularity. We propose a novel Cross-modal Temporal Regression Localizer (CTRL) to jointly model text query and video clips, output alignment scores and action boundary regression results for candidate clips. Lor evaluation, we adopt TaCoS dataset, and build a new dataset for this task on top of Charades by adding sentence temporal annotations, called Charades-STA. We also build complex sentence queries in Charades-STA for test. Experimental results show that CTRL outperforms previous methods significantly on both datasets.",
+      "acemap_id": "ZDlHREI3RkdHRjg",
+      "authors": [
+        {
+          "id": "SEM4N0I5ODk5OEQ",
+          "name": "Jiyang Gao"
+        },
+        {
+          "id": "SEM4NzdFOTk5QUU",
+          "name": "Chen Sun"
+        },
+        {
+          "id": "SEM3OUc4RjhGQkI",
+          "name": "Zhenheng Yang"
+        },
+        {
+          "id": "SEM3RjdBRkNBODg",
+          "name": "Ram Nevatia"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Sentence",
+        "Task (project management)",
+        "Matching (statistics)",
+        "Artificial intelligence",
+        "CLIPS",
+        "Modal",
+        "Sliding window protocol",
+        "Granularity",
+        "Natural language processing",
+        "Natural language",
+        "Window (computing)",
+        "Mathematics",
+        "Statistics",
+        "Chemistry",
+        "Management",
+        "Polymer chemistry",
+        "Economics",
+        "Operating system"
+      ],
+      "doi": "10.1109/iccv.2017.563",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/iccv.2017.563",
+      "rank": 26,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.009558823529,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009558823529,
+      "title": "TALL: Temporal Activity Localization via Language Query",
+      "topics": [
+        "Human Pose and Action Recognition",
+        "Multimodal Machine Learning Applications",
+        "Video Analysis and Summarization"
+      ],
+      "url": "https://doi.org/10.1109/iccv.2017.563",
+      "year": 2017
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4QzhEOTdBODc",
+      "authors": [
+        {
+          "id": "SEM3RURCREVBRkU",
+          "name": "HongChien Yu"
+        },
+        {
+          "id": "SEM3RDlEQUFFQUQ",
+          "name": "Zhuyun Dai"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Transformer",
+        "Relevance feedback",
+        "Probabilistic logic",
+        "Graph",
+        "Theoretical computer science",
+        "Artificial intelligence",
+        "Electrical engineering",
+        "Voltage",
+        "Engineering",
+        "Image (mathematics)",
+        "Image retrieval"
+      ],
+      "doi": "10.1007/978-3-030-72240-1_46",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/978-3-030-72240-1_46",
+      "rank": 27,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009420289855,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009420289855,
+      "title": "PGT: Pseudo Relevance Feedback Using a Graph-Based Transformer",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Image and Video Retrieval Techniques",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-72240-1_46",
+      "year": 2021
+    },
+    {
+      "abstract": "Predicting the future trajectories of surrounding agents is essential for autonomous vehicles to operate safely. This paper presents QCNet, a modeling framework toward pushing the boundaries of trajectory prediction. First, we identify that the agent-centric modeling scheme used by existing approaches requires re-normalizing and re-encoding the input whenever the observation window slides forward, leading to redundant computations during online prediction. To overcome this limitation and achieve faster inference, we introduce a query-centric paradigm for scene encoding, which enables the reuse of past computations by learning representations independent of the global spacetime coordinate system. Sharing the invariant scene features among all target agents further allows the parallelism of multi-agent trajectory decoding. Second, even given rich encodings of the scene, existing decoding strategies struggle to capture the multimodality inherent in agents' future behavior, especially when the prediction horizon is long. To tackle this challenge, we first employ anchor-free queries to generate trajectory proposals in a recurrent fashion, which allows the model to utilize different scene contexts when decoding waypoints at different horizons. A refinement module then takes the trajectory proposals as anchors and leverages anchor-based queries to refine the trajectories further. By supplying adaptive and high-quality anchors to the refinement module, our query-based decoder can better deal with the multimodality in the output of trajectory prediction. Our approach ranks 1 <sup xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">st</sup> on Argoverse 1 and Argoverse 2 motion forecasting benchmarks, outperforming all methods on all main metrics by a large margin. Meanwhile, our model can achieve streaming scene encoding and parallel multi-agent decoding thanks to the query-centric design ethos.",
+      "acemap_id": "ZEJBRkQ3RURERTk",
+      "authors": [
+        {
+          "id": "SEM3QkI4OURDRkM",
+          "name": "Zikang Zhou"
+        },
+        {
+          "id": "SEM4NzdBQ0Q5Rzg",
+          "name": "Jianping Wang"
+        },
+        {
+          "id": "SEM4ODlHRkNCN0I",
+          "name": "Yung–Hui Li"
+        },
+        {
+          "id": "SEM3N0dBODlHRzc",
+          "name": "Yu–Kai Huang"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Trajectory",
+        "Decoding methods",
+        "Encoding (memory)",
+        "Inference",
+        "Computation",
+        "Artificial intelligence",
+        "Theoretical computer science",
+        "Algorithm",
+        "Physics",
+        "Astronomy"
+      ],
+      "doi": "10.1109/cvpr52729.2023.01713",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/cvpr52729.2023.01713",
+      "rank": 28,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.009420289855,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009420289855,
+      "title": "Query-Centric Trajectory Prediction",
+      "topics": [
+        "Autonomous Vehicle Technology and Safety",
+        "Time Series Analysis and Forecasting",
+        "Traffic and Road Safety"
+      ],
+      "url": "https://doi.org/10.1109/cvpr52729.2023.01713",
+      "year": 2023
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4REJBRkU3Qzk",
+      "authors": [
+        {
+          "id": "SEM3Q0ZGRzg4QkI",
+          "name": "Avi Arampatzis"
+        },
+        {
+          "id": "SEM3QkY4N0FDRDc",
+          "name": "Georgios Peikos"
+        },
+        {
+          "id": "SEM3OEQ3Qjg3OEE",
+          "name": "Symeon Symeonidis"
+        }
+      ],
+      "concepts": [
+        "Relevance feedback",
+        "Computer science",
+        "Query optimization",
+        "Query expansion",
+        "Relevance (law)",
+        "Pipeline (software)",
+        "Set (abstract data type)",
+        "Data mining",
+        "Contrast (vision)",
+        "Web search query",
+        "Information retrieval",
+        "Grid",
+        "Search engine",
+        "Artificial intelligence",
+        "Mathematics",
+        "Image retrieval",
+        "Geometry",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.1007/s10791-021-09393-5",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10791-021-09393-5",
+      "rank": 29,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "to_label": "pseudo relevance feedback",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          },
+          "keyword": "pseudo relevance feedback",
+          "kind": "narrower",
+          "rrf_contribution": 0.009285714286,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009285714286,
+      "title": "Pseudo relevance feedback optimization",
+      "topics": [
+        "Web Data Mining and Analysis",
+        "Semantic Web and Ontologies",
+        "Data Management and Algorithms"
+      ],
+      "url": "https://doi.org/10.1007/s10791-021-09393-5",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5Q0M4N0NBQ0c",
+      "authors": [],
+      "concepts": [
+        "Glossary",
+        "Orthodontics",
+        "Dentistry",
+        "Computer science",
+        "Medicine",
+        "Linguistics",
+        "Philosophy"
+      ],
+      "doi": "10.1016/j.prosdent.2016.12.001",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.prosdent.2016.12.001",
+      "rank": 30,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+          "graph_evidence": {
+            "from_label": "query expansion",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "to_label": "query terms",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          },
+          "keyword": "query terms",
+          "kind": "narrower",
+          "rrf_contribution": 0.009285714286,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009285714286,
+      "title": "The Glossary of Prosthodontic Terms",
+      "topics": [
+        "Medical and Biological Sciences"
+      ],
+      "url": "https://doi.org/10.1016/j.prosdent.2016.12.001",
+      "year": 2017
+    }
+  ],
+  "baseline": [
+    {
+      "abstract": "",
+      "acemap_id": "ZDlFQjhBN0U3Nzk",
+      "authors": [
+        {
+          "id": "SEM3N0dHR0Y4R0M",
+          "name": "Hiteshwar Kumar Azad"
+        },
+        {
+          "id": "SEM3QjlHN0FBN0I",
+          "name": "Akshay Deepak"
+        }
+      ],
+      "concepts": [
+        "Clef",
+        "Query expansion",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Computer science",
+        "Weighting",
+        "The Internet",
+        "Field (mathematics)",
+        "Web search query",
+        "Web query classification",
+        "World Wide Web",
+        "Query language",
+        "Search engine",
+        "Mathematics",
+        "Management",
+        "Radiology",
+        "Medicine",
+        "Pure mathematics",
+        "Economics",
+        "Task (project management)"
+      ],
+      "doi": "10.1016/j.ipm.2019.05.009",
+      "key": "doi:10.1016/j.ipm.2019.05.009",
+      "rank": 1,
+      "title": "Query expansion techniques for information retrieval: A survey",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2019.05.009",
+      "year": 2019
+    },
+    {
+      "abstract": "This paper introduces a simple yet effective query expansion approach, denoted as query2doc, to improve both sparse and dense retrieval systems. The proposed method first generates pseudo-documents by few-shot prompting large language models (LLMs), and then expands the query with generated pseudo documents. LLMs are trained on web-scale text corpora and are adept at knowledge memorization. The pseudo-documents from LLMs often contain highly relevant information that can aid in query disambiguation and guide the retrievers. Experimental results demonstrate that query2doc boosts the performance of BM25 by 3% to 15% on ad-hoc IR datasets, such as MS-MARCO and TREC DL, without any model fine-tuning. Furthermore, our method also benefits state-of-the-art dense retrievers in terms of both in-domain and out-of-domain results.",
+      "acemap_id": "ZEJBRkdDOTdFQ0Y",
+      "authors": [
+        {
+          "id": "SEM4NzdCQ0RCRzc",
+          "name": "Liang Wang"
+        },
+        {
+          "id": "SEM4NzdERjdHR0E",
+          "name": "Nan Yang"
+        },
+        {
+          "id": "SEM3OEJERDlHQkU",
+          "name": "Furu Wei"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Query language",
+        "Domain (mathematical analysis)",
+        "Memorization",
+        "Language model",
+        "Natural language processing",
+        "Simple (philosophy)",
+        "Artificial intelligence",
+        "Web search query",
+        "Search engine",
+        "Linguistics",
+        "Mathematical analysis",
+        "Philosophy",
+        "Mathematics",
+        "Epistemology"
+      ],
+      "doi": "10.18653/v1/2023.emnlp-main.585",
+      "key": "doi:10.18653/v1/2023.emnlp-main.585",
+      "rank": 2,
+      "title": "Query2doc: Query Expansion with Large Language Models",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.585",
+      "year": 2023
+    },
+    {
+      "abstract": "One technique to improve the retrieval effectiveness of a search engine is to expand documents with terms that are related or representative of the documents' content.From the perspective of a question answering system, this might comprise questions the document can potentially answer. Following this observation, we propose a simple method that predicts which queries will be issued for a given document and then expands it with those predictions with a vanilla sequence-to-sequence model, trained using datasets consisting of pairs of query and relevant documents. By combining our method with a highly-effective re-ranking component, we achieve the state of the art in two retrieval tasks. In a latency-critical regime, retrieval results alone (without re-ranking) approach the effectiveness of more computationally expensive neural re-rankers but are much faster.",
+      "acemap_id": "ZDlHQUU3QUQ3Qzg",
+      "authors": [
+        {
+          "id": "SEM3QTdEQkU5Rjg",
+          "name": "Rodrigo Nogueira"
+        },
+        {
+          "id": "SEM4NzhGRERENzg",
+          "name": "Wei Yang"
+        },
+        {
+          "id": "SEM3RjlHR0VHRUM",
+          "name": "Jimmy Lin"
+        },
+        {
+          "id": "SEM3Rzg4RUNFRkM",
+          "name": "Kyunghyun Cho"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Information retrieval",
+        "Query expansion",
+        "Document retrieval",
+        "Perspective (graphical)",
+        "Search engine",
+        "Sequence (biology)",
+        "Question answering",
+        "Simple (philosophy)",
+        "Data mining",
+        "Artificial intelligence",
+        "Philosophy",
+        "Epistemology",
+        "Biology",
+        "Genetics"
+      ],
+      "doi": "10.48550/arxiv.1904.08375",
+      "key": "doi:10.48550/arxiv.1904.08375",
+      "rank": 3,
+      "title": "Document Expansion by Query Prediction",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1904.08375",
+      "year": 2019
+    },
+    {
+      "abstract": "The relative ineffectiveness of information retrieval systems is largely caused by the inaccuracy with which a query formed by a few keywords models the actual user information need. One well known method to overcome this limitation is automatic query expansion (AQE), whereby the user’s original query is augmented by new features with a similar meaning. AQE has a long history in the information retrieval community but it is only in the last years that it has reached a level of scientific and experimental maturity, especially in laboratory settings such as TREC. This survey presents a unified view of a large number of recent approaches to AQE that leverage various data sources and employ very different principles and techniques. The following questions are addressed. Why is query expansion so important to improve search effectiveness? What are the main steps involved in the design and implementation of an AQE component? What approaches to AQE are available and how do they compare? Which issues must still be resolved before AQE becomes a standard component of large operational information retrieval systems (e.g., search engines)?",
+      "acemap_id": "ZDhHR0FERzk4REM",
+      "authors": [
+        {
+          "id": "SEM3Rkc3QUI4Qkc",
+          "name": "Claudio Carpineto"
+        },
+        {
+          "id": "SEM3QURCQTlDQ0I",
+          "name": "Giovanni Romano"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Leverage (statistics)",
+        "Query optimization",
+        "Query language",
+        "Search engine",
+        "Component (thermodynamics)",
+        "Web search query",
+        "Data mining",
+        "Machine learning",
+        "Physics",
+        "Thermodynamics"
+      ],
+      "doi": "10.1145/2071389.2071390",
+      "key": "doi:10.1145/2071389.2071390",
+      "rank": 4,
+      "title": "A Survey of Automatic Query Expansion in Information Retrieval",
+      "topics": [
+        "Data Management and Algorithms",
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1145/2071389.2071390",
+      "year": 2012
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4QUNHQTdBR0U",
+      "authors": [
+        {
+          "id": "SEM3Rjk4Rzg5RkQ",
+          "name": "Dilip Kumar Sharma"
+        },
+        {
+          "id": "SEM3OUE4N0U3RkY",
+          "name": "Rajendra Pamula"
+        },
+        {
+          "id": "SEM3OThDOEZHRzk",
+          "name": "Devendra Singh Chauhan"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Information retrieval",
+        "Query optimization",
+        "Query language",
+        "Sargable",
+        "Web query classification",
+        "Semantic query",
+        "Web search query",
+        "RDF query language",
+        "Semantic computing",
+        "Ambiguity",
+        "Search engine",
+        "Semantic Web",
+        "Programming language"
+      ],
+      "doi": "10.1007/s12065-020-00554-x",
+      "key": "doi:10.1007/s12065-020-00554-x",
+      "rank": 5,
+      "title": "Semantic approaches for query expansion",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Data Quality and Management",
+        "Data Management and Algorithms"
+      ],
+      "url": "https://doi.org/10.1007/s12065-020-00554-x",
+      "year": 2021
+    },
+    {
+      "abstract": "Searching repositories of existing source code for code snippets is a key task in software engineering. Over the years, many approaches to this problem have been proposed. One recent tool called NCS, takes in a natural language query and outputs relevant code snippets, often being able to correctly answer Stack Overflow questions. But what happens when the developer doesn't provide a query with a clear intent? What if shorter queries are used to demonstrate a more vague intent?",
+      "acemap_id": "ZDlHQ0JEOUZCQ0Y",
+      "authors": [
+        {
+          "id": "SEM3RkE4R0E5QTk",
+          "name": "Jason Liu"
+        },
+        {
+          "id": "SEM4OEJGRDdFOUc",
+          "name": "Seohyun Kim"
+        },
+        {
+          "id": "SEM3QzhDQkNHRTg",
+          "name": "Vijayaraghavan Murali"
+        },
+        {
+          "id": "SEM3Q0VBQjhHRjk",
+          "name": "Swarat Chaudhuri"
+        },
+        {
+          "id": "SEM4NzhHREM4OEY",
+          "name": "Satish Chandra"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Code (set theory)",
+        "Query expansion",
+        "Web search query",
+        "Information retrieval",
+        "Task (project management)",
+        "Source code",
+        "Key (lock)",
+        "Web query classification",
+        "Query language",
+        "Sargable",
+        "Query optimization",
+        "Programming language",
+        "Query by Example",
+        "Natural language",
+        "World Wide Web",
+        "Search engine",
+        "Artificial intelligence",
+        "Operating system",
+        "Set (abstract data type)",
+        "Management",
+        "Economics"
+      ],
+      "doi": "10.1145/3315508.3329975",
+      "key": "doi:10.1145/3315508.3329975",
+      "rank": 6,
+      "title": "Neural query expansion for code search",
+      "topics": [
+        "Software Engineering Research",
+        "Scientific Computing and Data Management",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3315508.3329975",
+      "year": 2019
+    },
+    {
+      "abstract": "We present a suite of query expansion methods that are based on word embeddings. Using Word2Vec's CBOW embedding approach, applied over the entire corpus on which search is performed, we select terms that are semantically related to the query. Our methods either use the terms to expand the original query or integrate them with the effective pseudo-feedback-based relevance model. In the former case, retrieval performance is significantly better than that of using only the query, and in the latter case the performance is significantly better than that of the relevance model.",
+      "acemap_id": "ZDlDQUVDOENCQzc",
+      "authors": [
+        {
+          "id": "SEM3RTdCQ0Q4QUM",
+          "name": "Saar Kuzi"
+        },
+        {
+          "id": "SEM3RDhCQ0Y4RUE",
+          "name": "Anna Shtok"
+        },
+        {
+          "id": "SEM3Qjg5ODdHN0I",
+          "name": "Oren Kurland"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Word2vec",
+        "Relevance feedback",
+        "Web search query",
+        "Sargable",
+        "Relevance (law)",
+        "Information retrieval",
+        "Web query classification",
+        "Query optimization",
+        "Word (group theory)",
+        "Query language",
+        "Word embedding",
+        "Embedding",
+        "Query by Example",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Search engine",
+        "Image retrieval",
+        "Mathematics",
+        "Geometry",
+        "Political science",
+        "Law",
+        "Image (mathematics)"
+      ],
+      "doi": "10.1145/2983323.2983876",
+      "key": "doi:10.1145/2983323.2983876",
+      "rank": 7,
+      "title": "Query Expansion Using Word Embeddings",
+      "topics": [
+        "Topic Modeling",
+        "Web Data Mining and Analysis",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1145/2983323.2983876",
+      "year": 2016
+    },
+    {
+      "abstract": "Query expansion aims to mitigate the mismatch between the language used in a query and in a document. However, query expansion methods can suffer from introducing non-relevant information when expanding the query. To bridge this gap, inspired by recent advances in applying contextualized models like BERT to the document retrieval task, this paper proposes a novel query expansion model that leverages the strength of the BERT model to select relevant document chunks for expansion. In evaluation on the standard TREC Robust04 and GOV2 test collections, the proposed BERT-QE model significantly outperforms BERT-Large models.",
+      "acemap_id": "ZEE4NzlBRUZBQUE",
+      "authors": [
+        {
+          "id": "SEM3QjdFRDlGRkE",
+          "name": "Zhi Zheng"
+        },
+        {
+          "id": "SEM3OEVFRUNEQTk",
+          "name": "Kai Hui"
+        },
+        {
+          "id": "SEM4N0dGRkZEQUc",
+          "name": "Ben He"
+        },
+        {
+          "id": "SEM4NzdEOTdBNzc",
+          "name": "Xianpei Han"
+        },
+        {
+          "id": "SEM3QUJDQUQ5OTk",
+          "name": "Le Sun"
+        },
+        {
+          "id": "SEM3Q0dCRkdHRjg",
+          "name": "Andrew Yates"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Query optimization",
+        "Information retrieval",
+        "Sargable",
+        "Query language",
+        "Bridge (graph theory)",
+        "Task (project management)",
+        "Web search query",
+        "Web query classification",
+        "Search engine",
+        "Medicine",
+        "Management",
+        "Internal medicine",
+        "Economics"
+      ],
+      "doi": "10.18653/v1/2020.findings-emnlp.424",
+      "key": "doi:10.18653/v1/2020.findings-emnlp.424",
+      "rank": 8,
+      "title": "BERT-QE: Contextualized Query Expansion for Document Re-ranking",
+      "topics": [
+        "Topic Modeling",
+        "Semantic Web and Ontologies",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.18653/v1/2020.findings-emnlp.424",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4N0dEQTdFREQ",
+      "authors": [
+        {
+          "id": "SEM3QjlHQ0dFNzc",
+          "name": "Albert Gordo"
+        },
+        {
+          "id": "SEM3QUZHQUc4R0U",
+          "name": "Filip Radenović"
+        },
+        {
+          "id": "SEM3N0ZBN0dGRjc",
+          "name": "Tamara L. Berg"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Query optimization",
+        "Sargable",
+        "Web query classification",
+        "Discriminative model",
+        "Web search query",
+        "Query language",
+        "Information retrieval",
+        "Data mining",
+        "Artificial intelligence",
+        "Search engine"
+      ],
+      "doi": "10.1007/978-3-030-58604-1_11",
+      "key": "doi:10.1007/978-3-030-58604-1_11",
+      "rank": 9,
+      "title": "Attention-Based Query Expansion Learning",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-58604-1_11",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHODlFODg4RkM",
+      "authors": [
+        {
+          "id": "SEM3N0dHR0Y4R0M",
+          "name": "Hiteshwar Kumar Azad"
+        },
+        {
+          "id": "SEM3QjlHN0FBN0I",
+          "name": "Akshay Deepak"
+        }
+      ],
+      "concepts": [
+        "WordNet",
+        "Weighting",
+        "Query expansion",
+        "Computer science",
+        "Phrase",
+        "Information retrieval",
+        "Scheme (mathematics)",
+        "Artificial intelligence",
+        "Mathematics",
+        "Medicine",
+        "Mathematical analysis",
+        "Radiology"
+      ],
+      "doi": "10.1016/j.ins.2019.04.019",
+      "key": "doi:10.1016/j.ins.2019.04.019",
+      "rank": 10,
+      "title": "A new approach for query expansion using Wikipedia and WordNet",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1016/j.ins.2019.04.019",
+      "year": 2019
+    }
+  ],
+  "benchmark": {
+    "id": "q02",
+    "purpose": "query reformulation",
+    "query": "query expansion"
+  },
+  "enhanced": [
+    {
+      "abstract": "",
+      "acemap_id": "ZDlFQjhBN0U3Nzk",
+      "authors": [
+        {
+          "id": "SEM3N0dHR0Y4R0M",
+          "name": "Hiteshwar Kumar Azad"
+        },
+        {
+          "id": "SEM3QjlHN0FBN0I",
+          "name": "Akshay Deepak"
+        }
+      ],
+      "concepts": [
+        "Clef",
+        "Query expansion",
+        "Information retrieval",
+        "Ranking (information retrieval)",
+        "Computer science",
+        "Weighting",
+        "The Internet",
+        "Field (mathematics)",
+        "Web search query",
+        "Web query classification",
+        "World Wide Web",
+        "Query language",
+        "Search engine",
+        "Mathematics",
+        "Management",
+        "Radiology",
+        "Medicine",
+        "Pure mathematics",
+        "Economics",
+        "Task (project management)"
+      ],
+      "doi": "10.1016/j.ipm.2019.05.009",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.ipm.2019.05.009",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "Query expansion techniques for information retrieval: A survey",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2019.05.009",
+      "year": 2019
+    },
+    {
+      "abstract": "This paper introduces a simple yet effective query expansion approach, denoted as query2doc, to improve both sparse and dense retrieval systems. The proposed method first generates pseudo-documents by few-shot prompting large language models (LLMs), and then expands the query with generated pseudo documents. LLMs are trained on web-scale text corpora and are adept at knowledge memorization. The pseudo-documents from LLMs often contain highly relevant information that can aid in query disambiguation and guide the retrievers. Experimental results demonstrate that query2doc boosts the performance of BM25 by 3% to 15% on ad-hoc IR datasets, such as MS-MARCO and TREC DL, without any model fine-tuning. Furthermore, our method also benefits state-of-the-art dense retrievers in terms of both in-domain and out-of-domain results.",
+      "acemap_id": "ZEJBRkdDOTdFQ0Y",
+      "authors": [
+        {
+          "id": "SEM4NzdCQ0RCRzc",
+          "name": "Liang Wang"
+        },
+        {
+          "id": "SEM4NzdERjdHR0E",
+          "name": "Nan Yang"
+        },
+        {
+          "id": "SEM3OEJERDlHQkU",
+          "name": "Furu Wei"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Query language",
+        "Domain (mathematical analysis)",
+        "Memorization",
+        "Language model",
+        "Natural language processing",
+        "Simple (philosophy)",
+        "Artificial intelligence",
+        "Web search query",
+        "Search engine",
+        "Linguistics",
+        "Mathematical analysis",
+        "Philosophy",
+        "Mathematics",
+        "Epistemology"
+      ],
+      "doi": "10.18653/v1/2023.emnlp-main.585",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2023.emnlp-main.585",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Query2doc: Query Expansion with Large Language Models",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.585",
+      "year": 2023
+    },
+    {
+      "abstract": "One technique to improve the retrieval effectiveness of a search engine is to expand documents with terms that are related or representative of the documents' content.From the perspective of a question answering system, this might comprise questions the document can potentially answer. Following this observation, we propose a simple method that predicts which queries will be issued for a given document and then expands it with those predictions with a vanilla sequence-to-sequence model, trained using datasets consisting of pairs of query and relevant documents. By combining our method with a highly-effective re-ranking component, we achieve the state of the art in two retrieval tasks. In a latency-critical regime, retrieval results alone (without re-ranking) approach the effectiveness of more computationally expensive neural re-rankers but are much faster.",
+      "acemap_id": "ZDlHQUU3QUQ3Qzg",
+      "authors": [
+        {
+          "id": "SEM3QTdEQkU5Rjg",
+          "name": "Rodrigo Nogueira"
+        },
+        {
+          "id": "SEM4NzhGRERENzg",
+          "name": "Wei Yang"
+        },
+        {
+          "id": "SEM3RjlHR0VHRUM",
+          "name": "Jimmy Lin"
+        },
+        {
+          "id": "SEM3Rzg4RUNFRkM",
+          "name": "Kyunghyun Cho"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Information retrieval",
+        "Query expansion",
+        "Document retrieval",
+        "Perspective (graphical)",
+        "Search engine",
+        "Sequence (biology)",
+        "Question answering",
+        "Simple (philosophy)",
+        "Data mining",
+        "Artificial intelligence",
+        "Philosophy",
+        "Epistemology",
+        "Biology",
+        "Genetics"
+      ],
+      "doi": "10.48550/arxiv.1904.08375",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.1904.08375",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Document Expansion by Query Prediction",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1904.08375",
+      "year": 2019
+    },
+    {
+      "abstract": "The relative ineffectiveness of information retrieval systems is largely caused by the inaccuracy with which a query formed by a few keywords models the actual user information need. One well known method to overcome this limitation is automatic query expansion (AQE), whereby the user’s original query is augmented by new features with a similar meaning. AQE has a long history in the information retrieval community but it is only in the last years that it has reached a level of scientific and experimental maturity, especially in laboratory settings such as TREC. This survey presents a unified view of a large number of recent approaches to AQE that leverage various data sources and employ very different principles and techniques. The following questions are addressed. Why is query expansion so important to improve search effectiveness? What are the main steps involved in the design and implementation of an AQE component? What approaches to AQE are available and how do they compare? Which issues must still be resolved before AQE becomes a standard component of large operational information retrieval systems (e.g., search engines)?",
+      "acemap_id": "ZDhHR0FERzk4REM",
+      "authors": [
+        {
+          "id": "SEM3Rkc3QUI4Qkc",
+          "name": "Claudio Carpineto"
+        },
+        {
+          "id": "SEM3QURCQTlDQ0I",
+          "name": "Giovanni Romano"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Query expansion",
+        "Information retrieval",
+        "Leverage (statistics)",
+        "Query optimization",
+        "Query language",
+        "Search engine",
+        "Component (thermodynamics)",
+        "Web search query",
+        "Data mining",
+        "Machine learning",
+        "Physics",
+        "Thermodynamics"
+      ],
+      "doi": "10.1145/2071389.2071390",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/2071389.2071390",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "A Survey of Automatic Query Expansion in Information Retrieval",
+      "topics": [
+        "Data Management and Algorithms",
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1145/2071389.2071390",
+      "year": 2012
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4QUNHQTdBR0U",
+      "authors": [
+        {
+          "id": "SEM3Rjk4Rzg5RkQ",
+          "name": "Dilip Kumar Sharma"
+        },
+        {
+          "id": "SEM3OUE4N0U3RkY",
+          "name": "Rajendra Pamula"
+        },
+        {
+          "id": "SEM3OThDOEZHRzk",
+          "name": "Devendra Singh Chauhan"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Information retrieval",
+        "Query optimization",
+        "Query language",
+        "Sargable",
+        "Web query classification",
+        "Semantic query",
+        "Web search query",
+        "RDF query language",
+        "Semantic computing",
+        "Ambiguity",
+        "Search engine",
+        "Semantic Web",
+        "Programming language"
+      ],
+      "doi": "10.1007/s12065-020-00554-x",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/s12065-020-00554-x",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Semantic approaches for query expansion",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Data Quality and Management",
+        "Data Management and Algorithms"
+      ],
+      "url": "https://doi.org/10.1007/s12065-020-00554-x",
+      "year": 2021
+    },
+    {
+      "abstract": "Searching repositories of existing source code for code snippets is a key task in software engineering. Over the years, many approaches to this problem have been proposed. One recent tool called NCS, takes in a natural language query and outputs relevant code snippets, often being able to correctly answer Stack Overflow questions. But what happens when the developer doesn't provide a query with a clear intent? What if shorter queries are used to demonstrate a more vague intent?",
+      "acemap_id": "ZDlHQ0JEOUZCQ0Y",
+      "authors": [
+        {
+          "id": "SEM3RkE4R0E5QTk",
+          "name": "Jason Liu"
+        },
+        {
+          "id": "SEM4OEJGRDdFOUc",
+          "name": "Seohyun Kim"
+        },
+        {
+          "id": "SEM3QzhDQkNHRTg",
+          "name": "Vijayaraghavan Murali"
+        },
+        {
+          "id": "SEM3Q0VBQjhHRjk",
+          "name": "Swarat Chaudhuri"
+        },
+        {
+          "id": "SEM4NzhHREM4OEY",
+          "name": "Satish Chandra"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Code (set theory)",
+        "Query expansion",
+        "Web search query",
+        "Information retrieval",
+        "Task (project management)",
+        "Source code",
+        "Key (lock)",
+        "Web query classification",
+        "Query language",
+        "Sargable",
+        "Query optimization",
+        "Programming language",
+        "Query by Example",
+        "Natural language",
+        "World Wide Web",
+        "Search engine",
+        "Artificial intelligence",
+        "Operating system",
+        "Set (abstract data type)",
+        "Management",
+        "Economics"
+      ],
+      "doi": "10.1145/3315508.3329975",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3315508.3329975",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Neural query expansion for code search",
+      "topics": [
+        "Software Engineering Research",
+        "Scientific Computing and Data Management",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3315508.3329975",
+      "year": 2019
+    },
+    {
+      "abstract": "We present a suite of query expansion methods that are based on word embeddings. Using Word2Vec's CBOW embedding approach, applied over the entire corpus on which search is performed, we select terms that are semantically related to the query. Our methods either use the terms to expand the original query or integrate them with the effective pseudo-feedback-based relevance model. In the former case, retrieval performance is significantly better than that of using only the query, and in the latter case the performance is significantly better than that of the relevance model.",
+      "acemap_id": "ZDlDQUVDOENCQzc",
+      "authors": [
+        {
+          "id": "SEM3RTdCQ0Q4QUM",
+          "name": "Saar Kuzi"
+        },
+        {
+          "id": "SEM3RDhCQ0Y4RUE",
+          "name": "Anna Shtok"
+        },
+        {
+          "id": "SEM3Qjg5ODdHN0I",
+          "name": "Oren Kurland"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Word2vec",
+        "Relevance feedback",
+        "Web search query",
+        "Sargable",
+        "Relevance (law)",
+        "Information retrieval",
+        "Web query classification",
+        "Query optimization",
+        "Word (group theory)",
+        "Query language",
+        "Word embedding",
+        "Embedding",
+        "Query by Example",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Search engine",
+        "Image retrieval",
+        "Mathematics",
+        "Geometry",
+        "Political science",
+        "Law",
+        "Image (mathematics)"
+      ],
+      "doi": "10.1145/2983323.2983876",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/2983323.2983876",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Query Expansion Using Word Embeddings",
+      "topics": [
+        "Topic Modeling",
+        "Web Data Mining and Analysis",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1145/2983323.2983876",
+      "year": 2016
+    },
+    {
+      "abstract": "Query expansion aims to mitigate the mismatch between the language used in a query and in a document. However, query expansion methods can suffer from introducing non-relevant information when expanding the query. To bridge this gap, inspired by recent advances in applying contextualized models like BERT to the document retrieval task, this paper proposes a novel query expansion model that leverages the strength of the BERT model to select relevant document chunks for expansion. In evaluation on the standard TREC Robust04 and GOV2 test collections, the proposed BERT-QE model significantly outperforms BERT-Large models.",
+      "acemap_id": "ZEE4NzlBRUZBQUE",
+      "authors": [
+        {
+          "id": "SEM3QjdFRDlGRkE",
+          "name": "Zhi Zheng"
+        },
+        {
+          "id": "SEM3OEVFRUNEQTk",
+          "name": "Kai Hui"
+        },
+        {
+          "id": "SEM4N0dGRkZEQUc",
+          "name": "Ben He"
+        },
+        {
+          "id": "SEM4NzdEOTdBNzc",
+          "name": "Xianpei Han"
+        },
+        {
+          "id": "SEM3QUJDQUQ5OTk",
+          "name": "Le Sun"
+        },
+        {
+          "id": "SEM3Q0dCRkdHRjg",
+          "name": "Andrew Yates"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Query optimization",
+        "Information retrieval",
+        "Sargable",
+        "Query language",
+        "Bridge (graph theory)",
+        "Task (project management)",
+        "Web search query",
+        "Web query classification",
+        "Search engine",
+        "Medicine",
+        "Management",
+        "Internal medicine",
+        "Economics"
+      ],
+      "doi": "10.18653/v1/2020.findings-emnlp.424",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2020.findings-emnlp.424",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "BERT-QE: Contextualized Query Expansion for Document Re-ranking",
+      "topics": [
+        "Topic Modeling",
+        "Semantic Web and Ontologies",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.18653/v1/2020.findings-emnlp.424",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4N0dEQTdFREQ",
+      "authors": [
+        {
+          "id": "SEM3QjlHQ0dFNzc",
+          "name": "Albert Gordo"
+        },
+        {
+          "id": "SEM3QUZHQUc4R0U",
+          "name": "Filip Radenović"
+        },
+        {
+          "id": "SEM3N0ZBN0dGRjc",
+          "name": "Tamara L. Berg"
+        }
+      ],
+      "concepts": [
+        "Query expansion",
+        "Computer science",
+        "Query optimization",
+        "Sargable",
+        "Web query classification",
+        "Discriminative model",
+        "Web search query",
+        "Query language",
+        "Information retrieval",
+        "Data mining",
+        "Artificial intelligence",
+        "Search engine"
+      ],
+      "doi": "10.1007/978-3-030-58604-1_11",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/978-3-030-58604-1_11",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "Attention-Based Query Expansion Learning",
+      "topics": [
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-58604-1_11",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHODlFODg4RkM",
+      "authors": [
+        {
+          "id": "SEM3N0dHR0Y4R0M",
+          "name": "Hiteshwar Kumar Azad"
+        },
+        {
+          "id": "SEM3QjlHN0FBN0I",
+          "name": "Akshay Deepak"
+        }
+      ],
+      "concepts": [
+        "WordNet",
+        "Weighting",
+        "Query expansion",
+        "Computer science",
+        "Phrase",
+        "Information retrieval",
+        "Scheme (mathematics)",
+        "Artificial intelligence",
+        "Mathematics",
+        "Medicine",
+        "Mathematical analysis",
+        "Radiology"
+      ],
+      "doi": "10.1016/j.ins.2019.04.019",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.ins.2019.04.019",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+          "graph_evidence": null,
+          "keyword": "query expansion",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "A new approach for query expansion using Wikipedia and WordNet",
+      "topics": [
+        "Topic Modeling",
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1016/j.ins.2019.04.019",
+      "year": 2019
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "baseline_count": 10,
+    "extra_candidates_vs_original_top_results": 20,
+    "new_in_enhanced_top_k": 0,
+    "planned_searches": 3,
+    "successful_searches": 3,
+    "unique_candidates": 30
+  },
+  "plan": {
+    "match_type": "exact",
+    "matched_topic": {
+      "depth": 0,
+      "id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+      "label": "query expansion"
+    },
+    "query": "query expansion",
+    "searches": [
+      {
+        "evidence": null,
+        "keyword": "query expansion",
+        "kind": "original",
+        "weight": 1.0
+      },
+      {
+        "evidence": {
+          "from_label": "query expansion",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+          "relation": "superTopicOf",
+          "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+          "source_row": 1741,
+          "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+          "to_label": "query terms",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/query_terms",
+          "traversal": "forward"
+        },
+        "keyword": "query terms",
+        "kind": "narrower",
+        "weight": 0.65
+      },
+      {
+        "evidence": {
+          "from_label": "query expansion",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+          "relation": "superTopicOf",
+          "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+          "source_row": 1742,
+          "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+          "to_label": "pseudo relevance feedback",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+          "traversal": "forward"
+        },
+        "keyword": "pseudo relevance feedback",
+        "kind": "narrower",
+        "weight": 0.65
+      }
+    ]
+  },
+  "ranking": {
+    "formula": "sum(weight / (rrf_k + api_rank))",
+    "method": "weighted reciprocal rank fusion",
+    "rrf_k": 60,
+    "top_k": 10
+  },
+  "requests": [
+    {
+      "cache_key": "e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7",
+      "keyword": "query expansion",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "d77daa4eab438af188ee621afe547b6355ac407c3174bcbfa5557caa394bdebf",
+      "keyword": "query terms",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "16c4015515ccbde01d3858b14e8fdfdc7793025def8047e831da008f6aba0cb3",
+      "keyword": "pseudo relevance feedback",
+      "reported_total": 2938,
+      "returned": 10,
+      "status": "ok"
+    }
+  ],
+  "schema_version": 1,
+  "status": "ok"
+}

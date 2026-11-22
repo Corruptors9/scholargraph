@@ -1,0 +1,8 @@
+﻿id,query,status,topic,intent_matches_expected,filters_valid,sort_valid,baseline_count,retrieved_candidates,retained_candidates,enhanced_count
+iq01,find recent papers on query expansion,ok,query expansion,True,True,True,0,145,1,1
+iq02,帮我找最近三年的查询扩展综述,ok,query expansion,True,True,True,0,145,0,0
+iq03,show survey papers on question answering since 2020,ok,question answering,True,True,True,0,189,14,10
+iq04,top 5 most cited papers on recommender systems between 2020 and 2024,ok,recommender systems,True,True,True,0,167,86,5
+iq05,papers on question answering by Danqi Chen since 2020,ok,question answering,True,True,True,0,189,1,1
+iq06,papers on question answering from Stanford University after 2019,ok,question answering,True,True,True,0,189,1,1
+iq07,搜索2020年以来的语义检索论文,ok,semantic search,True,True,True,1,125,57,10

@@ -1,0 +1,1571 @@
+{
+  "all_candidates": [
+    {
+      "abstract": "Evaluation has always played a major role in information retrieval, with the early pioneers such as Cyril Cleverdon and Gerard Salton laying the foundations for most of the evaluation methodologies in use today. The retrieval community has been extremely fortunate to have such a well-grounded evaluation paradigm during a period when most of the human language technologies were just developing. This lecture has the goal of explaining where these evaluation methodologies came from and how they have continued to adapt to the vastly changed environment in the search engine world today.",
+      "acemap_id": "ZEI5N0RBR0RBQUI",
+      "authors": [
+        {
+          "id": "SEM4OEFEQUNHOTk",
+          "name": "Donna Harman"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Data science",
+        "World Wide Web"
+      ],
+      "doi": "10.2200/s00368ed1v01y201105icr019",
+      "in_original_top_results": true,
+      "key": "doi:10.2200/s00368ed1v01y201105icr019",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "Information Retrieval Evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Semantic Web and Ontologies",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.2200/s00368ed1v01y201105icr019",
+      "year": 2011
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5QUI3RTg5Qzk",
+      "authors": [
+        {
+          "id": "SEM3REdGQkE4Nzg",
+          "name": "Nicola Ferro"
+        },
+        {
+          "id": "SEM3QUQ3Q0ZBQUc",
+          "name": "C Peters"
+        }
+      ],
+      "concepts": [
+        "Information retrieval",
+        "Computer science",
+        "Geography"
+      ],
+      "doi": "10.1007/978-3-030-22948-1",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/978-3-030-22948-1",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Information Retrieval Evaluation in a Changing World",
+      "topics": [
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-22948-1",
+      "year": 2019
+    },
+    {
+      "abstract": "This article explores a method for more accurately estimating the main effect of the system in a typical test-collection-based evaluation of information retrieval systems, thus increasing the sensitivity of system comparisons. Randomly partitioning the test document collection allows for multiple tests of a given system and topic (replicates). Bootstrap ANOVA can use these replicates to extract system-topic interactions—something not possible without replicates—yielding a more precise value for the system effect and a narrower confidence interval around that value. Experiments using multiple TREC collections demonstrate that removing the topic-system interactions substantially reduces the confidence intervals around the system effect as well as increases the number of significant pairwise differences found. Further, the method is robust against small changes in the number of partitions used, against variability in the documents that constitute the partitions, and the measure of effectiveness used to quantify system effectiveness.",
+      "acemap_id": "ZDlFQzdFQkRDN0I",
+      "authors": [
+        {
+          "id": "SEM3OUY3OEdDQkE",
+          "name": "Ellen M. Voorhees"
+        },
+        {
+          "id": "SEM3RDk5REFBRkY",
+          "name": "Daniel V. Samarov"
+        },
+        {
+          "id": "SEM3Q0FFQkVDREY",
+          "name": "Ian Soboroff"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Pairwise comparison",
+        "Measure (data warehouse)",
+        "Confidence interval",
+        "Information retrieval",
+        "Interval (graph theory)",
+        "Data mining",
+        "Statistics",
+        "Value (mathematics)",
+        "Test (biology)",
+        "Multiple comparisons problem",
+        "Artificial intelligence",
+        "Machine learning",
+        "Mathematics",
+        "Combinatorics",
+        "Paleontology",
+        "Biology"
+      ],
+      "doi": "10.1145/3086701",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3086701",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Using Replicates in Information Retrieval Evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3086701",
+      "year": 2017
+    },
+    {
+      "abstract": "Evaluation measures act as objective functions to be optimized by information retrieval systems. Such objective functions must accurately reflect user requirements, particularly when tuning IR systems and learning ranking functions. Ambiguity in queries and redundancy in retrieved documents are poorly reflected by current evaluation measures. In this paper, we present a framework for evaluation that systematically rewards novelty and diversity. We develop this framework into a specific evaluation measure, based on cumulative gain. We demonstrate the feasibility of our approach using a test collection based on the TREC question answering track.",
+      "acemap_id": "ZDk4QTlBOEJHN0Y",
+      "authors": [
+        {
+          "id": "SEM3QUVFQUU4REY",
+          "name": "Charles L. A. Clarke"
+        },
+        {
+          "id": "SEM3QkE5ODhBQUI",
+          "name": "Maheedhar Kolla"
+        },
+        {
+          "id": "SEM3RkI3RzhGN0U",
+          "name": "Gordon V. Cormack"
+        },
+        {
+          "id": "SEM3OUY3QTg4N0I",
+          "name": "Olga Vechtomova"
+        },
+        {
+          "id": "SEM3OEZFQ0FHN0M",
+          "name": "Azin Ashkan"
+        },
+        {
+          "id": "SEM3QUFERUFEQzc",
+          "name": "Stefan Büttcher"
+        },
+        {
+          "id": "SEM3ODdBOEVGQzg",
+          "name": "Ian MacKinnon"
+        }
+      ],
+      "concepts": [
+        "Novelty",
+        "Computer science",
+        "Redundancy (engineering)",
+        "Ranking (information retrieval)",
+        "Information retrieval",
+        "Ambiguity",
+        "Learning to rank",
+        "Information gain",
+        "Data mining",
+        "Artificial intelligence",
+        "Machine learning",
+        "Philosophy",
+        "Theology",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1145/1390334.1390446",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/1390334.1390446",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "Novelty and diversity in information retrieval evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.1145/1390334.1390446",
+      "year": 2008
+    },
+    {
+      "abstract": "research-article Share on Reproducibility Challenges in Information Retrieval Evaluation Author: Nicola Ferro University of Padua, Padova (PD), Italy University of Padua, Padova (PD), Italy 0000-0001-9219-6239View Profile Authors Info & Claims Journal of Data and Information QualityVolume 8Issue 2February 2017 Article No.: 8pp 1–4https://doi.org/10.1145/3020206Published:04 January 2017Publication History 21citation558DownloadsMetricsTotal Citations21Total Downloads558Last 12 Months35Last 6 weeks11 Get Citation AlertsNew Citation Alert added!This alert has been successfully added and will be sent to:You will be notified whenever a record that you have chosen has been cited.To manage your alert preferences, click on the button below.Manage my AlertsNew Citation Alert!Please log in to your account Save to BinderSave to BinderCreate a New BinderNameCancelCreateExport CitationPublisher SiteGet Access",
+      "acemap_id": "ZDlDRTdFRkY3OUY",
+      "authors": [
+        {
+          "id": "SEM3REdGQkE4Nzg",
+          "name": "Nicola Ferro"
+        }
+      ],
+      "concepts": [
+        "Citation",
+        "Computer science",
+        "Information retrieval",
+        "World Wide Web",
+        "Library science"
+      ],
+      "doi": "10.1145/3020206",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3020206",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Reproducibility Challenges in Information Retrieval Evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Mobile Crowdsensing and Crowdsourcing",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3020206",
+      "year": 2017
+    },
+    {
+      "abstract": "Magnitude estimation is a psychophysical scaling technique for the measurement of sensation, where observers assign numbers to stimuli in response to their perceived intensity. We investigate the use of magnitude estimation for judging the relevance of documents for information retrieval evaluation, carrying out a large-scale user study across 18 TREC topics and collecting over 50,000 magnitude estimation judgments using crowdsourcing. Our analysis shows that magnitude estimation judgments can be reliably collected using crowdsourcing, are competitive in terms of assessor cost, and are, on average, rank-aligned with ordinal judgments made by expert relevance assessors. We explore the application of magnitude estimation for IR evaluation, calibrating two gain-based effectiveness metrics, nDCG and ERR, directly from user-reported perceptions of relevance. A comparison of TREC system effectiveness rankings based on binary, ordinal, and magnitude estimation relevance shows substantial variation; in particular, the top systems ranked using magnitude estimation and ordinal judgments differ substantially. Analysis of the magnitude estimation scores shows that this effect is due in part to varying perceptions of relevance: different users have different perceptions of the impact of relative differences in document relevance. These results have direct implications for IR evaluation, suggesting that current assumptions about a single view of relevance being sufficient to represent a population of users are unlikely to hold.",
+      "acemap_id": "ZDlDREdBN0VCR0I",
+      "authors": [
+        {
+          "id": "SEM3OTdGRThCQUQ",
+          "name": "Eddy Maddalena"
+        },
+        {
+          "id": "SEM3N0NDRUNCOTg",
+          "name": "Stefano Mizzaro"
+        },
+        {
+          "id": "SEM3RkNHOUNBOUQ",
+          "name": "Falk Scholer"
+        },
+        {
+          "id": "SEM3OEJFQkZBREE",
+          "name": "Andrew Turpin"
+        }
+      ],
+      "concepts": [
+        "Relevance (law)",
+        "Crowdsourcing",
+        "Computer science",
+        "Magnitude (astronomy)",
+        "Estimation",
+        "Learning to rank",
+        "Information retrieval",
+        "Statistics",
+        "Data mining",
+        "Ranking (information retrieval)",
+        "Mathematics",
+        "Physics",
+        "Management",
+        "Astronomy",
+        "World Wide Web",
+        "Political science",
+        "Law",
+        "Economics"
+      ],
+      "doi": "10.1145/3002172",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3002172",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "On Crowdsourcing Relevance Magnitudes for Information Retrieval Evaluation",
+      "topics": [
+        "Mobile Crowdsensing and Crowdsourcing",
+        "Information Retrieval and Search Behavior",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3002172",
+      "year": 2017
+    },
+    {
+      "abstract": "Information retrieval (IR) evaluation measures are essential for capturing the relevance of documents to topics and determining the task performance efficiency of retrieval systems. The study of IR evaluation measures through their formal properties enables a better understanding of their suitability for a specific task. Some works have modeled the effectiveness of retrieval measures with axioms, heuristics, or desirable properties, leading to order relationships on the set where they are defined. Each of these ordering structures constitutes an axiomatic model of preferences (AMP), which can be considered as an “ideal” scenario of retrieval. Based on lattice theory and on the representational theory of measurement, this work formally explores numeric, metric, and scale properties of some effectiveness measures defined on AMPs. In some of these scenarios, retrieval measures are completely determined from the scores of a subset of document rankings: join-irreducible elements. All the possible metrics and pseudometrics, defined on these structures are expressed in terms of the join-irreducible elements. The deduced scale properties of the precision, recall, F -measure, RBP , DCG , and AP confirm some recent results in the IR field.",
+      "acemap_id": "ZEJBRkZCRzk4REQ",
+      "authors": [
+        {
+          "id": "SEM3RDhCRUNDQ0U",
+          "name": "Fernando Giner"
+        }
+      ],
+      "concepts": [
+        "Axiom",
+        "Computer science",
+        "Heuristics",
+        "Relevance (law)",
+        "Information retrieval",
+        "Metric (unit)",
+        "Task (project management)",
+        "Set (abstract data type)",
+        "Theoretical computer science",
+        "Measure (data warehouse)",
+        "Axiomatic system",
+        "Precision and recall",
+        "Data mining",
+        "Mathematics",
+        "Operations management",
+        "Geometry",
+        "Management",
+        "Political science",
+        "Law",
+        "Economics",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1145/3632171",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3632171",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Information Retrieval Evaluation Measures Defined on Some Axiomatic Models of Preferences",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Multi-Criteria Decision Making",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3632171",
+      "year": 2023
+    },
+    {
+      "abstract": "The HASOC track is dedicated to the evaluation of technology for finding Offensive Language and Hate Speech. HASOC is creating a multilingual data corpus mainly for English and under-resourced languages(Hindi and Marathi). This paper presents one HASOC ...",
+      "acemap_id": "ZEI5ODdDQ0U5Rjc",
+      "authors": [],
+      "concepts": [
+        "Hindi",
+        "Marathi",
+        "Offensive",
+        "Computer science",
+        "Natural language processing",
+        "Artificial intelligence",
+        "Track (disk drive)",
+        "Information retrieval",
+        "Linguistics",
+        "Engineering",
+        "Philosophy",
+        "Operations research",
+        "Operating system"
+      ],
+      "doi": "10.1145/3503162",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3503162",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Forum for Information Retrieval Evaluation",
+      "topics": [
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "url": "https://doi.org/10.1145/3503162",
+      "year": 2021
+    },
+    {
+      "abstract": "While the Cranfield evaluation methodology based on test collections has been very useful for evaluating simple IR systems that return a ranked list of documents, it has significant limitations when applied to search systems with interface features going beyond a ranked list, and sophisticated interactive IR systems in general. In this paper, we propose a general formal framework for evaluating IR systems based on search session simulation that can be used to perform reproducible experiments for evaluating any IR system, including interactive systems and systems with sophisticated interfaces. We show that the traditional Cranfield evaluation method can be regarded as a special instantiation of the proposed framework where the simulated search session is a user sequentially browsing the presented search results. By examining a number of existing evaluation metrics in the proposed framework, we reveal the exact assumptions they have made implicitly about the simulated users and discuss possible ways to improve these metrics. We further show that the proposed framework enables us to evaluate a set of tag-based search interfaces, a generalization of faceted browsing interfaces, producing results consistent with real user experiments and revealing interesting findings about effectiveness of the interfaces for different types of users.",
+      "acemap_id": "ZDlFQ0RHQUREQkU",
+      "authors": [
+        {
+          "id": "SEM4NzdCOURERDk",
+          "name": "Yinan Zhang"
+        },
+        {
+          "id": "SEM4NzdFRUNDN0c",
+          "name": "Xueqing Liu"
+        },
+        {
+          "id": "SEM3OUZDOEZCR0I",
+          "name": "ChengXiang Zhai"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Session (web analytics)",
+        "Information retrieval",
+        "Set (abstract data type)",
+        "Generalization",
+        "Search engine",
+        "Interface (matter)",
+        "User interface",
+        "Data mining",
+        "World Wide Web",
+        "Mathematical analysis",
+        "Mathematics",
+        "Bubble",
+        "Maximum bubble pressure method",
+        "Parallel computing",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1145/3121050.3121070",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3121050.3121070",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "Information Retrieval Evaluation as Search Simulation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis",
+        "Advanced Database Systems and Queries"
+      ],
+      "url": "https://doi.org/10.1145/3121050.3121070",
+      "year": 2017
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4RkZHRTdDQ0M",
+      "authors": [
+        {
+          "id": "SEM3Qzc5RkVDOEQ",
+          "name": "Kevin Roitero"
+        },
+        {
+          "id": "SEM3OTdGRThCQUQ",
+          "name": "Eddy Maddalena"
+        },
+        {
+          "id": "SEM3N0NDRUNCOTg",
+          "name": "Stefano Mizzaro"
+        },
+        {
+          "id": "SEM3RkNHOUNBOUQ",
+          "name": "Falk Scholer"
+        }
+      ],
+      "concepts": [
+        "Relevance (law)",
+        "Ranking (information retrieval)",
+        "Crowdsourcing",
+        "Information retrieval",
+        "Scale (ratio)",
+        "Ordinal Scale",
+        "Computer science",
+        "Data science",
+        "Statistics",
+        "Mathematics",
+        "Geography",
+        "World Wide Web",
+        "Cartography",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1016/j.ipm.2021.102688",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.ipm.2021.102688",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "On the effect of relevance scales in crowdsourcing relevance assessments for Information Retrieval evaluation",
+      "topics": [
+        "Mobile Crowdsensing and Crowdsourcing",
+        "Expert finding and Q&A systems",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2021.102688",
+      "year": 2021
+    }
+  ],
+  "baseline": [
+    {
+      "abstract": "Evaluation has always played a major role in information retrieval, with the early pioneers such as Cyril Cleverdon and Gerard Salton laying the foundations for most of the evaluation methodologies in use today. The retrieval community has been extremely fortunate to have such a well-grounded evaluation paradigm during a period when most of the human language technologies were just developing. This lecture has the goal of explaining where these evaluation methodologies came from and how they have continued to adapt to the vastly changed environment in the search engine world today.",
+      "acemap_id": "ZEI5N0RBR0RBQUI",
+      "authors": [
+        {
+          "id": "SEM4OEFEQUNHOTk",
+          "name": "Donna Harman"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Data science",
+        "World Wide Web"
+      ],
+      "doi": "10.2200/s00368ed1v01y201105icr019",
+      "key": "doi:10.2200/s00368ed1v01y201105icr019",
+      "rank": 1,
+      "title": "Information Retrieval Evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Semantic Web and Ontologies",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.2200/s00368ed1v01y201105icr019",
+      "year": 2011
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5QUI3RTg5Qzk",
+      "authors": [
+        {
+          "id": "SEM3REdGQkE4Nzg",
+          "name": "Nicola Ferro"
+        },
+        {
+          "id": "SEM3QUQ3Q0ZBQUc",
+          "name": "C Peters"
+        }
+      ],
+      "concepts": [
+        "Information retrieval",
+        "Computer science",
+        "Geography"
+      ],
+      "doi": "10.1007/978-3-030-22948-1",
+      "key": "doi:10.1007/978-3-030-22948-1",
+      "rank": 2,
+      "title": "Information Retrieval Evaluation in a Changing World",
+      "topics": [
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-22948-1",
+      "year": 2019
+    },
+    {
+      "abstract": "This article explores a method for more accurately estimating the main effect of the system in a typical test-collection-based evaluation of information retrieval systems, thus increasing the sensitivity of system comparisons. Randomly partitioning the test document collection allows for multiple tests of a given system and topic (replicates). Bootstrap ANOVA can use these replicates to extract system-topic interactions—something not possible without replicates—yielding a more precise value for the system effect and a narrower confidence interval around that value. Experiments using multiple TREC collections demonstrate that removing the topic-system interactions substantially reduces the confidence intervals around the system effect as well as increases the number of significant pairwise differences found. Further, the method is robust against small changes in the number of partitions used, against variability in the documents that constitute the partitions, and the measure of effectiveness used to quantify system effectiveness.",
+      "acemap_id": "ZDlFQzdFQkRDN0I",
+      "authors": [
+        {
+          "id": "SEM3OUY3OEdDQkE",
+          "name": "Ellen M. Voorhees"
+        },
+        {
+          "id": "SEM3RDk5REFBRkY",
+          "name": "Daniel V. Samarov"
+        },
+        {
+          "id": "SEM3Q0FFQkVDREY",
+          "name": "Ian Soboroff"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Pairwise comparison",
+        "Measure (data warehouse)",
+        "Confidence interval",
+        "Information retrieval",
+        "Interval (graph theory)",
+        "Data mining",
+        "Statistics",
+        "Value (mathematics)",
+        "Test (biology)",
+        "Multiple comparisons problem",
+        "Artificial intelligence",
+        "Machine learning",
+        "Mathematics",
+        "Combinatorics",
+        "Paleontology",
+        "Biology"
+      ],
+      "doi": "10.1145/3086701",
+      "key": "doi:10.1145/3086701",
+      "rank": 3,
+      "title": "Using Replicates in Information Retrieval Evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3086701",
+      "year": 2017
+    },
+    {
+      "abstract": "Evaluation measures act as objective functions to be optimized by information retrieval systems. Such objective functions must accurately reflect user requirements, particularly when tuning IR systems and learning ranking functions. Ambiguity in queries and redundancy in retrieved documents are poorly reflected by current evaluation measures. In this paper, we present a framework for evaluation that systematically rewards novelty and diversity. We develop this framework into a specific evaluation measure, based on cumulative gain. We demonstrate the feasibility of our approach using a test collection based on the TREC question answering track.",
+      "acemap_id": "ZDk4QTlBOEJHN0Y",
+      "authors": [
+        {
+          "id": "SEM3QUVFQUU4REY",
+          "name": "Charles L. A. Clarke"
+        },
+        {
+          "id": "SEM3QkE5ODhBQUI",
+          "name": "Maheedhar Kolla"
+        },
+        {
+          "id": "SEM3RkI3RzhGN0U",
+          "name": "Gordon V. Cormack"
+        },
+        {
+          "id": "SEM3OUY3QTg4N0I",
+          "name": "Olga Vechtomova"
+        },
+        {
+          "id": "SEM3OEZFQ0FHN0M",
+          "name": "Azin Ashkan"
+        },
+        {
+          "id": "SEM3QUFERUFEQzc",
+          "name": "Stefan Büttcher"
+        },
+        {
+          "id": "SEM3ODdBOEVGQzg",
+          "name": "Ian MacKinnon"
+        }
+      ],
+      "concepts": [
+        "Novelty",
+        "Computer science",
+        "Redundancy (engineering)",
+        "Ranking (information retrieval)",
+        "Information retrieval",
+        "Ambiguity",
+        "Learning to rank",
+        "Information gain",
+        "Data mining",
+        "Artificial intelligence",
+        "Machine learning",
+        "Philosophy",
+        "Theology",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1145/1390334.1390446",
+      "key": "doi:10.1145/1390334.1390446",
+      "rank": 4,
+      "title": "Novelty and diversity in information retrieval evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.1145/1390334.1390446",
+      "year": 2008
+    },
+    {
+      "abstract": "research-article Share on Reproducibility Challenges in Information Retrieval Evaluation Author: Nicola Ferro University of Padua, Padova (PD), Italy University of Padua, Padova (PD), Italy 0000-0001-9219-6239View Profile Authors Info & Claims Journal of Data and Information QualityVolume 8Issue 2February 2017 Article No.: 8pp 1–4https://doi.org/10.1145/3020206Published:04 January 2017Publication History 21citation558DownloadsMetricsTotal Citations21Total Downloads558Last 12 Months35Last 6 weeks11 Get Citation AlertsNew Citation Alert added!This alert has been successfully added and will be sent to:You will be notified whenever a record that you have chosen has been cited.To manage your alert preferences, click on the button below.Manage my AlertsNew Citation Alert!Please log in to your account Save to BinderSave to BinderCreate a New BinderNameCancelCreateExport CitationPublisher SiteGet Access",
+      "acemap_id": "ZDlDRTdFRkY3OUY",
+      "authors": [
+        {
+          "id": "SEM3REdGQkE4Nzg",
+          "name": "Nicola Ferro"
+        }
+      ],
+      "concepts": [
+        "Citation",
+        "Computer science",
+        "Information retrieval",
+        "World Wide Web",
+        "Library science"
+      ],
+      "doi": "10.1145/3020206",
+      "key": "doi:10.1145/3020206",
+      "rank": 5,
+      "title": "Reproducibility Challenges in Information Retrieval Evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Mobile Crowdsensing and Crowdsourcing",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3020206",
+      "year": 2017
+    },
+    {
+      "abstract": "Magnitude estimation is a psychophysical scaling technique for the measurement of sensation, where observers assign numbers to stimuli in response to their perceived intensity. We investigate the use of magnitude estimation for judging the relevance of documents for information retrieval evaluation, carrying out a large-scale user study across 18 TREC topics and collecting over 50,000 magnitude estimation judgments using crowdsourcing. Our analysis shows that magnitude estimation judgments can be reliably collected using crowdsourcing, are competitive in terms of assessor cost, and are, on average, rank-aligned with ordinal judgments made by expert relevance assessors. We explore the application of magnitude estimation for IR evaluation, calibrating two gain-based effectiveness metrics, nDCG and ERR, directly from user-reported perceptions of relevance. A comparison of TREC system effectiveness rankings based on binary, ordinal, and magnitude estimation relevance shows substantial variation; in particular, the top systems ranked using magnitude estimation and ordinal judgments differ substantially. Analysis of the magnitude estimation scores shows that this effect is due in part to varying perceptions of relevance: different users have different perceptions of the impact of relative differences in document relevance. These results have direct implications for IR evaluation, suggesting that current assumptions about a single view of relevance being sufficient to represent a population of users are unlikely to hold.",
+      "acemap_id": "ZDlDREdBN0VCR0I",
+      "authors": [
+        {
+          "id": "SEM3OTdGRThCQUQ",
+          "name": "Eddy Maddalena"
+        },
+        {
+          "id": "SEM3N0NDRUNCOTg",
+          "name": "Stefano Mizzaro"
+        },
+        {
+          "id": "SEM3RkNHOUNBOUQ",
+          "name": "Falk Scholer"
+        },
+        {
+          "id": "SEM3OEJFQkZBREE",
+          "name": "Andrew Turpin"
+        }
+      ],
+      "concepts": [
+        "Relevance (law)",
+        "Crowdsourcing",
+        "Computer science",
+        "Magnitude (astronomy)",
+        "Estimation",
+        "Learning to rank",
+        "Information retrieval",
+        "Statistics",
+        "Data mining",
+        "Ranking (information retrieval)",
+        "Mathematics",
+        "Physics",
+        "Management",
+        "Astronomy",
+        "World Wide Web",
+        "Political science",
+        "Law",
+        "Economics"
+      ],
+      "doi": "10.1145/3002172",
+      "key": "doi:10.1145/3002172",
+      "rank": 6,
+      "title": "On Crowdsourcing Relevance Magnitudes for Information Retrieval Evaluation",
+      "topics": [
+        "Mobile Crowdsensing and Crowdsourcing",
+        "Information Retrieval and Search Behavior",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3002172",
+      "year": 2017
+    },
+    {
+      "abstract": "Information retrieval (IR) evaluation measures are essential for capturing the relevance of documents to topics and determining the task performance efficiency of retrieval systems. The study of IR evaluation measures through their formal properties enables a better understanding of their suitability for a specific task. Some works have modeled the effectiveness of retrieval measures with axioms, heuristics, or desirable properties, leading to order relationships on the set where they are defined. Each of these ordering structures constitutes an axiomatic model of preferences (AMP), which can be considered as an “ideal” scenario of retrieval. Based on lattice theory and on the representational theory of measurement, this work formally explores numeric, metric, and scale properties of some effectiveness measures defined on AMPs. In some of these scenarios, retrieval measures are completely determined from the scores of a subset of document rankings: join-irreducible elements. All the possible metrics and pseudometrics, defined on these structures are expressed in terms of the join-irreducible elements. The deduced scale properties of the precision, recall, F -measure, RBP , DCG , and AP confirm some recent results in the IR field.",
+      "acemap_id": "ZEJBRkZCRzk4REQ",
+      "authors": [
+        {
+          "id": "SEM3RDhCRUNDQ0U",
+          "name": "Fernando Giner"
+        }
+      ],
+      "concepts": [
+        "Axiom",
+        "Computer science",
+        "Heuristics",
+        "Relevance (law)",
+        "Information retrieval",
+        "Metric (unit)",
+        "Task (project management)",
+        "Set (abstract data type)",
+        "Theoretical computer science",
+        "Measure (data warehouse)",
+        "Axiomatic system",
+        "Precision and recall",
+        "Data mining",
+        "Mathematics",
+        "Operations management",
+        "Geometry",
+        "Management",
+        "Political science",
+        "Law",
+        "Economics",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1145/3632171",
+      "key": "doi:10.1145/3632171",
+      "rank": 7,
+      "title": "Information Retrieval Evaluation Measures Defined on Some Axiomatic Models of Preferences",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Multi-Criteria Decision Making",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3632171",
+      "year": 2023
+    },
+    {
+      "abstract": "The HASOC track is dedicated to the evaluation of technology for finding Offensive Language and Hate Speech. HASOC is creating a multilingual data corpus mainly for English and under-resourced languages(Hindi and Marathi). This paper presents one HASOC ...",
+      "acemap_id": "ZEI5ODdDQ0U5Rjc",
+      "authors": [],
+      "concepts": [
+        "Hindi",
+        "Marathi",
+        "Offensive",
+        "Computer science",
+        "Natural language processing",
+        "Artificial intelligence",
+        "Track (disk drive)",
+        "Information retrieval",
+        "Linguistics",
+        "Engineering",
+        "Philosophy",
+        "Operations research",
+        "Operating system"
+      ],
+      "doi": "10.1145/3503162",
+      "key": "doi:10.1145/3503162",
+      "rank": 8,
+      "title": "Forum for Information Retrieval Evaluation",
+      "topics": [
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "url": "https://doi.org/10.1145/3503162",
+      "year": 2021
+    },
+    {
+      "abstract": "While the Cranfield evaluation methodology based on test collections has been very useful for evaluating simple IR systems that return a ranked list of documents, it has significant limitations when applied to search systems with interface features going beyond a ranked list, and sophisticated interactive IR systems in general. In this paper, we propose a general formal framework for evaluating IR systems based on search session simulation that can be used to perform reproducible experiments for evaluating any IR system, including interactive systems and systems with sophisticated interfaces. We show that the traditional Cranfield evaluation method can be regarded as a special instantiation of the proposed framework where the simulated search session is a user sequentially browsing the presented search results. By examining a number of existing evaluation metrics in the proposed framework, we reveal the exact assumptions they have made implicitly about the simulated users and discuss possible ways to improve these metrics. We further show that the proposed framework enables us to evaluate a set of tag-based search interfaces, a generalization of faceted browsing interfaces, producing results consistent with real user experiments and revealing interesting findings about effectiveness of the interfaces for different types of users.",
+      "acemap_id": "ZDlFQ0RHQUREQkU",
+      "authors": [
+        {
+          "id": "SEM4NzdCOURERDk",
+          "name": "Yinan Zhang"
+        },
+        {
+          "id": "SEM4NzdFRUNDN0c",
+          "name": "Xueqing Liu"
+        },
+        {
+          "id": "SEM3OUZDOEZCR0I",
+          "name": "ChengXiang Zhai"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Session (web analytics)",
+        "Information retrieval",
+        "Set (abstract data type)",
+        "Generalization",
+        "Search engine",
+        "Interface (matter)",
+        "User interface",
+        "Data mining",
+        "World Wide Web",
+        "Mathematical analysis",
+        "Mathematics",
+        "Bubble",
+        "Maximum bubble pressure method",
+        "Parallel computing",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1145/3121050.3121070",
+      "key": "doi:10.1145/3121050.3121070",
+      "rank": 9,
+      "title": "Information Retrieval Evaluation as Search Simulation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis",
+        "Advanced Database Systems and Queries"
+      ],
+      "url": "https://doi.org/10.1145/3121050.3121070",
+      "year": 2017
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4RkZHRTdDQ0M",
+      "authors": [
+        {
+          "id": "SEM3Qzc5RkVDOEQ",
+          "name": "Kevin Roitero"
+        },
+        {
+          "id": "SEM3OTdGRThCQUQ",
+          "name": "Eddy Maddalena"
+        },
+        {
+          "id": "SEM3N0NDRUNCOTg",
+          "name": "Stefano Mizzaro"
+        },
+        {
+          "id": "SEM3RkNHOUNBOUQ",
+          "name": "Falk Scholer"
+        }
+      ],
+      "concepts": [
+        "Relevance (law)",
+        "Ranking (information retrieval)",
+        "Crowdsourcing",
+        "Information retrieval",
+        "Scale (ratio)",
+        "Ordinal Scale",
+        "Computer science",
+        "Data science",
+        "Statistics",
+        "Mathematics",
+        "Geography",
+        "World Wide Web",
+        "Cartography",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1016/j.ipm.2021.102688",
+      "key": "doi:10.1016/j.ipm.2021.102688",
+      "rank": 10,
+      "title": "On the effect of relevance scales in crowdsourcing relevance assessments for Information Retrieval evaluation",
+      "topics": [
+        "Mobile Crowdsensing and Crowdsourcing",
+        "Expert finding and Q&A systems",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2021.102688",
+      "year": 2021
+    }
+  ],
+  "benchmark": {
+    "id": "q12",
+    "purpose": "longer query: longest contained topic match",
+    "query": "information retrieval evaluation"
+  },
+  "enhanced": [
+    {
+      "abstract": "Evaluation has always played a major role in information retrieval, with the early pioneers such as Cyril Cleverdon and Gerard Salton laying the foundations for most of the evaluation methodologies in use today. The retrieval community has been extremely fortunate to have such a well-grounded evaluation paradigm during a period when most of the human language technologies were just developing. This lecture has the goal of explaining where these evaluation methodologies came from and how they have continued to adapt to the vastly changed environment in the search engine world today.",
+      "acemap_id": "ZEI5N0RBR0RBQUI",
+      "authors": [
+        {
+          "id": "SEM4OEFEQUNHOTk",
+          "name": "Donna Harman"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval",
+        "Data science",
+        "World Wide Web"
+      ],
+      "doi": "10.2200/s00368ed1v01y201105icr019",
+      "in_original_top_results": true,
+      "key": "doi:10.2200/s00368ed1v01y201105icr019",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "Information Retrieval Evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Semantic Web and Ontologies",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.2200/s00368ed1v01y201105icr019",
+      "year": 2011
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5QUI3RTg5Qzk",
+      "authors": [
+        {
+          "id": "SEM3REdGQkE4Nzg",
+          "name": "Nicola Ferro"
+        },
+        {
+          "id": "SEM3QUQ3Q0ZBQUc",
+          "name": "C Peters"
+        }
+      ],
+      "concepts": [
+        "Information retrieval",
+        "Computer science",
+        "Geography"
+      ],
+      "doi": "10.1007/978-3-030-22948-1",
+      "in_original_top_results": true,
+      "key": "doi:10.1007/978-3-030-22948-1",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Information Retrieval Evaluation in a Changing World",
+      "topics": [
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1007/978-3-030-22948-1",
+      "year": 2019
+    },
+    {
+      "abstract": "This article explores a method for more accurately estimating the main effect of the system in a typical test-collection-based evaluation of information retrieval systems, thus increasing the sensitivity of system comparisons. Randomly partitioning the test document collection allows for multiple tests of a given system and topic (replicates). Bootstrap ANOVA can use these replicates to extract system-topic interactions—something not possible without replicates—yielding a more precise value for the system effect and a narrower confidence interval around that value. Experiments using multiple TREC collections demonstrate that removing the topic-system interactions substantially reduces the confidence intervals around the system effect as well as increases the number of significant pairwise differences found. Further, the method is robust against small changes in the number of partitions used, against variability in the documents that constitute the partitions, and the measure of effectiveness used to quantify system effectiveness.",
+      "acemap_id": "ZDlFQzdFQkRDN0I",
+      "authors": [
+        {
+          "id": "SEM3OUY3OEdDQkE",
+          "name": "Ellen M. Voorhees"
+        },
+        {
+          "id": "SEM3RDk5REFBRkY",
+          "name": "Daniel V. Samarov"
+        },
+        {
+          "id": "SEM3Q0FFQkVDREY",
+          "name": "Ian Soboroff"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Pairwise comparison",
+        "Measure (data warehouse)",
+        "Confidence interval",
+        "Information retrieval",
+        "Interval (graph theory)",
+        "Data mining",
+        "Statistics",
+        "Value (mathematics)",
+        "Test (biology)",
+        "Multiple comparisons problem",
+        "Artificial intelligence",
+        "Machine learning",
+        "Mathematics",
+        "Combinatorics",
+        "Paleontology",
+        "Biology"
+      ],
+      "doi": "10.1145/3086701",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3086701",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Using Replicates in Information Retrieval Evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3086701",
+      "year": 2017
+    },
+    {
+      "abstract": "Evaluation measures act as objective functions to be optimized by information retrieval systems. Such objective functions must accurately reflect user requirements, particularly when tuning IR systems and learning ranking functions. Ambiguity in queries and redundancy in retrieved documents are poorly reflected by current evaluation measures. In this paper, we present a framework for evaluation that systematically rewards novelty and diversity. We develop this framework into a specific evaluation measure, based on cumulative gain. We demonstrate the feasibility of our approach using a test collection based on the TREC question answering track.",
+      "acemap_id": "ZDk4QTlBOEJHN0Y",
+      "authors": [
+        {
+          "id": "SEM3QUVFQUU4REY",
+          "name": "Charles L. A. Clarke"
+        },
+        {
+          "id": "SEM3QkE5ODhBQUI",
+          "name": "Maheedhar Kolla"
+        },
+        {
+          "id": "SEM3RkI3RzhGN0U",
+          "name": "Gordon V. Cormack"
+        },
+        {
+          "id": "SEM3OUY3QTg4N0I",
+          "name": "Olga Vechtomova"
+        },
+        {
+          "id": "SEM3OEZFQ0FHN0M",
+          "name": "Azin Ashkan"
+        },
+        {
+          "id": "SEM3QUFERUFEQzc",
+          "name": "Stefan Büttcher"
+        },
+        {
+          "id": "SEM3ODdBOEVGQzg",
+          "name": "Ian MacKinnon"
+        }
+      ],
+      "concepts": [
+        "Novelty",
+        "Computer science",
+        "Redundancy (engineering)",
+        "Ranking (information retrieval)",
+        "Information retrieval",
+        "Ambiguity",
+        "Learning to rank",
+        "Information gain",
+        "Data mining",
+        "Artificial intelligence",
+        "Machine learning",
+        "Philosophy",
+        "Theology",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1145/1390334.1390446",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/1390334.1390446",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "Novelty and diversity in information retrieval evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Topic Modeling",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.1145/1390334.1390446",
+      "year": 2008
+    },
+    {
+      "abstract": "research-article Share on Reproducibility Challenges in Information Retrieval Evaluation Author: Nicola Ferro University of Padua, Padova (PD), Italy University of Padua, Padova (PD), Italy 0000-0001-9219-6239View Profile Authors Info & Claims Journal of Data and Information QualityVolume 8Issue 2February 2017 Article No.: 8pp 1–4https://doi.org/10.1145/3020206Published:04 January 2017Publication History 21citation558DownloadsMetricsTotal Citations21Total Downloads558Last 12 Months35Last 6 weeks11 Get Citation AlertsNew Citation Alert added!This alert has been successfully added and will be sent to:You will be notified whenever a record that you have chosen has been cited.To manage your alert preferences, click on the button below.Manage my AlertsNew Citation Alert!Please log in to your account Save to BinderSave to BinderCreate a New BinderNameCancelCreateExport CitationPublisher SiteGet Access",
+      "acemap_id": "ZDlDRTdFRkY3OUY",
+      "authors": [
+        {
+          "id": "SEM3REdGQkE4Nzg",
+          "name": "Nicola Ferro"
+        }
+      ],
+      "concepts": [
+        "Citation",
+        "Computer science",
+        "Information retrieval",
+        "World Wide Web",
+        "Library science"
+      ],
+      "doi": "10.1145/3020206",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3020206",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Reproducibility Challenges in Information Retrieval Evaluation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Mobile Crowdsensing and Crowdsourcing",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1145/3020206",
+      "year": 2017
+    },
+    {
+      "abstract": "Magnitude estimation is a psychophysical scaling technique for the measurement of sensation, where observers assign numbers to stimuli in response to their perceived intensity. We investigate the use of magnitude estimation for judging the relevance of documents for information retrieval evaluation, carrying out a large-scale user study across 18 TREC topics and collecting over 50,000 magnitude estimation judgments using crowdsourcing. Our analysis shows that magnitude estimation judgments can be reliably collected using crowdsourcing, are competitive in terms of assessor cost, and are, on average, rank-aligned with ordinal judgments made by expert relevance assessors. We explore the application of magnitude estimation for IR evaluation, calibrating two gain-based effectiveness metrics, nDCG and ERR, directly from user-reported perceptions of relevance. A comparison of TREC system effectiveness rankings based on binary, ordinal, and magnitude estimation relevance shows substantial variation; in particular, the top systems ranked using magnitude estimation and ordinal judgments differ substantially. Analysis of the magnitude estimation scores shows that this effect is due in part to varying perceptions of relevance: different users have different perceptions of the impact of relative differences in document relevance. These results have direct implications for IR evaluation, suggesting that current assumptions about a single view of relevance being sufficient to represent a population of users are unlikely to hold.",
+      "acemap_id": "ZDlDREdBN0VCR0I",
+      "authors": [
+        {
+          "id": "SEM3OTdGRThCQUQ",
+          "name": "Eddy Maddalena"
+        },
+        {
+          "id": "SEM3N0NDRUNCOTg",
+          "name": "Stefano Mizzaro"
+        },
+        {
+          "id": "SEM3RkNHOUNBOUQ",
+          "name": "Falk Scholer"
+        },
+        {
+          "id": "SEM3OEJFQkZBREE",
+          "name": "Andrew Turpin"
+        }
+      ],
+      "concepts": [
+        "Relevance (law)",
+        "Crowdsourcing",
+        "Computer science",
+        "Magnitude (astronomy)",
+        "Estimation",
+        "Learning to rank",
+        "Information retrieval",
+        "Statistics",
+        "Data mining",
+        "Ranking (information retrieval)",
+        "Mathematics",
+        "Physics",
+        "Management",
+        "Astronomy",
+        "World Wide Web",
+        "Political science",
+        "Law",
+        "Economics"
+      ],
+      "doi": "10.1145/3002172",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3002172",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "On Crowdsourcing Relevance Magnitudes for Information Retrieval Evaluation",
+      "topics": [
+        "Mobile Crowdsensing and Crowdsourcing",
+        "Information Retrieval and Search Behavior",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3002172",
+      "year": 2017
+    },
+    {
+      "abstract": "Information retrieval (IR) evaluation measures are essential for capturing the relevance of documents to topics and determining the task performance efficiency of retrieval systems. The study of IR evaluation measures through their formal properties enables a better understanding of their suitability for a specific task. Some works have modeled the effectiveness of retrieval measures with axioms, heuristics, or desirable properties, leading to order relationships on the set where they are defined. Each of these ordering structures constitutes an axiomatic model of preferences (AMP), which can be considered as an “ideal” scenario of retrieval. Based on lattice theory and on the representational theory of measurement, this work formally explores numeric, metric, and scale properties of some effectiveness measures defined on AMPs. In some of these scenarios, retrieval measures are completely determined from the scores of a subset of document rankings: join-irreducible elements. All the possible metrics and pseudometrics, defined on these structures are expressed in terms of the join-irreducible elements. The deduced scale properties of the precision, recall, F -measure, RBP , DCG , and AP confirm some recent results in the IR field.",
+      "acemap_id": "ZEJBRkZCRzk4REQ",
+      "authors": [
+        {
+          "id": "SEM3RDhCRUNDQ0U",
+          "name": "Fernando Giner"
+        }
+      ],
+      "concepts": [
+        "Axiom",
+        "Computer science",
+        "Heuristics",
+        "Relevance (law)",
+        "Information retrieval",
+        "Metric (unit)",
+        "Task (project management)",
+        "Set (abstract data type)",
+        "Theoretical computer science",
+        "Measure (data warehouse)",
+        "Axiomatic system",
+        "Precision and recall",
+        "Data mining",
+        "Mathematics",
+        "Operations management",
+        "Geometry",
+        "Management",
+        "Political science",
+        "Law",
+        "Economics",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1145/3632171",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3632171",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Information Retrieval Evaluation Measures Defined on Some Axiomatic Models of Preferences",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Multi-Criteria Decision Making",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3632171",
+      "year": 2023
+    },
+    {
+      "abstract": "The HASOC track is dedicated to the evaluation of technology for finding Offensive Language and Hate Speech. HASOC is creating a multilingual data corpus mainly for English and under-resourced languages(Hindi and Marathi). This paper presents one HASOC ...",
+      "acemap_id": "ZEI5ODdDQ0U5Rjc",
+      "authors": [],
+      "concepts": [
+        "Hindi",
+        "Marathi",
+        "Offensive",
+        "Computer science",
+        "Natural language processing",
+        "Artificial intelligence",
+        "Track (disk drive)",
+        "Information retrieval",
+        "Linguistics",
+        "Engineering",
+        "Philosophy",
+        "Operations research",
+        "Operating system"
+      ],
+      "doi": "10.1145/3503162",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3503162",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Forum for Information Retrieval Evaluation",
+      "topics": [
+        "Hate Speech and Cyberbullying Detection"
+      ],
+      "url": "https://doi.org/10.1145/3503162",
+      "year": 2021
+    },
+    {
+      "abstract": "While the Cranfield evaluation methodology based on test collections has been very useful for evaluating simple IR systems that return a ranked list of documents, it has significant limitations when applied to search systems with interface features going beyond a ranked list, and sophisticated interactive IR systems in general. In this paper, we propose a general formal framework for evaluating IR systems based on search session simulation that can be used to perform reproducible experiments for evaluating any IR system, including interactive systems and systems with sophisticated interfaces. We show that the traditional Cranfield evaluation method can be regarded as a special instantiation of the proposed framework where the simulated search session is a user sequentially browsing the presented search results. By examining a number of existing evaluation metrics in the proposed framework, we reveal the exact assumptions they have made implicitly about the simulated users and discuss possible ways to improve these metrics. We further show that the proposed framework enables us to evaluate a set of tag-based search interfaces, a generalization of faceted browsing interfaces, producing results consistent with real user experiments and revealing interesting findings about effectiveness of the interfaces for different types of users.",
+      "acemap_id": "ZDlFQ0RHQUREQkU",
+      "authors": [
+        {
+          "id": "SEM4NzdCOURERDk",
+          "name": "Yinan Zhang"
+        },
+        {
+          "id": "SEM4NzdFRUNDN0c",
+          "name": "Xueqing Liu"
+        },
+        {
+          "id": "SEM3OUZDOEZCR0I",
+          "name": "ChengXiang Zhai"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Session (web analytics)",
+        "Information retrieval",
+        "Set (abstract data type)",
+        "Generalization",
+        "Search engine",
+        "Interface (matter)",
+        "User interface",
+        "Data mining",
+        "World Wide Web",
+        "Mathematical analysis",
+        "Mathematics",
+        "Bubble",
+        "Maximum bubble pressure method",
+        "Parallel computing",
+        "Programming language",
+        "Operating system"
+      ],
+      "doi": "10.1145/3121050.3121070",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3121050.3121070",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "Information Retrieval Evaluation as Search Simulation",
+      "topics": [
+        "Information Retrieval and Search Behavior",
+        "Web Data Mining and Analysis",
+        "Advanced Database Systems and Queries"
+      ],
+      "url": "https://doi.org/10.1145/3121050.3121070",
+      "year": 2017
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4RkZHRTdDQ0M",
+      "authors": [
+        {
+          "id": "SEM3Qzc5RkVDOEQ",
+          "name": "Kevin Roitero"
+        },
+        {
+          "id": "SEM3OTdGRThCQUQ",
+          "name": "Eddy Maddalena"
+        },
+        {
+          "id": "SEM3N0NDRUNCOTg",
+          "name": "Stefano Mizzaro"
+        },
+        {
+          "id": "SEM3RkNHOUNBOUQ",
+          "name": "Falk Scholer"
+        }
+      ],
+      "concepts": [
+        "Relevance (law)",
+        "Ranking (information retrieval)",
+        "Crowdsourcing",
+        "Information retrieval",
+        "Scale (ratio)",
+        "Ordinal Scale",
+        "Computer science",
+        "Data science",
+        "Statistics",
+        "Mathematics",
+        "Geography",
+        "World Wide Web",
+        "Cartography",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1016/j.ipm.2021.102688",
+      "in_original_top_results": true,
+      "key": "doi:10.1016/j.ipm.2021.102688",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+          "graph_evidence": null,
+          "keyword": "information retrieval evaluation",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "On the effect of relevance scales in crowdsourcing relevance assessments for Information Retrieval evaluation",
+      "topics": [
+        "Mobile Crowdsensing and Crowdsourcing",
+        "Expert finding and Q&A systems",
+        "Information Retrieval and Search Behavior"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2021.102688",
+      "year": 2021
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "baseline_count": 10,
+    "extra_candidates_vs_original_top_results": 0,
+    "new_in_enhanced_top_k": 0,
+    "planned_searches": 1,
+    "successful_searches": 1,
+    "unique_candidates": 10
+  },
+  "plan": {
+    "expansion_policy": "original_only_to_preserve_extra_query_terms",
+    "match_type": "contained_phrase",
+    "matched_topic": {
+      "depth": 0,
+      "id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+      "label": "information retrieval"
+    },
+    "query": "information retrieval evaluation",
+    "searches": [
+      {
+        "evidence": null,
+        "keyword": "information retrieval evaluation",
+        "kind": "original",
+        "weight": 1.0
+      }
+    ]
+  },
+  "ranking": {
+    "formula": "sum(weight / (rrf_k + api_rank))",
+    "method": "weighted reciprocal rank fusion",
+    "rrf_k": 60,
+    "top_k": 10
+  },
+  "requests": [
+    {
+      "cache_key": "c300bb6bb892b9e9f3b805d246b7af55d2c02c343327da6de62b5ead73b9133a",
+      "keyword": "information retrieval evaluation",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    }
+  ],
+  "schema_version": 1,
+  "status": "ok"
+}

@@ -1,0 +1,4446 @@
+{
+  "all_candidates": [
+    {
+      "abstract": "We propose the task of free-form and open-ended Visual Question Answering (VQA). Given an image and a natural language question about the image, the task is to provide an accurate natural language answer. Mirroring real-world scenarios, such as helping the visually impaired, both the questions and answers are open-ended. Visual questions selectively target different areas of an image, including background details and underlying context. As a result, a system that succeeds at VQA typically needs a more detailed understanding of the image and complex reasoning than a system producing generic image captions. Moreover, VQA is amenable to automatic evaluation, since many open-ended answers contain only a few words or a closed set of answers that can be provided in a multiple-choice format. We provide a dataset containing ~0.25M images, ~0.76M questions, and ~10M answers (www.visualqa.org), and discuss the information it provides. Numerous baselines for VQA are provided and compared with human performance.",
+      "acemap_id": "ZDhHQUFBQkc5ODc",
+      "authors": [
+        {
+          "id": "SEM3QUI4Q0VEQTg",
+          "name": "Stanislaw Antol"
+        },
+        {
+          "id": "SEM3REFHRDc5QTg",
+          "name": "Aishwarya Agrawal"
+        },
+        {
+          "id": "SEM4Nzg3Q0NFRUM",
+          "name": "Jiasen Lu"
+        },
+        {
+          "id": "SEM3QkQ5QUM3R0Y",
+          "name": "Margaret Mitchell"
+        },
+        {
+          "id": "SEM3OEI3QUNFQzk",
+          "name": "Dhruv Batra"
+        },
+        {
+          "id": "SEM3Q0ZCQzdDQkc",
+          "name": "C. Lawrence Zitnick"
+        },
+        {
+          "id": "SEM3QzdBQjlBQkE",
+          "name": "Devi Parikh"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Mirroring",
+        "Computer science",
+        "Task (project management)",
+        "Context (archaeology)",
+        "Natural language",
+        "Set (abstract data type)",
+        "Image (mathematics)",
+        "Artificial intelligence",
+        "Questions and answers",
+        "Information retrieval",
+        "Natural language processing",
+        "Natural (archaeology)",
+        "Psychology",
+        "Paleontology",
+        "History",
+        "Management",
+        "Communication",
+        "Archaeology",
+        "Economics",
+        "Biology",
+        "Programming language"
+      ],
+      "doi": "10.1109/iccv.2015.279",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/iccv.2015.279",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "VQA: Visual Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/iccv.2015.279",
+      "year": 2015
+    },
+    {
+      "abstract": "Vladimir Karpukhin, Barlas Oguz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, Wen-tau Yih. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP). 2020.",
+      "acemap_id": "ZEE3R0dFNzdGRTc",
+      "authors": [
+        {
+          "id": "SEM3QTlDN0Y3REQ",
+          "name": "Vladimir Karpukhin"
+        },
+        {
+          "id": "SEM3RThFOUY4QkQ",
+          "name": "Barlas Oğuz"
+        },
+        {
+          "id": "SEM3QUc4Q0ZCOEc",
+          "name": "Sewon Min"
+        },
+        {
+          "id": "SEM3REFBRUU3Q0Y",
+          "name": "Patrick Lewis"
+        },
+        {
+          "id": "SEM3Rjk3QkRHOEI",
+          "name": "Ledell Wu"
+        },
+        {
+          "id": "SEM3OEQ4OEE3Nzk",
+          "name": "Sergey Edunov"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3RERGRUFHQTk",
+          "name": "Wen-tau Yih"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Open domain",
+        "Information retrieval",
+        "Domain (mathematical analysis)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Mathematics",
+        "Mathematical analysis"
+      ],
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2020.emnlp-main.550",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "abstract": "We present the Natural Questions corpus, a question answering data set. Questions consist of real anonymized, aggregated queries issued to the Google search engine. An annotator is presented with a question along with a Wikipedia page from the top 5 search results, and annotates a long answer (typically a paragraph) and a short answer (one or more entities) if present on the page, or marks null if no long/short answer is present. The public release consists of 307,373 training examples with single annotations; 7,830 examples with 5-way annotations for development data; and a further 7,842 examples with 5-way annotated sequestered as test data. We present experiments validating quality of the data. We also describe analysis of 25-way annotations on 302 examples, giving insights into human variability on the annotation task. We introduce robust metrics for the purposes of evaluating question answering systems; demonstrate high human upper bounds on these metrics; and establish baseline results using competitive methods drawn from related literature.",
+      "acemap_id": "ZDlHODlHOUJGODk",
+      "authors": [
+        {
+          "id": "SEM3ODg4Qzc4RkU",
+          "name": "Tom Kwiatkowski"
+        },
+        {
+          "id": "SEM3OEdDQzlERUY",
+          "name": "Jennimaria Palomaki"
+        },
+        {
+          "id": "SEM3RkNFREJBQTk",
+          "name": "Olivia Redfield"
+        },
+        {
+          "id": "SEM3RUc3RDg5QUU",
+          "name": "Michael Collins"
+        },
+        {
+          "id": "SEM4N0dHQUVFR0c",
+          "name": "Ankur P. Parikh"
+        },
+        {
+          "id": "SEM3RENERkM5RUI",
+          "name": "Chris Alberti"
+        },
+        {
+          "id": "SEM3RkFGQ0VERkY",
+          "name": "Danielle Epstein"
+        },
+        {
+          "id": "SEM3QkNFOEdCQUQ",
+          "name": "Illia Polosukhin"
+        },
+        {
+          "id": "SEM3Q0VCQ0U5RkU",
+          "name": "Jacob Devlin"
+        },
+        {
+          "id": "SEM3RjhGRDlGRkM",
+          "name": "Kenton Lee"
+        },
+        {
+          "id": "SEM3Q0FHQkVGRkM",
+          "name": "Kristina Toutanova"
+        },
+        {
+          "id": "SEM3OUFCQkZGQUI",
+          "name": "Llion Jones"
+        },
+        {
+          "id": "SEM3Rjc5Q0ZEODc",
+          "name": "Matthew Kelcey"
+        },
+        {
+          "id": "SEM3RURHN0JCREU",
+          "name": "Ming‐Wei Chang"
+        },
+        {
+          "id": "SEM4NzhDR0U5OUM",
+          "name": "Andrew M. Dai"
+        },
+        {
+          "id": "SEM3OTlCOERCOUI",
+          "name": "Jakob Uszkoreit"
+        },
+        {
+          "id": "SEM3RkZDQzg3R0E",
+          "name": "Quoc V. Le"
+        },
+        {
+          "id": "SEM3RDlGRkRHN0Q",
+          "name": "Slav Petrov"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Paragraph",
+        "Annotation",
+        "Benchmark (surveying)",
+        "Information retrieval",
+        "Task (project management)",
+        "Set (abstract data type)",
+        "Baseline (sea)",
+        "Crowdsourcing",
+        "Data set",
+        "Natural language processing",
+        "Artificial intelligence",
+        "World Wide Web",
+        "Economics",
+        "Programming language",
+        "Geography",
+        "Oceanography",
+        "Management",
+        "Geodesy",
+        "Geology"
+      ],
+      "doi": "10.1162/tacl_a_00276",
+      "in_original_top_results": true,
+      "key": "doi:10.1162/tacl_a_00276",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Natural Questions: A Benchmark for Question Answering Research",
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1162/tacl_a_00276",
+      "year": 2019
+    },
+    {
+      "abstract": "Humans gather information through conversations involving a series of interconnected questions and answers. For machines to assist in information gathering, it is therefore essential to enable them to answer conversational questions. We introduce CoQA, a novel dataset for building Conversational Question Answering systems. Our dataset contains 127k questions with answers, obtained from 8k conversations about text passages from seven diverse domains. The questions are conversational, and the answers are free-form text with their corresponding evidence highlighted in the passage. We analyze CoQA in depth and show that conversational questions have challenging phenomena not present in existing reading comprehension datasets (e.g., coreference and pragmatic reasoning). We evaluate strong dialogue and reading comprehension models on CoQA. The best system obtains an F1 score of 65.4%, which is 23.4 points behind human performance (88.8%), indicating that there is ample room for improvement. We present CoQA as a challenge to the community at https://stanfordnlp.github.io/coqa .",
+      "acemap_id": "ZDlHREI5OUE5RkE",
+      "authors": [
+        {
+          "id": "SEM4NzlGRkQ5ODk",
+          "name": "Siva Reddy"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3QkQ3N0Q3RUQ",
+          "name": "Christopher D. Manning"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Coreference",
+        "Question answering",
+        "Comprehension",
+        "Reading comprehension",
+        "Natural language processing",
+        "Reading (process)",
+        "Artificial intelligence",
+        "Conversation",
+        "Questions and answers",
+        "Information retrieval",
+        "Linguistics",
+        "Resolution (logic)",
+        "Programming language",
+        "Philosophy"
+      ],
+      "doi": "10.1162/tacl_a_00266",
+      "in_original_top_results": true,
+      "key": "doi:10.1162/tacl_a_00266",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "CoQA: A Conversational Question Answering Challenge",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1162/tacl_a_00266",
+      "year": 2019
+    },
+    {
+      "abstract": "Top-down visual attention mechanisms have been used extensively in image captioning and visual question answering (VQA) to enable deeper image understanding through fine-grained analysis and even multiple steps of reasoning. In this work, we propose a combined bottom-up and top-down attention mechanism that enables attention to be calculated at the level of objects and other salient image regions. This is the natural basis for attention to be considered. Within our approach, the bottom-up mechanism (based on Faster R-CNN) proposes image regions, each with an associated feature vector, while the top-down mechanism determines feature weightings. Applying this approach to image captioning, our results on the MSCOCO test server establish a new state-of-the-art for the task, achieving CIDEr / SPICE / BLEU-4 scores of 117.9, 21.5 and 36.9, respectively. Demonstrating the broad applicability of the method, applying the same approach to VQA we obtain first place in the 2017 VQA Challenge.",
+      "acemap_id": "ZDlFQkNCRDg3RkE",
+      "authors": [
+        {
+          "id": "SEM3OTc3Rzg5Q0M",
+          "name": "Peter Anderson"
+        },
+        {
+          "id": "SEM4NzhFOUU5N0M",
+          "name": "Xiaodong He"
+        },
+        {
+          "id": "SEM3OENDRERCR0M",
+          "name": "Chris Buehler"
+        },
+        {
+          "id": "SEM3REVDQkdFRkY",
+          "name": "Damien Teney"
+        },
+        {
+          "id": "SEM3QUJCRDhCRkc",
+          "name": "Mark Johnson"
+        },
+        {
+          "id": "SEM3RThEREE5RUc",
+          "name": "Stephen Jay Gould"
+        },
+        {
+          "id": "SEM3RUQ4OUU3RTg",
+          "name": "Lei Zhang"
+        }
+      ],
+      "concepts": [
+        "Closed captioning",
+        "Question answering",
+        "Computer science",
+        "Top-down and bottom-up design",
+        "Image (mathematics)",
+        "Salient",
+        "Feature (linguistics)",
+        "Visualization",
+        "Artificial intelligence",
+        "Mechanism (biology)",
+        "Task (project management)",
+        "Feature extraction",
+        "Natural language processing",
+        "Pattern recognition (psychology)",
+        "Linguistics",
+        "Philosophy",
+        "Software engineering",
+        "Management",
+        "Epistemology",
+        "Economics"
+      ],
+      "doi": "10.1109/cvpr.2018.00636",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2018.00636",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Bottom-Up and Top-Down Attention for Image Captioning and Visual Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2018.00636",
+      "year": 2018
+    },
+    {
+      "abstract": "Question answering over knowledge graph (QA-KG) aims to use facts in the knowledge graph (KG) to answer natural language questions. It helps end users more efficiently and more easily access the substantial and valuable knowledge in the KG, without knowing its data structures. QA-KG is a nontrivial problem since capturing the semantic meaning of natural language is difficult for a machine. Meanwhile, many knowledge graph embedding methods have been proposed. The key idea is to represent each predicate/entity as a low-dimensional vector, such that the relation information in the KG could be preserved. The learned vectors could benefit various applications such as KG completion and recommender systems. In this paper, we explore to use them to handle the QA-KG problem. However, this remains a challenging task since a predicate could be expressed in different ways in natural language questions. Also, the ambiguity of entity names and partial names makes the number of possible answers large. To bridge the gap, we propose an effective Knowledge Embedding based Question Answering (KEQA) framework. We focus on answering the most common types of questions, i.e., simple questions, in which each question could be answered by the machine straightforwardly if its single head entity and single predicate are correctly identified. To answer a simple question, instead of inferring its head entity and predicate directly, KEQA targets at jointly recovering the question's head entity, predicate, and tail entity representations in the KG embedding spaces. Based on a carefully-designed joint distance metric, the three learned vectors' closest fact in the KG is returned as the answer. Experiments on a widely-adopted benchmark demonstrate that the proposed KEQA outperforms the state-of-the-art QA-KG methods.",
+      "acemap_id": "ZDlHN0Y5QTdFQzc",
+      "authors": [
+        {
+          "id": "SEM3Q0M3QUVDQkM",
+          "name": "Xiao Huang"
+        },
+        {
+          "id": "SEM4NzdEQUdENzg",
+          "name": "Jingyuan Zhang"
+        },
+        {
+          "id": "SEM4N0E5QUJBRUc",
+          "name": "Dingcheng Li"
+        },
+        {
+          "id": "SEM4NzdCQUNCRDg",
+          "name": "Ping Li"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Embedding",
+        "Predicate (mathematical logic)",
+        "Natural language processing",
+        "Knowledge graph",
+        "Natural language",
+        "Artificial intelligence",
+        "Ambiguity",
+        "Information retrieval",
+        "Programming language"
+      ],
+      "doi": "10.1145/3289600.3290956",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3289600.3290956",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Knowledge Graph Embedding Based Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Graph Neural Networks",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3289600.3290956",
+      "year": 2019
+    },
+    {
+      "abstract": "We present a new AI task - Embodied Question Answering(EmbodiedQA) - where an agent is spawned at a random location in a 3D environment and asked a question ('What color is the car?'). In order to answer, the agent must first intelligently navigate to explore the environment, gather necessary visual information through first-person (egocentric) vision, and then answer the question ('orange'). EmbodiedQA requires a range of AI skills - language understanding, visual recognition, active perception, goal-driven navigation, commonsense reasoning, long-term memory, and grounding language into actions. In this work, we develop a dataset of questions and answers in House3D environments [1], evaluation metrics, and a hierarchical model trained with imitation and reinforcement learning.",
+      "acemap_id": "ZDlHQzdER0VFOEU",
+      "authors": [
+        {
+          "id": "SEM4NzlHRTk4ODk",
+          "name": "Abhishek Das"
+        },
+        {
+          "id": "SEM3RjdBQUFBQjk",
+          "name": "Samyak Datta"
+        },
+        {
+          "id": "SEM3OEJCN0VBR0M",
+          "name": "Georgia Gkioxari"
+        },
+        {
+          "id": "SEM3Qzg5Q0dDN0M",
+          "name": "Stefan Lee"
+        },
+        {
+          "id": "SEM3QzdBQjlBQkE",
+          "name": "Devi Parikh"
+        },
+        {
+          "id": "SEM3OEI3QUNFQzk",
+          "name": "Dhruv Batra"
+        }
+      ],
+      "concepts": [
+        "Embodied cognition",
+        "Question answering",
+        "Computer science",
+        "Embodied agent",
+        "Commonsense reasoning",
+        "Commonsense knowledge",
+        "Perception",
+        "Artificial intelligence",
+        "Task (project management)",
+        "Imitation",
+        "Human–computer interaction",
+        "Intelligent agent",
+        "Reinforcement learning",
+        "Natural language processing",
+        "Knowledge representation and reasoning",
+        "Psychology",
+        "Social psychology",
+        "Management",
+        "Neuroscience",
+        "Economics"
+      ],
+      "doi": "10.1109/cvpr.2018.00008",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2018.00008",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Embodied Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Human Pose and Action Recognition",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2018.00008",
+      "year": 2018
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4RUY3RUVDREM",
+      "authors": [
+        {
+          "id": "SEM3QjhDOEc3R0Q",
+          "name": "Tahani H. Alwaneen"
+        },
+        {
+          "id": "SEM3Q0dBNzlFRUM",
+          "name": "Aqil M. Azmi"
+        },
+        {
+          "id": "SEM3OUU3ODdHOUE",
+          "name": "Hatim Aboalsamh"
+        },
+        {
+          "id": "SEM4NzdFQzlBQ0Q",
+          "name": "Erik Cambria"
+        },
+        {
+          "id": "SEM3RDk5ODhHQTc",
+          "name": "Amir Hussain"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Arabic",
+        "Natural language processing",
+        "Task (project management)",
+        "Artificial intelligence",
+        "Information retrieval",
+        "Field (mathematics)",
+        "Set (abstract data type)",
+        "Natural language",
+        "Linguistics",
+        "Programming language",
+        "Philosophy",
+        "Mathematics",
+        "Management",
+        "Pure mathematics",
+        "Economics"
+      ],
+      "doi": "10.1007/s10462-021-10031-1",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10462-021-10031-1",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014754098361,
+      "title": "Arabic question answering system: a survey",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1007/s10462-021-10031-1",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5RzlCRUJHR0I",
+      "authors": [
+        {
+          "id": "SEM3OUVGOENHREc",
+          "name": "Khalid Nassiri"
+        },
+        {
+          "id": "SEM3QUdHQTdGOUc",
+          "name": "Moulay A. Akhloufi"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Transformer",
+        "Architecture",
+        "Encoder",
+        "Artificial intelligence",
+        "Natural language",
+        "Language model",
+        "Natural language processing",
+        "Information retrieval",
+        "Art",
+        "Physics",
+        "Quantum mechanics",
+        "Voltage",
+        "Visual arts",
+        "Operating system"
+      ],
+      "doi": "10.1007/s10489-022-04052-8",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10489-022-04052-8",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014754098361,
+      "title": "Transformer models used for text-based question answering systems",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1007/s10489-022-04052-8",
+      "year": 2022
+    },
+    {
+      "abstract": "This paper presents stacked attention networks (SANs) that learn to answer natural language questions from images. SANs use semantic representation of a question as query to search for the regions in an image that are related to the answer. We argue that image question answering (QA) often requires multiple steps of reasoning. Thus, we develop a multiple-layer SAN in which we query an image multiple times to infer the answer progressively. Experiments conducted on four image QA data sets demonstrate that the proposed SANs significantly outperform previous state-of-the-art approaches. The visualization of the attention layers illustrates the progress that the SAN locates the relevant visual clues that lead to the answer of the question layer-by-layer.",
+      "acemap_id": "ZDlHREFHQ0JHOEE",
+      "authors": [
+        {
+          "id": "SEM4NzhCRDg3N0I",
+          "name": "Zichao Yang"
+        },
+        {
+          "id": "SEM4NzhFOUU5N0M",
+          "name": "Xiaodong He"
+        },
+        {
+          "id": "SEM3QkU5QUFBRTg",
+          "name": "Jianfeng Gao"
+        },
+        {
+          "id": "SEM4NzdERThBOUI",
+          "name": "Li Deng"
+        },
+        {
+          "id": "SEM3RzdBQzg3OTk",
+          "name": "Alex Smola"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Image (mathematics)",
+        "Visualization",
+        "Representation (politics)",
+        "Layer (electronics)",
+        "Information retrieval",
+        "Natural language",
+        "Artificial intelligence",
+        "Chemistry",
+        "Organic chemistry",
+        "Politics",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1109/cvpr.2016.10",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2016.10",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Stacked Attention Networks for Image Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2016.10",
+      "year": 2016
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlFQ0c5NzdCQjk",
+      "authors": [
+        {
+          "id": "SEM3RUFEREJDQ0U",
+          "name": "Dennis Diefenbach"
+        },
+        {
+          "id": "SEM3QTc5REY3REI",
+          "name": "Vanessa López"
+        },
+        {
+          "id": "SEM3QUJCQkJHQ0Y",
+          "name": "Kamal Singh"
+        },
+        {
+          "id": "SEM3OTdCNzhEOUc",
+          "name": "Pierre Maret"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Information retrieval",
+        "Point (geometry)",
+        "Task (project management)",
+        "Knowledge base",
+        "Semantic Web",
+        "Natural language",
+        "Artificial intelligence",
+        "Systems engineering",
+        "Geometry",
+        "Mathematics",
+        "Engineering"
+      ],
+      "doi": "10.1007/s10115-017-1100-y",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10115-017-1100-y",
+      "rank": 11,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014516129032,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014516129032,
+      "title": "Core techniques of question answering systems over knowledge bases: a survey",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Semantic Web and Ontologies",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1007/s10115-017-1100-y",
+      "year": 2017
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3N0NFREc3Nzk",
+      "authors": [
+        {
+          "id": "SEM3RUNGOEVFRDk",
+          "name": "Shuangjia Zheng"
+        },
+        {
+          "id": "SEM4NzdFRUc5OUE",
+          "name": "Yongjian Li"
+        },
+        {
+          "id": "SEM3Nzk3RUI4Q0E",
+          "name": "Sheng Chen"
+        },
+        {
+          "id": "SEM4NzdBRjdGR0I",
+          "name": "Jun Xu"
+        },
+        {
+          "id": "SEM3OUFDQUdCR0E",
+          "name": "Yuedong Yang"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Benchmark (surveying)",
+        "Artificial intelligence",
+        "Notation",
+        "Convolutional neural network",
+        "Visualization",
+        "Representation (politics)",
+        "UniProt",
+        "Pattern recognition (psychology)",
+        "Machine learning",
+        "Mathematics",
+        "Biology",
+        "Arithmetic",
+        "Geodesy",
+        "Politics",
+        "Political science",
+        "Law",
+        "Geography",
+        "Biochemistry",
+        "Gene"
+      ],
+      "doi": "10.1038/s42256-020-0152-y",
+      "in_original_top_results": false,
+      "key": "doi:10.1038/s42256-020-0152-y",
+      "rank": 12,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014516129032,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014516129032,
+      "title": "Predicting drug–protein interaction using quasi-visual question answering system",
+      "topics": [
+        "Computational Drug Discovery Methods",
+        "Protein Structure and Dynamics",
+        "Machine Learning in Bioinformatics"
+      ],
+      "url": "https://doi.org/10.1038/s42256-020-0152-y",
+      "year": 2020
+    },
+    {
+      "abstract": "We present QuAC, a dataset for Question Answering in Context that contains 14K information-seeking QA dialogs (100K questions in total). The dialogs involve two crowd workers: (1) a student who poses a sequence of freeform questions to learn as much as possible about a hidden Wikipedia text, and (2) a teacher who answers the questions by providing short excerpts from the text. QuAC introduces challenges not found in existing machine comprehension datasets: its questions are often more open-ended, unanswerable, or only meaningful within the dialog context, as we show in a detailed qualitative evaluation. We also report results for a number of reference models, including a recently state-of-the-art reading comprehension architecture extended to model dialog context. Our best model underperforms humans by 20 F1, suggesting that there is significant room for future work on this data. Dataset, baseline, and leaderboard available at http://quac.ai.",
+      "acemap_id": "ZDlGRkZBNzlER0Q",
+      "authors": [
+        {
+          "id": "SEM3QUM4QjlCN0M",
+          "name": "Eunsol Choi"
+        },
+        {
+          "id": "SEM4NzdFRUNHQzk",
+          "name": "He He"
+        },
+        {
+          "id": "SEM3RjlFREVHOEc",
+          "name": "Mohit Iyyer"
+        },
+        {
+          "id": "SEM3QUc5N0M5RDg",
+          "name": "Mark Yatskar"
+        },
+        {
+          "id": "SEM3OUNERUJBQkQ",
+          "name": "Wen-tau Yih"
+        },
+        {
+          "id": "SEM4NzlHRzk4Q0U",
+          "name": "Yejin Choi"
+        },
+        {
+          "id": "SEM3OUM5Q0NFRjk",
+          "name": "Percy Liang"
+        },
+        {
+          "id": "SEM3REVHOEdCNzg",
+          "name": "Luke Zettlemoyer"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Dialog box",
+        "Context (archaeology)",
+        "Comprehension",
+        "Reading comprehension",
+        "Natural language processing",
+        "Baseline (sea)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Sequence (biology)",
+        "Reading (process)",
+        "World Wide Web",
+        "Linguistics",
+        "Programming language",
+        "Paleontology",
+        "Philosophy",
+        "Oceanography",
+        "Genetics",
+        "Biology",
+        "Geology"
+      ],
+      "doi": "10.18653/v1/d18-1241",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/d18-1241",
+      "rank": 13,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "QuAC: Question Answering in Context",
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.18653/v1/d18-1241",
+      "year": 2018
+    },
+    {
+      "abstract": "In the current situation of worldwide pandemic COVID-19, which has infected 62.5 Million people and caused nearly 1.46 Million deaths worldwide as of Nov 2020. The profoundly powerful and quickly advancing circumstance with COVID-19 has made it hard to get precise, on-request latest data with respect to the virus. Especially, the frontline workers of the battle medical services experts, policymakers, clinical scientists, and so on will require expert specific methods to stay aware of this literature for getting scientific knowledge of the latest research findings. The risks are most certainly not trivial, as decisions made on fallacious, answers may endanger trust or general well being and security of the public. But, with thousands of research papers being dispensed on the topic, making it more difficult to keep track of the latest research. Taking these challenges into account we have proposed COBERT: a retriever-reader dual algorithmic system that answers the complex queries by searching a document of 59K corona virus-related literature made accessible through the Coronavirus Open Research Dataset Challenge (CORD-19). The retriever is composed of a TF-IDF vectorizer capturing the top 500 documents with optimal scores. The reader which is pre-trained Bidirectional Encoder Representations from Transformers (BERT) on SQuAD 1.1 dev dataset built on top of the HuggingFace BERT transformers, refines the sentences from the filtered documents, which are then passed into ranker which compares the logits scores to produce a short answer, title of the paper and source article of extraction. The proposed DistilBERT version has outperformed previous pre-trained models obtaining an Exact Match(EM)/F1 score of 80.6/87.3 respectively.",
+      "acemap_id": "ZEE4RUJHR0NDRUE",
+      "authors": [
+        {
+          "id": "SEM3ODg5QjdGQjk",
+          "name": "Jafar A. Alzubi"
+        },
+        {
+          "id": "SEM4NzdEQzlHRUI",
+          "name": "Rachna Jain"
+        },
+        {
+          "id": "SEM3N0NCREZCREM",
+          "name": "Anubhav Singh"
+        },
+        {
+          "id": "SEM3Rzc3REVCOUE",
+          "name": "Pritee Parwekar"
+        },
+        {
+          "id": "SEM3RUJFQkFDRUE",
+          "name": "Meenu Gupta"
+        }
+      ],
+      "concepts": [
+        "Coronavirus disease 2019 (COVID-19)",
+        "Computer science",
+        "Question answering",
+        "Data science",
+        "Information retrieval",
+        "World Wide Web",
+        "Medicine",
+        "Infectious disease (medical specialty)",
+        "Disease",
+        "Pathology"
+      ],
+      "doi": "10.1007/s13369-021-05810-5",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s13369-021-05810-5",
+      "rank": 14,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014285714286,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "COBERT: COVID-19 Question Answering System Using BERT",
+      "topics": [
+        "Topic Modeling",
+        "COVID-19 diagnosis using AI",
+        "Misinformation and Its Impacts"
+      ],
+      "url": "https://doi.org/10.1007/s13369-021-05810-5",
+      "year": 2021
+    },
+    {
+      "abstract": "Visual Question Answering (VQA) requires a fine-grained and simultaneous understanding of both the visual content of images and the textual content of questions. Therefore, designing an effective `co-attention' model to associate key words in questions with key objects in images is central to VQA performance. So far, most successful attempts at co-attention learning have been achieved by using shallow models, and deep co-attention models show little improvement over their shallow counterparts. In this paper, we propose a deep Modular Co-Attention Network (MCAN) that consists of Modular Co-Attention (MCA) layers cascaded in depth. Each MCA layer models the self-attention of questions and images, as well as the question-guided-attention of images jointly using a modular composition of two basic attention units. We quantitatively and qualitatively evaluate MCAN on the benchmark VQA-v2 dataset and conduct extensive ablation studies to explore the reasons behind MCAN's effectiveness. Experimental results demonstrate that MCAN significantly outperforms the previous state-of-the-art. Our best single model delivers 70.63% overall accuracy on the test-dev set.",
+      "acemap_id": "ZDlHRERERkFBREc",
+      "authors": [
+        {
+          "id": "SEM3RDg3OUNGOUY",
+          "name": "Yu Zhou"
+        },
+        {
+          "id": "SEM3QkZGOEY3RTg",
+          "name": "Jun Yu"
+        },
+        {
+          "id": "SEM3OURCN0I5RkQ",
+          "name": "Yuhao Cui"
+        },
+        {
+          "id": "SEM3RUI4N0FGOUE",
+          "name": "Dacheng Tao"
+        },
+        {
+          "id": "SEM4NzdBR0FDN0Q",
+          "name": "Qi Tian"
+        }
+      ],
+      "concepts": [
+        "Modular design",
+        "Computer science",
+        "Question answering",
+        "Benchmark (surveying)",
+        "Attention network",
+        "Key (lock)",
+        "Artificial intelligence",
+        "Deep learning",
+        "Set (abstract data type)",
+        "Visual attention",
+        "Machine learning",
+        "Natural language processing",
+        "Information retrieval",
+        "Psychology",
+        "Computer security",
+        "Geodesy",
+        "Neuroscience",
+        "Perception",
+        "Programming language",
+        "Geography",
+        "Operating system"
+      ],
+      "doi": "10.1109/cvpr.2019.00644",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2019.00644",
+      "rank": 15,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "Deep Modular Co-Attention Networks for Visual Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2019.00644",
+      "year": 2019
+    },
+    {
+      "abstract": "Despite the advancement of question answering (QA) systems and rapid improvements on held-out test sets, their generalizability is a topic of concern. We explore the robustness of QA models to question paraphrasing by creating two test sets consisting of paraphrased SQuAD questions. Paraphrased questions from the first test set are very similar to the original questions designed to test QA models’ over-sensitivity, while questions from the second test set are paraphrased using context words near an incorrect answer candidate in an attempt to confuse QA models. We show that both paraphrased test sets lead to significant decrease in performance on multiple state-of-the-art QA models. Using a neural paraphrasing model trained to generate multiple paraphrased questions for a given source question and a set of paraphrase suggestions, we propose a data augmentation approach that requires no human intervention to re-train the models for improved robustness to question paraphrasing.",
+      "acemap_id": "ZDlHQzdFQUFCN0U",
+      "authors": [
+        {
+          "id": "SEM3RENGOURDQUY",
+          "name": "Wee Chung Gan"
+        },
+        {
+          "id": "SEM4ODc3RjhHQ0M",
+          "name": "Hwee Tou Ng"
+        }
+      ],
+      "concepts": [
+        "Paraphrase",
+        "Question answering",
+        "Generalizability theory",
+        "Robustness (evolution)",
+        "Computer science",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Test set",
+        "Test (biology)",
+        "Training set",
+        "Set (abstract data type)",
+        "Machine learning",
+        "Information retrieval",
+        "Programming language",
+        "Psychology",
+        "Biology",
+        "Developmental psychology",
+        "Biochemistry",
+        "Chemistry",
+        "Gene",
+        "Paleontology"
+      ],
+      "doi": "10.18653/v1/p19-1610",
+      "in_original_top_results": false,
+      "key": "doi:10.18653/v1/p19-1610",
+      "rank": 16,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014285714286,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "Improving the Robustness of Question Answering Systems to Question Paraphrasing",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/p19-1610",
+      "year": 2019
+    },
+    {
+      "abstract": "Abstract Use of conversational agents, like chatbots, avatars, and robots is increasing worldwide. Yet, their effectiveness in health care is largely unknown. The aim of this advanced review was to assess the use and effectiveness of conversational agents in various fields of health care. A literature search, analysis, and synthesis were conducted in February 2022 in PubMed and CINAHL. The included evidence was analyzed narratively by employing the principles of thematic analysis. We reviewed articles on artificial intelligence‐based question‐answering systems in health care. Most of the identified articles report its effectiveness; less is known about its use. We outlined study findings and explored directions of future research, to provide evidence‐based knowledge about artificial intelligence‐based question‐answering systems. This article is categorized under: Fundamental Concepts of Data and Knowledge &gt; Human Centricity and User Interaction Application Areas &gt; Health Care Technologies &gt; Artificial Intelligence",
+      "acemap_id": "ZEJBOENEQkdBN0M",
+      "authors": [
+        {
+          "id": "SEM3Q0JCRkREREM",
+          "name": "Leona Cilar"
+        },
+        {
+          "id": "SEM3ODlGRkNFN0Q",
+          "name": "Lucija Gosak"
+        },
+        {
+          "id": "SEM3OEVFRkE5RkQ",
+          "name": "Gregor Štiglic"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "CINAHL",
+        "Health care",
+        "Thematic analysis",
+        "Knowledge management",
+        "Question answering",
+        "Artificial intelligence",
+        "Data science",
+        "Nursing",
+        "Medicine",
+        "Qualitative research",
+        "Sociology",
+        "Social science",
+        "Psychological intervention",
+        "Economics",
+        "Economic growth"
+      ],
+      "doi": "10.1002/widm.1487",
+      "in_original_top_results": false,
+      "key": "doi:10.1002/widm.1487",
+      "rank": 17,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.0140625,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.0140625,
+      "title": "Review of artificial intelligence‐based question‐answering systems in healthcare",
+      "topics": [
+        "Digital Mental Health Interventions",
+        "AI in Service Interactions",
+        "Artificial Intelligence in Healthcare and Education"
+      ],
+      "url": "https://doi.org/10.1002/widm.1487",
+      "year": 2023
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3R0ZHRjg3RTc",
+      "authors": [
+        {
+          "id": "SEM4OEE4QkVDR0E",
+          "name": "Botao Zhong"
+        },
+        {
+          "id": "SEM3N0RGRkRGR0c",
+          "name": "Wanlei He"
+        },
+        {
+          "id": "SEM3QkFCOTlEODk",
+          "name": "Ziwei Huang"
+        },
+        {
+          "id": "SEM3OEVCREc5N0U",
+          "name": "Peter E.D. Love"
+        },
+        {
+          "id": "SEM3RkVHREVEREU",
+          "name": "Junqing Tang"
+        },
+        {
+          "id": "SEM4NzhEQUFCRTg",
+          "name": "Hanbin Luo"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Process (computing)",
+        "Chatbot",
+        "Quality (philosophy)",
+        "Deep learning",
+        "Domain (mathematical analysis)",
+        "Natural language",
+        "Representation (politics)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Data science",
+        "Mathematical analysis",
+        "Philosophy",
+        "Mathematics",
+        "Epistemology",
+        "Politics",
+        "Political science",
+        "Law",
+        "Operating system"
+      ],
+      "doi": "10.1016/j.aei.2020.101195",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.aei.2020.101195",
+      "rank": 18,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.0140625,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.0140625,
+      "title": "A building regulation question answering system: A deep learning methodology",
+      "topics": [
+        "Topic Modeling",
+        "Text and Document Classification Technologies",
+        "Sentiment Analysis and Opinion Mining"
+      ],
+      "url": "https://doi.org/10.1016/j.aei.2020.101195",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4N0dCQUM5ODk",
+      "authors": [
+        {
+          "id": "SEM3REJBNzg5OTg",
+          "name": "Thanapon Noraset"
+        },
+        {
+          "id": "SEM3Q0JFRThFRTg",
+          "name": "Lalita Lowphansirikul"
+        },
+        {
+          "id": "SEM3OUFDN0Q5OEQ",
+          "name": "Suppawong Tuarob"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "CONTEST",
+        "Information retrieval",
+        "Natural language",
+        "World Wide Web",
+        "Natural language processing",
+        "Questions and answers",
+        "Artificial intelligence",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1016/j.ipm.2020.102431",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.ipm.2020.102431",
+      "rank": 19,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013846153846,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013846153846,
+      "title": "WabiQA: A Wikipedia-Based Thai Question-Answering System",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2020.102431",
+      "year": 2020
+    },
+    {
+      "abstract": "Question Answering (QA) targets answering questions defined in natural language.Question Answering Systems offer an automated approach to procuring solutions to queries expressed in natural language.A lot of QA surveys have classified QuestionAnswering systems based on different criteria such as queries inquired by users, features of data bases used, nature of generated answers, question answering approaches and techniques.To fully understand QA systems, how it has grown into its current QA needs, and the need to scale up to meet future expectations, a broader survey of QA systems becomes essential.Hence, in this paper, we take a short study of the generic QA framework vis a vis Question Analysis, Passage Retrieval and Answer Extraction and some important issues associated with QA systems.These issues include Question Processing, Question Classes, Data Sources for QA, Context and QA, Answer Extraction, Real time Question Answering, Answer Formulation, Multilingual (or cross-lingual) question answering, Advanced reasoning for QA, Interactive QA, User profiling for QA and Information clustering for QA.Finally, we classify QA systems based on some identified criteria in literature.These include Application domain, Question type, Data source, Form of answer generated, Language paradigm and Approaches.We subsequently made an informed judgment of the basis for each classification criterion through literature on QA systems.",
+      "acemap_id": "ZDlHQkc3OThCQzc",
+      "authors": [
+        {
+          "id": "SEM3OUFBOERGQTc",
+          "name": "Bolanle Adefowoke Ojokoh"
+        },
+        {
+          "id": "SEM3QTdDOUREOUU",
+          "name": "Emmanuel Adebisi"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Information retrieval"
+      ],
+      "doi": "10.13052/jwe1540-9589.1785",
+      "in_original_top_results": false,
+      "key": "doi:10.13052/jwe1540-9589.1785",
+      "rank": 20,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013846153846,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013846153846,
+      "title": "A Review of Question Answering Systems",
+      "topics": [
+        "Topic Modeling",
+        "AI in Service Interactions",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.13052/jwe1540-9589.1785",
+      "year": 2019
+    },
+    {
+      "abstract": "Question answering systems (QASs) generate answers of questions asked in natural languages. Early QASs were developed for restricted domains and have limited capabilities. Current QASs focus on types of questions generally asked by users, characteristics of data sources consulted, and forms of correct answers generated. Research in the area of QASs began in 1960s and since then, a large number of QASs have been developed. To identify the future scope of research in this area, the need of a comprehensive survey on QASs arises naturally. This paper surveys QASs and classifies them based on different criteria. We identify the current status of the research in the each category of QASs, and suggest future scope of the research.",
+      "acemap_id": "ZDk4RkFBRERDQTc",
+      "authors": [
+        {
+          "id": "SEM4NzdEQjk4R0M",
+          "name": "Amit Kumar Mishra"
+        },
+        {
+          "id": "SEM3Q0I3RTlHQkY",
+          "name": "Sanjay Kumar Jain"
+        }
+      ],
+      "concepts": [
+        "Scope (computer science)",
+        "Question answering",
+        "Computer science",
+        "Data science",
+        "Focus (optics)",
+        "Natural (archaeology)",
+        "Information retrieval",
+        "Geography",
+        "Physics",
+        "Archaeology",
+        "Optics",
+        "Programming language"
+      ],
+      "doi": "10.1016/j.jksuci.2014.10.007",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.jksuci.2014.10.007",
+      "rank": 21,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013636363636,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013636363636,
+      "title": "A survey on question answering systems with classification",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Semantic Web and Ontologies"
+      ],
+      "url": "https://doi.org/10.1016/j.jksuci.2014.10.007",
+      "year": 2015
+    },
+    {
+      "abstract": "Recent advances in the field of natural language processing has improved state-of-the-art performances on many tasks including question answering for languages like English. Bengali language is ranked seventh and is spoken by about 300 million people all over the world. But due to lack of data and active research on QA similar progress has not been achieved for Bengali. Unlike English, there is no benchmark large scale QA dataset collected for Bengali, no pretrained language model that can be modified for Bengali question answering and no human baseline score for QA has been established either. In this work we use state-of-the-art transformer models to train QA system on a synthetic reading comprehension dataset translated from one of the most popular benchmark datasets in English called SQuAD 2.0. We collect a smaller human annotated QA dataset from Bengali Wikipedia with popular topics from Bangladeshi culture for evaluating our models. Finally, we compare our models with human children to set up a benchmark score using survey experiments.",
+      "acemap_id": "ZEE4N0RHOERDOUQ",
+      "authors": [
+        {
+          "id": "SEM3OThBQkU4RUE",
+          "name": "Tasmiah Tahsin Mayeesha"
+        },
+        {
+          "id": "SEM3QkFCRUNFRTg",
+          "name": "Abdullah Md Sarwar"
+        },
+        {
+          "id": "SEM3RThBN0FCR0E",
+          "name": "Rashedur M. Rahman"
+        }
+      ],
+      "concepts": [
+        "Bengali",
+        "Computer science",
+        "Benchmark (surveying)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Question answering",
+        "Baseline (sea)",
+        "Language model",
+        "Comprehension",
+        "Set (abstract data type)",
+        "Transformer",
+        "English language",
+        "Psychology",
+        "Mathematics education",
+        "Geography",
+        "Oceanography",
+        "Physics",
+        "Quantum mechanics",
+        "Voltage",
+        "Geology",
+        "Programming language",
+        "Geodesy"
+      ],
+      "doi": "10.1080/24751839.2020.1833136",
+      "in_original_top_results": false,
+      "key": "doi:10.1080/24751839.2020.1833136",
+      "rank": 22,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013636363636,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013636363636,
+      "title": "Deep learning based question answering system in Bengali",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1080/24751839.2020.1833136",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEJBOUVDR0JEQUc",
+      "authors": [
+        {
+          "id": "SEM3OUJBQkE4RTg",
+          "name": "Jorge Martínez-Gil"
+        }
+      ],
+      "concepts": [
+        "Legislation",
+        "Pace",
+        "Workload",
+        "Computer science",
+        "Process (computing)",
+        "Work (physics)",
+        "Question answering",
+        "Information overload",
+        "Law",
+        "Information retrieval",
+        "World Wide Web",
+        "Political science",
+        "Geography",
+        "Mechanical engineering",
+        "Geodesy",
+        "Engineering",
+        "Operating system"
+      ],
+      "doi": "10.1016/j.cosrev.2023.100552",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.cosrev.2023.100552",
+      "rank": 23,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013432835821,
+      "title": "A survey on legal question–answering systems",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multi-Agent Systems and Negotiation"
+      ],
+      "url": "https://doi.org/10.1016/j.cosrev.2023.100552",
+      "year": 2023
+    },
+    {
+      "abstract": "To meet the high-efficiency question answering needs of existing patients and doctors, this system integrates medical professional knowledge, knowledge graphs, and question answering systems that conduct man-machine dialogue through natural language. This system locates the medical field, uses crawler technology to use vertical medical websites as data sources, and uses diseases as the core entity to construct a knowledge graph containing 44,000 knowledge entities of 7 types and 300,000 entities of 11 kinds. It is stored in the Neo4j graph database, using rule-based matching methods and string-matching algorithms to construct a domain lexicon to classify and query questions. This system has specific practical value in the medical field knowledge graph and question answering system.",
+      "acemap_id": "ZEE4OURDR0JFQUU",
+      "authors": [
+        {
+          "id": "SEM3QTg5QkY3Qzc",
+          "name": "Zhixue Jiang"
+        },
+        {
+          "id": "SEM3QUE4QUdGN0Q",
+          "name": "Chengying Chi"
+        },
+        {
+          "id": "SEM3RkVDQkNDOUI",
+          "name": "Yunyun Zhan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Construct (python library)",
+        "Information retrieval",
+        "Lexicon",
+        "Graph database",
+        "Knowledge graph",
+        "Graph",
+        "Knowledge-based systems",
+        "Domain knowledge",
+        "Field (mathematics)",
+        "Knowledge extraction",
+        "Artificial intelligence",
+        "Theoretical computer science",
+        "Programming language",
+        "Mathematics",
+        "Pure mathematics"
+      ],
+      "doi": "10.1109/access.2021.3055371",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/access.2021.3055371",
+      "rank": 24,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013432835821,
+      "title": "Research on Medical Question Answering System Based on Knowledge Graph",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Graph Neural Networks",
+        "Data Quality and Management"
+      ],
+      "url": "https://doi.org/10.1109/access.2021.3055371",
+      "year": 2021
+    },
+    {
+      "abstract": "The need to query information content available in various formats including structured and unstructured data (text in natural language, semi-structured Web documents, structured RDF data in the semantic Web, etc.) has become increasingly important. Thus, Question Answering Systems (QAS) are essential to satisfy this need. QAS aim at satisfying users who are looking to answer a specific question in natural language. In this paper we survey various QAS. We give also statistics and analysis. This can clear the way and help researchers to choose the appropriate solution to their issue. They can see the insufficiency, so that they can propose new systems for complex queries. They can also adapt or reuse QAS techniques for specific research issues.",
+      "acemap_id": "ZDk5RUY4QTg5N0Y",
+      "authors": [
+        {
+          "id": "SEM3QTdGOUJBQTk",
+          "name": "Abdelghani Bouziane"
+        },
+        {
+          "id": "SEM3QTg3N0VBRkY",
+          "name": "Djelloul Bouchiha"
+        },
+        {
+          "id": "SEM3REc4QUNEQzk",
+          "name": "Noureddine Doumi"
+        },
+        {
+          "id": "SEM3REc3Q0c4QUU",
+          "name": "Mimoun Malki"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Reuse",
+        "RDF",
+        "Question answering",
+        "Natural language",
+        "Semantic Web",
+        "Information retrieval",
+        "World Wide Web",
+        "Data science",
+        "Artificial intelligence",
+        "Ecology",
+        "Biology"
+      ],
+      "doi": "10.1016/j.procs.2015.12.005",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.procs.2015.12.005",
+      "rank": 25,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013235294118,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013235294118,
+      "title": "Question Answering Systems: Survey and Trends",
+      "topics": [
+        "Semantic Web and Ontologies",
+        "Topic Modeling",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1016/j.procs.2015.12.005",
+      "year": 2015
+    },
+    {
+      "abstract": "This paper describes the implementation and evaluation of a proof-of-concept Question Answering (QA) system for accessing chemical data from knowledge graphs (KGs) which offer data from chemical kinetics to the chemical and physical properties of species. We trained the question classification and named the entity recognition models that specialize in interpreting chemistry questions. The system has a novel design which applies a topic model to identify the question-to-ontology affiliation to handle ontologies with different structures. The topic model also helps the system to provide answers with a higher quality. Moreover, a new method that automatically generates training questions from ontologies is also implemented. The question set generated for training contains 432,989 questions under 11 types. Such a training set has been proven to be effective for training both the question classification model and the named entity recognition model. We evaluated the system using other KGQA systems as baselines. The system outperforms the chosen KGQA system answering chemistry-related questions. The QA system is also compared to the Google search engine and the WolframAlpha engine. It shows that the QA system can answer certain types of questions better than the search engines.",
+      "acemap_id": "ZEE4RzdHRERHOUI",
+      "authors": [
+        {
+          "id": "SEM3RjhCRkdFOUE",
+          "name": "Xiaochi Zhou"
+        },
+        {
+          "id": "SEM3Q0ZFREJCREc",
+          "name": "Daniel Nurkowski"
+        },
+        {
+          "id": "SEM3Q0VGOThCRUM",
+          "name": "Sebastian Mosbach"
+        },
+        {
+          "id": "SEM3RENHOTdCOUM",
+          "name": "Jethro Akroyd"
+        },
+        {
+          "id": "SEM3RDlDRThEN0I",
+          "name": "Markus Kraft"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Ontology",
+        "Set (abstract data type)",
+        "Information retrieval",
+        "Question answering",
+        "Training set",
+        "Quality (philosophy)",
+        "Search engine",
+        "Artificial intelligence",
+        "Programming language",
+        "Philosophy",
+        "Epistemology"
+      ],
+      "doi": "10.1021/acs.jcim.1c00275",
+      "in_original_top_results": false,
+      "key": "doi:10.1021/acs.jcim.1c00275",
+      "rank": 26,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013235294118,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013235294118,
+      "title": "Question Answering System for Chemistry",
+      "topics": [
+        "Topic Modeling",
+        "Data Quality and Management",
+        "Semantic Web and Ontologies"
+      ],
+      "url": "https://doi.org/10.1021/acs.jcim.1c00275",
+      "year": 2021
+    },
+    {
+      "abstract": "Question-answering (QA) systems aim to provide answers for given questions. The answers can be extracted or generated from either unstructured or structured text. Therefore, QA is considered an important field that can be used to evaluate machine text understanding. Arabic is a challenging language for many reasons; although it is spoken by more than 330 million native speakers, research on this language is limited. A few QA systems created for Arabic text are available. They were created to experiment on small datasets, some of which are unavailable. The research on QA systems can be expanded into different components of QA systems, such as question analysis, information retrieval, and answer extraction. The objective of this research is to analyze the QA systems created for Arabic text by reviewing, categorizing, and analyzing the gaps by providing advice to those who would like to work in this field. Six benchmark datasets are available for testing and evaluating Arabic QA systems, and 26 selected Arabic QA systems are analyzed and discussed in this research.",
+      "acemap_id": "ZEE4Q0dBOUFEQ0c",
+      "authors": [
+        {
+          "id": "SEM3N0FDR0NDREE",
+          "name": "Mariam Biltawi"
+        },
+        {
+          "id": "SEM3QTc4RzhCOEE",
+          "name": "Sara Tedmori"
+        },
+        {
+          "id": "SEM3RDlER0NDREM",
+          "name": "Arafat Awajan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Arabic",
+        "Natural language processing",
+        "Field (mathematics)",
+        "Benchmark (surveying)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Linguistics",
+        "Philosophy",
+        "Mathematics",
+        "Geodesy",
+        "Pure mathematics",
+        "Geography"
+      ],
+      "doi": "10.1109/access.2021.3074950",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/access.2021.3074950",
+      "rank": 27,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013043478261,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013043478261,
+      "title": "Arabic Question Answering Systems: Gap Analysis",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1109/access.2021.3074950",
+      "year": 2021
+    },
+    {
+      "abstract": "With the development of the Semantic Web, a lot of new structured data has become available on the Web in the form of knowledge bases (KBs). Making this valuable data accessible and usable for end-users is one of the main goals of question answering (QA) over KBs. Most current QA systems query one KB, in one language (namely English). The existing approaches are not designed to be easily adaptable to new KBs and languages. We first introduce a new approach for translating natural language questions to SPARQL queries. It is able to query several KBs simultaneously, in different languages, and can easily be ported to other KBs and languages. In our evaluation, the impact of our approach is proven using 5 different well-known and large KBs: Wikidata, DBpedia, MusicBrainz, DBLP and Freebase as well as 5 different languages namely English, German, French, Italian and Spanish. Second, we show how we integrated our approach, to make it easily accessible by the research community and by end-users. To summarize, we provide a conceptional solution for multilingual, KB-agnostic question answering over the Semantic Web. The provided first approximation validates this concept.",
+      "acemap_id": "ZDlHREFHNzc4RTg",
+      "authors": [
+        {
+          "id": "SEM3RUFEREJDQ0U",
+          "name": "Dennis Diefenbach"
+        },
+        {
+          "id": "SEM3RThFQURDRTg",
+          "name": "Andreas Both"
+        },
+        {
+          "id": "SEM4ODdHQ0RDRjk",
+          "name": "Kamal Nain Singh"
+        },
+        {
+          "id": "SEM3OTdCNzhEOUc",
+          "name": "Pierre Maret"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "SPARQL",
+        "Question answering",
+        "USable",
+        "Semantic Web",
+        "Information retrieval",
+        "Linked data",
+        "World Wide Web",
+        "Natural language",
+        "Natural language processing",
+        "Artificial intelligence",
+        "RDF"
+      ],
+      "doi": "10.3233/sw-190343",
+      "in_original_top_results": false,
+      "key": "doi:10.3233/sw-190343",
+      "rank": 28,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013043478261,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013043478261,
+      "title": "Towards a question answering system over the Semantic Web",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Semantic Web and Ontologies"
+      ],
+      "url": "https://doi.org/10.3233/sw-190343",
+      "year": 2019
+    },
+    {
+      "abstract": "Question answering systems have become prominent in all areas, while in the medical domain it has been challenging because of the abundant domain knowledge. Retrieval based approach has become promising as large pretrained language models come forth. This study focuses on building a retrieval-based medical question answering system, tackling the challenge with large language models and knowledge extensions via graphs. We first retrieve an extensive but coarse set of answers via Elasticsearch efficiently. Then, we utilize semantic matching with pretrained language models to achieve a fine-grained ranking enhanced with named entity recognition and knowledge graphs to exploit the relation of the entities in question and answer. A new architecture based on siamese structures for answer selection is proposed. To evaluate the approach, we train and test the model on two Chinese data sets, NLPCC2017 and cMedQA. We also conduct experiments on two English data sets, TREC-QA and WikiQA. Our model achieves consistent improvement as compared to strong baselines on all data sets. Qualification studies with cMedQA and our in-house data set show that our system gains highly competitive performance. The proposed medical question answering system outperforms baseline models and systems in quantification and qualification evaluations.",
+      "acemap_id": "ZEI5RkM3OTdGQ0c",
+      "authors": [
+        {
+          "id": "SEM4ODlBN0VBOUQ",
+          "name": "Quan Guo"
+        },
+        {
+          "id": "SEM3QUVHREY4RkE",
+          "name": "Shuai Cao"
+        },
+        {
+          "id": "SEM4NzdBRkY4RkY",
+          "name": "Yi Zhang"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Exploit",
+        "Ranking (information retrieval)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Domain (mathematical analysis)",
+        "Set (abstract data type)",
+        "Matching (statistics)",
+        "Language model",
+        "Relation (database)",
+        "Natural language processing",
+        "Baseline (sea)",
+        "Data mining",
+        "Programming language",
+        "Mathematical analysis",
+        "Statistics",
+        "Oceanography",
+        "Computer security",
+        "Mathematics",
+        "Geology"
+      ],
+      "doi": "10.1002/int.22955",
+      "in_original_top_results": false,
+      "key": "doi:10.1002/int.22955",
+      "rank": 29,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.012857142857,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.012857142857,
+      "title": "A medical question answering system using large language models and knowledge graphs",
+      "topics": [
+        "Topic Modeling",
+        "Biomedical Text Mining and Ontologies",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1002/int.22955",
+      "year": 2022
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHRzk3N0VDRTk",
+      "authors": [
+        {
+          "id": "SEM3QkNEQ0M4RDg",
+          "name": "Eleftherios Dimitrakis"
+        },
+        {
+          "id": "SEM3QjdFRUE5OTk",
+          "name": "Konstantinos Sgontzos"
+        },
+        {
+          "id": "SEM3Q0M3OENDQTg",
+          "name": "Yannis Tzitzikas"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "RDF",
+        "Question answering",
+        "Information retrieval",
+        "Categorization",
+        "SQL",
+        "Data science",
+        "World Wide Web",
+        "Semantic Web",
+        "Database",
+        "Artificial intelligence"
+      ],
+      "doi": "10.1007/s10844-019-00584-7",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10844-019-00584-7",
+      "rank": 30,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.012857142857,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.012857142857,
+      "title": "A survey on question answering systems over linked data and documents",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Biomedical Text Mining and Ontologies"
+      ],
+      "url": "https://doi.org/10.1007/s10844-019-00584-7",
+      "year": 2019
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlHQzdCQUY3REM",
+      "authors": [
+        {
+          "id": "SEM4NzdEQjlEN0U",
+          "name": "Jin Liu"
+        },
+        {
+          "id": "SEM3QzhEODhFOUc",
+          "name": "Yihe Yang"
+        },
+        {
+          "id": "SEM3QkZBNzc3Rjc",
+          "name": "Shiqi Lv"
+        },
+        {
+          "id": "SEM4OEFCOEJCOEQ",
+          "name": "Jin Wang"
+        },
+        {
+          "id": "SEM3RkM5OUdERUE",
+          "name": "Hui Chen"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Artificial intelligence",
+        "Convolutional neural network",
+        "Task (project management)",
+        "Deep learning",
+        "Context (archaeology)",
+        "Feature (linguistics)",
+        "Artificial neural network",
+        "Machine learning",
+        "Natural language processing",
+        "Paleontology",
+        "Linguistics",
+        "Philosophy",
+        "Management",
+        "Economics",
+        "Biology"
+      ],
+      "doi": "10.1007/s12652-019-01344-9",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s12652-019-01344-9",
+      "rank": 31,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.010655737705,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010655737705,
+      "title": "Attention-based BiGRU-CNN for Chinese question classification",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1007/s12652-019-01344-9",
+      "year": 2019
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5R0Y4QzlCOTg",
+      "authors": [
+        {
+          "id": "SEM3ODdDRjdDODg",
+          "name": "Chindukuri Mallikarjuna"
+        },
+        {
+          "id": "SEM3N0VDQUNERUY",
+          "name": "S. Sangeetha"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Information retrieval"
+      ],
+      "doi": "10.1016/j.ipm.2022.103094",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.ipm.2022.103094",
+      "rank": 32,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.010483870968,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010483870968,
+      "title": "Question classification using limited labelled data",
+      "topics": [
+        "Topic Modeling",
+        "Expert finding and Q&A systems",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2022.103094",
+      "year": 2022
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3NzlBODlGQzc",
+      "authors": [
+        {
+          "id": "SEM3QThCQURBRUQ",
+          "name": "Şeyhmus Yılmaz"
+        },
+        {
+          "id": "SEM3QUNGQUdCRUI",
+          "name": "Sinan Toklu"
+        }
+      ],
+      "concepts": [
+        "Word2vec",
+        "Computer science",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Word embedding",
+        "Agglutinative language",
+        "Deep learning",
+        "Sentiment analysis",
+        "Question answering",
+        "Automatic summarization",
+        "Turkish",
+        "Support vector machine",
+        "Document classification",
+        "Morpheme",
+        "Embedding",
+        "Linguistics",
+        "Philosophy"
+      ],
+      "doi": "10.1007/s00521-020-04725-w",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s00521-020-04725-w",
+      "rank": 33,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.010317460317,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.010317460317,
+      "title": "A deep learning analysis on question classification task using Word2vec representations",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1007/s00521-020-04725-w",
+      "year": 2020
+    },
+    {
+      "abstract": "The assessment of examination questions is crucial in educational institutes since examination is one of the most common methods to evaluate students' achievement in specific course. Therefore, there is a crucial need to construct a balanced and high-quality exam, which satisfies different cognitive levels. Thus, many lecturers rely on Bloom's taxonomy cognitive domain, which is a popular framework developed for the purpose of assessing students' intellectual abilities and skills. Several works have been proposed to automatically handle the classification of questions in accordance with Bloom's taxonomy. Most of these works classify questions according to specific domain. As a result, there is a lack of technique of classifying questions that belong to the multi-domain areas. The aim of this paper is to present a classification model to classify exam questions based on Bloom's taxonomy that belong to several areas. This study proposes a method for classifying questions automatically, by extracting two features, TFPOS-IDF and word2vec. The purpose of the first feature was to calculate the term frequency-inverse document frequency based on part of speech, in order to assign a suitable weight for essential words in the question. The second feature, pre-trained word2vec, was used to boost the classification process. Then, the combination of these features was fed into three different classifiers; K-Nearest Neighbour, Logistic Regression, and Support Vector Machine, in order to classify the questions. The experiments used two datasets. The first dataset contained 141 questions, while the other dataset contained 600 questions. The classification result for the first dataset achieved an average of 71.1%, 82.3% and 83.7% weighted F1-measure respectively. The classification result for the second dataset achieved an average of 85.4%, 89.4% and 89.7% weighted F1-measure respectively. The finding from this study showed that the proposed method is significant in classifying questions from multiple domains based on Bloom's taxonomy.",
+      "acemap_id": "ZEE3ODg3Rzg4Nzg",
+      "authors": [
+        {
+          "id": "SEM3RkdDOThBQ0M",
+          "name": "Manal Mohammed"
+        },
+        {
+          "id": "SEM3OTlDRUQ4REM",
+          "name": "Nazlia Omar"
+        }
+      ],
+      "concepts": [
+        "Word2vec",
+        "Computer science",
+        "Taxonomy (biology)",
+        "Artificial intelligence",
+        "Computational biology",
+        "Natural language processing",
+        "Biology",
+        "Botany",
+        "Embedding"
+      ],
+      "doi": "10.1371/journal.pone.0230442",
+      "in_original_top_results": false,
+      "key": "doi:10.1371/journal.pone.0230442",
+      "rank": 34,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.01015625,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01015625,
+      "title": "Question classification based on Bloom’s taxonomy cognitive domain using modified TF-IDF and word2vec",
+      "topics": [
+        "Topic Modeling",
+        "Educational Assessment and Pedagogy",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1371/journal.pone.0230442",
+      "year": 2020
+    },
+    {
+      "abstract": "Question classification is one of the essential tasks for automatic question answering implementation in natural language processing (NLP). Recently, there have been several text-mining issues such as text classification, document categorization, web mining, sentiment analysis, and spam filtering that have been successfully achieved by deep learning approaches. In this study, we illustrated and investigated our work on certain deep learning approaches for question classification tasks in an extremely inflected Turkish language. In this study, we trained and tested the deep learning architectures on the questions dataset in Turkish. In addition to this, we used three main deep learning approaches (Gated Recurrent Unit (GRU), Long Short-Term Memory (LSTM), Convolutional Neural Networks (CNN)) and we also applied two different deep learning combinations of CNN-GRU and CNN-LSTM architectures. Furthermore, we applied the Word2vec technique with both skip-gram and CBOW methods for word embedding with various vector sizes on a large corpus composed of user questions. By comparing analysis, we conducted an experiment on deep learning architectures based on test and 10-cross fold validation accuracy. Experiment results were obtained to illustrate the effectiveness of various Word2vec techniques that have a considerable impact on the accuracy rate using different deep learning approaches. We attained an accuracy of 93.7% by using these techniques on the question dataset.",
+      "acemap_id": "ZEE4RzlGQkdCODc",
+      "authors": [
+        {
+          "id": "SEM4NzlHQTg3OEE",
+          "name": "Muhammad Zulqarnain"
+        },
+        {
+          "id": "SEM3REVDREE4R0c",
+          "name": "Ahmed Khalaf"
+        },
+        {
+          "id": "SEM3ODhCREQ3REM",
+          "name": "Rozaida Ghazali"
+        },
+        {
+          "id": "SEM3RUJCRzc3Q0Q",
+          "name": "Muhammad Ghulam Ghouse"
+        },
+        {
+          "id": "SEM3OTc5Q0JGOTc",
+          "name": "Wareesa Sharif"
+        },
+        {
+          "id": "SEM3Q0NFRkRGODg",
+          "name": "Noor Aida Husaini"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Artificial intelligence",
+        "Word2vec",
+        "Deep learning",
+        "Word embedding",
+        "Sentiment analysis",
+        "Convolutional neural network",
+        "Natural language processing",
+        "Machine learning",
+        "Question answering",
+        "Support vector machine",
+        "Categorization",
+        "Embedding"
+      ],
+      "doi": "10.7717/peerj-cs.570",
+      "in_original_top_results": false,
+      "key": "doi:10.7717/peerj-cs.570",
+      "rank": 35,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.01,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.01,
+      "title": "A comparative analysis on question classification task based on deep learning approaches",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.7717/peerj-cs.570",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlFRzdERDlDQTg",
+      "authors": [
+        {
+          "id": "SEM3REVERDlDQkU",
+          "name": "Wei Xia"
+        },
+        {
+          "id": "SEM3N0dHOThFQkU",
+          "name": "Wen Zhu"
+        },
+        {
+          "id": "SEM4ODlBN0JEREI",
+          "name": "Bo Liao"
+        },
+        {
+          "id": "SEM4NzdBQUU5Qjc",
+          "name": "Min Chen"
+        },
+        {
+          "id": "SEM4NzhFRUNDQ0M",
+          "name": "Lijun Cai"
+        },
+        {
+          "id": "SEM4NzdFRkJCQTc",
+          "name": "Lei Huang"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Recurrent neural network",
+        "Generalization",
+        "Word (group theory)",
+        "Long short term memory",
+        "Sequence (biology)",
+        "Extension (predicate logic)",
+        "Artificial intelligence",
+        "Representation (politics)",
+        "Character (mathematics)",
+        "Term (time)",
+        "Architecture",
+        "Network architecture",
+        "Machine learning",
+        "Artificial neural network",
+        "Art",
+        "Philosophy",
+        "Mathematics",
+        "Computer security",
+        "Law",
+        "Mathematical analysis",
+        "Linguistics",
+        "Visual arts",
+        "Biology",
+        "Genetics",
+        "Geometry",
+        "Quantum mechanics",
+        "Political science",
+        "Programming language",
+        "Physics",
+        "Politics"
+      ],
+      "doi": "10.1016/j.neucom.2018.03.020",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.neucom.2018.03.020",
+      "rank": 36,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.009848484848,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009848484848,
+      "title": "Novel architecture for long short-term memory used in question classification",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.neucom.2018.03.020",
+      "year": 2018
+    },
+    {
+      "abstract": "Abstract. As an important part of Artificial Intelligence (AI), Question Answering (QA) aims at generating answers to questions phrased in natural language. While there has been substantial progress in open-domain question answering, QA systems are still struggling to answer questions which involve geographic entities or concepts and that require spatial operations. In this paper, we discuss the problem of geographic question answering (GeoQA). We first investigate the reasons why geographic questions are difficult to answer by analyzing challenges of geographic questions. We discuss the uniqueness of geographic questions compared to general QA. Then we review existing work on GeoQA and classify them by the types of questions they can address. Based on this survey, we provide a generic classification framework for geographic questions. Finally, we conclude our work by pointing out unique future research directions for GeoQA.",
+      "acemap_id": "ZEE4RTk3RERFQ0E",
+      "authors": [
+        {
+          "id": "SEM3QUQ3N0VBODk",
+          "name": "Gengchen Mai"
+        },
+        {
+          "id": "SEM4ODdHQTdDODk",
+          "name": "Krzysztof Janowicz"
+        },
+        {
+          "id": "SEM3RjlGN0dERTg",
+          "name": "Rui Zhu"
+        },
+        {
+          "id": "SEM3RUU4RkFBOEc",
+          "name": "Ling Cai"
+        },
+        {
+          "id": "SEM3RkU3OTlDOUE",
+          "name": "Ni Lao"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Geographic information system",
+        "Data science",
+        "Domain (mathematical analysis)",
+        "Uniqueness",
+        "Work (physics)",
+        "Information retrieval",
+        "Geography",
+        "Cartography",
+        "Psychology",
+        "Mathematics",
+        "Engineering",
+        "Mechanical engineering",
+        "Mathematical analysis",
+        "Social psychology"
+      ],
+      "doi": "10.5194/agile-giss-2-8-2021",
+      "in_original_top_results": false,
+      "key": "doi:10.5194/agile-giss-2-8-2021",
+      "rank": 37,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.009701492537,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009701492537,
+      "title": "Geographic Question Answering: Challenges, Uniqueness, Classification, and Future Directions",
+      "topics": [
+        "Topic Modeling",
+        "Speech and dialogue systems",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.5194/agile-giss-2-8-2021",
+      "year": 2021
+    },
+    {
+      "abstract": "Sentence classification, which is the foundation of the subsequent text-based processing, plays an important role in the intelligent question answering (IQA). Convolutional neural networks (CNN) as a kind of common architecture of deep learning, has been widely used to the sentence classification and achieved excellent performance in open field. However, the class imbalance problems and fuzzy sentence feature problem are common in IQA. With the aim to get better performance in IQA, this paper proposes a simple and effective method by increasing generalization and the diversity of sentence features based on simple CNN. In proposed method, the professional entities could be replaced by placeholders to improve the performance of generalization. And CNN reads sentence vectors from both forward and reverse directions to increase the diversity of sentence features. The testing results show that our methods can achieve better performance than many other complex CNN models. In addition, we apply our method in practice of IQA, and the results show the method is effective.",
+      "acemap_id": "ZDlHODk3RzdBQkU",
+      "authors": [
+        {
+          "id": "SEM3QTdFQzlEOEU",
+          "name": "Tao Leí"
+        },
+        {
+          "id": "SEM3NzhGODhEOTg",
+          "name": "Zhizhong Shi"
+        },
+        {
+          "id": "SEM3REc5REdDQzg",
+          "name": "Duoxing Liu"
+        },
+        {
+          "id": "SEM4NzdEOUY4OTg",
+          "name": "Lei Yang"
+        },
+        {
+          "id": "SEM3QkJEQkQ3N0c",
+          "name": "Feng Zhu"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Sentence",
+        "Generalization",
+        "Convolutional neural network",
+        "Artificial intelligence",
+        "Feature (linguistics)",
+        "Question answering",
+        "Field (mathematics)",
+        "Simple (philosophy)",
+        "Natural language processing",
+        "Machine learning",
+        "Mathematical analysis",
+        "Linguistics",
+        "Philosophy",
+        "Mathematics",
+        "Epistemology",
+        "Pure mathematics"
+      ],
+      "doi": "10.1145/3302425.3302483",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/3302425.3302483",
+      "rank": 38,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.009558823529,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009558823529,
+      "title": "A novel CNN-based method for Question Classification in Intelligent Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Sentiment Analysis and Opinion Mining",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3302425.3302483",
+      "year": 2018
+    },
+    {
+      "abstract": "Question classification is a crucial task for answer selection. Question classification could help define the structure of question sentences generated by features extraction from a sentence, such as who, when, where, and how. In this paper, we proposed a methodology to improve question classification from texts by using feature selection and word embedding techniques. We conducted several experiments to evaluate the performance of the proposed methodology using two different datasets (TREC-6 dataset and Thai sentence dataset) with term frequency and combined term frequency-inverse document frequency including Unigram, Unigram+Bigram, and Unigram + Trigram as features. Machine learning models based on traditional and deep learning classifiers were used. The traditional classification models were Multinomial Naïve Bayes, Logistic Regression, and Support Vector Machine. The deep learning techniques were Bidirectional Long Short-Term Memory (BiLSTM), Convolutional Neural Networks (CNN), and Hybrid model, which combined CNN and BiLSTM model. The experiment results showed that our methodology based on Part-of-Speech (POS) tagging was the best to improve question classification accuracy. The classifying question categories achieved with average micro F1 -score of 0.98 when applied SVM model on adding all POS tags in the TREC-6 dataset. The highest average micro F1 -score achieved 0.8 when applied GloVe by using CNN model on adding focusing tags in the Thai sentences dataset.",
+      "acemap_id": "ZEE5N0NGQUREN0U",
+      "authors": [
+        {
+          "id": "SEM3RkJCQTg3QTg",
+          "name": "Saranlita Chotirat"
+        },
+        {
+          "id": "SEM3QkZBQ0I3RUQ",
+          "name": "Phayung Meesad"
+        }
+      ],
+      "concepts": [
+        "Artificial intelligence",
+        "Computer science",
+        "Bigram",
+        "Support vector machine",
+        "Trigram",
+        "Sentence",
+        "Natural language processing",
+        "Feature selection",
+        "Deep learning",
+        "Machine learning",
+        "Convolutional neural network",
+        "Naive Bayes classifier",
+        "Pattern recognition (psychology)",
+        "Speech recognition"
+      ],
+      "doi": "10.1016/j.heliyon.2021.e08216",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.heliyon.2021.e08216",
+      "rank": 39,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.009420289855,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009420289855,
+      "title": "Part-of-Speech tagging enhancement to natural language processing for Thai wh-question classification with deep learning",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1016/j.heliyon.2021.e08216",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlFQURGRThBOEM",
+      "authors": [
+        {
+          "id": "SEM3N0dHOTdFNzg",
+          "name": "Mohammad Razzaghnoori"
+        },
+        {
+          "id": "SEM3RTlFN0JBODc",
+          "name": "Hedieh Sajedi"
+        },
+        {
+          "id": "SEM3QjdCQzhHOTk",
+          "name": "Iman Khani Jazani"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Word2vec",
+        "Artificial intelligence",
+        "Artificial neural network",
+        "Cluster analysis",
+        "Question answering",
+        "Machine learning",
+        "Support vector machine",
+        "Word (group theory)",
+        "Feature vector",
+        "Classifier (UML)",
+        "Mathematics",
+        "Geometry",
+        "Embedding"
+      ],
+      "doi": "10.1016/j.cogsys.2017.07.002",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.cogsys.2017.07.002",
+      "rank": 40,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "to_label": "question classification",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          },
+          "keyword": "question classification",
+          "kind": "narrower",
+          "rrf_contribution": 0.009285714286,
+          "weight": 0.65
+        }
+      ],
+      "score": 0.009285714286,
+      "title": "Question classification in Persian using word vectors and frequencies",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques",
+        "Service-Oriented Architecture and Web Services"
+      ],
+      "url": "https://doi.org/10.1016/j.cogsys.2017.07.002",
+      "year": 2017
+    }
+  ],
+  "baseline": [
+    {
+      "abstract": "We propose the task of free-form and open-ended Visual Question Answering (VQA). Given an image and a natural language question about the image, the task is to provide an accurate natural language answer. Mirroring real-world scenarios, such as helping the visually impaired, both the questions and answers are open-ended. Visual questions selectively target different areas of an image, including background details and underlying context. As a result, a system that succeeds at VQA typically needs a more detailed understanding of the image and complex reasoning than a system producing generic image captions. Moreover, VQA is amenable to automatic evaluation, since many open-ended answers contain only a few words or a closed set of answers that can be provided in a multiple-choice format. We provide a dataset containing ~0.25M images, ~0.76M questions, and ~10M answers (www.visualqa.org), and discuss the information it provides. Numerous baselines for VQA are provided and compared with human performance.",
+      "acemap_id": "ZDhHQUFBQkc5ODc",
+      "authors": [
+        {
+          "id": "SEM3QUI4Q0VEQTg",
+          "name": "Stanislaw Antol"
+        },
+        {
+          "id": "SEM3REFHRDc5QTg",
+          "name": "Aishwarya Agrawal"
+        },
+        {
+          "id": "SEM4Nzg3Q0NFRUM",
+          "name": "Jiasen Lu"
+        },
+        {
+          "id": "SEM3QkQ5QUM3R0Y",
+          "name": "Margaret Mitchell"
+        },
+        {
+          "id": "SEM3OEI3QUNFQzk",
+          "name": "Dhruv Batra"
+        },
+        {
+          "id": "SEM3Q0ZCQzdDQkc",
+          "name": "C. Lawrence Zitnick"
+        },
+        {
+          "id": "SEM3QzdBQjlBQkE",
+          "name": "Devi Parikh"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Mirroring",
+        "Computer science",
+        "Task (project management)",
+        "Context (archaeology)",
+        "Natural language",
+        "Set (abstract data type)",
+        "Image (mathematics)",
+        "Artificial intelligence",
+        "Questions and answers",
+        "Information retrieval",
+        "Natural language processing",
+        "Natural (archaeology)",
+        "Psychology",
+        "Paleontology",
+        "History",
+        "Management",
+        "Communication",
+        "Archaeology",
+        "Economics",
+        "Biology",
+        "Programming language"
+      ],
+      "doi": "10.1109/iccv.2015.279",
+      "key": "doi:10.1109/iccv.2015.279",
+      "rank": 1,
+      "title": "VQA: Visual Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/iccv.2015.279",
+      "year": 2015
+    },
+    {
+      "abstract": "Vladimir Karpukhin, Barlas Oguz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, Wen-tau Yih. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP). 2020.",
+      "acemap_id": "ZEE3R0dFNzdGRTc",
+      "authors": [
+        {
+          "id": "SEM3QTlDN0Y3REQ",
+          "name": "Vladimir Karpukhin"
+        },
+        {
+          "id": "SEM3RThFOUY4QkQ",
+          "name": "Barlas Oğuz"
+        },
+        {
+          "id": "SEM3QUc4Q0ZCOEc",
+          "name": "Sewon Min"
+        },
+        {
+          "id": "SEM3REFBRUU3Q0Y",
+          "name": "Patrick Lewis"
+        },
+        {
+          "id": "SEM3Rjk3QkRHOEI",
+          "name": "Ledell Wu"
+        },
+        {
+          "id": "SEM3OEQ4OEE3Nzk",
+          "name": "Sergey Edunov"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3RERGRUFHQTk",
+          "name": "Wen-tau Yih"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Open domain",
+        "Information retrieval",
+        "Domain (mathematical analysis)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Mathematics",
+        "Mathematical analysis"
+      ],
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "key": "doi:10.18653/v1/2020.emnlp-main.550",
+      "rank": 2,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "abstract": "We present the Natural Questions corpus, a question answering data set. Questions consist of real anonymized, aggregated queries issued to the Google search engine. An annotator is presented with a question along with a Wikipedia page from the top 5 search results, and annotates a long answer (typically a paragraph) and a short answer (one or more entities) if present on the page, or marks null if no long/short answer is present. The public release consists of 307,373 training examples with single annotations; 7,830 examples with 5-way annotations for development data; and a further 7,842 examples with 5-way annotated sequestered as test data. We present experiments validating quality of the data. We also describe analysis of 25-way annotations on 302 examples, giving insights into human variability on the annotation task. We introduce robust metrics for the purposes of evaluating question answering systems; demonstrate high human upper bounds on these metrics; and establish baseline results using competitive methods drawn from related literature.",
+      "acemap_id": "ZDlHODlHOUJGODk",
+      "authors": [
+        {
+          "id": "SEM3ODg4Qzc4RkU",
+          "name": "Tom Kwiatkowski"
+        },
+        {
+          "id": "SEM3OEdDQzlERUY",
+          "name": "Jennimaria Palomaki"
+        },
+        {
+          "id": "SEM3RkNFREJBQTk",
+          "name": "Olivia Redfield"
+        },
+        {
+          "id": "SEM3RUc3RDg5QUU",
+          "name": "Michael Collins"
+        },
+        {
+          "id": "SEM4N0dHQUVFR0c",
+          "name": "Ankur P. Parikh"
+        },
+        {
+          "id": "SEM3RENERkM5RUI",
+          "name": "Chris Alberti"
+        },
+        {
+          "id": "SEM3RkFGQ0VERkY",
+          "name": "Danielle Epstein"
+        },
+        {
+          "id": "SEM3QkNFOEdCQUQ",
+          "name": "Illia Polosukhin"
+        },
+        {
+          "id": "SEM3Q0VCQ0U5RkU",
+          "name": "Jacob Devlin"
+        },
+        {
+          "id": "SEM3RjhGRDlGRkM",
+          "name": "Kenton Lee"
+        },
+        {
+          "id": "SEM3Q0FHQkVGRkM",
+          "name": "Kristina Toutanova"
+        },
+        {
+          "id": "SEM3OUFCQkZGQUI",
+          "name": "Llion Jones"
+        },
+        {
+          "id": "SEM3Rjc5Q0ZEODc",
+          "name": "Matthew Kelcey"
+        },
+        {
+          "id": "SEM3RURHN0JCREU",
+          "name": "Ming‐Wei Chang"
+        },
+        {
+          "id": "SEM4NzhDR0U5OUM",
+          "name": "Andrew M. Dai"
+        },
+        {
+          "id": "SEM3OTlCOERCOUI",
+          "name": "Jakob Uszkoreit"
+        },
+        {
+          "id": "SEM3RkZDQzg3R0E",
+          "name": "Quoc V. Le"
+        },
+        {
+          "id": "SEM3RDlGRkRHN0Q",
+          "name": "Slav Petrov"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Paragraph",
+        "Annotation",
+        "Benchmark (surveying)",
+        "Information retrieval",
+        "Task (project management)",
+        "Set (abstract data type)",
+        "Baseline (sea)",
+        "Crowdsourcing",
+        "Data set",
+        "Natural language processing",
+        "Artificial intelligence",
+        "World Wide Web",
+        "Economics",
+        "Programming language",
+        "Geography",
+        "Oceanography",
+        "Management",
+        "Geodesy",
+        "Geology"
+      ],
+      "doi": "10.1162/tacl_a_00276",
+      "key": "doi:10.1162/tacl_a_00276",
+      "rank": 3,
+      "title": "Natural Questions: A Benchmark for Question Answering Research",
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1162/tacl_a_00276",
+      "year": 2019
+    },
+    {
+      "abstract": "Humans gather information through conversations involving a series of interconnected questions and answers. For machines to assist in information gathering, it is therefore essential to enable them to answer conversational questions. We introduce CoQA, a novel dataset for building Conversational Question Answering systems. Our dataset contains 127k questions with answers, obtained from 8k conversations about text passages from seven diverse domains. The questions are conversational, and the answers are free-form text with their corresponding evidence highlighted in the passage. We analyze CoQA in depth and show that conversational questions have challenging phenomena not present in existing reading comprehension datasets (e.g., coreference and pragmatic reasoning). We evaluate strong dialogue and reading comprehension models on CoQA. The best system obtains an F1 score of 65.4%, which is 23.4 points behind human performance (88.8%), indicating that there is ample room for improvement. We present CoQA as a challenge to the community at https://stanfordnlp.github.io/coqa .",
+      "acemap_id": "ZDlHREI5OUE5RkE",
+      "authors": [
+        {
+          "id": "SEM4NzlGRkQ5ODk",
+          "name": "Siva Reddy"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3QkQ3N0Q3RUQ",
+          "name": "Christopher D. Manning"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Coreference",
+        "Question answering",
+        "Comprehension",
+        "Reading comprehension",
+        "Natural language processing",
+        "Reading (process)",
+        "Artificial intelligence",
+        "Conversation",
+        "Questions and answers",
+        "Information retrieval",
+        "Linguistics",
+        "Resolution (logic)",
+        "Programming language",
+        "Philosophy"
+      ],
+      "doi": "10.1162/tacl_a_00266",
+      "key": "doi:10.1162/tacl_a_00266",
+      "rank": 4,
+      "title": "CoQA: A Conversational Question Answering Challenge",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1162/tacl_a_00266",
+      "year": 2019
+    },
+    {
+      "abstract": "Top-down visual attention mechanisms have been used extensively in image captioning and visual question answering (VQA) to enable deeper image understanding through fine-grained analysis and even multiple steps of reasoning. In this work, we propose a combined bottom-up and top-down attention mechanism that enables attention to be calculated at the level of objects and other salient image regions. This is the natural basis for attention to be considered. Within our approach, the bottom-up mechanism (based on Faster R-CNN) proposes image regions, each with an associated feature vector, while the top-down mechanism determines feature weightings. Applying this approach to image captioning, our results on the MSCOCO test server establish a new state-of-the-art for the task, achieving CIDEr / SPICE / BLEU-4 scores of 117.9, 21.5 and 36.9, respectively. Demonstrating the broad applicability of the method, applying the same approach to VQA we obtain first place in the 2017 VQA Challenge.",
+      "acemap_id": "ZDlFQkNCRDg3RkE",
+      "authors": [
+        {
+          "id": "SEM3OTc3Rzg5Q0M",
+          "name": "Peter Anderson"
+        },
+        {
+          "id": "SEM4NzhFOUU5N0M",
+          "name": "Xiaodong He"
+        },
+        {
+          "id": "SEM3OENDRERCR0M",
+          "name": "Chris Buehler"
+        },
+        {
+          "id": "SEM3REVDQkdFRkY",
+          "name": "Damien Teney"
+        },
+        {
+          "id": "SEM3QUJCRDhCRkc",
+          "name": "Mark Johnson"
+        },
+        {
+          "id": "SEM3RThEREE5RUc",
+          "name": "Stephen Jay Gould"
+        },
+        {
+          "id": "SEM3RUQ4OUU3RTg",
+          "name": "Lei Zhang"
+        }
+      ],
+      "concepts": [
+        "Closed captioning",
+        "Question answering",
+        "Computer science",
+        "Top-down and bottom-up design",
+        "Image (mathematics)",
+        "Salient",
+        "Feature (linguistics)",
+        "Visualization",
+        "Artificial intelligence",
+        "Mechanism (biology)",
+        "Task (project management)",
+        "Feature extraction",
+        "Natural language processing",
+        "Pattern recognition (psychology)",
+        "Linguistics",
+        "Philosophy",
+        "Software engineering",
+        "Management",
+        "Epistemology",
+        "Economics"
+      ],
+      "doi": "10.1109/cvpr.2018.00636",
+      "key": "doi:10.1109/cvpr.2018.00636",
+      "rank": 5,
+      "title": "Bottom-Up and Top-Down Attention for Image Captioning and Visual Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2018.00636",
+      "year": 2018
+    },
+    {
+      "abstract": "Question answering over knowledge graph (QA-KG) aims to use facts in the knowledge graph (KG) to answer natural language questions. It helps end users more efficiently and more easily access the substantial and valuable knowledge in the KG, without knowing its data structures. QA-KG is a nontrivial problem since capturing the semantic meaning of natural language is difficult for a machine. Meanwhile, many knowledge graph embedding methods have been proposed. The key idea is to represent each predicate/entity as a low-dimensional vector, such that the relation information in the KG could be preserved. The learned vectors could benefit various applications such as KG completion and recommender systems. In this paper, we explore to use them to handle the QA-KG problem. However, this remains a challenging task since a predicate could be expressed in different ways in natural language questions. Also, the ambiguity of entity names and partial names makes the number of possible answers large. To bridge the gap, we propose an effective Knowledge Embedding based Question Answering (KEQA) framework. We focus on answering the most common types of questions, i.e., simple questions, in which each question could be answered by the machine straightforwardly if its single head entity and single predicate are correctly identified. To answer a simple question, instead of inferring its head entity and predicate directly, KEQA targets at jointly recovering the question's head entity, predicate, and tail entity representations in the KG embedding spaces. Based on a carefully-designed joint distance metric, the three learned vectors' closest fact in the KG is returned as the answer. Experiments on a widely-adopted benchmark demonstrate that the proposed KEQA outperforms the state-of-the-art QA-KG methods.",
+      "acemap_id": "ZDlHN0Y5QTdFQzc",
+      "authors": [
+        {
+          "id": "SEM3Q0M3QUVDQkM",
+          "name": "Xiao Huang"
+        },
+        {
+          "id": "SEM4NzdEQUdENzg",
+          "name": "Jingyuan Zhang"
+        },
+        {
+          "id": "SEM4N0E5QUJBRUc",
+          "name": "Dingcheng Li"
+        },
+        {
+          "id": "SEM4NzdCQUNCRDg",
+          "name": "Ping Li"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Embedding",
+        "Predicate (mathematical logic)",
+        "Natural language processing",
+        "Knowledge graph",
+        "Natural language",
+        "Artificial intelligence",
+        "Ambiguity",
+        "Information retrieval",
+        "Programming language"
+      ],
+      "doi": "10.1145/3289600.3290956",
+      "key": "doi:10.1145/3289600.3290956",
+      "rank": 6,
+      "title": "Knowledge Graph Embedding Based Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Graph Neural Networks",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3289600.3290956",
+      "year": 2019
+    },
+    {
+      "abstract": "We present a new AI task - Embodied Question Answering(EmbodiedQA) - where an agent is spawned at a random location in a 3D environment and asked a question ('What color is the car?'). In order to answer, the agent must first intelligently navigate to explore the environment, gather necessary visual information through first-person (egocentric) vision, and then answer the question ('orange'). EmbodiedQA requires a range of AI skills - language understanding, visual recognition, active perception, goal-driven navigation, commonsense reasoning, long-term memory, and grounding language into actions. In this work, we develop a dataset of questions and answers in House3D environments [1], evaluation metrics, and a hierarchical model trained with imitation and reinforcement learning.",
+      "acemap_id": "ZDlHQzdER0VFOEU",
+      "authors": [
+        {
+          "id": "SEM4NzlHRTk4ODk",
+          "name": "Abhishek Das"
+        },
+        {
+          "id": "SEM3RjdBQUFBQjk",
+          "name": "Samyak Datta"
+        },
+        {
+          "id": "SEM3OEJCN0VBR0M",
+          "name": "Georgia Gkioxari"
+        },
+        {
+          "id": "SEM3Qzg5Q0dDN0M",
+          "name": "Stefan Lee"
+        },
+        {
+          "id": "SEM3QzdBQjlBQkE",
+          "name": "Devi Parikh"
+        },
+        {
+          "id": "SEM3OEI3QUNFQzk",
+          "name": "Dhruv Batra"
+        }
+      ],
+      "concepts": [
+        "Embodied cognition",
+        "Question answering",
+        "Computer science",
+        "Embodied agent",
+        "Commonsense reasoning",
+        "Commonsense knowledge",
+        "Perception",
+        "Artificial intelligence",
+        "Task (project management)",
+        "Imitation",
+        "Human–computer interaction",
+        "Intelligent agent",
+        "Reinforcement learning",
+        "Natural language processing",
+        "Knowledge representation and reasoning",
+        "Psychology",
+        "Social psychology",
+        "Management",
+        "Neuroscience",
+        "Economics"
+      ],
+      "doi": "10.1109/cvpr.2018.00008",
+      "key": "doi:10.1109/cvpr.2018.00008",
+      "rank": 7,
+      "title": "Embodied Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Human Pose and Action Recognition",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2018.00008",
+      "year": 2018
+    },
+    {
+      "abstract": "This paper presents stacked attention networks (SANs) that learn to answer natural language questions from images. SANs use semantic representation of a question as query to search for the regions in an image that are related to the answer. We argue that image question answering (QA) often requires multiple steps of reasoning. Thus, we develop a multiple-layer SAN in which we query an image multiple times to infer the answer progressively. Experiments conducted on four image QA data sets demonstrate that the proposed SANs significantly outperform previous state-of-the-art approaches. The visualization of the attention layers illustrates the progress that the SAN locates the relevant visual clues that lead to the answer of the question layer-by-layer.",
+      "acemap_id": "ZDlHREFHQ0JHOEE",
+      "authors": [
+        {
+          "id": "SEM4NzhCRDg3N0I",
+          "name": "Zichao Yang"
+        },
+        {
+          "id": "SEM4NzhFOUU5N0M",
+          "name": "Xiaodong He"
+        },
+        {
+          "id": "SEM3QkU5QUFBRTg",
+          "name": "Jianfeng Gao"
+        },
+        {
+          "id": "SEM4NzdERThBOUI",
+          "name": "Li Deng"
+        },
+        {
+          "id": "SEM3RzdBQzg3OTk",
+          "name": "Alex Smola"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Image (mathematics)",
+        "Visualization",
+        "Representation (politics)",
+        "Layer (electronics)",
+        "Information retrieval",
+        "Natural language",
+        "Artificial intelligence",
+        "Chemistry",
+        "Organic chemistry",
+        "Politics",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1109/cvpr.2016.10",
+      "key": "doi:10.1109/cvpr.2016.10",
+      "rank": 8,
+      "title": "Stacked Attention Networks for Image Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2016.10",
+      "year": 2016
+    },
+    {
+      "abstract": "We present QuAC, a dataset for Question Answering in Context that contains 14K information-seeking QA dialogs (100K questions in total). The dialogs involve two crowd workers: (1) a student who poses a sequence of freeform questions to learn as much as possible about a hidden Wikipedia text, and (2) a teacher who answers the questions by providing short excerpts from the text. QuAC introduces challenges not found in existing machine comprehension datasets: its questions are often more open-ended, unanswerable, or only meaningful within the dialog context, as we show in a detailed qualitative evaluation. We also report results for a number of reference models, including a recently state-of-the-art reading comprehension architecture extended to model dialog context. Our best model underperforms humans by 20 F1, suggesting that there is significant room for future work on this data. Dataset, baseline, and leaderboard available at http://quac.ai.",
+      "acemap_id": "ZDlGRkZBNzlER0Q",
+      "authors": [
+        {
+          "id": "SEM3QUM4QjlCN0M",
+          "name": "Eunsol Choi"
+        },
+        {
+          "id": "SEM4NzdFRUNHQzk",
+          "name": "He He"
+        },
+        {
+          "id": "SEM3RjlFREVHOEc",
+          "name": "Mohit Iyyer"
+        },
+        {
+          "id": "SEM3QUc5N0M5RDg",
+          "name": "Mark Yatskar"
+        },
+        {
+          "id": "SEM3OUNERUJBQkQ",
+          "name": "Wen-tau Yih"
+        },
+        {
+          "id": "SEM4NzlHRzk4Q0U",
+          "name": "Yejin Choi"
+        },
+        {
+          "id": "SEM3OUM5Q0NFRjk",
+          "name": "Percy Liang"
+        },
+        {
+          "id": "SEM3REVHOEdCNzg",
+          "name": "Luke Zettlemoyer"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Dialog box",
+        "Context (archaeology)",
+        "Comprehension",
+        "Reading comprehension",
+        "Natural language processing",
+        "Baseline (sea)",
+        "Information retrieval",
+        "Artificial intelligence",
+        "Sequence (biology)",
+        "Reading (process)",
+        "World Wide Web",
+        "Linguistics",
+        "Programming language",
+        "Paleontology",
+        "Philosophy",
+        "Oceanography",
+        "Genetics",
+        "Biology",
+        "Geology"
+      ],
+      "doi": "10.18653/v1/d18-1241",
+      "key": "doi:10.18653/v1/d18-1241",
+      "rank": 9,
+      "title": "QuAC: Question Answering in Context",
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.18653/v1/d18-1241",
+      "year": 2018
+    },
+    {
+      "abstract": "Visual Question Answering (VQA) requires a fine-grained and simultaneous understanding of both the visual content of images and the textual content of questions. Therefore, designing an effective `co-attention' model to associate key words in questions with key objects in images is central to VQA performance. So far, most successful attempts at co-attention learning have been achieved by using shallow models, and deep co-attention models show little improvement over their shallow counterparts. In this paper, we propose a deep Modular Co-Attention Network (MCAN) that consists of Modular Co-Attention (MCA) layers cascaded in depth. Each MCA layer models the self-attention of questions and images, as well as the question-guided-attention of images jointly using a modular composition of two basic attention units. We quantitatively and qualitatively evaluate MCAN on the benchmark VQA-v2 dataset and conduct extensive ablation studies to explore the reasons behind MCAN's effectiveness. Experimental results demonstrate that MCAN significantly outperforms the previous state-of-the-art. Our best single model delivers 70.63% overall accuracy on the test-dev set.",
+      "acemap_id": "ZDlHRERERkFBREc",
+      "authors": [
+        {
+          "id": "SEM3RDg3OUNGOUY",
+          "name": "Yu Zhou"
+        },
+        {
+          "id": "SEM3QkZGOEY3RTg",
+          "name": "Jun Yu"
+        },
+        {
+          "id": "SEM3OURCN0I5RkQ",
+          "name": "Yuhao Cui"
+        },
+        {
+          "id": "SEM3RUI4N0FGOUE",
+          "name": "Dacheng Tao"
+        },
+        {
+          "id": "SEM4NzdBR0FDN0Q",
+          "name": "Qi Tian"
+        }
+      ],
+      "concepts": [
+        "Modular design",
+        "Computer science",
+        "Question answering",
+        "Benchmark (surveying)",
+        "Attention network",
+        "Key (lock)",
+        "Artificial intelligence",
+        "Deep learning",
+        "Set (abstract data type)",
+        "Visual attention",
+        "Machine learning",
+        "Natural language processing",
+        "Information retrieval",
+        "Psychology",
+        "Computer security",
+        "Geodesy",
+        "Neuroscience",
+        "Perception",
+        "Programming language",
+        "Geography",
+        "Operating system"
+      ],
+      "doi": "10.1109/cvpr.2019.00644",
+      "key": "doi:10.1109/cvpr.2019.00644",
+      "rank": 10,
+      "title": "Deep Modular Co-Attention Networks for Visual Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2019.00644",
+      "year": 2019
+    }
+  ],
+  "benchmark": {
+    "id": "q06",
+    "purpose": "question-oriented retrieval",
+    "query": "question answering"
+  },
+  "enhanced": [
+    {
+      "abstract": "We propose the task of free-form and open-ended Visual Question Answering (VQA). Given an image and a natural language question about the image, the task is to provide an accurate natural language answer. Mirroring real-world scenarios, such as helping the visually impaired, both the questions and answers are open-ended. Visual questions selectively target different areas of an image, including background details and underlying context. As a result, a system that succeeds at VQA typically needs a more detailed understanding of the image and complex reasoning than a system producing generic image captions. Moreover, VQA is amenable to automatic evaluation, since many open-ended answers contain only a few words or a closed set of answers that can be provided in a multiple-choice format. We provide a dataset containing ~0.25M images, ~0.76M questions, and ~10M answers (www.visualqa.org), and discuss the information it provides. Numerous baselines for VQA are provided and compared with human performance.",
+      "acemap_id": "ZDhHQUFBQkc5ODc",
+      "authors": [
+        {
+          "id": "SEM3QUI4Q0VEQTg",
+          "name": "Stanislaw Antol"
+        },
+        {
+          "id": "SEM3REFHRDc5QTg",
+          "name": "Aishwarya Agrawal"
+        },
+        {
+          "id": "SEM4Nzg3Q0NFRUM",
+          "name": "Jiasen Lu"
+        },
+        {
+          "id": "SEM3QkQ5QUM3R0Y",
+          "name": "Margaret Mitchell"
+        },
+        {
+          "id": "SEM3OEI3QUNFQzk",
+          "name": "Dhruv Batra"
+        },
+        {
+          "id": "SEM3Q0ZCQzdDQkc",
+          "name": "C. Lawrence Zitnick"
+        },
+        {
+          "id": "SEM3QzdBQjlBQkE",
+          "name": "Devi Parikh"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Mirroring",
+        "Computer science",
+        "Task (project management)",
+        "Context (archaeology)",
+        "Natural language",
+        "Set (abstract data type)",
+        "Image (mathematics)",
+        "Artificial intelligence",
+        "Questions and answers",
+        "Information retrieval",
+        "Natural language processing",
+        "Natural (archaeology)",
+        "Psychology",
+        "Paleontology",
+        "History",
+        "Management",
+        "Communication",
+        "Archaeology",
+        "Economics",
+        "Biology",
+        "Programming language"
+      ],
+      "doi": "10.1109/iccv.2015.279",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/iccv.2015.279",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "VQA: Visual Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/iccv.2015.279",
+      "year": 2015
+    },
+    {
+      "abstract": "Vladimir Karpukhin, Barlas Oguz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, Wen-tau Yih. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP). 2020.",
+      "acemap_id": "ZEE3R0dFNzdGRTc",
+      "authors": [
+        {
+          "id": "SEM3QTlDN0Y3REQ",
+          "name": "Vladimir Karpukhin"
+        },
+        {
+          "id": "SEM3RThFOUY4QkQ",
+          "name": "Barlas Oğuz"
+        },
+        {
+          "id": "SEM3QUc4Q0ZCOEc",
+          "name": "Sewon Min"
+        },
+        {
+          "id": "SEM3REFBRUU3Q0Y",
+          "name": "Patrick Lewis"
+        },
+        {
+          "id": "SEM3Rjk3QkRHOEI",
+          "name": "Ledell Wu"
+        },
+        {
+          "id": "SEM3OEQ4OEE3Nzk",
+          "name": "Sergey Edunov"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3RERGRUFHQTk",
+          "name": "Wen-tau Yih"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Open domain",
+        "Information retrieval",
+        "Domain (mathematical analysis)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Mathematics",
+        "Mathematical analysis"
+      ],
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2020.emnlp-main.550",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "abstract": "We present the Natural Questions corpus, a question answering data set. Questions consist of real anonymized, aggregated queries issued to the Google search engine. An annotator is presented with a question along with a Wikipedia page from the top 5 search results, and annotates a long answer (typically a paragraph) and a short answer (one or more entities) if present on the page, or marks null if no long/short answer is present. The public release consists of 307,373 training examples with single annotations; 7,830 examples with 5-way annotations for development data; and a further 7,842 examples with 5-way annotated sequestered as test data. We present experiments validating quality of the data. We also describe analysis of 25-way annotations on 302 examples, giving insights into human variability on the annotation task. We introduce robust metrics for the purposes of evaluating question answering systems; demonstrate high human upper bounds on these metrics; and establish baseline results using competitive methods drawn from related literature.",
+      "acemap_id": "ZDlHODlHOUJGODk",
+      "authors": [
+        {
+          "id": "SEM3ODg4Qzc4RkU",
+          "name": "Tom Kwiatkowski"
+        },
+        {
+          "id": "SEM3OEdDQzlERUY",
+          "name": "Jennimaria Palomaki"
+        },
+        {
+          "id": "SEM3RkNFREJBQTk",
+          "name": "Olivia Redfield"
+        },
+        {
+          "id": "SEM3RUc3RDg5QUU",
+          "name": "Michael Collins"
+        },
+        {
+          "id": "SEM4N0dHQUVFR0c",
+          "name": "Ankur P. Parikh"
+        },
+        {
+          "id": "SEM3RENERkM5RUI",
+          "name": "Chris Alberti"
+        },
+        {
+          "id": "SEM3RkFGQ0VERkY",
+          "name": "Danielle Epstein"
+        },
+        {
+          "id": "SEM3QkNFOEdCQUQ",
+          "name": "Illia Polosukhin"
+        },
+        {
+          "id": "SEM3Q0VCQ0U5RkU",
+          "name": "Jacob Devlin"
+        },
+        {
+          "id": "SEM3RjhGRDlGRkM",
+          "name": "Kenton Lee"
+        },
+        {
+          "id": "SEM3Q0FHQkVGRkM",
+          "name": "Kristina Toutanova"
+        },
+        {
+          "id": "SEM3OUFCQkZGQUI",
+          "name": "Llion Jones"
+        },
+        {
+          "id": "SEM3Rjc5Q0ZEODc",
+          "name": "Matthew Kelcey"
+        },
+        {
+          "id": "SEM3RURHN0JCREU",
+          "name": "Ming‐Wei Chang"
+        },
+        {
+          "id": "SEM4NzhDR0U5OUM",
+          "name": "Andrew M. Dai"
+        },
+        {
+          "id": "SEM3OTlCOERCOUI",
+          "name": "Jakob Uszkoreit"
+        },
+        {
+          "id": "SEM3RkZDQzg3R0E",
+          "name": "Quoc V. Le"
+        },
+        {
+          "id": "SEM3RDlGRkRHN0Q",
+          "name": "Slav Petrov"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Paragraph",
+        "Annotation",
+        "Benchmark (surveying)",
+        "Information retrieval",
+        "Task (project management)",
+        "Set (abstract data type)",
+        "Baseline (sea)",
+        "Crowdsourcing",
+        "Data set",
+        "Natural language processing",
+        "Artificial intelligence",
+        "World Wide Web",
+        "Economics",
+        "Programming language",
+        "Geography",
+        "Oceanography",
+        "Management",
+        "Geodesy",
+        "Geology"
+      ],
+      "doi": "10.1162/tacl_a_00276",
+      "in_original_top_results": true,
+      "key": "doi:10.1162/tacl_a_00276",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Natural Questions: A Benchmark for Question Answering Research",
+      "topics": [
+        "Topic Modeling",
+        "Multimodal Machine Learning Applications",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1162/tacl_a_00276",
+      "year": 2019
+    },
+    {
+      "abstract": "Humans gather information through conversations involving a series of interconnected questions and answers. For machines to assist in information gathering, it is therefore essential to enable them to answer conversational questions. We introduce CoQA, a novel dataset for building Conversational Question Answering systems. Our dataset contains 127k questions with answers, obtained from 8k conversations about text passages from seven diverse domains. The questions are conversational, and the answers are free-form text with their corresponding evidence highlighted in the passage. We analyze CoQA in depth and show that conversational questions have challenging phenomena not present in existing reading comprehension datasets (e.g., coreference and pragmatic reasoning). We evaluate strong dialogue and reading comprehension models on CoQA. The best system obtains an F1 score of 65.4%, which is 23.4 points behind human performance (88.8%), indicating that there is ample room for improvement. We present CoQA as a challenge to the community at https://stanfordnlp.github.io/coqa .",
+      "acemap_id": "ZDlHREI5OUE5RkE",
+      "authors": [
+        {
+          "id": "SEM4NzlGRkQ5ODk",
+          "name": "Siva Reddy"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3QkQ3N0Q3RUQ",
+          "name": "Christopher D. Manning"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Coreference",
+        "Question answering",
+        "Comprehension",
+        "Reading comprehension",
+        "Natural language processing",
+        "Reading (process)",
+        "Artificial intelligence",
+        "Conversation",
+        "Questions and answers",
+        "Information retrieval",
+        "Linguistics",
+        "Resolution (logic)",
+        "Programming language",
+        "Philosophy"
+      ],
+      "doi": "10.1162/tacl_a_00266",
+      "in_original_top_results": true,
+      "key": "doi:10.1162/tacl_a_00266",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "CoQA: A Conversational Question Answering Challenge",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1162/tacl_a_00266",
+      "year": 2019
+    },
+    {
+      "abstract": "Top-down visual attention mechanisms have been used extensively in image captioning and visual question answering (VQA) to enable deeper image understanding through fine-grained analysis and even multiple steps of reasoning. In this work, we propose a combined bottom-up and top-down attention mechanism that enables attention to be calculated at the level of objects and other salient image regions. This is the natural basis for attention to be considered. Within our approach, the bottom-up mechanism (based on Faster R-CNN) proposes image regions, each with an associated feature vector, while the top-down mechanism determines feature weightings. Applying this approach to image captioning, our results on the MSCOCO test server establish a new state-of-the-art for the task, achieving CIDEr / SPICE / BLEU-4 scores of 117.9, 21.5 and 36.9, respectively. Demonstrating the broad applicability of the method, applying the same approach to VQA we obtain first place in the 2017 VQA Challenge.",
+      "acemap_id": "ZDlFQkNCRDg3RkE",
+      "authors": [
+        {
+          "id": "SEM3OTc3Rzg5Q0M",
+          "name": "Peter Anderson"
+        },
+        {
+          "id": "SEM4NzhFOUU5N0M",
+          "name": "Xiaodong He"
+        },
+        {
+          "id": "SEM3OENDRERCR0M",
+          "name": "Chris Buehler"
+        },
+        {
+          "id": "SEM3REVDQkdFRkY",
+          "name": "Damien Teney"
+        },
+        {
+          "id": "SEM3QUJCRDhCRkc",
+          "name": "Mark Johnson"
+        },
+        {
+          "id": "SEM3RThEREE5RUc",
+          "name": "Stephen Jay Gould"
+        },
+        {
+          "id": "SEM3RUQ4OUU3RTg",
+          "name": "Lei Zhang"
+        }
+      ],
+      "concepts": [
+        "Closed captioning",
+        "Question answering",
+        "Computer science",
+        "Top-down and bottom-up design",
+        "Image (mathematics)",
+        "Salient",
+        "Feature (linguistics)",
+        "Visualization",
+        "Artificial intelligence",
+        "Mechanism (biology)",
+        "Task (project management)",
+        "Feature extraction",
+        "Natural language processing",
+        "Pattern recognition (psychology)",
+        "Linguistics",
+        "Philosophy",
+        "Software engineering",
+        "Management",
+        "Epistemology",
+        "Economics"
+      ],
+      "doi": "10.1109/cvpr.2018.00636",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2018.00636",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Bottom-Up and Top-Down Attention for Image Captioning and Visual Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Advanced Image and Video Retrieval Techniques",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2018.00636",
+      "year": 2018
+    },
+    {
+      "abstract": "Question answering over knowledge graph (QA-KG) aims to use facts in the knowledge graph (KG) to answer natural language questions. It helps end users more efficiently and more easily access the substantial and valuable knowledge in the KG, without knowing its data structures. QA-KG is a nontrivial problem since capturing the semantic meaning of natural language is difficult for a machine. Meanwhile, many knowledge graph embedding methods have been proposed. The key idea is to represent each predicate/entity as a low-dimensional vector, such that the relation information in the KG could be preserved. The learned vectors could benefit various applications such as KG completion and recommender systems. In this paper, we explore to use them to handle the QA-KG problem. However, this remains a challenging task since a predicate could be expressed in different ways in natural language questions. Also, the ambiguity of entity names and partial names makes the number of possible answers large. To bridge the gap, we propose an effective Knowledge Embedding based Question Answering (KEQA) framework. We focus on answering the most common types of questions, i.e., simple questions, in which each question could be answered by the machine straightforwardly if its single head entity and single predicate are correctly identified. To answer a simple question, instead of inferring its head entity and predicate directly, KEQA targets at jointly recovering the question's head entity, predicate, and tail entity representations in the KG embedding spaces. Based on a carefully-designed joint distance metric, the three learned vectors' closest fact in the KG is returned as the answer. Experiments on a widely-adopted benchmark demonstrate that the proposed KEQA outperforms the state-of-the-art QA-KG methods.",
+      "acemap_id": "ZDlHN0Y5QTdFQzc",
+      "authors": [
+        {
+          "id": "SEM3Q0M3QUVDQkM",
+          "name": "Xiao Huang"
+        },
+        {
+          "id": "SEM4NzdEQUdENzg",
+          "name": "Jingyuan Zhang"
+        },
+        {
+          "id": "SEM4N0E5QUJBRUc",
+          "name": "Dingcheng Li"
+        },
+        {
+          "id": "SEM4NzdCQUNCRDg",
+          "name": "Ping Li"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Embedding",
+        "Predicate (mathematical logic)",
+        "Natural language processing",
+        "Knowledge graph",
+        "Natural language",
+        "Artificial intelligence",
+        "Ambiguity",
+        "Information retrieval",
+        "Programming language"
+      ],
+      "doi": "10.1145/3289600.3290956",
+      "in_original_top_results": true,
+      "key": "doi:10.1145/3289600.3290956",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Knowledge Graph Embedding Based Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Graph Neural Networks",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1145/3289600.3290956",
+      "year": 2019
+    },
+    {
+      "abstract": "We present a new AI task - Embodied Question Answering(EmbodiedQA) - where an agent is spawned at a random location in a 3D environment and asked a question ('What color is the car?'). In order to answer, the agent must first intelligently navigate to explore the environment, gather necessary visual information through first-person (egocentric) vision, and then answer the question ('orange'). EmbodiedQA requires a range of AI skills - language understanding, visual recognition, active perception, goal-driven navigation, commonsense reasoning, long-term memory, and grounding language into actions. In this work, we develop a dataset of questions and answers in House3D environments [1], evaluation metrics, and a hierarchical model trained with imitation and reinforcement learning.",
+      "acemap_id": "ZDlHQzdER0VFOEU",
+      "authors": [
+        {
+          "id": "SEM4NzlHRTk4ODk",
+          "name": "Abhishek Das"
+        },
+        {
+          "id": "SEM3RjdBQUFBQjk",
+          "name": "Samyak Datta"
+        },
+        {
+          "id": "SEM3OEJCN0VBR0M",
+          "name": "Georgia Gkioxari"
+        },
+        {
+          "id": "SEM3Qzg5Q0dDN0M",
+          "name": "Stefan Lee"
+        },
+        {
+          "id": "SEM3QzdBQjlBQkE",
+          "name": "Devi Parikh"
+        },
+        {
+          "id": "SEM3OEI3QUNFQzk",
+          "name": "Dhruv Batra"
+        }
+      ],
+      "concepts": [
+        "Embodied cognition",
+        "Question answering",
+        "Computer science",
+        "Embodied agent",
+        "Commonsense reasoning",
+        "Commonsense knowledge",
+        "Perception",
+        "Artificial intelligence",
+        "Task (project management)",
+        "Imitation",
+        "Human–computer interaction",
+        "Intelligent agent",
+        "Reinforcement learning",
+        "Natural language processing",
+        "Knowledge representation and reasoning",
+        "Psychology",
+        "Social psychology",
+        "Management",
+        "Neuroscience",
+        "Economics"
+      ],
+      "doi": "10.1109/cvpr.2018.00008",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2018.00008",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Embodied Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Human Pose and Action Recognition",
+        "Domain Adaptation and Few-Shot Learning"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2018.00008",
+      "year": 2018
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4RUY3RUVDREM",
+      "authors": [
+        {
+          "id": "SEM3QjhDOEc3R0Q",
+          "name": "Tahani H. Alwaneen"
+        },
+        {
+          "id": "SEM3Q0dBNzlFRUM",
+          "name": "Aqil M. Azmi"
+        },
+        {
+          "id": "SEM3OUU3ODdHOUE",
+          "name": "Hatim Aboalsamh"
+        },
+        {
+          "id": "SEM4NzdFQzlBQ0Q",
+          "name": "Erik Cambria"
+        },
+        {
+          "id": "SEM3RDk5ODhHQTc",
+          "name": "Amir Hussain"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Arabic",
+        "Natural language processing",
+        "Task (project management)",
+        "Artificial intelligence",
+        "Information retrieval",
+        "Field (mathematics)",
+        "Set (abstract data type)",
+        "Natural language",
+        "Linguistics",
+        "Programming language",
+        "Philosophy",
+        "Mathematics",
+        "Management",
+        "Pure mathematics",
+        "Economics"
+      ],
+      "doi": "10.1007/s10462-021-10031-1",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10462-021-10031-1",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "to_label": "question answering system",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          },
+          "keyword": "question answering system",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014754098361,
+      "title": "Arabic question answering system: a survey",
+      "topics": [
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.1007/s10462-021-10031-1",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5RzlCRUJHR0I",
+      "authors": [
+        {
+          "id": "SEM3OUVGOENHREc",
+          "name": "Khalid Nassiri"
+        },
+        {
+          "id": "SEM3QUdHQTdGOUc",
+          "name": "Moulay A. Akhloufi"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Question answering",
+        "Transformer",
+        "Architecture",
+        "Encoder",
+        "Artificial intelligence",
+        "Natural language",
+        "Language model",
+        "Natural language processing",
+        "Information retrieval",
+        "Art",
+        "Physics",
+        "Quantum mechanics",
+        "Voltage",
+        "Visual arts",
+        "Operating system"
+      ],
+      "doi": "10.1007/s10489-022-04052-8",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s10489-022-04052-8",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+          "graph_evidence": {
+            "from_label": "question answering",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "to_label": "question answering systems",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          },
+          "keyword": "question answering systems",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014754098361,
+      "title": "Transformer models used for text-based question answering systems",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1007/s10489-022-04052-8",
+      "year": 2022
+    },
+    {
+      "abstract": "This paper presents stacked attention networks (SANs) that learn to answer natural language questions from images. SANs use semantic representation of a question as query to search for the regions in an image that are related to the answer. We argue that image question answering (QA) often requires multiple steps of reasoning. Thus, we develop a multiple-layer SAN in which we query an image multiple times to infer the answer progressively. Experiments conducted on four image QA data sets demonstrate that the proposed SANs significantly outperform previous state-of-the-art approaches. The visualization of the attention layers illustrates the progress that the SAN locates the relevant visual clues that lead to the answer of the question layer-by-layer.",
+      "acemap_id": "ZDlHREFHQ0JHOEE",
+      "authors": [
+        {
+          "id": "SEM4NzhCRDg3N0I",
+          "name": "Zichao Yang"
+        },
+        {
+          "id": "SEM4NzhFOUU5N0M",
+          "name": "Xiaodong He"
+        },
+        {
+          "id": "SEM3QkU5QUFBRTg",
+          "name": "Jianfeng Gao"
+        },
+        {
+          "id": "SEM4NzdERThBOUI",
+          "name": "Li Deng"
+        },
+        {
+          "id": "SEM3RzdBQzg3OTk",
+          "name": "Alex Smola"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Image (mathematics)",
+        "Visualization",
+        "Representation (politics)",
+        "Layer (electronics)",
+        "Information retrieval",
+        "Natural language",
+        "Artificial intelligence",
+        "Chemistry",
+        "Organic chemistry",
+        "Politics",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1109/cvpr.2016.10",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/cvpr.2016.10",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+          "graph_evidence": null,
+          "keyword": "question answering",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Stacked Attention Networks for Image Question Answering",
+      "topics": [
+        "Multimodal Machine Learning Applications",
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Image and Video Retrieval Techniques"
+      ],
+      "url": "https://doi.org/10.1109/cvpr.2016.10",
+      "year": 2016
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "baseline_count": 10,
+    "extra_candidates_vs_original_top_results": 30,
+    "new_in_enhanced_top_k": 2,
+    "planned_searches": 4,
+    "successful_searches": 4,
+    "unique_candidates": 40
+  },
+  "plan": {
+    "match_type": "exact",
+    "matched_topic": {
+      "depth": 1,
+      "id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+      "label": "question answering"
+    },
+    "query": "question answering",
+    "searches": [
+      {
+        "evidence": null,
+        "keyword": "question answering",
+        "kind": "original",
+        "weight": 1.0
+      },
+      {
+        "evidence": {
+          "from_label": "question answering",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+          "relation": "relatedEquivalent",
+          "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+          "source_row": 1290,
+          "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+          "to_label": "question answering system",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+          "traversal": "forward"
+        },
+        "keyword": "question answering system",
+        "kind": "equivalent",
+        "weight": 0.9
+      },
+      {
+        "evidence": {
+          "from_label": "question answering",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+          "relation": "relatedEquivalent",
+          "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+          "source_row": 1289,
+          "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+          "to_label": "question answering systems",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+          "traversal": "forward"
+        },
+        "keyword": "question answering systems",
+        "kind": "equivalent",
+        "weight": 0.9
+      },
+      {
+        "evidence": {
+          "from_label": "question answering",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/question_answering",
+          "relation": "superTopicOf",
+          "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+          "source_row": 1292,
+          "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+          "to_label": "question classification",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/question_classification",
+          "traversal": "forward"
+        },
+        "keyword": "question classification",
+        "kind": "narrower",
+        "weight": 0.65
+      }
+    ]
+  },
+  "ranking": {
+    "formula": "sum(weight / (rrf_k + api_rank))",
+    "method": "weighted reciprocal rank fusion",
+    "rrf_k": 60,
+    "top_k": 10
+  },
+  "requests": [
+    {
+      "cache_key": "255600a4f3e8571aed81b6925b72fb9dd1b75d10dbb69be03a351036a22060a9",
+      "keyword": "question answering",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d",
+      "keyword": "question answering system",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "bb87376f66f2545915381e5dde9cec1074e1167d6be2f04b849a147410029ada",
+      "keyword": "question answering systems",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "b1973613db19dc8af9ae4d517190c5c8c7a35eb37b429cd35ba5885b5a3e6ed1",
+      "keyword": "question classification",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    }
+  ],
+  "schema_version": 1,
+  "status": "ok"
+}

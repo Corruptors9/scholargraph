@@ -1,0 +1,3886 @@
+{
+  "all_candidates": [
+    {
+      "abstract": "In this paper, we propose a novel method for discovering characteristic patterns in a time series called SAX-VSM. This method is based on two existing techniques - Symbolic Aggregate approximation and Vector Space Model. SAX-VSM automatically discovers and ranks time series patterns by their \"importance\" to the class, which not only facilitates well-performing classification procedure, but also provides an interpretable class generalization. The accuracy of the method, as shown through experimental evaluation, is at the level of the current state of the art. While being relatively computationally expensive within a learning phase, our method provides fast, precise, and interpretable classification.",
+      "acemap_id": "ZDk3OURHN0dFOUY",
+      "authors": [
+        {
+          "id": "SEM3QUREQkY4Rzk",
+          "name": "Pavel Senin"
+        },
+        {
+          "id": "SEM3OEZCQzhFRjk",
+          "name": "Sergey Malinchik"
+        }
+      ],
+      "concepts": [
+        "Generalization",
+        "Series (stratigraphy)",
+        "Computer science",
+        "Class (philosophy)",
+        "Artificial intelligence",
+        "Time series",
+        "Aggregate (composite)",
+        "Pattern recognition (psychology)",
+        "Machine learning",
+        "Space (punctuation)",
+        "Data mining",
+        "Algorithm",
+        "Mathematics",
+        "Mathematical analysis",
+        "Paleontology",
+        "Materials science",
+        "Composite material",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1109/icdm.2013.52",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/icdm.2013.52",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 3,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014285714286,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 4,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.0140625,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.041781050107,
+      "title": "SAX-VSM: Interpretable Time Series Classification Using SAX and Vector Space Model",
+      "topics": [
+        "Time Series Analysis and Forecasting",
+        "Complex Systems and Time Series Analysis",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1109/icdm.2013.52",
+      "year": 2013
+    },
+    {
+      "abstract": "In a document retrieval, or other pattern matching environment where stored entities (documents) are compared with each other or with incoming patterns (search requests), it appears that the best indexing (property) space is one where each entity lies as far away from the others as possible; in these circumstances the value of an indexing system may be expressible as a function of the density of the object space; in particular, retrieval performance may correlate inversely with space density. An approach based on space density computations is used to choose an optimum indexing vocabulary for a collection of documents. Typical evaluation results are shown, demonstating the usefulness of the model.",
+      "acemap_id": "ZDk4RENEODlBRjc",
+      "authors": [
+        {
+          "id": "SEM4N0dHQURDN0Q",
+          "name": "Gerard Salton"
+        },
+        {
+          "id": "SEM3OUNDRURDOUU",
+          "name": "Anita M.-Y. Wong"
+        },
+        {
+          "id": "SEM3Qzg3Qzc4REI",
+          "name": "Chul‐Su Yang"
+        }
+      ],
+      "concepts": [
+        "Search engine indexing",
+        "Vector space model",
+        "Computer science",
+        "Space (punctuation)",
+        "Information retrieval",
+        "Matching (statistics)",
+        "Property (philosophy)",
+        "Computation",
+        "Function (biology)",
+        "Data mining",
+        "Algorithm",
+        "Mathematics",
+        "Philosophy",
+        "Statistics",
+        "Epistemology",
+        "Evolutionary biology",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1145/361219.361220",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/361219.361220",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 2,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014516129032,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.029270227393,
+      "title": "A vector space model for automatic indexing",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Data Management and Algorithms",
+        "Data Mining Algorithms and Applications"
+      ],
+      "url": "https://doi.org/10.1145/361219.361220",
+      "year": 1975
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4OUU4N0JBQzg",
+      "authors": [
+        {
+          "id": "SEM3RzdBN0JGR0E",
+          "name": "Ramesh Chandra Belwal"
+        },
+        {
+          "id": "SEM3QUNDOUY3Rkc",
+          "name": "Sawan Rai"
+        },
+        {
+          "id": "SEM3OUNGN0c3Rjc",
+          "name": "Atul Gupta"
+        }
+      ],
+      "concepts": [
+        "Automatic summarization",
+        "Vector space model",
+        "Computer science",
+        "Redundancy (engineering)",
+        "Information retrieval",
+        "Sentence",
+        "Semantic similarity",
+        "Natural language processing",
+        "Relevance (law)",
+        "Vector space",
+        "Measure (data warehouse)",
+        "Topic model",
+        "Artificial intelligence",
+        "Similarity (geometry)",
+        "Text graph",
+        "Space (punctuation)",
+        "Data mining",
+        "Mathematics",
+        "Geometry",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Operating system"
+      ],
+      "doi": "10.1016/j.ipm.2021.102536",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.ipm.2021.102536",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014516129032,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 6,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013636363636,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.028152492669,
+      "title": "Text summarization using topic-based vector space model and semantic measure",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2021.102536",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3R0VEQjlGRDk",
+      "authors": [
+        {
+          "id": "SEM4NzhGNzlCRjc",
+          "name": "Ritika Singh"
+        },
+        {
+          "id": "SEM3Qzk5QTdFOUQ",
+          "name": "Satwinder Singh"
+        }
+      ],
+      "concepts": [
+        "Headline",
+        "Similarity (geometry)",
+        "Computer science",
+        "Hindi",
+        "Jaccard index",
+        "Cosine similarity",
+        "Information retrieval",
+        "News aggregator",
+        "Noun",
+        "Popularity",
+        "Newspaper",
+        "World Wide Web",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Advertising",
+        "Cluster analysis",
+        "Political science",
+        "Image (mathematics)",
+        "Law",
+        "Business"
+      ],
+      "doi": "10.1007/s40031-020-00501-5",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s40031-020-00501-5",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014285714286,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 7,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.027718550107,
+      "title": "Text Similarity Measures in News Articles by Vector Space Model Using NLP",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1007/s40031-020-00501-5",
+      "year": 2020
+    },
+    {
+      "abstract": "We propose two novel model architectures for computing continuous vector representations of words from very large data sets. The quality of these representations is measured in a word similarity task, and the results are compared to the previously best performing techniques based on different types of neural networks. We observe large improvements in accuracy at much lower computational cost, i.e. it takes less than a day to learn high quality word vectors from a 1.6 billion words data set. Furthermore, we show that these vectors provide state-of-the-art performance on our test set for measuring syntactic and semantic word similarities.",
+      "acemap_id": "ZDhEOEI5R0ZGRDg",
+      "authors": [
+        {
+          "id": "SEM3OTdHOEVBR0I",
+          "name": "Tomáš Mikolov"
+        },
+        {
+          "id": "SEM3RUZCREU4Q0Y",
+          "name": "Kai Chen"
+        },
+        {
+          "id": "SEM3REZHQ0NBRjg",
+          "name": "Greg S. Corrado"
+        },
+        {
+          "id": "SEM3QkFGRTlERTg",
+          "name": "Jay B. Dean"
+        }
+      ],
+      "concepts": [
+        "Word (group theory)",
+        "Computer science",
+        "Similarity (geometry)",
+        "Set (abstract data type)",
+        "Vector space",
+        "Artificial intelligence",
+        "Task (project management)",
+        "Natural language processing",
+        "Vector space model",
+        "Test set",
+        "Semantic similarity",
+        "Space (punctuation)",
+        "Artificial neural network",
+        "Mathematics",
+        "Geometry",
+        "Operating system",
+        "Management",
+        "Economics",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.48550/arxiv.1301.3781",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.1301.3781",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 9,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013043478261,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.027329192547,
+      "title": "Efficient Estimation of Word Representations in Vector Space",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech Recognition and Synthesis"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1301.3781",
+      "year": 2013
+    },
+    {
+      "abstract": "Computers understand very little of the meaning of human language. This profoundly limits our ability to give instructions to computers, the ability of computers to explain their actions to us, and the ability of computers to analyse and process text. Vector space models (VSMs) of semantics are beginning to address these limits. This paper surveys the use of VSMs for semantic processing of text. We organize the literature on VSMs according to the structure of the matrix in a VSM. There are currently three broad classes of VSMs, based on term-document, word-context, and pair-pattern matrices, yielding three classes of applications. We survey a broad range of applications in these three categories and we take a detailed look at a specific open source project in each category. Our goal in this survey is to show the breadth of applications of VSMs for semantics, to provide a new perspective on VSMs for those who are already familiar with the area, and to provide pointers into the literature for those who are less familiar with the field.",
+      "acemap_id": "ZDhERDk4QUFEQ0U",
+      "authors": [
+        {
+          "id": "SEM3OUVGOEdFQUY",
+          "name": "Peter D. Turney"
+        },
+        {
+          "id": "SEM3QjhCRURDRkM",
+          "name": "Patrick Pantel"
+        }
+      ],
+      "concepts": [
+        "Semantics (computer science)",
+        "Meaning (existential)",
+        "Computer science",
+        "Context (archaeology)",
+        "Space (punctuation)",
+        "Perspective (graphical)",
+        "Artificial intelligence",
+        "Programming language",
+        "Psychology",
+        "Paleontology",
+        "Psychotherapist",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1613/jair.2934",
+      "in_original_top_results": true,
+      "key": "doi:10.1613/jair.2934",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "From Frequency to Meaning: Vector Space Models of Semantics",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1613/jair.2934",
+      "year": 2010
+    },
+    {
+      "abstract": "Models that represent meaning as high-dimensional numerical vectors—such as latent semantic analysis (LSA), hyperspace analogue to language (HAL), bound encoding of the aggregate language environment (BEAGLE), topic models, global vectors (GloVe), and word2vec—have been introduced as extremely powerful machine-learning proxies for human semantic representations and have seen an explosive rise in popularity over the past 2 decades. However, despite their considerable advancements and spread in the cognitive sciences, one can observe problems associated with the adequate presentation and understanding of some of their features. Indeed, when these models are examined from a cognitive perspective, a number of unfounded arguments tend to appear in the psychological literature. In this article, we review the most common of these arguments and discuss (a) what exactly these models represent at the implementational level and their plausibility as a cognitive theory, (b) how they deal with various aspects of meaning such as polysemy or compositionality, and (c) how they relate to the debate on embodied and grounded cognition. We identify common misconceptions that arise as a result of incomplete descriptions, outdated arguments, and unclear distinctions between theory and implementation of the models. We clarify and amend these points to provide a theoretical basis for future research and discussions on vector models of semantic representation.",
+      "acemap_id": "ZDlHRTlERjc5Qjg",
+      "authors": [
+        {
+          "id": "SEM3RkNDRkdHOEI",
+          "name": "Fritz Günther"
+        },
+        {
+          "id": "SEM3QTg3REZDOTc",
+          "name": "Luca Rinaldi"
+        },
+        {
+          "id": "SEM3RUE3OEZERkI",
+          "name": "Marco Marelli"
+        }
+      ],
+      "concepts": [
+        "Polysemy",
+        "Cognitive science",
+        "Computer science",
+        "Representation (politics)",
+        "Distributional semantics",
+        "Principle of compositionality",
+        "Meaning (existential)",
+        "Cognition",
+        "Perspective (graphical)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Epistemology",
+        "Cognitive psychology",
+        "Psychology",
+        "Semantic similarity",
+        "Politics",
+        "Philosophy",
+        "Neuroscience",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1177/1745691619861372",
+      "in_original_top_results": true,
+      "key": "doi:10.1177/1745691619861372",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Vector-Space Models of Semantic Representation From a Cognitive Perspective: A Discussion of Common Misconceptions",
+      "topics": [
+        "Topic Modeling",
+        "Neurobiology of Language and Bilingualism",
+        "Language and cultural evolution"
+      ],
+      "url": "https://doi.org/10.1177/1745691619861372",
+      "year": 2019
+    },
+    {
+      "abstract": "Marcos Garcia, Tiago Kramer Vieira, Carolina Scarton, Marco Idiart, Aline Villavicencio. Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume. 2021.",
+      "acemap_id": "ZEE4Q0NGOUNDODc",
+      "authors": [
+        {
+          "id": "SEM3QUM4QzhHRUc",
+          "name": "Marcos García"
+        },
+        {
+          "id": "SEM3RUdCREE4Rjk",
+          "name": "Tiago Kramer Vieira"
+        },
+        {
+          "id": "SEM3RENBREZGQUc",
+          "name": "Carolina Scarton"
+        },
+        {
+          "id": "SEM3NzlGQkY3OEM",
+          "name": "Marco Idiart"
+        },
+        {
+          "id": "SEM3Q0FGOUFCQjk",
+          "name": "Aline Villavicencio"
+        }
+      ],
+      "concepts": [
+        "Garcia",
+        "Computer science",
+        "Humanities",
+        "Library science",
+        "Philosophy"
+      ],
+      "doi": "10.18653/v1/2021.eacl-main.310",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2021.eacl-main.310",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Probing for idiomaticity in vector space models",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.eacl-main.310",
+      "year": 2021
+    },
+    {
+      "abstract": "Arvind Neelakantan, Benjamin Roth, Andrew McCallum. Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics and the 7th International Joint Conference on Natural Language Processing (Volume 1: Long Papers). 2015.",
+      "acemap_id": "ZDk4NzhGQkZDQkI",
+      "authors": [
+        {
+          "id": "SEM3QkFGQjdFQkc",
+          "name": "Arvind Neelakantan"
+        },
+        {
+          "id": "SEM3QkRGR0M3OTg",
+          "name": "Benjamin Roth"
+        },
+        {
+          "id": "SEM4N0VGQUM3REE",
+          "name": "Andrew McCallum"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Space (punctuation)",
+        "Joint (building)",
+        "Knowledge base",
+        "Vector space",
+        "Volume (thermodynamics)",
+        "Natural language processing",
+        "Computational linguistics",
+        "Base (topology)",
+        "Association (psychology)",
+        "Artificial intelligence",
+        "Linguistics",
+        "Engineering",
+        "Epistemology",
+        "Mathematics",
+        "Philosophy",
+        "Pure mathematics",
+        "Physics",
+        "Architectural engineering",
+        "Mathematical analysis",
+        "Quantum mechanics",
+        "Operating system"
+      ],
+      "doi": "10.3115/v1/p15-1016",
+      "in_original_top_results": true,
+      "key": "doi:10.3115/v1/p15-1016",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "Compositional Vector Space Models for Knowledge Base Completion",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Graph Neural Networks"
+      ],
+      "url": "https://doi.org/10.3115/v1/p15-1016",
+      "year": 2015
+    },
+    {
+      "abstract": "Automatic measurement of semantic text similarity is an important task in natural language processing. In this paper, we evaluate the performance of different vector space models to perform this task. We address the real-world problem of modeling patent-to-patent similarity and compare TFIDF (and related extensions), topic models (e.g., latent semantic indexing), and neural models (e.g., paragraph vectors). Contrary to expectations, the added computational cost of text embedding methods is justified only when: 1) the target text is condensed; and 2) the similarity comparison is trivial. Otherwise, TFIDF performs surprisingly well in other cases: in particular for longer and more technical texts or for making finer-grained distinctions between nearest neighbours. Unexpectedly, extensions to the TFIDF method, such as adding noun phrases or calculating term weights incrementally, were not helpful in our context.",
+      "acemap_id": "ZEE3N0RHQjk5N0U",
+      "authors": [
+        {
+          "id": "SEM3Q0JFODg5RUQ",
+          "name": "Omid Shahmirzadi"
+        },
+        {
+          "id": "SEM3QUNER0VDQkM",
+          "name": "Adam Lugowski"
+        },
+        {
+          "id": "SEM3QzlHRkZBRkU",
+          "name": "Kenneth Younge"
+        }
+      ],
+      "concepts": [
+        "tf–idf",
+        "Computer science",
+        "Paragraph",
+        "Similarity (geometry)",
+        "Vector space model",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Context (archaeology)",
+        "Semantic similarity",
+        "Task (project management)",
+        "Latent semantic analysis",
+        "Information retrieval",
+        "Search engine indexing",
+        "Vector space",
+        "Term (time)",
+        "Mathematics",
+        "Geography",
+        "World Wide Web",
+        "Physics",
+        "Geometry",
+        "Management",
+        "Archaeology",
+        "Quantum mechanics",
+        "Economics",
+        "Image (mathematics)"
+      ],
+      "doi": "10.1109/icmla.2019.00120",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/icmla.2019.00120",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Text Similarity in Vector Space Models: A Comparative Study",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1109/icmla.2019.00120",
+      "year": 2019
+    },
+    {
+      "abstract": "There are various models, methodologies and algorithms that can be used today for document classification, information retrieval and other text mining applications and systems. One of them is the vector space–based models, where distance metrics or similarity measures lie at the core of such models. Vector space–based model is one of the fast and simple alternatives for the processing of textual data; however, its accuracy, precision and reliability still need significant improvements. In this study, a new similarity measure is proposed, which can be effectively used for vector space models and related algorithms such as k-nearest neighbours ( k-NN) and Rocchio as well as some clustering algorithms such as K-means. The proposed similarity measure is tested with some universal benchmark data sets in Turkish and English, and the results are compared with some other standard metrics such as Euclidean distance, Manhattan distance, Chebyshev distance, Canberra distance, Bray–Curtis dissimilarity, Pearson correlation coefficient and Cosine similarity. Some successful and promising results have been obtained, which show that this proposed similarity measure could be alternatively used within all suitable algorithms and models for information retrieval, document clustering and text classification.",
+      "acemap_id": "ZEE3R0JFQ0ZHNzk",
+      "authors": [
+        {
+          "id": "SEM3RkI5QzhHR0Q",
+          "name": "Mete Eminağaoğlu"
+        }
+      ],
+      "concepts": [
+        "Similarity (geometry)",
+        "Vector space model",
+        "Similarity measure",
+        "Measure (data warehouse)",
+        "Computer science",
+        "Cluster analysis",
+        "Euclidean distance",
+        "Data mining",
+        "Distance measures",
+        "Pattern recognition (psychology)",
+        "Cosine similarity",
+        "Nearest neighbor search",
+        "Benchmark (surveying)",
+        "Semantic similarity",
+        "Artificial intelligence",
+        "Image (mathematics)",
+        "Geodesy",
+        "Geography"
+      ],
+      "doi": "10.1177/0165551520968055",
+      "in_original_top_results": true,
+      "key": "doi:10.1177/0165551520968055",
+      "rank": 11,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "A new similarity measure for vector space models in text classification and information retrieval",
+      "topics": [
+        "Text and Document Classification Technologies",
+        "Spam and Phishing Detection",
+        "Advanced Clustering Algorithms Research"
+      ],
+      "url": "https://doi.org/10.1177/0165551520968055",
+      "year": 2020
+    },
+    {
+      "abstract": "Automatic summarization can help users extract the most important pieces of information from the vast amount of text digitized into electronic form everyday. Central to automatic summarization is the notion of similarity between sentences in text. In this paper we propose the use of continuous vector representations for semantically aware representations of sentences as a basis for measuring similarity. We evaluate different compositions\r\nfor sentence representation on a standard dataset using the ROUGE evaluation measures. Our experiments show that the evaluated methods improve the performance of a state-of-the-art summarization framework and strongly indicate the benefits of continuous word vector representations for automatic summarization.",
+      "acemap_id": "ZEE3QTk4RTdDNw",
+      "authors": [
+        {
+          "id": "SEM3REI4OEdEQzg",
+          "name": "Mikael Kågebäck"
+        },
+        {
+          "id": "SEM3RURGRUFCNzk",
+          "name": "Olof Mogren"
+        },
+        {
+          "id": "SEM3N0FGQ0dER0I",
+          "name": "Nina Tahmasebi"
+        },
+        {
+          "id": "SEM3RUFBRURHQUc",
+          "name": "Devdatt Dubhashi"
+        }
+      ],
+      "concepts": [
+        "Automatic summarization",
+        "Computer science",
+        "Space (punctuation)",
+        "Vector (molecular biology)",
+        "Artificial intelligence",
+        "Biology",
+        "Operating system",
+        "Biochemistry",
+        "Gene",
+        "Recombinant DNA"
+      ],
+      "doi": "10.3115/v1/w14-1504",
+      "in_original_top_results": true,
+      "key": "doi:10.3115/v1/w14-1504",
+      "rank": 12,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Extractive Summarization using Continuous Vector Space Models",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.3115/v1/w14-1504",
+      "year": 2014
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDlFRkc5OUFDR0U",
+      "authors": [
+        {
+          "id": "SEM3OERHQzdGQjg",
+          "name": "Jose Arturo Garza‐Reyes"
+        },
+        {
+          "id": "SEM3RUU4OTdFREM",
+          "name": "Joseth Torres Romero"
+        },
+        {
+          "id": "SEM3RUREQkRCOEc",
+          "name": "Kannan Govindan"
+        },
+        {
+          "id": "SEM3OEc5RzdFQUY",
+          "name": "Anass Cherrafi"
+        },
+        {
+          "id": "SEM3QkFHN0NHQUU",
+          "name": "Usha Ramanathan"
+        }
+      ],
+      "concepts": [
+        "PDCA",
+        "Value stream mapping",
+        "Value (mathematics)",
+        "Environmental science",
+        "Business",
+        "Engineering",
+        "Mathematics",
+        "Operations management",
+        "Lean manufacturing",
+        "Statistics",
+        "Quality management",
+        "Management system"
+      ],
+      "doi": "10.1016/j.jclepro.2018.01.121",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.jclepro.2018.01.121",
+      "rank": 13,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014754098361,
+      "title": "A PDCA-based approach to Environmental Value Stream Mapping (E-VSM)",
+      "topics": [
+        "Quality and Supply Management",
+        "Sustainable Supply Chain Management",
+        "Energy Efficiency and Management"
+      ],
+      "url": "https://doi.org/10.1016/j.jclepro.2018.01.121",
+      "year": 2018
+    },
+    {
+      "abstract": "Artikel ilmiah adalah tulisan yang berisi laporan sistematis mengenai hasil kajian atau hasil penelitian yang dilakukan oleh dosen, mahasiswa, peneliti dan ilmuwan. Jurusan Arkeologi Universitas Halu Oleo telah memiliki koleksi artikel Arkeologi. Namun, proses pencarian dokumen membutuhkan waktu yang relatif lama, karena banyaknya koleksi artikel yang dimiliki. Berdasarkan hal tersebut dibutuhkan suatu sistem pencarian yang dapat membantu menemukan dokumen yang dibutuhkan. Sistem Temu Kembali Informasi (Information Retrieval) adalah proses menemukan materi yang biasanya dokumen dari data yang tidak terstruktur yang memenuhi kebutuhan informasi dari sebuah kumpulan koleksi yang tersimpan pada komputer. Salah satu metode sistem temu kembali informasi yang cocok digunakan untuk menemukan dokumen artikel arkeologi yaitu Vector Space Model karena efektif dan memiliki ketepatan dalam mengurutkan dokumen berdasarkan query yang dicari. Dari hasil pengujian precision dan recall yang dilakukan pada query yang terdiri dari 1 kata, 2 kata, 3 kata, 4 kata, dan 5 kata. Query yang memiliki nilai rata-rata recall tertinggi yaitu query yang terdiri dari 4 kata sebesar 95,04% dan query yang memiliki nilai rata-rata precision tertinggi yaitu query yang terdiri dari 1 kata sebesar 98,125%.Kata kunci; Vector Space Model, Perangkingan, Artikel Arkeologi, Sistem Pencarian",
+      "acemap_id": "ZEI5R0E3RDg3RTg",
+      "authors": [
+        {
+          "id": "SEM3RUVCN0RBODg",
+          "name": "Wa Ode Wahyuni Makmun"
+        },
+        {
+          "id": "SEM3Rjg3RjdGRkc",
+          "name": "Ika Purwanti Ningrum"
+        },
+        {
+          "id": "SEM3QkdHRjlERDg",
+          "name": "Adha Mashur Sajiah"
+        }
+      ],
+      "concepts": [
+        "Humanities",
+        "Physics",
+        "Philosophy"
+      ],
+      "doi": "10.55679/semantik.v8i1.15346",
+      "in_original_top_results": false,
+      "key": "doi:10.55679/semantik.v8i1.15346",
+      "rank": 14,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014754098361,
+      "title": "PENERAPAN VECTOR SPACE MODEL (VSM) PADA SISTEM PENCARIAN ARTIKEL ARKEOLOGI",
+      "topics": [
+        "Edcuational Technology Systems",
+        "Decision Support System Applications",
+        "Blockchain Technology in Education and Learning"
+      ],
+      "url": "https://doi.org/10.55679/semantik.v8i1.15346",
+      "year": 2022
+    },
+    {
+      "abstract": "Abstract Distributional models represent a word through the contexts in which it has been observed. They can be used to predict similarity in meaning, based on the distributional hypothesis, which states that two words that occur in similar contexts tend to have similar meanings. Distributional approaches are often implemented in vector space models. They represent a word as a point in high‐dimensional space, where each dimension stands for a context item, and a word's coordinates represent its context counts. Occurrence in similar contexts then means proximity in space. In this survey we look at the use of vector space models to describe the meaning of words and phrases: the phenomena that vector space models address, and the techniques that they use to do so. Many word meaning phenomena can be described in terms of semantic similarity: synonymy, priming, categorization, and the typicality of a predicate's arguments. But vector space models can do more than just predict semantic similarity. They are a very flexible tool, because they can make use of all of linear algebra, with all its data structures and operations. The dimensions of a vector space can stand for many things: context words, or non‐linguistic context like images, or properties of a concept. And vector space models can use matrices or higher‐order arrays instead of vectors for representing more complex relationships. Polysemy is a tough problem for distributional approaches, as a representation that is learned from all of a word's contexts will conflate the different senses of the word. It can be addressed, using either clustering or vector combination techniques. Finally, we look at vector space models for phrases, which are usually constructed by combining word vectors. Vector space models for phrases can predict phrase similarity, and some argue that they can form the basis for a general‐purpose representation framework for natural language semantics.",
+      "acemap_id": "ZDhDR0U4R0NFOUM",
+      "authors": [
+        {
+          "id": "SEM3REU5QUNCQUY",
+          "name": "Katrin Erk"
+        }
+      ],
+      "concepts": [
+        "Polysemy",
+        "Word (group theory)",
+        "Computer science",
+        "Vector space model",
+        "Context (archaeology)",
+        "Distributional semantics",
+        "Natural language processing",
+        "Similarity (geometry)",
+        "Meaning (existential)",
+        "Linguistics",
+        "Space (punctuation)",
+        "Vector space",
+        "Phrase",
+        "Artificial intelligence",
+        "Semantic similarity",
+        "Categorization",
+        "Mathematics",
+        "Psychology",
+        "Geography",
+        "Philosophy",
+        "Geometry",
+        "Archaeology",
+        "Image (mathematics)",
+        "Psychotherapist",
+        "Operating system"
+      ],
+      "doi": "10.1002/lnco.362",
+      "in_original_top_results": true,
+      "key": "doi:10.1002/lnco.362",
+      "rank": 15,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "Vector Space Models of Word Meaning and Phrase Meaning: A Survey",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1002/lnco.362",
+      "year": 2012
+    },
+    {
+      "abstract": "Cross-cultural comparisons often investigate values that are assumed to have long-lasting influence on human conduct and thought. To capture and compare cultural values across cultures, Geert Hofstede's Cultural Dimensions Theory has offered an influential framework. Hofstede also provided a survey instrument, the Values Survey Module (VSM), for measuring cultural values as outlined in his Cultural Dimensions Theory. The VSM has since been subject to a series of revisions. Yet, data on countries have been derived from the original VSM — and not on one of the revised versions of VSM. We tested three scales (indulgence, power distance, and individualism) from the latest version, the VSM 2013, as part of a larger survey across 57 countries. Two main findings emerged. For one thing, country scores based on the VSM 2013 scales correlated only weakly with country scores of the same cultural dimensions obtained in a large previous study. Thus, the validity of the VSM 2013 is in doubt. For another thing, the internal consistency of the VSM 2013 scales was overall poor, indicating that the scales did not reliably measure well-defined constructs. We discuss implications for cross-cultural research.",
+      "acemap_id": "ZEE4QkZCRDhDQ0Q",
+      "authors": [
+        {
+          "id": "SEM3Qzg3QzlGRkU",
+          "name": "Philipp Gerlach"
+        },
+        {
+          "id": "SEM3RTg5QThGN0E",
+          "name": "Kimmo Eriksson"
+        }
+      ],
+      "concepts": [
+        "Hofstede's cultural dimensions theory",
+        "Psychology",
+        "Uncertainty avoidance",
+        "Social psychology",
+        "Individualism",
+        "Consistency (knowledge bases)",
+        "Cultural diversity",
+        "Dimension (graph theory)",
+        "Collectivism",
+        "Sociology",
+        "Computer science",
+        "Mathematics",
+        "Artificial intelligence",
+        "Political science",
+        "Pure mathematics",
+        "Law",
+        "Anthropology"
+      ],
+      "doi": "10.3389/fpsyg.2021.662604",
+      "in_original_top_results": false,
+      "key": "doi:10.3389/fpsyg.2021.662604",
+      "rank": 16,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014516129032,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014516129032,
+      "title": "Measuring Cultural Dimensions: External Validity and Internal Consistency of Hofstede's VSM 2013 Scales",
+      "topics": [
+        "Cultural Differences and Values",
+        "Social and Intergroup Psychology",
+        "Psychology of Moral and Emotional Judgment"
+      ],
+      "url": "https://doi.org/10.3389/fpsyg.2021.662604",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDhHQ0ZDQkVGRUU",
+      "authors": [
+        {
+          "id": "SEM3Q0VBRzlGREI",
+          "name": "Stephen Clark"
+        }
+      ],
+      "concepts": [
+        "Meaning (existential)",
+        "Space (punctuation)",
+        "Vector (molecular biology)",
+        "Computer science",
+        "Vector space",
+        "Linguistics",
+        "Natural language processing",
+        "Mathematics",
+        "Epistemology",
+        "Biology",
+        "Philosophy",
+        "Pure mathematics",
+        "Genetics",
+        "Gene",
+        "Recombinant DNA"
+      ],
+      "doi": "10.1002/9781118882139.ch16",
+      "in_original_top_results": true,
+      "key": "doi:10.1002/9781118882139.ch16",
+      "rank": 17,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "Vector Space Models of Lexical Meaning",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1002/9781118882139.ch16",
+      "year": 2015
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDk3RzlDN0dHRkI",
+      "authors": [
+        {
+          "id": "SEM3REc4QjdDRUc",
+          "name": "William Faulkner"
+        },
+        {
+          "id": "SEM3RUNFOUNFRzk",
+          "name": "Fazleena Badurdeen"
+        }
+      ],
+      "concepts": [
+        "Value stream mapping",
+        "Sustainability",
+        "Sustainable Value",
+        "Value (mathematics)",
+        "Environmental resource management",
+        "Environmental science",
+        "Business",
+        "Computer science",
+        "Engineering",
+        "Manufacturing engineering",
+        "Lean manufacturing",
+        "Ecology",
+        "Biology",
+        "Machine learning"
+      ],
+      "doi": "10.1016/j.jclepro.2014.05.042",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.jclepro.2014.05.042",
+      "rank": 18,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014285714286,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "Sustainable Value Stream Mapping (Sus-VSM): methodology to visualize and assess manufacturing sustainability performance",
+      "topics": [
+        "Sustainable Supply Chain Management",
+        "Quality and Supply Management",
+        "Quality and Management Systems"
+      ],
+      "url": "https://doi.org/10.1016/j.jclepro.2014.05.042",
+      "year": 2014
+    },
+    {
+      "abstract": "Plagiarism is an essential issue in writing for both articles and scientific works. One example is the error of taking a reference in a paragraph on someone else's scientific work. Suppose the manual checking process is carried out to determine plagiarism actions. In that case, it will be difficult and lead to the big problems. A computerized system is considered capable of quickly finding similarities in writing articles or scientific works that lead to plagiarism. In this study, detection of similarity in the document that leads to plagiarism is carried out by building an inverted index for each sentence in document in the database by performing data preprocessing then testing one by one for each sentence in the test document using the VSM method with term-frequency (TF) and inverse document frequency (IDF). The results obtained are that VSM with TF-IDF weighting can calculate sentence similarity with a high similarity value of 1 (100%). However, VSM with this weighting does not consider the word's position, then using the proposal of a 1-gram word weighting technique with a comparison process from left-to-right (left-to-right) and right-to-left (right-to-left) between database sentences and sentences. The test shows that there are differences in the similarity results. In the sentence examination time on testing, it is also found that the more the number of examinations, the more time is needed in the process of checking the similarity between sentences.",
+      "acemap_id": "ZEI5NzdDRDhEQUU",
+      "authors": [
+        {
+          "id": "SEM3OURGQkVCQUQ",
+          "name": "Rizal Wahyudi"
+        },
+        {
+          "id": "SEM3RkVFRUVDRTg",
+          "name": "Muhammad Zarlis"
+        },
+        {
+          "id": "SEM3OTdFRkZDOUY",
+          "name": "Syahril Efendi"
+        },
+        {
+          "id": "SEM3REdHOUFGOEY",
+          "name": "Taufik Fuadi Abidin"
+        }
+      ],
+      "concepts": [
+        "tf–idf",
+        "Weighting",
+        "Computer science",
+        "Similarity (geometry)",
+        "Sentence",
+        "Paragraph",
+        "Plagiarism detection",
+        "Natural language processing",
+        "Word (group theory)",
+        "Vector space model",
+        "Artificial intelligence",
+        "Cosine similarity",
+        "Information retrieval",
+        "Term (time)",
+        "Pattern recognition (psychology)",
+        "Mathematics",
+        "World Wide Web",
+        "Medicine",
+        "Physics",
+        "Geometry",
+        "Quantum mechanics",
+        "Image (mathematics)",
+        "Radiology"
+      ],
+      "doi": "10.1109/databia53375.2021.9650177",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/databia53375.2021.9650177",
+      "rank": 19,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.0140625,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.0140625,
+      "title": "Determination of Sentence Similarity Level Using Vector Space Model (VSM) and Word Relationship Weighting for Plagiarism Detection for Indonesian Documents",
+      "topics": [
+        "Edcuational Technology Systems",
+        "Data Mining and Machine Learning Applications",
+        "Multimedia Learning Systems"
+      ],
+      "url": "https://doi.org/10.1109/databia53375.2021.9650177",
+      "year": 2021
+    },
+    {
+      "abstract": "We show how to consider similarity between features for calculation of similarity of objects in the Vector Space Model (VSM) for machine learning algorithms and other classes of methods that involve similarity between objects. Unlike LSA, we assume that similarity between features is known (say, from a synonym dictionary) and does not need to be learned from the data.We call the proposed similarity measure soft similarity.Similarity between features is common, for example, in natural language processing: words, n-grams, or syntactic n-grams can be somewhat different (which makes them different features) but still have much in common: for example, words “play” and “game” are different but related. When there is no similarity between features then our soft similarity measure is equal to the standard similarity. For this, we generalize the well-known cosine similarity measure in VSM by introducing what we call “soft cosine measure”. We propose various formulas for exact or approximate calculation of the soft cosine measure. For example, in one of them we consider for VSM a new feature space consisting of pairs of the original features weighted by their similarity. Again, for features that bear no similarity to each other, our formulas reduce to the standard cosine measure. Our experiments show that our soft cosine measure provides better performance in our case study: entrance exams question answering task at CLEF. In these experiments, we use syntactic n-grams as features and Levenshtein distance as the similarity between n-grams, measured either in characters or in elements of n-grams.",
+      "acemap_id": "ZDk3OUJEQUNGOEI",
+      "authors": [
+        {
+          "id": "SEM3N0Y5RkVGREU",
+          "name": "Grigori Sidorov"
+        },
+        {
+          "id": "SEM3QkdFNzg4OUQ",
+          "name": "Alexander Gelbukh"
+        },
+        {
+          "id": "SEM3OEFDQ0Y5OEc",
+          "name": "Helena Gómez-Adorno"
+        },
+        {
+          "id": "SEM3OEREODk4Q0U",
+          "name": "David Pinto"
+        }
+      ],
+      "concepts": [
+        "Cosine similarity",
+        "Similarity (geometry)",
+        "Similarity measure",
+        "Measure (data warehouse)",
+        "Artificial intelligence",
+        "Pattern recognition (psychology)",
+        "Feature vector",
+        "Computer science",
+        "Feature (linguistics)",
+        "Mathematics",
+        "Trigonometric functions",
+        "Natural language processing",
+        "Data mining",
+        "Linguistics",
+        "Image (mathematics)",
+        "Philosophy",
+        "Geometry"
+      ],
+      "doi": "10.13053/cys-18-3-2043",
+      "in_original_top_results": false,
+      "key": "doi:10.13053/cys-18-3-2043",
+      "rank": 20,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.0140625,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.0140625,
+      "title": "Soft Similarity and Soft Cosine Measure: Similarity of Features in Vector Space Model",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.13053/cys-18-3-2043",
+      "year": 2014
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEI5OUJBODg3REc",
+      "authors": [
+        {
+          "id": "SEM3REI3OUFBR0M",
+          "name": "Dongfang Xu"
+        },
+        {
+          "id": "SEM3QUdHNzg3R0c",
+          "name": "Timothy A. Miller"
+        }
+      ],
+      "concepts": [
+        "Softmax function",
+        "Computer science",
+        "Normalization (sociology)",
+        "Artificial intelligence",
+        "Initialization",
+        "Artificial neural network",
+        "Cosine similarity",
+        "Machine learning",
+        "Pattern recognition (psychology)",
+        "Natural language processing",
+        "Sociology",
+        "Anthropology",
+        "Programming language"
+      ],
+      "doi": "10.1016/j.jbi.2022.104080",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.jbi.2022.104080",
+      "rank": 21,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013846153846,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013846153846,
+      "title": "A simple neural vector space model for medical concept normalization using concept embeddings",
+      "topics": [
+        "Topic Modeling",
+        "Biomedical Text Mining and Ontologies",
+        "Machine Learning in Healthcare"
+      ],
+      "url": "https://doi.org/10.1016/j.jbi.2022.104080",
+      "year": 2022
+    },
+    {
+      "abstract": "In Indonesia, there are mobile applications and websites that provide search features in the Qur'an and Hadith, but the search process is still limited to word matching methods, so the system often cannot return relevant information when keywords or keywords are in the form of phrases or sentence. At present there is no website that specifically provides a collection of verses from the Qur'an and Hadith relating to Science and Technology. Therefore, a website-based search application was made that applies the Vector Space Model (VSM) algorithm to search verses and hadith about Science and Technology using the discussion as its parameters. Keywords can be words, phrases or sentences. The results of the percentage of application success using 20 keyword samples, amounting to 81% with an average time of 2.24 seconds.",
+      "acemap_id": "ZEE3OEc4RkJGN0M",
+      "authors": [
+        {
+          "id": "SEM3QUNGOEE4QkM",
+          "name": "Ichsan Taufik"
+        },
+        {
+          "id": "SEM4N0FHQjk3N0M",
+          "name": "Mohamad Jaenudin"
+        },
+        {
+          "id": "SEM3QTk5RUM3OUQ",
+          "name": "Fatimah Ulwiyatul Badriyah"
+        },
+        {
+          "id": "SEM3REdFREZHRzk",
+          "name": "Beki Subaeki"
+        }
+      ],
+      "concepts": [
+        "Sentence",
+        "Vector space model",
+        "Space (punctuation)",
+        "Computer science",
+        "Word (group theory)",
+        "Matching (statistics)",
+        "Process (computing)",
+        "Information retrieval",
+        "Natural language processing",
+        "Mathematics",
+        "Statistics",
+        "Programming language",
+        "Geometry",
+        "Operating system"
+      ],
+      "doi": "10.11591/eei.v9i5.2002",
+      "in_original_top_results": false,
+      "key": "doi:10.11591/eei.v9i5.2002",
+      "rank": 22,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013846153846,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013846153846,
+      "title": "Vector space model (VSM) for the search of Qur’an and hadiths verses on science and technology",
+      "topics": [
+        "Edcuational Technology Systems",
+        "Decision Support System Applications",
+        "Information Retrieval and Data Mining"
+      ],
+      "url": "https://doi.org/10.11591/eei.v9i5.2002",
+      "year": 2020
+    },
+    {
+      "abstract": "Corporate managers often face the need to choose the optimal configurations of production processes to reduce waste. Research has shown that simulation is an effective tool among those conceived to support the manager’s decisions. Nevertheless, the use of simulation at the company level remains limited due to the complexity in the design phase. In this context, the Value Stream Map (VSM)—a tool of the Lean philosophy–is here exploited as a link between the strategic needs of the management and the operational aspect of the simulation process in order to approach sustainability issues. The presented approach is divided into two main parts: a set of criteria for expanding the VSM are identified in order to increase the level of details of the represented processes; then, data categories required for the inputs and outputs of each sub-process modeling are defined, including environmental indicators. Specifically, an extended version of the classical VSM (X-VSM), conceived to support process simulation, is here proposed: the X-VSM is used to guide the design of the simulation so that the management decisions, in terms of waste reduction, can be easily evaluated. The proposal was validated on a production process of a large multinational manufacturing company.",
+      "acemap_id": "ZEE3OEVBOUU4RTk",
+      "authors": [
+        {
+          "id": "SEM3RUFDR0VGQUE",
+          "name": "Stefania Bait"
+        },
+        {
+          "id": "SEM3Qjc3REVEQTc",
+          "name": "Alessandro Di Pietro"
+        },
+        {
+          "id": "SEM3OUZEQkVFRDk",
+          "name": "Massimiliano M. Schiraldi"
+        }
+      ],
+      "concepts": [
+        "Value stream mapping",
+        "Lean manufacturing",
+        "Process (computing)",
+        "Context (archaeology)",
+        "Production (economics)",
+        "Sustainability",
+        "Reduction (mathematics)",
+        "Computer science",
+        "Industrial engineering",
+        "Multinational corporation",
+        "Set (abstract data type)",
+        "Process management",
+        "Corporate sustainability",
+        "Manufacturing engineering",
+        "Engineering",
+        "Business",
+        "Paleontology",
+        "Ecology",
+        "Programming language",
+        "Geometry",
+        "Mathematics",
+        "Macroeconomics",
+        "Finance",
+        "Economics",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.3390/su12083291",
+      "in_original_top_results": false,
+      "key": "doi:10.3390/su12083291",
+      "rank": 23,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013846153846,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013846153846,
+      "title": "Waste Reduction in Production Processes through Simulation and VSM",
+      "topics": [
+        "Quality and Supply Management",
+        "Flexible and Reconfigurable Manufacturing Systems",
+        "Product Development and Customization"
+      ],
+      "url": "https://doi.org/10.3390/su12083291",
+      "year": 2020
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3NzdCR0NDOEU",
+      "authors": [
+        {
+          "id": "SEM3OUM3OEVFODk",
+          "name": "Kabil Boukhari"
+        },
+        {
+          "id": "SEM3Qkc3Rzg5QkM",
+          "name": "Mohamed Nazih Omri"
+        }
+      ],
+      "concepts": [
+        "Search engine indexing",
+        "Computer science",
+        "Information retrieval",
+        "Computational intelligence",
+        "Data mining",
+        "Artificial intelligence"
+      ],
+      "doi": "10.1007/s12652-020-01684-x",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s12652-020-01684-x",
+      "rank": 24,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013636363636,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013636363636,
+      "title": "DL-VSM based document indexing approach for information retrieval",
+      "topics": [
+        "Advanced Text Analysis Techniques",
+        "Semantic Web and Ontologies",
+        "Web Data Mining and Analysis"
+      ],
+      "url": "https://doi.org/10.1007/s12652-020-01684-x",
+      "year": 2020
+    },
+    {
+      "abstract": "Resource description framework (RDF) is a World Wide Web consortium recommendation and has been widely accepted for semantic data models (e.g., knowledge graphs). As such, a large amount of RDF data is readily available. Information in the real world is often uncertain, and uncertain RDF data models have been proposed and received increasing attention. Knowledge graph embedding is an effective way to perform vector projection of structured knowledge, after which we can infer a large-scale knowledge graph. Nowadays, knowledge graph embedding models are widely proposed, but most of them can only handle crisp information. In this article, we concentrate on modeling fuzzy RDF graphs in the vector space. We propose a fuzzy RDF knowledge graph embedding model (FRKGE), which can project the fuzzy entities and fuzzy relations with membership degree to the vector space. Our proposed model preserves the structure of the fuzzy RDF knowledge graph and the explicit expression of membership degree in the vector space, which provides a natural expression of fuzzy RDF tuples. Our experimental results demonstrate that the FRKGE model is competent for the task of representation learning for fuzzy RDF knowledge graphs.",
+      "acemap_id": "ZEI5RkNBNzc3Qjc",
+      "authors": [
+        {
+          "id": "SEM3RURGN0Q5RkQ",
+          "name": "Xiaowen Zhang"
+        },
+        {
+          "id": "SEM3OEM3Q0VHODc",
+          "name": "Zongmin Ma"
+        }
+      ],
+      "concepts": [
+        "RDF",
+        "Computer science",
+        "SPARQL",
+        "Embedding",
+        "Theoretical computer science",
+        "Semantic Web",
+        "Artificial intelligence"
+      ],
+      "doi": "10.1109/tfuzz.2022.3190633",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/tfuzz.2022.3190633",
+      "rank": 25,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013636363636,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013636363636,
+      "title": "Fuzzy RDF Knowledge Graph Embeddings Through Vector Space Model",
+      "topics": [
+        "Advanced Graph Neural Networks",
+        "Topic Modeling",
+        "Recommender Systems and Techniques"
+      ],
+      "url": "https://doi.org/10.1109/tfuzz.2022.3190633",
+      "year": 2022
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDk3RkZFRkRERTk",
+      "authors": [
+        {
+          "id": "SEM4NzhHQjc5N0I",
+          "name": "A. Pradeep"
+        },
+        {
+          "id": "SEM4ODlHQkM4REE",
+          "name": "P. Priyadharsini"
+        },
+        {
+          "id": "SEM3QTk3ODhEOEQ",
+          "name": "G. Chandrasekaran"
+        }
+      ],
+      "concepts": [
+        "Fourier transform infrared spectroscopy",
+        "Spinel",
+        "Materials science",
+        "Coercivity",
+        "Lattice constant",
+        "Nanoparticle",
+        "Analytical Chemistry (journal)",
+        "Scanning electron microscope",
+        "Crystal structure",
+        "Diffraction",
+        "Crystallography",
+        "Nanotechnology",
+        "Condensed matter physics",
+        "Optics",
+        "Physics",
+        "Chemistry",
+        "Composite material",
+        "Chromatography",
+        "Metallurgy"
+      ],
+      "doi": "10.1016/j.jmmm.2008.06.012",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.jmmm.2008.06.012",
+      "rank": 26,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013432835821,
+      "title": "Sol–gel route of synthesis of nanoparticles of MgFe2O4 and XRD, FTIR and VSM study",
+      "topics": [
+        "Magnetic Properties and Synthesis of Ferrites",
+        "Multiferroics and related materials",
+        "Magnesium Oxide Properties and Applications"
+      ],
+      "url": "https://doi.org/10.1016/j.jmmm.2008.06.012",
+      "year": 2008
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEJBRkFFQ0JBREE",
+      "authors": [
+        {
+          "id": "SEM3Qkc3REY4Q0U",
+          "name": "Leonardo Fontoura"
+        },
+        {
+          "id": "SEM3ODhGRkI5RTg",
+          "name": "Daniel Luiz de Mattos Nascimento"
+        },
+        {
+          "id": "SEM3REVBN0ZHQ0c",
+          "name": "Júlio Vieira Neto"
+        },
+        {
+          "id": "SEM3RUZFQ0RCQzg",
+          "name": "Noelia Garcia‐Buendia"
+        },
+        {
+          "id": "SEM3OERHQzdGQjg",
+          "name": "Jose Arturo Garza‐Reyes"
+        },
+        {
+          "id": "SEM3QzlFOEFDREY",
+          "name": "Gílson Brito Alves Lima"
+        },
+        {
+          "id": "SEM3REFGQ0FGODk",
+          "name": "Guilherme Luz Tortorella"
+        },
+        {
+          "id": "SEM3OUdCQURBRUI",
+          "name": "Rodrigo Goyannes Gusm�ão Caiado"
+        },
+        {
+          "id": "SEM3OEQ5Q0NDRkI",
+          "name": "Marcelo Jasmim Meiriño"
+        }
+      ],
+      "concepts": [
+        "Value stream mapping",
+        "Energy consumption",
+        "Sustainability",
+        "Energy (signal processing)",
+        "Computer science",
+        "Delphi method",
+        "Efficient energy use",
+        "Production (economics)",
+        "Industrial engineering",
+        "Energy flow",
+        "Energy management",
+        "Delphi",
+        "Lean manufacturing",
+        "Risk analysis (engineering)",
+        "Data mining",
+        "Operations research",
+        "Engineering",
+        "Operations management",
+        "Artificial intelligence",
+        "Business",
+        "Ecology",
+        "Statistics",
+        "Electrical engineering",
+        "Mathematics",
+        "Macroeconomics",
+        "Economics",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1016/j.jclepro.2023.137871",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.jclepro.2023.137871",
+      "rank": 27,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013235294118,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013235294118,
+      "title": "Real-time energy flow mapping: A VSM-based proposal for energy efficiency",
+      "topics": [
+        "Digital Transformation in Industry",
+        "Quality and Supply Management",
+        "Sustainable Supply Chain Management"
+      ],
+      "url": "https://doi.org/10.1016/j.jclepro.2023.137871",
+      "year": 2023
+    },
+    {
+      "abstract": "We present a systematic study of parameters used in the construction of semantic vector space models.Evaluation is carried out on a variety of similarity tasks, including a compositionality dataset, using several source corpora.In addition to recommendations for optimal parameters, we present some novel findings, including a similarity metric that outperforms the alternatives on all tasks considered.",
+      "acemap_id": "ZDk5Qzg4OEVFRkc",
+      "authors": [
+        {
+          "id": "SEM3OERHQ0RCRTc",
+          "name": "Douwe Kiela"
+        },
+        {
+          "id": "SEM3Q0VBRzlGREI",
+          "name": "Stephen Clark"
+        }
+      ],
+      "concepts": [
+        "Principle of compositionality",
+        "Computer science",
+        "Semantic similarity",
+        "Metric (unit)",
+        "Similarity (geometry)",
+        "Variety (cybernetics)",
+        "Vector space model",
+        "Semantic space",
+        "Vector space",
+        "Metric space",
+        "Space (punctuation)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Information retrieval",
+        "Data mining",
+        "Mathematics",
+        "Operating system",
+        "Mathematical analysis",
+        "Operations management",
+        "Geometry",
+        "Economics",
+        "Image (mathematics)"
+      ],
+      "doi": "10.3115/v1/w14-1503",
+      "in_original_top_results": false,
+      "key": "doi:10.3115/v1/w14-1503",
+      "rank": 28,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013235294118,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013235294118,
+      "title": "A Systematic Study of Semantic Vector Space Model Parameters",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Semantic Web and Ontologies"
+      ],
+      "url": "https://doi.org/10.3115/v1/w14-1503",
+      "year": 2014
+    },
+    {
+      "abstract": "Information Retrieval (IR) allows the storage, management, processing and retrieval of information, documents, websites, etc. Building an IR system for any language is imperative. This is evident through the massive conducted efforts to build IR systems using any of its models that are valid for certain languages. This report presents an implementation for a core IR technique which is Vector Space Model (VSM). We have chosen VSM model for our project since it is a term weighting scheme, and the retrieved documents could be sorted according to their relevancy degree. One other significant feature for such technique is the ability to get a relevance feedback from the users of the system; users can judge whether the retrieved document is relative to their need or not. The developed system has been validated through building an Arabic IR website using server side scripting. The experiments verifies the effectiveness of our system to apply all techniques of vector space model and valid over Arabic language.",
+      "acemap_id": "ZDlFRkFEOEJEQUU",
+      "authors": [
+        {
+          "id": "SEM3QkE5Qzc4OUc",
+          "name": "Bilal Abu-Salih"
+        }
+      ],
+      "concepts": [
+        "Vector space model",
+        "Computer science",
+        "Scripting language",
+        "Information retrieval",
+        "Weighting",
+        "Relevance (law)",
+        "Feature vector",
+        "Space (punctuation)",
+        "Paragraph",
+        "Relevance feedback",
+        "Arabic",
+        "Language model",
+        "Natural language processing",
+        "Artificial intelligence",
+        "World Wide Web",
+        "Programming language",
+        "Operating system",
+        "Linguistics",
+        "Philosophy",
+        "Medicine",
+        "Image retrieval",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Radiology"
+      ],
+      "doi": "10.48550/arxiv.1801.03627",
+      "in_original_top_results": false,
+      "key": "doi:10.48550/arxiv.1801.03627",
+      "rank": 29,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013235294118,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013235294118,
+      "title": "Applying Vector Space Model (VSM) Techniques in Information Retrieval for Arabic Language",
+      "topics": [
+        "Algorithms and Data Compression",
+        "Image Retrieval and Classification Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1801.03627",
+      "year": 2018
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDk3RThHREdEQ0Y",
+      "authors": [
+        {
+          "id": "SEM4NzlGRzlHQkM",
+          "name": "Adam J. Brown"
+        },
+        {
+          "id": "SEM3REU4RENERkE",
+          "name": "Joseph Amundson"
+        },
+        {
+          "id": "SEM3RUNFOUNFRzk",
+          "name": "Fazleena Badurdeen"
+        }
+      ],
+      "concepts": [
+        "Value stream mapping",
+        "Sustainability",
+        "Flexibility (engineering)",
+        "Supply chain",
+        "Lean manufacturing",
+        "Manufacturing engineering",
+        "Production (economics)",
+        "Product (mathematics)",
+        "Sustainable products",
+        "Engineering",
+        "Computer science",
+        "Process management",
+        "Systems engineering",
+        "Risk analysis (engineering)",
+        "Business",
+        "Ecology",
+        "Statistics",
+        "Geometry",
+        "Mathematics",
+        "Macroeconomics",
+        "Marketing",
+        "Economics",
+        "Biology"
+      ],
+      "doi": "10.1016/j.jclepro.2014.05.101",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.jclepro.2014.05.101",
+      "rank": 30,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013043478261,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013043478261,
+      "title": "Sustainable value stream mapping (Sus-VSM) in different manufacturing system configurations: application case studies",
+      "topics": [
+        "Quality and Supply Management",
+        "Sustainable Supply Chain Management",
+        "Quality and Management Systems"
+      ],
+      "url": "https://doi.org/10.1016/j.jclepro.2014.05.101",
+      "year": 2014
+    },
+    {
+      "abstract": "This paper proposes an alternative strategy of finite-control-set model-predictive torque control (MPTC) to reduce the computational burden and the torque ripple and decouple the switching frequency from the controller sampling time. An improved discrete space-vector modulation (DSVM) technique is utilized to synthesize a large number of virtual voltage vectors. The deadbeat (DB) technique is used to optimize the voltage vector selection process, avoiding enumerating all the feasible voltage vectors. With this proposed method, only three voltage vectors are tested in each predictive step. Based on the improved DSVM method, the three candidate voltage vectors are calculated by using a novel algebraic way. This new strategy has the benefits of both the MPTC method and the DB method. The effectiveness of the proposed strategy is validated based on a test bench.",
+      "acemap_id": "ZDlDRzhFREE5Rzg",
+      "authors": [
+        {
+          "id": "SEM4NzhHRERHRjk",
+          "name": "Yuanlin Wang"
+        },
+        {
+          "id": "SEM3RTlHQUM5N0Y",
+          "name": "Xiaocan Wang"
+        },
+        {
+          "id": "SEM4N0E4Rjg3Q0M",
+          "name": "Wei Xie"
+        },
+        {
+          "id": "SEM4NzdEQUdFNzg",
+          "name": "Fengxiang Wang"
+        },
+        {
+          "id": "SEM3RUJCOEc5R0U",
+          "name": "Manfeng Dou"
+        },
+        {
+          "id": "SEM3Qjg4Rjg4OEI",
+          "name": "Ralph Kennel"
+        },
+        {
+          "id": "SEM3Q0NHRjk3QkY",
+          "name": "R. D. Lorenz"
+        },
+        {
+          "id": "SEM3OEE4Q0NDREM",
+          "name": "Dieter Gerling"
+        }
+      ],
+      "concepts": [
+        "Control theory (sociology)",
+        "Model predictive control",
+        "Torque",
+        "Voltage",
+        "Space vector modulation",
+        "Direct torque control",
+        "Torque ripple",
+        "Process (computing)",
+        "Computer science",
+        "Modulation (music)",
+        "Controller (irrigation)",
+        "Engineering",
+        "Control engineering",
+        "Inverter",
+        "Control (management)",
+        "Induction motor",
+        "Artificial intelligence",
+        "Agronomy",
+        "Philosophy",
+        "Physics",
+        "Aesthetics",
+        "Biology",
+        "Electrical engineering",
+        "Thermodynamics",
+        "Operating system"
+      ],
+      "doi": "10.1109/tie.2017.2652338",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/tie.2017.2652338",
+      "rank": 31,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013043478261,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.013043478261,
+      "title": "Deadbeat Model-Predictive Torque Control With Discrete Space-Vector Modulation for PMSM Drives",
+      "topics": [
+        "Multilevel Inverters and Converters",
+        "Electric and Hybrid Vehicle Technologies",
+        "Advanced DC-DC Converters"
+      ],
+      "url": "https://doi.org/10.1109/tie.2017.2652338",
+      "year": 2017
+    },
+    {
+      "abstract": "The purpose of this study was to investigate cognitive functioning by administering the Virtual Supermarket (VSM) test in patients with amnestic mild cognitive impairment (aMCI, N = 37) and age and education-matched healthy controls (HCs, N = 52). An extensive neuropsychological test battery and the VSM were administered to all participants. The aMCI group exhibited lower performance and required more time to complete the VSM compared to HCs. Also, aMCI-Multiple Domain (aMCI-MD) patients performed worse in the \"Correct Types\", \"Correct Quantities\", \"Bought Unlisted\", \"Correct Money\" variables compared to HCs. Moreover, aMCI-SD patients displayed lower performance in \"Bought Unlisted\" and \"Correct Money\" variables compared to HCs. The VSM variables correlated with established neuropsychological test scores. The VSM test was found to discriminate between aMCI and HCs with a correct classification rate (CCR) of 81%. This is a preliminary study showing that the VSM is a valid, brief and user-friendly test. .",
+      "acemap_id": "ZDlHRTk3REJGRTk",
+      "authors": [
+        {
+          "id": "SEM3RkZDQjhGNzc",
+          "name": "Hatice Eraslan Boz"
+        },
+        {
+          "id": "SEM3RkdFOUZDOUc",
+          "name": "Hatice Limoncu"
+        },
+        {
+          "id": "SEM3QzdBNzdBRkE",
+          "name": "Stelios Zygouris"
+        },
+        {
+          "id": "SEM3RDlERkU5OTg",
+          "name": "Magda Tsolaki"
+        },
+        {
+          "id": "SEM3NzdDOUFGQkE",
+          "name": "Dimitrios Giakoumis"
+        },
+        {
+          "id": "SEM3REJBN0U5QkQ",
+          "name": "Konstantinos Votis"
+        },
+        {
+          "id": "SEM3RkVCQzlEOEM",
+          "name": "Dimitrios Tzovaras"
+        },
+        {
+          "id": "SEM3QkZFR0E4Rzg",
+          "name": "Vesile Öztürk"
+        },
+        {
+          "id": "SEM3RURGRUJGRTg",
+          "name": "Görsev Yener"
+        }
+      ],
+      "concepts": [
+        "Neuropsychology",
+        "Cognitive impairment",
+        "Audiology",
+        "Test (biology)",
+        "Cognition",
+        "Neuropsychological test",
+        "Turkish",
+        "Psychology",
+        "Medicine",
+        "Psychiatry",
+        "Paleontology",
+        "Linguistics",
+        "Philosophy",
+        "Biology"
+      ],
+      "doi": "10.1080/13825585.2019.1663146",
+      "in_original_top_results": false,
+      "key": "doi:10.1080/13825585.2019.1663146",
+      "rank": 32,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.012857142857,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.012857142857,
+      "title": "A new tool to assess amnestic mild cognitive impairment in Turkish older adults: virtual supermarket (VSM)",
+      "topics": [
+        "Dementia and Cognitive Impairment Research",
+        "Stroke Rehabilitation and Recovery",
+        "Older Adults Driving Studies"
+      ],
+      "url": "https://doi.org/10.1080/13825585.2019.1663146",
+      "year": 2019
+    },
+    {
+      "abstract": "In a scientific work, an abstract always contains main information of an article including at least a researched problem, aim(s), methodology, and result of the study. Writing an abstract requires a conscientious analysis since the contents would affect both the readers' interestedness and disinterestedness on a particular or overall research topic. However, people generally write manually by summarizing the article. The aim of this study is constructing automation for summarizing Indonesian articles as an alternative approach to an abstract. This is involving two methods to summarize an article. A Term Frequency-inverse Document Frequency is used to get a keyword and weight terms, and a Vector Space Model is utilized to represent abstract text into a vector that used to identify the linkage of documents. From this method, the result of the summary can be generated from documents. Supporting this research, we used several journal articles written by a manual abstract. The results of this application show that the automatic summarization produces a paragraph which consists of more than three same sentences constantly as compared to manual paragraphing.",
+      "acemap_id": "ZDlFRzk4OTlGRUM",
+      "authors": [
+        {
+          "id": "SEM3RjdFRjlEOTg",
+          "name": "Cepy Slamet"
+        },
+        {
+          "id": "SEM3OUI3QkdGQ0c",
+          "name": "Aldy Rialdy Atmadja"
+        },
+        {
+          "id": "SEM3ODc5OEdCOEY",
+          "name": "Dian Sa’adillah Maylawati"
+        },
+        {
+          "id": "SEM3QTdBQkFBRkY",
+          "name": "Reni Sri Lestari"
+        },
+        {
+          "id": "SEM3N0RCOUFDN0M",
+          "name": "Wahyudin Darmalaksana"
+        },
+        {
+          "id": "SEM3QjlFQ0ZFQUI",
+          "name": "Muhammad Ali Ramdhani"
+        }
+      ],
+      "concepts": [
+        "Automatic summarization",
+        "Paragraph",
+        "Vector space model",
+        "Computer science",
+        "Information retrieval",
+        "Indonesian",
+        "Space (punctuation)",
+        "Automation",
+        "Linkage (software)",
+        "tf–idf",
+        "Term (time)",
+        "Natural language processing",
+        "Artificial intelligence",
+        "World Wide Web",
+        "Linguistics",
+        "Mechanical engineering",
+        "Philosophy",
+        "Biochemistry",
+        "Chemistry",
+        "Physics",
+        "Quantum mechanics",
+        "Gene",
+        "Engineering",
+        "Operating system"
+      ],
+      "doi": "10.1088/1757-899x/288/1/012037",
+      "in_original_top_results": false,
+      "key": "doi:10.1088/1757-899x/288/1/012037",
+      "rank": 33,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.012857142857,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.012857142857,
+      "title": "Automated Text Summarization for Indonesian Article Using Vector Space Model",
+      "topics": [
+        "Edcuational Technology Systems",
+        "Topic Modeling",
+        "Decision Support System Applications"
+      ],
+      "url": "https://doi.org/10.1088/1757-899x/288/1/012037",
+      "year": 2018
+    },
+    {
+      "abstract": "This article proposes a space vector modulated model predictive control (SVM <inline-formula xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><tex-math notation=\"LaTeX\">$^{2}$</tex-math></inline-formula> PC) for voltage source converters. It overcomes limitations of standard finite control set model predictive controller, ensuring fast dynamic response, fixed switching frequency, and low computational burden. It combines control and modulation in a convex optimization problem with affine inequality constraints to minimize the tracking errors of the output variables. First, the sector of the space vector diagram where the unconstrained solution lies is identified. Then, using the Karush–Kuhn–Tucker conditions, feasible duty cycles are computed for both linear and overmodulation regions. The proposed SVM <inline-formula xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><tex-math notation=\"LaTeX\">$^{2}$</tex-math></inline-formula> PC is extended to multilevel converters. Hardware in the loop results are presented for three different case studies: 1) Grid-forming inverter with <italic xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">LC</i> filter; 2) two-level grid-following inverter with LCL filter; and 3) grid-following neutral point clamped inverter with LCL filter. Experimental results demonstrate that the proposed SVM <inline-formula xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\"><tex-math notation=\"LaTeX\">$^{2}$</tex-math></inline-formula> PC provides good performance, fast response, and low computational burden when compared with previously reported alternatives.",
+      "acemap_id": "ZEI5RkVGRkVHQ0M",
+      "authors": [
+        {
+          "id": "SEM3QUM4N0E3N0Q",
+          "name": "Dimas A. Schuetz"
+        },
+        {
+          "id": "SEM3OEVFRjdDQzg",
+          "name": "Caio R. D. Osório"
+        },
+        {
+          "id": "SEM3QzhGNzg3REM",
+          "name": "Luiz A. Maccari"
+        },
+        {
+          "id": "SEM3NzhCRUFCQkc",
+          "name": "Daniel Martins Lima"
+        },
+        {
+          "id": "SEM3QUU5Q0JHN0M",
+          "name": "Fernanda Carnielutti"
+        },
+        {
+          "id": "SEM3Qjk5RkY3REc",
+          "name": "Vinícius F. Montagner"
+        },
+        {
+          "id": "SEM3RkZHRkZGN0I",
+          "name": "Humberto Pinheiro"
+        }
+      ],
+      "concepts": [
+        "Filter (signal processing)",
+        "Algorithm",
+        "Support vector machine",
+        "Controller (irrigation)",
+        "Mathematics",
+        "Grid",
+        "Computer science",
+        "Artificial intelligence",
+        "Geometry",
+        "Agronomy",
+        "Computer vision",
+        "Biology"
+      ],
+      "doi": "10.1109/tii.2022.3193674",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/tii.2022.3193674",
+      "rank": 34,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.012857142857,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.012857142857,
+      "title": "Space Vector Modulated Model Predictive Control for Grid-Tied Converters",
+      "topics": [
+        "Multilevel Inverters and Converters",
+        "Microgrid Control and Optimization",
+        "Advanced DC-DC Converters"
+      ],
+      "url": "https://doi.org/10.1109/tii.2022.3193674",
+      "year": 2022
+    }
+  ],
+  "baseline": [
+    {
+      "abstract": "Computers understand very little of the meaning of human language. This profoundly limits our ability to give instructions to computers, the ability of computers to explain their actions to us, and the ability of computers to analyse and process text. Vector space models (VSMs) of semantics are beginning to address these limits. This paper surveys the use of VSMs for semantic processing of text. We organize the literature on VSMs according to the structure of the matrix in a VSM. There are currently three broad classes of VSMs, based on term-document, word-context, and pair-pattern matrices, yielding three classes of applications. We survey a broad range of applications in these three categories and we take a detailed look at a specific open source project in each category. Our goal in this survey is to show the breadth of applications of VSMs for semantics, to provide a new perspective on VSMs for those who are already familiar with the area, and to provide pointers into the literature for those who are less familiar with the field.",
+      "acemap_id": "ZDhERDk4QUFEQ0U",
+      "authors": [
+        {
+          "id": "SEM3OUVGOEdFQUY",
+          "name": "Peter D. Turney"
+        },
+        {
+          "id": "SEM3QjhCRURDRkM",
+          "name": "Patrick Pantel"
+        }
+      ],
+      "concepts": [
+        "Semantics (computer science)",
+        "Meaning (existential)",
+        "Computer science",
+        "Context (archaeology)",
+        "Space (punctuation)",
+        "Perspective (graphical)",
+        "Artificial intelligence",
+        "Programming language",
+        "Psychology",
+        "Paleontology",
+        "Psychotherapist",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1613/jair.2934",
+      "key": "doi:10.1613/jair.2934",
+      "rank": 1,
+      "title": "From Frequency to Meaning: Vector Space Models of Semantics",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1613/jair.2934",
+      "year": 2010
+    },
+    {
+      "abstract": "Models that represent meaning as high-dimensional numerical vectors—such as latent semantic analysis (LSA), hyperspace analogue to language (HAL), bound encoding of the aggregate language environment (BEAGLE), topic models, global vectors (GloVe), and word2vec—have been introduced as extremely powerful machine-learning proxies for human semantic representations and have seen an explosive rise in popularity over the past 2 decades. However, despite their considerable advancements and spread in the cognitive sciences, one can observe problems associated with the adequate presentation and understanding of some of their features. Indeed, when these models are examined from a cognitive perspective, a number of unfounded arguments tend to appear in the psychological literature. In this article, we review the most common of these arguments and discuss (a) what exactly these models represent at the implementational level and their plausibility as a cognitive theory, (b) how they deal with various aspects of meaning such as polysemy or compositionality, and (c) how they relate to the debate on embodied and grounded cognition. We identify common misconceptions that arise as a result of incomplete descriptions, outdated arguments, and unclear distinctions between theory and implementation of the models. We clarify and amend these points to provide a theoretical basis for future research and discussions on vector models of semantic representation.",
+      "acemap_id": "ZDlHRTlERjc5Qjg",
+      "authors": [
+        {
+          "id": "SEM3RkNDRkdHOEI",
+          "name": "Fritz Günther"
+        },
+        {
+          "id": "SEM3QTg3REZDOTc",
+          "name": "Luca Rinaldi"
+        },
+        {
+          "id": "SEM3RUE3OEZERkI",
+          "name": "Marco Marelli"
+        }
+      ],
+      "concepts": [
+        "Polysemy",
+        "Cognitive science",
+        "Computer science",
+        "Representation (politics)",
+        "Distributional semantics",
+        "Principle of compositionality",
+        "Meaning (existential)",
+        "Cognition",
+        "Perspective (graphical)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Epistemology",
+        "Cognitive psychology",
+        "Psychology",
+        "Semantic similarity",
+        "Politics",
+        "Philosophy",
+        "Neuroscience",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1177/1745691619861372",
+      "key": "doi:10.1177/1745691619861372",
+      "rank": 2,
+      "title": "Vector-Space Models of Semantic Representation From a Cognitive Perspective: A Discussion of Common Misconceptions",
+      "topics": [
+        "Topic Modeling",
+        "Neurobiology of Language and Bilingualism",
+        "Language and cultural evolution"
+      ],
+      "url": "https://doi.org/10.1177/1745691619861372",
+      "year": 2019
+    },
+    {
+      "abstract": "Marcos Garcia, Tiago Kramer Vieira, Carolina Scarton, Marco Idiart, Aline Villavicencio. Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume. 2021.",
+      "acemap_id": "ZEE4Q0NGOUNDODc",
+      "authors": [
+        {
+          "id": "SEM3QUM4QzhHRUc",
+          "name": "Marcos García"
+        },
+        {
+          "id": "SEM3RUdCREE4Rjk",
+          "name": "Tiago Kramer Vieira"
+        },
+        {
+          "id": "SEM3RENBREZGQUc",
+          "name": "Carolina Scarton"
+        },
+        {
+          "id": "SEM3NzlGQkY3OEM",
+          "name": "Marco Idiart"
+        },
+        {
+          "id": "SEM3Q0FGOUFCQjk",
+          "name": "Aline Villavicencio"
+        }
+      ],
+      "concepts": [
+        "Garcia",
+        "Computer science",
+        "Humanities",
+        "Library science",
+        "Philosophy"
+      ],
+      "doi": "10.18653/v1/2021.eacl-main.310",
+      "key": "doi:10.18653/v1/2021.eacl-main.310",
+      "rank": 3,
+      "title": "Probing for idiomaticity in vector space models",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.eacl-main.310",
+      "year": 2021
+    },
+    {
+      "abstract": "Arvind Neelakantan, Benjamin Roth, Andrew McCallum. Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics and the 7th International Joint Conference on Natural Language Processing (Volume 1: Long Papers). 2015.",
+      "acemap_id": "ZDk4NzhGQkZDQkI",
+      "authors": [
+        {
+          "id": "SEM3QkFGQjdFQkc",
+          "name": "Arvind Neelakantan"
+        },
+        {
+          "id": "SEM3QkRGR0M3OTg",
+          "name": "Benjamin Roth"
+        },
+        {
+          "id": "SEM4N0VGQUM3REE",
+          "name": "Andrew McCallum"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Space (punctuation)",
+        "Joint (building)",
+        "Knowledge base",
+        "Vector space",
+        "Volume (thermodynamics)",
+        "Natural language processing",
+        "Computational linguistics",
+        "Base (topology)",
+        "Association (psychology)",
+        "Artificial intelligence",
+        "Linguistics",
+        "Engineering",
+        "Epistemology",
+        "Mathematics",
+        "Philosophy",
+        "Pure mathematics",
+        "Physics",
+        "Architectural engineering",
+        "Mathematical analysis",
+        "Quantum mechanics",
+        "Operating system"
+      ],
+      "doi": "10.3115/v1/p15-1016",
+      "key": "doi:10.3115/v1/p15-1016",
+      "rank": 4,
+      "title": "Compositional Vector Space Models for Knowledge Base Completion",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Graph Neural Networks"
+      ],
+      "url": "https://doi.org/10.3115/v1/p15-1016",
+      "year": 2015
+    },
+    {
+      "abstract": "Automatic measurement of semantic text similarity is an important task in natural language processing. In this paper, we evaluate the performance of different vector space models to perform this task. We address the real-world problem of modeling patent-to-patent similarity and compare TFIDF (and related extensions), topic models (e.g., latent semantic indexing), and neural models (e.g., paragraph vectors). Contrary to expectations, the added computational cost of text embedding methods is justified only when: 1) the target text is condensed; and 2) the similarity comparison is trivial. Otherwise, TFIDF performs surprisingly well in other cases: in particular for longer and more technical texts or for making finer-grained distinctions between nearest neighbours. Unexpectedly, extensions to the TFIDF method, such as adding noun phrases or calculating term weights incrementally, were not helpful in our context.",
+      "acemap_id": "ZEE3N0RHQjk5N0U",
+      "authors": [
+        {
+          "id": "SEM3Q0JFODg5RUQ",
+          "name": "Omid Shahmirzadi"
+        },
+        {
+          "id": "SEM3QUNER0VDQkM",
+          "name": "Adam Lugowski"
+        },
+        {
+          "id": "SEM3QzlHRkZBRkU",
+          "name": "Kenneth Younge"
+        }
+      ],
+      "concepts": [
+        "tf–idf",
+        "Computer science",
+        "Paragraph",
+        "Similarity (geometry)",
+        "Vector space model",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Context (archaeology)",
+        "Semantic similarity",
+        "Task (project management)",
+        "Latent semantic analysis",
+        "Information retrieval",
+        "Search engine indexing",
+        "Vector space",
+        "Term (time)",
+        "Mathematics",
+        "Geography",
+        "World Wide Web",
+        "Physics",
+        "Geometry",
+        "Management",
+        "Archaeology",
+        "Quantum mechanics",
+        "Economics",
+        "Image (mathematics)"
+      ],
+      "doi": "10.1109/icmla.2019.00120",
+      "key": "doi:10.1109/icmla.2019.00120",
+      "rank": 5,
+      "title": "Text Similarity in Vector Space Models: A Comparative Study",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1109/icmla.2019.00120",
+      "year": 2019
+    },
+    {
+      "abstract": "There are various models, methodologies and algorithms that can be used today for document classification, information retrieval and other text mining applications and systems. One of them is the vector space–based models, where distance metrics or similarity measures lie at the core of such models. Vector space–based model is one of the fast and simple alternatives for the processing of textual data; however, its accuracy, precision and reliability still need significant improvements. In this study, a new similarity measure is proposed, which can be effectively used for vector space models and related algorithms such as k-nearest neighbours ( k-NN) and Rocchio as well as some clustering algorithms such as K-means. The proposed similarity measure is tested with some universal benchmark data sets in Turkish and English, and the results are compared with some other standard metrics such as Euclidean distance, Manhattan distance, Chebyshev distance, Canberra distance, Bray–Curtis dissimilarity, Pearson correlation coefficient and Cosine similarity. Some successful and promising results have been obtained, which show that this proposed similarity measure could be alternatively used within all suitable algorithms and models for information retrieval, document clustering and text classification.",
+      "acemap_id": "ZEE3R0JFQ0ZHNzk",
+      "authors": [
+        {
+          "id": "SEM3RkI5QzhHR0Q",
+          "name": "Mete Eminağaoğlu"
+        }
+      ],
+      "concepts": [
+        "Similarity (geometry)",
+        "Vector space model",
+        "Similarity measure",
+        "Measure (data warehouse)",
+        "Computer science",
+        "Cluster analysis",
+        "Euclidean distance",
+        "Data mining",
+        "Distance measures",
+        "Pattern recognition (psychology)",
+        "Cosine similarity",
+        "Nearest neighbor search",
+        "Benchmark (surveying)",
+        "Semantic similarity",
+        "Artificial intelligence",
+        "Image (mathematics)",
+        "Geodesy",
+        "Geography"
+      ],
+      "doi": "10.1177/0165551520968055",
+      "key": "doi:10.1177/0165551520968055",
+      "rank": 6,
+      "title": "A new similarity measure for vector space models in text classification and information retrieval",
+      "topics": [
+        "Text and Document Classification Technologies",
+        "Spam and Phishing Detection",
+        "Advanced Clustering Algorithms Research"
+      ],
+      "url": "https://doi.org/10.1177/0165551520968055",
+      "year": 2020
+    },
+    {
+      "abstract": "Automatic summarization can help users extract the most important pieces of information from the vast amount of text digitized into electronic form everyday. Central to automatic summarization is the notion of similarity between sentences in text. In this paper we propose the use of continuous vector representations for semantically aware representations of sentences as a basis for measuring similarity. We evaluate different compositions\r\nfor sentence representation on a standard dataset using the ROUGE evaluation measures. Our experiments show that the evaluated methods improve the performance of a state-of-the-art summarization framework and strongly indicate the benefits of continuous word vector representations for automatic summarization.",
+      "acemap_id": "ZEE3QTk4RTdDNw",
+      "authors": [
+        {
+          "id": "SEM3REI4OEdEQzg",
+          "name": "Mikael Kågebäck"
+        },
+        {
+          "id": "SEM3RURGRUFCNzk",
+          "name": "Olof Mogren"
+        },
+        {
+          "id": "SEM3N0FGQ0dER0I",
+          "name": "Nina Tahmasebi"
+        },
+        {
+          "id": "SEM3RUFBRURHQUc",
+          "name": "Devdatt Dubhashi"
+        }
+      ],
+      "concepts": [
+        "Automatic summarization",
+        "Computer science",
+        "Space (punctuation)",
+        "Vector (molecular biology)",
+        "Artificial intelligence",
+        "Biology",
+        "Operating system",
+        "Biochemistry",
+        "Gene",
+        "Recombinant DNA"
+      ],
+      "doi": "10.3115/v1/w14-1504",
+      "key": "doi:10.3115/v1/w14-1504",
+      "rank": 7,
+      "title": "Extractive Summarization using Continuous Vector Space Models",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.3115/v1/w14-1504",
+      "year": 2014
+    },
+    {
+      "abstract": "Abstract Distributional models represent a word through the contexts in which it has been observed. They can be used to predict similarity in meaning, based on the distributional hypothesis, which states that two words that occur in similar contexts tend to have similar meanings. Distributional approaches are often implemented in vector space models. They represent a word as a point in high‐dimensional space, where each dimension stands for a context item, and a word's coordinates represent its context counts. Occurrence in similar contexts then means proximity in space. In this survey we look at the use of vector space models to describe the meaning of words and phrases: the phenomena that vector space models address, and the techniques that they use to do so. Many word meaning phenomena can be described in terms of semantic similarity: synonymy, priming, categorization, and the typicality of a predicate's arguments. But vector space models can do more than just predict semantic similarity. They are a very flexible tool, because they can make use of all of linear algebra, with all its data structures and operations. The dimensions of a vector space can stand for many things: context words, or non‐linguistic context like images, or properties of a concept. And vector space models can use matrices or higher‐order arrays instead of vectors for representing more complex relationships. Polysemy is a tough problem for distributional approaches, as a representation that is learned from all of a word's contexts will conflate the different senses of the word. It can be addressed, using either clustering or vector combination techniques. Finally, we look at vector space models for phrases, which are usually constructed by combining word vectors. Vector space models for phrases can predict phrase similarity, and some argue that they can form the basis for a general‐purpose representation framework for natural language semantics.",
+      "acemap_id": "ZDhDR0U4R0NFOUM",
+      "authors": [
+        {
+          "id": "SEM3REU5QUNCQUY",
+          "name": "Katrin Erk"
+        }
+      ],
+      "concepts": [
+        "Polysemy",
+        "Word (group theory)",
+        "Computer science",
+        "Vector space model",
+        "Context (archaeology)",
+        "Distributional semantics",
+        "Natural language processing",
+        "Similarity (geometry)",
+        "Meaning (existential)",
+        "Linguistics",
+        "Space (punctuation)",
+        "Vector space",
+        "Phrase",
+        "Artificial intelligence",
+        "Semantic similarity",
+        "Categorization",
+        "Mathematics",
+        "Psychology",
+        "Geography",
+        "Philosophy",
+        "Geometry",
+        "Archaeology",
+        "Image (mathematics)",
+        "Psychotherapist",
+        "Operating system"
+      ],
+      "doi": "10.1002/lnco.362",
+      "key": "doi:10.1002/lnco.362",
+      "rank": 8,
+      "title": "Vector Space Models of Word Meaning and Phrase Meaning: A Survey",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1002/lnco.362",
+      "year": 2012
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZDhHQ0ZDQkVGRUU",
+      "authors": [
+        {
+          "id": "SEM3Q0VBRzlGREI",
+          "name": "Stephen Clark"
+        }
+      ],
+      "concepts": [
+        "Meaning (existential)",
+        "Space (punctuation)",
+        "Vector (molecular biology)",
+        "Computer science",
+        "Vector space",
+        "Linguistics",
+        "Natural language processing",
+        "Mathematics",
+        "Epistemology",
+        "Biology",
+        "Philosophy",
+        "Pure mathematics",
+        "Genetics",
+        "Gene",
+        "Recombinant DNA"
+      ],
+      "doi": "10.1002/9781118882139.ch16",
+      "key": "doi:10.1002/9781118882139.ch16",
+      "rank": 9,
+      "title": "Vector Space Models of Lexical Meaning",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.1002/9781118882139.ch16",
+      "year": 2015
+    },
+    {
+      "abstract": "We propose two novel model architectures for computing continuous vector representations of words from very large data sets. The quality of these representations is measured in a word similarity task, and the results are compared to the previously best performing techniques based on different types of neural networks. We observe large improvements in accuracy at much lower computational cost, i.e. it takes less than a day to learn high quality word vectors from a 1.6 billion words data set. Furthermore, we show that these vectors provide state-of-the-art performance on our test set for measuring syntactic and semantic word similarities.",
+      "acemap_id": "ZDhEOEI5R0ZGRDg",
+      "authors": [
+        {
+          "id": "SEM3OTdHOEVBR0I",
+          "name": "Tomáš Mikolov"
+        },
+        {
+          "id": "SEM3RUZCREU4Q0Y",
+          "name": "Kai Chen"
+        },
+        {
+          "id": "SEM3REZHQ0NBRjg",
+          "name": "Greg S. Corrado"
+        },
+        {
+          "id": "SEM3QkFGRTlERTg",
+          "name": "Jay B. Dean"
+        }
+      ],
+      "concepts": [
+        "Word (group theory)",
+        "Computer science",
+        "Similarity (geometry)",
+        "Set (abstract data type)",
+        "Vector space",
+        "Artificial intelligence",
+        "Task (project management)",
+        "Natural language processing",
+        "Vector space model",
+        "Test set",
+        "Semantic similarity",
+        "Space (punctuation)",
+        "Artificial neural network",
+        "Mathematics",
+        "Geometry",
+        "Operating system",
+        "Management",
+        "Economics",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.48550/arxiv.1301.3781",
+      "key": "doi:10.48550/arxiv.1301.3781",
+      "rank": 10,
+      "title": "Efficient Estimation of Word Representations in Vector Space",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech Recognition and Synthesis"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1301.3781",
+      "year": 2013
+    }
+  ],
+  "benchmark": {
+    "id": "q10",
+    "purpose": "classical retrieval models",
+    "query": "vector space models"
+  },
+  "enhanced": [
+    {
+      "abstract": "In this paper, we propose a novel method for discovering characteristic patterns in a time series called SAX-VSM. This method is based on two existing techniques - Symbolic Aggregate approximation and Vector Space Model. SAX-VSM automatically discovers and ranks time series patterns by their \"importance\" to the class, which not only facilitates well-performing classification procedure, but also provides an interpretable class generalization. The accuracy of the method, as shown through experimental evaluation, is at the level of the current state of the art. While being relatively computationally expensive within a learning phase, our method provides fast, precise, and interpretable classification.",
+      "acemap_id": "ZDk3OURHN0dFOUY",
+      "authors": [
+        {
+          "id": "SEM3QUREQkY4Rzk",
+          "name": "Pavel Senin"
+        },
+        {
+          "id": "SEM3OEZCQzhFRjk",
+          "name": "Sergey Malinchik"
+        }
+      ],
+      "concepts": [
+        "Generalization",
+        "Series (stratigraphy)",
+        "Computer science",
+        "Class (philosophy)",
+        "Artificial intelligence",
+        "Time series",
+        "Aggregate (composite)",
+        "Pattern recognition (psychology)",
+        "Machine learning",
+        "Space (punctuation)",
+        "Data mining",
+        "Algorithm",
+        "Mathematics",
+        "Mathematical analysis",
+        "Paleontology",
+        "Materials science",
+        "Composite material",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1109/icdm.2013.52",
+      "in_original_top_results": false,
+      "key": "doi:10.1109/icdm.2013.52",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 3,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014285714286,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 4,
+          "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "source_row": 135120,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vsm",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "reverse"
+          },
+          "keyword": "vsm",
+          "kind": "equivalent",
+          "rrf_contribution": 0.0140625,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.041781050107,
+      "title": "SAX-VSM: Interpretable Time Series Classification Using SAX and Vector Space Model",
+      "topics": [
+        "Time Series Analysis and Forecasting",
+        "Complex Systems and Time Series Analysis",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1109/icdm.2013.52",
+      "year": 2013
+    },
+    {
+      "abstract": "In a document retrieval, or other pattern matching environment where stored entities (documents) are compared with each other or with incoming patterns (search requests), it appears that the best indexing (property) space is one where each entity lies as far away from the others as possible; in these circumstances the value of an indexing system may be expressible as a function of the density of the object space; in particular, retrieval performance may correlate inversely with space density. An approach based on space density computations is used to choose an optimum indexing vocabulary for a collection of documents. Typical evaluation results are shown, demonstating the usefulness of the model.",
+      "acemap_id": "ZDk4RENEODlBRjc",
+      "authors": [
+        {
+          "id": "SEM4N0dHQURDN0Q",
+          "name": "Gerard Salton"
+        },
+        {
+          "id": "SEM3OUNDRURDOUU",
+          "name": "Anita M.-Y. Wong"
+        },
+        {
+          "id": "SEM3Qzg3Qzc4REI",
+          "name": "Chul‐Su Yang"
+        }
+      ],
+      "concepts": [
+        "Search engine indexing",
+        "Vector space model",
+        "Computer science",
+        "Space (punctuation)",
+        "Information retrieval",
+        "Matching (statistics)",
+        "Property (philosophy)",
+        "Computation",
+        "Function (biology)",
+        "Data mining",
+        "Algorithm",
+        "Mathematics",
+        "Philosophy",
+        "Statistics",
+        "Epistemology",
+        "Evolutionary biology",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1145/361219.361220",
+      "in_original_top_results": false,
+      "key": "doi:10.1145/361219.361220",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014754098361,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 2,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014516129032,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.029270227393,
+      "title": "A vector space model for automatic indexing",
+      "topics": [
+        "Image Retrieval and Classification Techniques",
+        "Data Management and Algorithms",
+        "Data Mining Algorithms and Applications"
+      ],
+      "url": "https://doi.org/10.1145/361219.361220",
+      "year": 1975
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE4OUU4N0JBQzg",
+      "authors": [
+        {
+          "id": "SEM3RzdBN0JGR0E",
+          "name": "Ramesh Chandra Belwal"
+        },
+        {
+          "id": "SEM3QUNDOUY3Rkc",
+          "name": "Sawan Rai"
+        },
+        {
+          "id": "SEM3OUNGN0c3Rjc",
+          "name": "Atul Gupta"
+        }
+      ],
+      "concepts": [
+        "Automatic summarization",
+        "Vector space model",
+        "Computer science",
+        "Redundancy (engineering)",
+        "Information retrieval",
+        "Sentence",
+        "Semantic similarity",
+        "Natural language processing",
+        "Relevance (law)",
+        "Vector space",
+        "Measure (data warehouse)",
+        "Topic model",
+        "Artificial intelligence",
+        "Similarity (geometry)",
+        "Text graph",
+        "Space (punctuation)",
+        "Data mining",
+        "Mathematics",
+        "Geometry",
+        "Political science",
+        "Law",
+        "Image (mathematics)",
+        "Operating system"
+      ],
+      "doi": "10.1016/j.ipm.2021.102536",
+      "in_original_top_results": false,
+      "key": "doi:10.1016/j.ipm.2021.102536",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014516129032,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 6,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013636363636,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.028152492669,
+      "title": "Text summarization using topic-based vector space model and semantic measure",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1016/j.ipm.2021.102536",
+      "year": 2021
+    },
+    {
+      "abstract": "",
+      "acemap_id": "ZEE3R0VEQjlGRDk",
+      "authors": [
+        {
+          "id": "SEM4NzhGNzlCRjc",
+          "name": "Ritika Singh"
+        },
+        {
+          "id": "SEM3Qzk5QTdFOUQ",
+          "name": "Satwinder Singh"
+        }
+      ],
+      "concepts": [
+        "Headline",
+        "Similarity (geometry)",
+        "Computer science",
+        "Hindi",
+        "Jaccard index",
+        "Cosine similarity",
+        "Information retrieval",
+        "News aggregator",
+        "Noun",
+        "Popularity",
+        "Newspaper",
+        "World Wide Web",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Advertising",
+        "Cluster analysis",
+        "Political science",
+        "Image (mathematics)",
+        "Law",
+        "Business"
+      ],
+      "doi": "10.1007/s40031-020-00501-5",
+      "in_original_top_results": false,
+      "key": "doi:10.1007/s40031-020-00501-5",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.014285714286,
+          "weight": 0.9
+        },
+        {
+          "api_rank": 7,
+          "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "to_label": "vector space model (vsm)",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "traversal": "reverse"
+          },
+          "keyword": "vector space model (vsm)",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013432835821,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.027718550107,
+      "title": "Text Similarity Measures in News Articles by Vector Space Model Using NLP",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.1007/s40031-020-00501-5",
+      "year": 2020
+    },
+    {
+      "abstract": "We propose two novel model architectures for computing continuous vector representations of words from very large data sets. The quality of these representations is measured in a word similarity task, and the results are compared to the previously best performing techniques based on different types of neural networks. We observe large improvements in accuracy at much lower computational cost, i.e. it takes less than a day to learn high quality word vectors from a 1.6 billion words data set. Furthermore, we show that these vectors provide state-of-the-art performance on our test set for measuring syntactic and semantic word similarities.",
+      "acemap_id": "ZDhEOEI5R0ZGRDg",
+      "authors": [
+        {
+          "id": "SEM3OTdHOEVBR0I",
+          "name": "Tomáš Mikolov"
+        },
+        {
+          "id": "SEM3RUZCREU4Q0Y",
+          "name": "Kai Chen"
+        },
+        {
+          "id": "SEM3REZHQ0NBRjg",
+          "name": "Greg S. Corrado"
+        },
+        {
+          "id": "SEM3QkFGRTlERTg",
+          "name": "Jay B. Dean"
+        }
+      ],
+      "concepts": [
+        "Word (group theory)",
+        "Computer science",
+        "Similarity (geometry)",
+        "Set (abstract data type)",
+        "Vector space",
+        "Artificial intelligence",
+        "Task (project management)",
+        "Natural language processing",
+        "Vector space model",
+        "Test set",
+        "Semantic similarity",
+        "Space (punctuation)",
+        "Artificial neural network",
+        "Mathematics",
+        "Geometry",
+        "Operating system",
+        "Management",
+        "Economics",
+        "Image (mathematics)",
+        "Programming language"
+      ],
+      "doi": "10.48550/arxiv.1301.3781",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.1301.3781",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        },
+        {
+          "api_rank": 9,
+          "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+          "graph_evidence": {
+            "from_label": "vector space models",
+            "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 76755,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "to_label": "vector space model",
+            "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "traversal": "forward"
+          },
+          "keyword": "vector space model",
+          "kind": "equivalent",
+          "rrf_contribution": 0.013043478261,
+          "weight": 0.9
+        }
+      ],
+      "score": 0.027329192547,
+      "title": "Efficient Estimation of Word Representations in Vector Space",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech Recognition and Synthesis"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.1301.3781",
+      "year": 2013
+    },
+    {
+      "abstract": "Computers understand very little of the meaning of human language. This profoundly limits our ability to give instructions to computers, the ability of computers to explain their actions to us, and the ability of computers to analyse and process text. Vector space models (VSMs) of semantics are beginning to address these limits. This paper surveys the use of VSMs for semantic processing of text. We organize the literature on VSMs according to the structure of the matrix in a VSM. There are currently three broad classes of VSMs, based on term-document, word-context, and pair-pattern matrices, yielding three classes of applications. We survey a broad range of applications in these three categories and we take a detailed look at a specific open source project in each category. Our goal in this survey is to show the breadth of applications of VSMs for semantics, to provide a new perspective on VSMs for those who are already familiar with the area, and to provide pointers into the literature for those who are less familiar with the field.",
+      "acemap_id": "ZDhERDk4QUFEQ0U",
+      "authors": [
+        {
+          "id": "SEM3OUVGOEdFQUY",
+          "name": "Peter D. Turney"
+        },
+        {
+          "id": "SEM3QjhCRURDRkM",
+          "name": "Patrick Pantel"
+        }
+      ],
+      "concepts": [
+        "Semantics (computer science)",
+        "Meaning (existential)",
+        "Computer science",
+        "Context (archaeology)",
+        "Space (punctuation)",
+        "Perspective (graphical)",
+        "Artificial intelligence",
+        "Programming language",
+        "Psychology",
+        "Paleontology",
+        "Psychotherapist",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1613/jair.2934",
+      "in_original_top_results": true,
+      "key": "doi:10.1613/jair.2934",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "From Frequency to Meaning: Vector Space Models of Semantics",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1613/jair.2934",
+      "year": 2010
+    },
+    {
+      "abstract": "Models that represent meaning as high-dimensional numerical vectors—such as latent semantic analysis (LSA), hyperspace analogue to language (HAL), bound encoding of the aggregate language environment (BEAGLE), topic models, global vectors (GloVe), and word2vec—have been introduced as extremely powerful machine-learning proxies for human semantic representations and have seen an explosive rise in popularity over the past 2 decades. However, despite their considerable advancements and spread in the cognitive sciences, one can observe problems associated with the adequate presentation and understanding of some of their features. Indeed, when these models are examined from a cognitive perspective, a number of unfounded arguments tend to appear in the psychological literature. In this article, we review the most common of these arguments and discuss (a) what exactly these models represent at the implementational level and their plausibility as a cognitive theory, (b) how they deal with various aspects of meaning such as polysemy or compositionality, and (c) how they relate to the debate on embodied and grounded cognition. We identify common misconceptions that arise as a result of incomplete descriptions, outdated arguments, and unclear distinctions between theory and implementation of the models. We clarify and amend these points to provide a theoretical basis for future research and discussions on vector models of semantic representation.",
+      "acemap_id": "ZDlHRTlERjc5Qjg",
+      "authors": [
+        {
+          "id": "SEM3RkNDRkdHOEI",
+          "name": "Fritz Günther"
+        },
+        {
+          "id": "SEM3QTg3REZDOTc",
+          "name": "Luca Rinaldi"
+        },
+        {
+          "id": "SEM3RUE3OEZERkI",
+          "name": "Marco Marelli"
+        }
+      ],
+      "concepts": [
+        "Polysemy",
+        "Cognitive science",
+        "Computer science",
+        "Representation (politics)",
+        "Distributional semantics",
+        "Principle of compositionality",
+        "Meaning (existential)",
+        "Cognition",
+        "Perspective (graphical)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Epistemology",
+        "Cognitive psychology",
+        "Psychology",
+        "Semantic similarity",
+        "Politics",
+        "Philosophy",
+        "Neuroscience",
+        "Political science",
+        "Law"
+      ],
+      "doi": "10.1177/1745691619861372",
+      "in_original_top_results": true,
+      "key": "doi:10.1177/1745691619861372",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "Vector-Space Models of Semantic Representation From a Cognitive Perspective: A Discussion of Common Misconceptions",
+      "topics": [
+        "Topic Modeling",
+        "Neurobiology of Language and Bilingualism",
+        "Language and cultural evolution"
+      ],
+      "url": "https://doi.org/10.1177/1745691619861372",
+      "year": 2019
+    },
+    {
+      "abstract": "Marcos Garcia, Tiago Kramer Vieira, Carolina Scarton, Marco Idiart, Aline Villavicencio. Proceedings of the 16th Conference of the European Chapter of the Association for Computational Linguistics: Main Volume. 2021.",
+      "acemap_id": "ZEE4Q0NGOUNDODc",
+      "authors": [
+        {
+          "id": "SEM3QUM4QzhHRUc",
+          "name": "Marcos García"
+        },
+        {
+          "id": "SEM3RUdCREE4Rjk",
+          "name": "Tiago Kramer Vieira"
+        },
+        {
+          "id": "SEM3RENBREZGQUc",
+          "name": "Carolina Scarton"
+        },
+        {
+          "id": "SEM3NzlGQkY3OEM",
+          "name": "Marco Idiart"
+        },
+        {
+          "id": "SEM3Q0FGOUFCQjk",
+          "name": "Aline Villavicencio"
+        }
+      ],
+      "concepts": [
+        "Garcia",
+        "Computer science",
+        "Humanities",
+        "Library science",
+        "Philosophy"
+      ],
+      "doi": "10.18653/v1/2021.eacl-main.310",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2021.eacl-main.310",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Probing for idiomaticity in vector space models",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.eacl-main.310",
+      "year": 2021
+    },
+    {
+      "abstract": "Arvind Neelakantan, Benjamin Roth, Andrew McCallum. Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics and the 7th International Joint Conference on Natural Language Processing (Volume 1: Long Papers). 2015.",
+      "acemap_id": "ZDk4NzhGQkZDQkI",
+      "authors": [
+        {
+          "id": "SEM3QkFGQjdFQkc",
+          "name": "Arvind Neelakantan"
+        },
+        {
+          "id": "SEM3QkRGR0M3OTg",
+          "name": "Benjamin Roth"
+        },
+        {
+          "id": "SEM4N0VGQUM3REE",
+          "name": "Andrew McCallum"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Space (punctuation)",
+        "Joint (building)",
+        "Knowledge base",
+        "Vector space",
+        "Volume (thermodynamics)",
+        "Natural language processing",
+        "Computational linguistics",
+        "Base (topology)",
+        "Association (psychology)",
+        "Artificial intelligence",
+        "Linguistics",
+        "Engineering",
+        "Epistemology",
+        "Mathematics",
+        "Philosophy",
+        "Pure mathematics",
+        "Physics",
+        "Architectural engineering",
+        "Mathematical analysis",
+        "Quantum mechanics",
+        "Operating system"
+      ],
+      "doi": "10.3115/v1/p15-1016",
+      "in_original_top_results": true,
+      "key": "doi:10.3115/v1/p15-1016",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "Compositional Vector Space Models for Knowledge Base Completion",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Graph Neural Networks"
+      ],
+      "url": "https://doi.org/10.3115/v1/p15-1016",
+      "year": 2015
+    },
+    {
+      "abstract": "Automatic measurement of semantic text similarity is an important task in natural language processing. In this paper, we evaluate the performance of different vector space models to perform this task. We address the real-world problem of modeling patent-to-patent similarity and compare TFIDF (and related extensions), topic models (e.g., latent semantic indexing), and neural models (e.g., paragraph vectors). Contrary to expectations, the added computational cost of text embedding methods is justified only when: 1) the target text is condensed; and 2) the similarity comparison is trivial. Otherwise, TFIDF performs surprisingly well in other cases: in particular for longer and more technical texts or for making finer-grained distinctions between nearest neighbours. Unexpectedly, extensions to the TFIDF method, such as adding noun phrases or calculating term weights incrementally, were not helpful in our context.",
+      "acemap_id": "ZEE3N0RHQjk5N0U",
+      "authors": [
+        {
+          "id": "SEM3Q0JFODg5RUQ",
+          "name": "Omid Shahmirzadi"
+        },
+        {
+          "id": "SEM3QUNER0VDQkM",
+          "name": "Adam Lugowski"
+        },
+        {
+          "id": "SEM3QzlHRkZBRkU",
+          "name": "Kenneth Younge"
+        }
+      ],
+      "concepts": [
+        "tf–idf",
+        "Computer science",
+        "Paragraph",
+        "Similarity (geometry)",
+        "Vector space model",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Context (archaeology)",
+        "Semantic similarity",
+        "Task (project management)",
+        "Latent semantic analysis",
+        "Information retrieval",
+        "Search engine indexing",
+        "Vector space",
+        "Term (time)",
+        "Mathematics",
+        "Geography",
+        "World Wide Web",
+        "Physics",
+        "Geometry",
+        "Management",
+        "Archaeology",
+        "Quantum mechanics",
+        "Economics",
+        "Image (mathematics)"
+      ],
+      "doi": "10.1109/icmla.2019.00120",
+      "in_original_top_results": true,
+      "key": "doi:10.1109/icmla.2019.00120",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+          "graph_evidence": null,
+          "keyword": "vector space models",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "Text Similarity in Vector Space Models: A Comparative Study",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Advanced Text Analysis Techniques"
+      ],
+      "url": "https://doi.org/10.1109/icmla.2019.00120",
+      "year": 2019
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "baseline_count": 10,
+    "extra_candidates_vs_original_top_results": 24,
+    "new_in_enhanced_top_k": 4,
+    "planned_searches": 4,
+    "successful_searches": 4,
+    "unique_candidates": 34
+  },
+  "plan": {
+    "match_type": "exact",
+    "matched_topic": {
+      "depth": 1,
+      "id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+      "label": "vector space models"
+    },
+    "query": "vector space models",
+    "searches": [
+      {
+        "evidence": null,
+        "keyword": "vector space models",
+        "kind": "original",
+        "weight": 1.0
+      },
+      {
+        "evidence": {
+          "from_label": "vector space models",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+          "relation": "relatedEquivalent",
+          "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+          "source_row": 76755,
+          "target": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+          "to_label": "vector space model",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+          "traversal": "forward"
+        },
+        "keyword": "vector space model",
+        "kind": "equivalent",
+        "weight": 0.9
+      },
+      {
+        "evidence": {
+          "from_label": "vector space models",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+          "relation": "preferentialEquivalent",
+          "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+          "source_row": 135121,
+          "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+          "to_label": "vector space model (vsm)",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+          "traversal": "reverse"
+        },
+        "keyword": "vector space model (vsm)",
+        "kind": "equivalent",
+        "weight": 0.9
+      },
+      {
+        "evidence": {
+          "from_label": "vector space models",
+          "from_topic": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+          "relation": "preferentialEquivalent",
+          "source": "https://cso.kmi.open.ac.uk/topics/vsm",
+          "source_row": 135120,
+          "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+          "to_label": "vsm",
+          "to_topic": "https://cso.kmi.open.ac.uk/topics/vsm",
+          "traversal": "reverse"
+        },
+        "keyword": "vsm",
+        "kind": "equivalent",
+        "weight": 0.9
+      }
+    ]
+  },
+  "ranking": {
+    "formula": "sum(weight / (rrf_k + api_rank))",
+    "method": "weighted reciprocal rank fusion",
+    "rrf_k": 60,
+    "top_k": 10
+  },
+  "requests": [
+    {
+      "cache_key": "45e096cf83cc89d98038f64a19fc3d5936f32e064d668a6fbd4ca58d806d3749",
+      "keyword": "vector space models",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "a8b7405d2ef6ca88ac5da77987dd43e71cf43d3d40703394f2784a6487e28d53",
+      "keyword": "vector space model",
+      "reported_total": 10000,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "c42dfb477ea7cb422fcd7c8ee483507d47af76c2e214685ae6f9c6a2479e0531",
+      "keyword": "vector space model (vsm)",
+      "reported_total": 1151,
+      "returned": 10,
+      "status": "ok"
+    },
+    {
+      "cache_key": "66cc6009d5c07d0a20505880eed23e3aad174bc559dd775fdcafd9ff9455c092",
+      "keyword": "vsm",
+      "reported_total": 1395,
+      "returned": 10,
+      "status": "ok"
+    }
+  ],
+  "schema_version": 1,
+  "status": "ok"
+}

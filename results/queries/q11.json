@@ -1,0 +1,2099 @@
+{
+  "all_candidates": [
+    {
+      "abstract": "Vladimir Karpukhin, Barlas Oguz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, Wen-tau Yih. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP). 2020.",
+      "acemap_id": "ZEE3R0dFNzdGRTc",
+      "authors": [
+        {
+          "id": "SEM3QTlDN0Y3REQ",
+          "name": "Vladimir Karpukhin"
+        },
+        {
+          "id": "SEM3RThFOUY4QkQ",
+          "name": "Barlas Oğuz"
+        },
+        {
+          "id": "SEM3QUc4Q0ZCOEc",
+          "name": "Sewon Min"
+        },
+        {
+          "id": "SEM3REFBRUU3Q0Y",
+          "name": "Patrick Lewis"
+        },
+        {
+          "id": "SEM3Rjk3QkRHOEI",
+          "name": "Ledell Wu"
+        },
+        {
+          "id": "SEM3OEQ4OEE3Nzk",
+          "name": "Sergey Edunov"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3RERGRUFHQTk",
+          "name": "Wen-tau Yih"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Open domain",
+        "Information retrieval",
+        "Domain (mathematical analysis)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Mathematics",
+        "Mathematical analysis"
+      ],
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2020.emnlp-main.550",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "abstract": "In various natural language processing tasks, passage retrieval and passage re-ranking are two key procedures in finding and ranking relevant information. Since both the two procedures contribute to the final performance, it is important to jointly optimize them in order to achieve mutual improvement. In this paper, we propose a novel joint training approach for dense passage retrieval and passage reranking. A major contribution is that we introduce the dynamic listwise distillation, where we design a unified listwise training approach for both the retriever and the re-ranker. During the dynamic distillation, the retriever and the re-ranker can be adaptively improved according to each other’s relevance information. We also propose a hybrid data augmentation strategy to construct diverse training instances for listwise training approach. Extensive experiments show the effectiveness of our approach on both MSMARCO and Natural Questions datasets. Our code is available at https://github.com/PaddlePaddle/RocketQA.",
+      "acemap_id": "ZEE5N0RCQ0M4REc",
+      "authors": [
+        {
+          "id": "SEM3RUJGQkY5QTc",
+          "name": "Ruiyang Ren"
+        },
+        {
+          "id": "SEM3OThEREFEQ0I",
+          "name": "Yingqi Qu"
+        },
+        {
+          "id": "SEM4NzdBRUM4N0M",
+          "name": "Jing Liu"
+        },
+        {
+          "id": "SEM3QUU4QkNDREM",
+          "name": "Wayne Xin Zhao"
+        },
+        {
+          "id": "SEM3RUNHREJBRDk",
+          "name": "Qiaoqiao She"
+        },
+        {
+          "id": "SEM4NzdERUU4R0Y",
+          "name": "Hua Wu"
+        },
+        {
+          "id": "SEM4NzdBRkRBR0I",
+          "name": "Haifeng Wang"
+        },
+        {
+          "id": "SEM3OUNEQThER0M",
+          "name": "Ji-Rong Wen"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Relevance (law)",
+        "Construct (python library)",
+        "Joint (building)",
+        "Distillation",
+        "Information retrieval",
+        "Key (lock)",
+        "Code (set theory)",
+        "Training (meteorology)",
+        "Artificial intelligence",
+        "Machine learning",
+        "Data mining",
+        "Architectural engineering",
+        "Chemistry",
+        "Physics",
+        "Computer security",
+        "Organic chemistry",
+        "Set (abstract data type)",
+        "Meteorology",
+        "Political science",
+        "Law",
+        "Programming language",
+        "Engineering"
+      ],
+      "doi": "10.18653/v1/2021.emnlp-main.224",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2021.emnlp-main.224",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "RocketQAv2: A Joint Training Method for Dense Passage Retrieval and Passage Re-ranking",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.emnlp-main.224",
+      "year": 2021
+    },
+    {
+      "abstract": "Recent research demonstrates the effectiveness of using fine-tuned language models (LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered fine-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i) fragility to training data noise and ii) requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, and the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+      "acemap_id": "ZEE4RkZHRkE5Q0Q",
+      "authors": [
+        {
+          "id": "SEM3RDdGRkNERzk",
+          "name": "Luyu Gao"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Embedding",
+        "Artificial intelligence",
+        "Training (meteorology)",
+        "Language model",
+        "Training set",
+        "Simple (philosophy)",
+        "Noise (video)",
+        "Natural language processing",
+        "Machine learning",
+        "Physics",
+        "Philosophy",
+        "Epistemology",
+        "Meteorology",
+        "Image (mathematics)"
+      ],
+      "doi": "10.18653/v1/2022.acl-long.203",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2022.acl-long.203",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/2022.acl-long.203",
+      "year": 2022
+    },
+    {
+      "abstract": "Yingqi Qu, Yuchen Ding, Jing Liu, Kai Liu, Ruiyang Ren, Wayne Xin Zhao, Daxiang Dong, Hua Wu, Haifeng Wang. Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies. 2021.",
+      "acemap_id": "ZEE4REZGRUNCOEU",
+      "authors": [
+        {
+          "id": "SEM3OThEREFEQ0I",
+          "name": "Yingqi Qu"
+        },
+        {
+          "id": "SEM3QUc3REdERkc",
+          "name": "Yuchen Ding"
+        },
+        {
+          "id": "SEM4NzdBRUM4N0M",
+          "name": "Jing Liu"
+        },
+        {
+          "id": "SEM3QkVBN0FFNzc",
+          "name": "Kai Liu"
+        },
+        {
+          "id": "SEM3RUJGQkY5QTc",
+          "name": "Ruiyang Ren"
+        },
+        {
+          "id": "SEM3QUU4QkNDREM",
+          "name": "Wayne Xin Zhao"
+        },
+        {
+          "id": "SEM3OUVHREdGRkQ",
+          "name": "Daxiang Dong"
+        },
+        {
+          "id": "SEM4NzdERUU4R0Y",
+          "name": "Hua Wu"
+        },
+        {
+          "id": "SEM4NzdBRkRBR0I",
+          "name": "Haifeng Wang"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Computational linguistics",
+        "Natural language processing",
+        "Domain (mathematical analysis)",
+        "Artificial intelligence",
+        "Linguistics",
+        "Philosophy",
+        "Mathematics",
+        "Mathematical analysis"
+      ],
+      "doi": "10.18653/v1/2021.naacl-main.466",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2021.naacl-main.466",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.naacl-main.466",
+      "year": 2021
+    },
+    {
+      "abstract": "Liang Wang, Nan Yang, Xiaolong Huang, Binxing Jiao, Linjun Yang, Daxin Jiang, Rangan Majumder, Furu Wei. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2023.",
+      "acemap_id": "ZEJBRkNDRThHOEM",
+      "authors": [
+        {
+          "id": "SEM4OENENzlDN0Q",
+          "name": "Liang Wang"
+        },
+        {
+          "id": "SEM4NzdERjdHR0E",
+          "name": "Nan Yang"
+        },
+        {
+          "id": "SEM4NzdERURFRkY",
+          "name": "Xiaolong Huang"
+        },
+        {
+          "id": "SEM3QkNGODhBOEE",
+          "name": "Binxing Jiao"
+        },
+        {
+          "id": "SEM4NzdBQUI5RTk",
+          "name": "Linjun Yang"
+        },
+        {
+          "id": "SEM3RDc4OERHRzk",
+          "name": "Daxin Jiang"
+        },
+        {
+          "id": "SEM3RkdDQkRBN0E",
+          "name": "Rangan Majumder"
+        },
+        {
+          "id": "SEM3OEJERDlHQkU",
+          "name": "Furu Wei"
+        }
+      ],
+      "concepts": [
+        "Bottleneck",
+        "Representation (politics)",
+        "Computer science",
+        "Natural language processing",
+        "Association (psychology)",
+        "Artificial intelligence",
+        "Training (meteorology)",
+        "Computational linguistics",
+        "Volume (thermodynamics)",
+        "Information retrieval",
+        "Physics",
+        "Philosophy",
+        "Epistemology",
+        "Politics",
+        "Meteorology",
+        "Political science",
+        "Law",
+        "Embedded system",
+        "Quantum mechanics"
+      ],
+      "doi": "10.18653/v1/2023.acl-long.125",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2023.acl-long.125",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "SimLM: Pre-training with Representation Bottleneck for Dense Passage Retrieval",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.125",
+      "year": 2023
+    },
+    {
+      "abstract": "Recent research demonstrates the effectiveness of using fine-tuned language models~(LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered fine-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i)~fragility to training data noise and ii)~requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Retrieval experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, as well as the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+      "acemap_id": "ZEJBOUI3OEREQ0M",
+      "authors": [
+        {
+          "id": "SEM3RDdGRkNERzk",
+          "name": "Luyu Gao"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Embedding",
+        "Artificial intelligence",
+        "Training (meteorology)",
+        "Language model",
+        "Perplexity",
+        "Space (punctuation)",
+        "Natural language processing",
+        "Machine learning",
+        "Physics",
+        "Meteorology",
+        "Operating system"
+      ],
+      "doi": "10.48550/arxiv.2108.05540",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.2108.05540",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2108.05540",
+      "year": 2021
+    },
+    {
+      "abstract": "Open-domain question answering relies on efficient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dual-encoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong Lucene-BM25 system largely by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.",
+      "acemap_id": "ZEI5RkVGOEQ3OEc",
+      "authors": [
+        {
+          "id": "SEM3QTlDN0Y3REQ",
+          "name": "Vladimir Karpukhin"
+        },
+        {
+          "id": "SEM3RThFOUY4QkQ",
+          "name": "Barlas Oğuz"
+        },
+        {
+          "id": "SEM3QUc4Q0ZCOEc",
+          "name": "Sewon Min"
+        },
+        {
+          "id": "SEM3REFBRUU3Q0Y",
+          "name": "Patrick Lewis"
+        },
+        {
+          "id": "SEM3Rjk3QkRHOEI",
+          "name": "Ledell Wu"
+        },
+        {
+          "id": "SEM3OEQ4OEE3Nzk",
+          "name": "Sergey Edunov"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3RERGRUFHQTk",
+          "name": "Wen-tau Yih"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Open domain",
+        "Information retrieval",
+        "Vector space model",
+        "Domain (mathematical analysis)",
+        "Dual (grammatical number)",
+        "De facto",
+        "Encoder",
+        "Simple (philosophy)",
+        "Artificial intelligence",
+        "Mathematics",
+        "Art",
+        "Mathematical analysis",
+        "Philosophy",
+        "Literature",
+        "Epistemology",
+        "Political science",
+        "Law",
+        "Operating system"
+      ],
+      "doi": "10.48550/arxiv.2004.04906",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.2004.04906",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2004.04906",
+      "year": 2020
+    },
+    {
+      "abstract": "Dense passage retrieval aims to retrieve the relevant passages of a query from a large corpus based on dense representations (i.e., vectors) of the query and the passages. Recent studies have explored improving pre-trained language models to boost dense retrieval performance. This paper proposes CoT-MAE (ConTextual Masked Auto-Encoder), a simple yet effective generative pre-training method for dense passage retrieval. CoT-MAE employs an asymmetric encoder-decoder architecture that learns to compress the sentence semantics into a dense vector through self-supervised and context-supervised masked auto-encoding. Precisely, self-supervised masked auto-encoding learns to model the semantics of the tokens inside a text span, and context-supervised masked auto-encoding learns to model the semantical correlation between the text spans. We conduct experiments on large-scale passage retrieval benchmarks and show considerable improvements over strong baselines, demonstrating the high efficiency of CoT-MAE. Our code is available at https://github.com/caskcsg/ir/tree/main/cotmae.",
+      "acemap_id": "ZEJBRjk5QUdEOTc",
+      "authors": [
+        {
+          "id": "SEM4NzdER0JHQkY",
+          "name": "Desheng Wu"
+        },
+        {
+          "id": "SEM3RkRCRUZFR0Q",
+          "name": "Guangyuan Ma"
+        },
+        {
+          "id": "SEM4NzdDR0dCQkQ",
+          "name": "Meng Lin"
+        },
+        {
+          "id": "SEM3RUVGRjlGODg",
+          "name": "Zijia Lin"
+        },
+        {
+          "id": "SEM4NzdFQjhFQzc",
+          "name": "Zhongyuan Wang"
+        },
+        {
+          "id": "SEM3OEY5RkY4Rjg",
+          "name": "Songlin Hu"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Encoder",
+        "Encoding (memory)",
+        "Artificial intelligence",
+        "Sentence",
+        "Context (archaeology)",
+        "Natural language processing",
+        "Semantics (computer science)",
+        "Language model",
+        "Code (set theory)",
+        "Tree (set theory)",
+        "Information retrieval",
+        "Programming language",
+        "Paleontology",
+        "Mathematical analysis",
+        "Mathematics",
+        "Set (abstract data type)",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1609/aaai.v37i4.25598",
+      "in_original_top_results": true,
+      "key": "doi:10.1609/aaai.v37i4.25598",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "ConTextual Masked Auto-Encoder for Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1609/aaai.v37i4.25598",
+      "year": 2023
+    },
+    {
+      "abstract": "Recently, dense passage retrieval has become a mainstream approach to finding relevant information in various natural language processing tasks.A number of studies have been devoted to improving the widely adopted dual-encoder architecture.However, most of the previous studies only consider query-centric similarity relation when learning the dual-encoder retriever.In order to capture more comprehensive similarity relations, we propose a novel approach that leverages both query-centric and PAssage-centric sImilarity Relations (called PAIR) for dense passage retrieval.To implement our approach, we make three major technical contributions by introducing formal formulations of the two kinds of similarity relations, generating high-quality pseudo labeled data via knowledge distillation, and designing an effective two-stage training procedure that incorporates passage-centric similarity relation constraint.Extensive experiments show that our approach significantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions datasets 1 .",
+      "acemap_id": "ZEE4R0FBQjk4REU",
+      "authors": [
+        {
+          "id": "SEM3RUJGQkY5QTc",
+          "name": "Ruiyang Ren"
+        },
+        {
+          "id": "SEM3Q0NFNzhFQkY",
+          "name": "Shangwen Lv"
+        },
+        {
+          "id": "SEM3OThEREFEQ0I",
+          "name": "Yingqi Qu"
+        },
+        {
+          "id": "SEM4NzdBRUM3QUY",
+          "name": "Jing Liu"
+        },
+        {
+          "id": "SEM3QUU4QkNDREM",
+          "name": "Wayne Xin Zhao"
+        },
+        {
+          "id": "SEM3RUNHREJBRDk",
+          "name": "Qiaoqiao She"
+        },
+        {
+          "id": "SEM4NzdERUU4R0Y",
+          "name": "Hua Wu"
+        },
+        {
+          "id": "SEM4NzdBRkRBR0I",
+          "name": "Haifeng Wang"
+        },
+        {
+          "id": "SEM3OUNEQThER0M",
+          "name": "Ji-Rong Wen"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Similarity (geometry)",
+        "Relation (database)",
+        "Dual (grammatical number)",
+        "Information retrieval",
+        "Data mining",
+        "Artificial intelligence",
+        "Art",
+        "Literature",
+        "Image (mathematics)"
+      ],
+      "doi": "10.18653/v1/2021.findings-acl.191",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2021.findings-acl.191",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "PAIR: Leveraging Passage-Centric Similarity Relation for Improving Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.findings-acl.191",
+      "year": 2021
+    },
+    {
+      "abstract": "We present Cross-lingual Open-Retrieval Answer Generation (CORA), the first unified many-to-many question answering (QA) model that can answer questions across many languages, even for ones without language-specific annotated data or knowledge sources. We introduce a new dense passage retrieval algorithm that is trained to retrieve documents across languages for a question. Combined with a multilingual autoregressive generation model, CORA answers directly in the target language without any translation or in-language retrieval modules as used in prior work. We propose an iterative training method that automatically extends annotated data available only in high-resource languages to low-resource ones. Our results show that CORA substantially outperforms the previous state of the art on multilingual open QA benchmarks across 26 languages, 9 of which are unseen during training. Our analyses show the significance of cross-lingual retrieval and generation in many languages, particularly under low-resource settings.",
+      "acemap_id": "ZEE5ODlCOTlGRkQ",
+      "authors": [
+        {
+          "id": "SEM4N0ZFQ0ZFQUE",
+          "name": "Akari Asai"
+        },
+        {
+          "id": "SEM4N0E3R0ZEOEU",
+          "name": "Xinyan Yu"
+        },
+        {
+          "id": "SEM3NzlEQ0JFQ0Q",
+          "name": "Jungo Kasai"
+        },
+        {
+          "id": "SEM3RjlBN0NHR0I",
+          "name": "Hannaneh Hajishirzi"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Natural language processing",
+        "Question answering",
+        "Artificial intelligence",
+        "Information retrieval",
+        "Resource (disambiguation)",
+        "Machine translation",
+        "Parallel corpora",
+        "Training set",
+        "Language model",
+        "Computer network"
+      ],
+      "doi": "10.48550/arxiv.2107.11976",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.2107.11976",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Expert finding and Q&A systems",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2107.11976",
+      "year": 2021
+    }
+  ],
+  "baseline": [
+    {
+      "abstract": "Vladimir Karpukhin, Barlas Oguz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, Wen-tau Yih. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP). 2020.",
+      "acemap_id": "ZEE3R0dFNzdGRTc",
+      "authors": [
+        {
+          "id": "SEM3QTlDN0Y3REQ",
+          "name": "Vladimir Karpukhin"
+        },
+        {
+          "id": "SEM3RThFOUY4QkQ",
+          "name": "Barlas Oğuz"
+        },
+        {
+          "id": "SEM3QUc4Q0ZCOEc",
+          "name": "Sewon Min"
+        },
+        {
+          "id": "SEM3REFBRUU3Q0Y",
+          "name": "Patrick Lewis"
+        },
+        {
+          "id": "SEM3Rjk3QkRHOEI",
+          "name": "Ledell Wu"
+        },
+        {
+          "id": "SEM3OEQ4OEE3Nzk",
+          "name": "Sergey Edunov"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3RERGRUFHQTk",
+          "name": "Wen-tau Yih"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Open domain",
+        "Information retrieval",
+        "Domain (mathematical analysis)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Mathematics",
+        "Mathematical analysis"
+      ],
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "key": "doi:10.18653/v1/2020.emnlp-main.550",
+      "rank": 1,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "abstract": "In various natural language processing tasks, passage retrieval and passage re-ranking are two key procedures in finding and ranking relevant information. Since both the two procedures contribute to the final performance, it is important to jointly optimize them in order to achieve mutual improvement. In this paper, we propose a novel joint training approach for dense passage retrieval and passage reranking. A major contribution is that we introduce the dynamic listwise distillation, where we design a unified listwise training approach for both the retriever and the re-ranker. During the dynamic distillation, the retriever and the re-ranker can be adaptively improved according to each other’s relevance information. We also propose a hybrid data augmentation strategy to construct diverse training instances for listwise training approach. Extensive experiments show the effectiveness of our approach on both MSMARCO and Natural Questions datasets. Our code is available at https://github.com/PaddlePaddle/RocketQA.",
+      "acemap_id": "ZEE5N0RCQ0M4REc",
+      "authors": [
+        {
+          "id": "SEM3RUJGQkY5QTc",
+          "name": "Ruiyang Ren"
+        },
+        {
+          "id": "SEM3OThEREFEQ0I",
+          "name": "Yingqi Qu"
+        },
+        {
+          "id": "SEM4NzdBRUM4N0M",
+          "name": "Jing Liu"
+        },
+        {
+          "id": "SEM3QUU4QkNDREM",
+          "name": "Wayne Xin Zhao"
+        },
+        {
+          "id": "SEM3RUNHREJBRDk",
+          "name": "Qiaoqiao She"
+        },
+        {
+          "id": "SEM4NzdERUU4R0Y",
+          "name": "Hua Wu"
+        },
+        {
+          "id": "SEM4NzdBRkRBR0I",
+          "name": "Haifeng Wang"
+        },
+        {
+          "id": "SEM3OUNEQThER0M",
+          "name": "Ji-Rong Wen"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Relevance (law)",
+        "Construct (python library)",
+        "Joint (building)",
+        "Distillation",
+        "Information retrieval",
+        "Key (lock)",
+        "Code (set theory)",
+        "Training (meteorology)",
+        "Artificial intelligence",
+        "Machine learning",
+        "Data mining",
+        "Architectural engineering",
+        "Chemistry",
+        "Physics",
+        "Computer security",
+        "Organic chemistry",
+        "Set (abstract data type)",
+        "Meteorology",
+        "Political science",
+        "Law",
+        "Programming language",
+        "Engineering"
+      ],
+      "doi": "10.18653/v1/2021.emnlp-main.224",
+      "key": "doi:10.18653/v1/2021.emnlp-main.224",
+      "rank": 2,
+      "title": "RocketQAv2: A Joint Training Method for Dense Passage Retrieval and Passage Re-ranking",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.emnlp-main.224",
+      "year": 2021
+    },
+    {
+      "abstract": "Recent research demonstrates the effectiveness of using fine-tuned language models (LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered fine-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i) fragility to training data noise and ii) requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, and the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+      "acemap_id": "ZEE4RkZHRkE5Q0Q",
+      "authors": [
+        {
+          "id": "SEM3RDdGRkNERzk",
+          "name": "Luyu Gao"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Embedding",
+        "Artificial intelligence",
+        "Training (meteorology)",
+        "Language model",
+        "Training set",
+        "Simple (philosophy)",
+        "Noise (video)",
+        "Natural language processing",
+        "Machine learning",
+        "Physics",
+        "Philosophy",
+        "Epistemology",
+        "Meteorology",
+        "Image (mathematics)"
+      ],
+      "doi": "10.18653/v1/2022.acl-long.203",
+      "key": "doi:10.18653/v1/2022.acl-long.203",
+      "rank": 3,
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/2022.acl-long.203",
+      "year": 2022
+    },
+    {
+      "abstract": "Yingqi Qu, Yuchen Ding, Jing Liu, Kai Liu, Ruiyang Ren, Wayne Xin Zhao, Daxiang Dong, Hua Wu, Haifeng Wang. Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies. 2021.",
+      "acemap_id": "ZEE4REZGRUNCOEU",
+      "authors": [
+        {
+          "id": "SEM3OThEREFEQ0I",
+          "name": "Yingqi Qu"
+        },
+        {
+          "id": "SEM3QUc3REdERkc",
+          "name": "Yuchen Ding"
+        },
+        {
+          "id": "SEM4NzdBRUM4N0M",
+          "name": "Jing Liu"
+        },
+        {
+          "id": "SEM3QkVBN0FFNzc",
+          "name": "Kai Liu"
+        },
+        {
+          "id": "SEM3RUJGQkY5QTc",
+          "name": "Ruiyang Ren"
+        },
+        {
+          "id": "SEM3QUU4QkNDREM",
+          "name": "Wayne Xin Zhao"
+        },
+        {
+          "id": "SEM3OUVHREdGRkQ",
+          "name": "Daxiang Dong"
+        },
+        {
+          "id": "SEM4NzdERUU4R0Y",
+          "name": "Hua Wu"
+        },
+        {
+          "id": "SEM4NzdBRkRBR0I",
+          "name": "Haifeng Wang"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Computational linguistics",
+        "Natural language processing",
+        "Domain (mathematical analysis)",
+        "Artificial intelligence",
+        "Linguistics",
+        "Philosophy",
+        "Mathematics",
+        "Mathematical analysis"
+      ],
+      "doi": "10.18653/v1/2021.naacl-main.466",
+      "key": "doi:10.18653/v1/2021.naacl-main.466",
+      "rank": 4,
+      "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.naacl-main.466",
+      "year": 2021
+    },
+    {
+      "abstract": "Liang Wang, Nan Yang, Xiaolong Huang, Binxing Jiao, Linjun Yang, Daxin Jiang, Rangan Majumder, Furu Wei. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2023.",
+      "acemap_id": "ZEJBRkNDRThHOEM",
+      "authors": [
+        {
+          "id": "SEM4OENENzlDN0Q",
+          "name": "Liang Wang"
+        },
+        {
+          "id": "SEM4NzdERjdHR0E",
+          "name": "Nan Yang"
+        },
+        {
+          "id": "SEM4NzdERURFRkY",
+          "name": "Xiaolong Huang"
+        },
+        {
+          "id": "SEM3QkNGODhBOEE",
+          "name": "Binxing Jiao"
+        },
+        {
+          "id": "SEM4NzdBQUI5RTk",
+          "name": "Linjun Yang"
+        },
+        {
+          "id": "SEM3RDc4OERHRzk",
+          "name": "Daxin Jiang"
+        },
+        {
+          "id": "SEM3RkdDQkRBN0E",
+          "name": "Rangan Majumder"
+        },
+        {
+          "id": "SEM3OEJERDlHQkU",
+          "name": "Furu Wei"
+        }
+      ],
+      "concepts": [
+        "Bottleneck",
+        "Representation (politics)",
+        "Computer science",
+        "Natural language processing",
+        "Association (psychology)",
+        "Artificial intelligence",
+        "Training (meteorology)",
+        "Computational linguistics",
+        "Volume (thermodynamics)",
+        "Information retrieval",
+        "Physics",
+        "Philosophy",
+        "Epistemology",
+        "Politics",
+        "Meteorology",
+        "Political science",
+        "Law",
+        "Embedded system",
+        "Quantum mechanics"
+      ],
+      "doi": "10.18653/v1/2023.acl-long.125",
+      "key": "doi:10.18653/v1/2023.acl-long.125",
+      "rank": 5,
+      "title": "SimLM: Pre-training with Representation Bottleneck for Dense Passage Retrieval",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.125",
+      "year": 2023
+    },
+    {
+      "abstract": "Recent research demonstrates the effectiveness of using fine-tuned language models~(LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered fine-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i)~fragility to training data noise and ii)~requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Retrieval experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, as well as the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+      "acemap_id": "ZEJBOUI3OEREQ0M",
+      "authors": [
+        {
+          "id": "SEM3RDdGRkNERzk",
+          "name": "Luyu Gao"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Embedding",
+        "Artificial intelligence",
+        "Training (meteorology)",
+        "Language model",
+        "Perplexity",
+        "Space (punctuation)",
+        "Natural language processing",
+        "Machine learning",
+        "Physics",
+        "Meteorology",
+        "Operating system"
+      ],
+      "doi": "10.48550/arxiv.2108.05540",
+      "key": "doi:10.48550/arxiv.2108.05540",
+      "rank": 6,
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2108.05540",
+      "year": 2021
+    },
+    {
+      "abstract": "Open-domain question answering relies on efficient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dual-encoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong Lucene-BM25 system largely by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.",
+      "acemap_id": "ZEI5RkVGOEQ3OEc",
+      "authors": [
+        {
+          "id": "SEM3QTlDN0Y3REQ",
+          "name": "Vladimir Karpukhin"
+        },
+        {
+          "id": "SEM3RThFOUY4QkQ",
+          "name": "Barlas Oğuz"
+        },
+        {
+          "id": "SEM3QUc4Q0ZCOEc",
+          "name": "Sewon Min"
+        },
+        {
+          "id": "SEM3REFBRUU3Q0Y",
+          "name": "Patrick Lewis"
+        },
+        {
+          "id": "SEM3Rjk3QkRHOEI",
+          "name": "Ledell Wu"
+        },
+        {
+          "id": "SEM3OEQ4OEE3Nzk",
+          "name": "Sergey Edunov"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3RERGRUFHQTk",
+          "name": "Wen-tau Yih"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Open domain",
+        "Information retrieval",
+        "Vector space model",
+        "Domain (mathematical analysis)",
+        "Dual (grammatical number)",
+        "De facto",
+        "Encoder",
+        "Simple (philosophy)",
+        "Artificial intelligence",
+        "Mathematics",
+        "Art",
+        "Mathematical analysis",
+        "Philosophy",
+        "Literature",
+        "Epistemology",
+        "Political science",
+        "Law",
+        "Operating system"
+      ],
+      "doi": "10.48550/arxiv.2004.04906",
+      "key": "doi:10.48550/arxiv.2004.04906",
+      "rank": 7,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2004.04906",
+      "year": 2020
+    },
+    {
+      "abstract": "Dense passage retrieval aims to retrieve the relevant passages of a query from a large corpus based on dense representations (i.e., vectors) of the query and the passages. Recent studies have explored improving pre-trained language models to boost dense retrieval performance. This paper proposes CoT-MAE (ConTextual Masked Auto-Encoder), a simple yet effective generative pre-training method for dense passage retrieval. CoT-MAE employs an asymmetric encoder-decoder architecture that learns to compress the sentence semantics into a dense vector through self-supervised and context-supervised masked auto-encoding. Precisely, self-supervised masked auto-encoding learns to model the semantics of the tokens inside a text span, and context-supervised masked auto-encoding learns to model the semantical correlation between the text spans. We conduct experiments on large-scale passage retrieval benchmarks and show considerable improvements over strong baselines, demonstrating the high efficiency of CoT-MAE. Our code is available at https://github.com/caskcsg/ir/tree/main/cotmae.",
+      "acemap_id": "ZEJBRjk5QUdEOTc",
+      "authors": [
+        {
+          "id": "SEM4NzdER0JHQkY",
+          "name": "Desheng Wu"
+        },
+        {
+          "id": "SEM3RkRCRUZFR0Q",
+          "name": "Guangyuan Ma"
+        },
+        {
+          "id": "SEM4NzdDR0dCQkQ",
+          "name": "Meng Lin"
+        },
+        {
+          "id": "SEM3RUVGRjlGODg",
+          "name": "Zijia Lin"
+        },
+        {
+          "id": "SEM4NzdFQjhFQzc",
+          "name": "Zhongyuan Wang"
+        },
+        {
+          "id": "SEM3OEY5RkY4Rjg",
+          "name": "Songlin Hu"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Encoder",
+        "Encoding (memory)",
+        "Artificial intelligence",
+        "Sentence",
+        "Context (archaeology)",
+        "Natural language processing",
+        "Semantics (computer science)",
+        "Language model",
+        "Code (set theory)",
+        "Tree (set theory)",
+        "Information retrieval",
+        "Programming language",
+        "Paleontology",
+        "Mathematical analysis",
+        "Mathematics",
+        "Set (abstract data type)",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1609/aaai.v37i4.25598",
+      "key": "doi:10.1609/aaai.v37i4.25598",
+      "rank": 8,
+      "title": "ConTextual Masked Auto-Encoder for Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1609/aaai.v37i4.25598",
+      "year": 2023
+    },
+    {
+      "abstract": "Recently, dense passage retrieval has become a mainstream approach to finding relevant information in various natural language processing tasks.A number of studies have been devoted to improving the widely adopted dual-encoder architecture.However, most of the previous studies only consider query-centric similarity relation when learning the dual-encoder retriever.In order to capture more comprehensive similarity relations, we propose a novel approach that leverages both query-centric and PAssage-centric sImilarity Relations (called PAIR) for dense passage retrieval.To implement our approach, we make three major technical contributions by introducing formal formulations of the two kinds of similarity relations, generating high-quality pseudo labeled data via knowledge distillation, and designing an effective two-stage training procedure that incorporates passage-centric similarity relation constraint.Extensive experiments show that our approach significantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions datasets 1 .",
+      "acemap_id": "ZEE4R0FBQjk4REU",
+      "authors": [
+        {
+          "id": "SEM3RUJGQkY5QTc",
+          "name": "Ruiyang Ren"
+        },
+        {
+          "id": "SEM3Q0NFNzhFQkY",
+          "name": "Shangwen Lv"
+        },
+        {
+          "id": "SEM3OThEREFEQ0I",
+          "name": "Yingqi Qu"
+        },
+        {
+          "id": "SEM4NzdBRUM3QUY",
+          "name": "Jing Liu"
+        },
+        {
+          "id": "SEM3QUU4QkNDREM",
+          "name": "Wayne Xin Zhao"
+        },
+        {
+          "id": "SEM3RUNHREJBRDk",
+          "name": "Qiaoqiao She"
+        },
+        {
+          "id": "SEM4NzdERUU4R0Y",
+          "name": "Hua Wu"
+        },
+        {
+          "id": "SEM4NzdBRkRBR0I",
+          "name": "Haifeng Wang"
+        },
+        {
+          "id": "SEM3OUNEQThER0M",
+          "name": "Ji-Rong Wen"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Similarity (geometry)",
+        "Relation (database)",
+        "Dual (grammatical number)",
+        "Information retrieval",
+        "Data mining",
+        "Artificial intelligence",
+        "Art",
+        "Literature",
+        "Image (mathematics)"
+      ],
+      "doi": "10.18653/v1/2021.findings-acl.191",
+      "key": "doi:10.18653/v1/2021.findings-acl.191",
+      "rank": 9,
+      "title": "PAIR: Leveraging Passage-Centric Similarity Relation for Improving Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.findings-acl.191",
+      "year": 2021
+    },
+    {
+      "abstract": "We present Cross-lingual Open-Retrieval Answer Generation (CORA), the first unified many-to-many question answering (QA) model that can answer questions across many languages, even for ones without language-specific annotated data or knowledge sources. We introduce a new dense passage retrieval algorithm that is trained to retrieve documents across languages for a question. Combined with a multilingual autoregressive generation model, CORA answers directly in the target language without any translation or in-language retrieval modules as used in prior work. We propose an iterative training method that automatically extends annotated data available only in high-resource languages to low-resource ones. Our results show that CORA substantially outperforms the previous state of the art on multilingual open QA benchmarks across 26 languages, 9 of which are unseen during training. Our analyses show the significance of cross-lingual retrieval and generation in many languages, particularly under low-resource settings.",
+      "acemap_id": "ZEE5ODlCOTlGRkQ",
+      "authors": [
+        {
+          "id": "SEM4N0ZFQ0ZFQUE",
+          "name": "Akari Asai"
+        },
+        {
+          "id": "SEM4N0E3R0ZEOEU",
+          "name": "Xinyan Yu"
+        },
+        {
+          "id": "SEM3NzlEQ0JFQ0Q",
+          "name": "Jungo Kasai"
+        },
+        {
+          "id": "SEM3RjlBN0NHR0I",
+          "name": "Hannaneh Hajishirzi"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Natural language processing",
+        "Question answering",
+        "Artificial intelligence",
+        "Information retrieval",
+        "Resource (disambiguation)",
+        "Machine translation",
+        "Parallel corpora",
+        "Training set",
+        "Language model",
+        "Computer network"
+      ],
+      "doi": "10.48550/arxiv.2107.11976",
+      "key": "doi:10.48550/arxiv.2107.11976",
+      "rank": 10,
+      "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Expert finding and Q&A systems",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2107.11976",
+      "year": 2021
+    }
+  ],
+  "benchmark": {
+    "id": "q11",
+    "purpose": "contemporary term: preserve extra query terms when only a shorter topic is matched",
+    "query": "dense passage retrieval"
+  },
+  "enhanced": [
+    {
+      "abstract": "Vladimir Karpukhin, Barlas Oguz, Sewon Min, Patrick Lewis, Ledell Wu, Sergey Edunov, Danqi Chen, Wen-tau Yih. Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP). 2020.",
+      "acemap_id": "ZEE3R0dFNzdGRTc",
+      "authors": [
+        {
+          "id": "SEM3QTlDN0Y3REQ",
+          "name": "Vladimir Karpukhin"
+        },
+        {
+          "id": "SEM3RThFOUY4QkQ",
+          "name": "Barlas Oğuz"
+        },
+        {
+          "id": "SEM3QUc4Q0ZCOEc",
+          "name": "Sewon Min"
+        },
+        {
+          "id": "SEM3REFBRUU3Q0Y",
+          "name": "Patrick Lewis"
+        },
+        {
+          "id": "SEM3Rjk3QkRHOEI",
+          "name": "Ledell Wu"
+        },
+        {
+          "id": "SEM3OEQ4OEE3Nzk",
+          "name": "Sergey Edunov"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3RERGRUFHQTk",
+          "name": "Wen-tau Yih"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Open domain",
+        "Information retrieval",
+        "Domain (mathematical analysis)",
+        "Artificial intelligence",
+        "Natural language processing",
+        "Mathematics",
+        "Mathematical analysis"
+      ],
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2020.emnlp-main.550",
+      "rank": 1,
+      "retrieved_via": [
+        {
+          "api_rank": 1,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.016393442623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016393442623,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Expert finding and Q&A systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "abstract": "In various natural language processing tasks, passage retrieval and passage re-ranking are two key procedures in finding and ranking relevant information. Since both the two procedures contribute to the final performance, it is important to jointly optimize them in order to achieve mutual improvement. In this paper, we propose a novel joint training approach for dense passage retrieval and passage reranking. A major contribution is that we introduce the dynamic listwise distillation, where we design a unified listwise training approach for both the retriever and the re-ranker. During the dynamic distillation, the retriever and the re-ranker can be adaptively improved according to each other’s relevance information. We also propose a hybrid data augmentation strategy to construct diverse training instances for listwise training approach. Extensive experiments show the effectiveness of our approach on both MSMARCO and Natural Questions datasets. Our code is available at https://github.com/PaddlePaddle/RocketQA.",
+      "acemap_id": "ZEE5N0RCQ0M4REc",
+      "authors": [
+        {
+          "id": "SEM3RUJGQkY5QTc",
+          "name": "Ruiyang Ren"
+        },
+        {
+          "id": "SEM3OThEREFEQ0I",
+          "name": "Yingqi Qu"
+        },
+        {
+          "id": "SEM4NzdBRUM4N0M",
+          "name": "Jing Liu"
+        },
+        {
+          "id": "SEM3QUU4QkNDREM",
+          "name": "Wayne Xin Zhao"
+        },
+        {
+          "id": "SEM3RUNHREJBRDk",
+          "name": "Qiaoqiao She"
+        },
+        {
+          "id": "SEM4NzdERUU4R0Y",
+          "name": "Hua Wu"
+        },
+        {
+          "id": "SEM4NzdBRkRBR0I",
+          "name": "Haifeng Wang"
+        },
+        {
+          "id": "SEM3OUNEQThER0M",
+          "name": "Ji-Rong Wen"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Ranking (information retrieval)",
+        "Relevance (law)",
+        "Construct (python library)",
+        "Joint (building)",
+        "Distillation",
+        "Information retrieval",
+        "Key (lock)",
+        "Code (set theory)",
+        "Training (meteorology)",
+        "Artificial intelligence",
+        "Machine learning",
+        "Data mining",
+        "Architectural engineering",
+        "Chemistry",
+        "Physics",
+        "Computer security",
+        "Organic chemistry",
+        "Set (abstract data type)",
+        "Meteorology",
+        "Political science",
+        "Law",
+        "Programming language",
+        "Engineering"
+      ],
+      "doi": "10.18653/v1/2021.emnlp-main.224",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2021.emnlp-main.224",
+      "rank": 2,
+      "retrieved_via": [
+        {
+          "api_rank": 2,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.016129032258,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.016129032258,
+      "title": "RocketQAv2: A Joint Training Method for Dense Passage Retrieval and Passage Re-ranking",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Text and Document Classification Technologies"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.emnlp-main.224",
+      "year": 2021
+    },
+    {
+      "abstract": "Recent research demonstrates the effectiveness of using fine-tuned language models (LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered fine-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i) fragility to training data noise and ii) requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, and the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+      "acemap_id": "ZEE4RkZHRkE5Q0Q",
+      "authors": [
+        {
+          "id": "SEM3RDdGRkNERzk",
+          "name": "Luyu Gao"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Embedding",
+        "Artificial intelligence",
+        "Training (meteorology)",
+        "Language model",
+        "Training set",
+        "Simple (philosophy)",
+        "Noise (video)",
+        "Natural language processing",
+        "Machine learning",
+        "Physics",
+        "Philosophy",
+        "Epistemology",
+        "Meteorology",
+        "Image (mathematics)"
+      ],
+      "doi": "10.18653/v1/2022.acl-long.203",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2022.acl-long.203",
+      "rank": 3,
+      "retrieved_via": [
+        {
+          "api_rank": 3,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.015873015873,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015873015873,
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/2022.acl-long.203",
+      "year": 2022
+    },
+    {
+      "abstract": "Yingqi Qu, Yuchen Ding, Jing Liu, Kai Liu, Ruiyang Ren, Wayne Xin Zhao, Daxiang Dong, Hua Wu, Haifeng Wang. Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies. 2021.",
+      "acemap_id": "ZEE4REZGRUNCOEU",
+      "authors": [
+        {
+          "id": "SEM3OThEREFEQ0I",
+          "name": "Yingqi Qu"
+        },
+        {
+          "id": "SEM3QUc3REdERkc",
+          "name": "Yuchen Ding"
+        },
+        {
+          "id": "SEM4NzdBRUM4N0M",
+          "name": "Jing Liu"
+        },
+        {
+          "id": "SEM3QkVBN0FFNzc",
+          "name": "Kai Liu"
+        },
+        {
+          "id": "SEM3RUJGQkY5QTc",
+          "name": "Ruiyang Ren"
+        },
+        {
+          "id": "SEM3QUU4QkNDREM",
+          "name": "Wayne Xin Zhao"
+        },
+        {
+          "id": "SEM3OUVHREdGRkQ",
+          "name": "Daxiang Dong"
+        },
+        {
+          "id": "SEM4NzdERUU4R0Y",
+          "name": "Hua Wu"
+        },
+        {
+          "id": "SEM4NzdBRkRBR0I",
+          "name": "Haifeng Wang"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Computational linguistics",
+        "Natural language processing",
+        "Domain (mathematical analysis)",
+        "Artificial intelligence",
+        "Linguistics",
+        "Philosophy",
+        "Mathematics",
+        "Mathematical analysis"
+      ],
+      "doi": "10.18653/v1/2021.naacl-main.466",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2021.naacl-main.466",
+      "rank": 4,
+      "retrieved_via": [
+        {
+          "api_rank": 4,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.015625,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015625,
+      "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.naacl-main.466",
+      "year": 2021
+    },
+    {
+      "abstract": "Liang Wang, Nan Yang, Xiaolong Huang, Binxing Jiao, Linjun Yang, Daxin Jiang, Rangan Majumder, Furu Wei. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). 2023.",
+      "acemap_id": "ZEJBRkNDRThHOEM",
+      "authors": [
+        {
+          "id": "SEM4OENENzlDN0Q",
+          "name": "Liang Wang"
+        },
+        {
+          "id": "SEM4NzdERjdHR0E",
+          "name": "Nan Yang"
+        },
+        {
+          "id": "SEM4NzdERURFRkY",
+          "name": "Xiaolong Huang"
+        },
+        {
+          "id": "SEM3QkNGODhBOEE",
+          "name": "Binxing Jiao"
+        },
+        {
+          "id": "SEM4NzdBQUI5RTk",
+          "name": "Linjun Yang"
+        },
+        {
+          "id": "SEM3RDc4OERHRzk",
+          "name": "Daxin Jiang"
+        },
+        {
+          "id": "SEM3RkdDQkRBN0E",
+          "name": "Rangan Majumder"
+        },
+        {
+          "id": "SEM3OEJERDlHQkU",
+          "name": "Furu Wei"
+        }
+      ],
+      "concepts": [
+        "Bottleneck",
+        "Representation (politics)",
+        "Computer science",
+        "Natural language processing",
+        "Association (psychology)",
+        "Artificial intelligence",
+        "Training (meteorology)",
+        "Computational linguistics",
+        "Volume (thermodynamics)",
+        "Information retrieval",
+        "Physics",
+        "Philosophy",
+        "Epistemology",
+        "Politics",
+        "Meteorology",
+        "Political science",
+        "Law",
+        "Embedded system",
+        "Quantum mechanics"
+      ],
+      "doi": "10.18653/v1/2023.acl-long.125",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2023.acl-long.125",
+      "rank": 5,
+      "retrieved_via": [
+        {
+          "api_rank": 5,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.015384615385,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015384615385,
+      "title": "SimLM: Pre-training with Representation Bottleneck for Dense Passage Retrieval",
+      "topics": [
+        "Natural Language Processing Techniques",
+        "Topic Modeling"
+      ],
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.125",
+      "year": 2023
+    },
+    {
+      "abstract": "Recent research demonstrates the effectiveness of using fine-tuned language models~(LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered fine-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i)~fragility to training data noise and ii)~requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Retrieval experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, as well as the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+      "acemap_id": "ZEJBOUI3OEREQ0M",
+      "authors": [
+        {
+          "id": "SEM3RDdGRkNERzk",
+          "name": "Luyu Gao"
+        },
+        {
+          "id": "SEM3N0dGRUc3Qjg",
+          "name": "Jamie Callan"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Embedding",
+        "Artificial intelligence",
+        "Training (meteorology)",
+        "Language model",
+        "Perplexity",
+        "Space (punctuation)",
+        "Natural language processing",
+        "Machine learning",
+        "Physics",
+        "Meteorology",
+        "Operating system"
+      ],
+      "doi": "10.48550/arxiv.2108.05540",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.2108.05540",
+      "rank": 6,
+      "retrieved_via": [
+        {
+          "api_rank": 6,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.015151515152,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.015151515152,
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2108.05540",
+      "year": 2021
+    },
+    {
+      "abstract": "Open-domain question answering relies on efficient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dual-encoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong Lucene-BM25 system largely by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.",
+      "acemap_id": "ZEI5RkVGOEQ3OEc",
+      "authors": [
+        {
+          "id": "SEM3QTlDN0Y3REQ",
+          "name": "Vladimir Karpukhin"
+        },
+        {
+          "id": "SEM3RThFOUY4QkQ",
+          "name": "Barlas Oğuz"
+        },
+        {
+          "id": "SEM3QUc4Q0ZCOEc",
+          "name": "Sewon Min"
+        },
+        {
+          "id": "SEM3REFBRUU3Q0Y",
+          "name": "Patrick Lewis"
+        },
+        {
+          "id": "SEM3Rjk3QkRHOEI",
+          "name": "Ledell Wu"
+        },
+        {
+          "id": "SEM3OEQ4OEE3Nzk",
+          "name": "Sergey Edunov"
+        },
+        {
+          "id": "SEM3Qzg3REI5N0Y",
+          "name": "Danqi Chen"
+        },
+        {
+          "id": "SEM3RERGRUFHQTk",
+          "name": "Wen-tau Yih"
+        }
+      ],
+      "concepts": [
+        "Question answering",
+        "Computer science",
+        "Open domain",
+        "Information retrieval",
+        "Vector space model",
+        "Domain (mathematical analysis)",
+        "Dual (grammatical number)",
+        "De facto",
+        "Encoder",
+        "Simple (philosophy)",
+        "Artificial intelligence",
+        "Mathematics",
+        "Art",
+        "Mathematical analysis",
+        "Philosophy",
+        "Literature",
+        "Epistemology",
+        "Political science",
+        "Law",
+        "Operating system"
+      ],
+      "doi": "10.48550/arxiv.2004.04906",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.2004.04906",
+      "rank": 7,
+      "retrieved_via": [
+        {
+          "api_rank": 7,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.014925373134,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014925373134,
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2004.04906",
+      "year": 2020
+    },
+    {
+      "abstract": "Dense passage retrieval aims to retrieve the relevant passages of a query from a large corpus based on dense representations (i.e., vectors) of the query and the passages. Recent studies have explored improving pre-trained language models to boost dense retrieval performance. This paper proposes CoT-MAE (ConTextual Masked Auto-Encoder), a simple yet effective generative pre-training method for dense passage retrieval. CoT-MAE employs an asymmetric encoder-decoder architecture that learns to compress the sentence semantics into a dense vector through self-supervised and context-supervised masked auto-encoding. Precisely, self-supervised masked auto-encoding learns to model the semantics of the tokens inside a text span, and context-supervised masked auto-encoding learns to model the semantical correlation between the text spans. We conduct experiments on large-scale passage retrieval benchmarks and show considerable improvements over strong baselines, demonstrating the high efficiency of CoT-MAE. Our code is available at https://github.com/caskcsg/ir/tree/main/cotmae.",
+      "acemap_id": "ZEJBRjk5QUdEOTc",
+      "authors": [
+        {
+          "id": "SEM4NzdER0JHQkY",
+          "name": "Desheng Wu"
+        },
+        {
+          "id": "SEM3RkRCRUZFR0Q",
+          "name": "Guangyuan Ma"
+        },
+        {
+          "id": "SEM4NzdDR0dCQkQ",
+          "name": "Meng Lin"
+        },
+        {
+          "id": "SEM3RUVGRjlGODg",
+          "name": "Zijia Lin"
+        },
+        {
+          "id": "SEM4NzdFQjhFQzc",
+          "name": "Zhongyuan Wang"
+        },
+        {
+          "id": "SEM3OEY5RkY4Rjg",
+          "name": "Songlin Hu"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Encoder",
+        "Encoding (memory)",
+        "Artificial intelligence",
+        "Sentence",
+        "Context (archaeology)",
+        "Natural language processing",
+        "Semantics (computer science)",
+        "Language model",
+        "Code (set theory)",
+        "Tree (set theory)",
+        "Information retrieval",
+        "Programming language",
+        "Paleontology",
+        "Mathematical analysis",
+        "Mathematics",
+        "Set (abstract data type)",
+        "Biology",
+        "Operating system"
+      ],
+      "doi": "10.1609/aaai.v37i4.25598",
+      "in_original_top_results": true,
+      "key": "doi:10.1609/aaai.v37i4.25598",
+      "rank": 8,
+      "retrieved_via": [
+        {
+          "api_rank": 8,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.014705882353,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014705882353,
+      "title": "ConTextual Masked Auto-Encoder for Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Multimodal Machine Learning Applications"
+      ],
+      "url": "https://doi.org/10.1609/aaai.v37i4.25598",
+      "year": 2023
+    },
+    {
+      "abstract": "Recently, dense passage retrieval has become a mainstream approach to finding relevant information in various natural language processing tasks.A number of studies have been devoted to improving the widely adopted dual-encoder architecture.However, most of the previous studies only consider query-centric similarity relation when learning the dual-encoder retriever.In order to capture more comprehensive similarity relations, we propose a novel approach that leverages both query-centric and PAssage-centric sImilarity Relations (called PAIR) for dense passage retrieval.To implement our approach, we make three major technical contributions by introducing formal formulations of the two kinds of similarity relations, generating high-quality pseudo labeled data via knowledge distillation, and designing an effective two-stage training procedure that incorporates passage-centric similarity relation constraint.Extensive experiments show that our approach significantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions datasets 1 .",
+      "acemap_id": "ZEE4R0FBQjk4REU",
+      "authors": [
+        {
+          "id": "SEM3RUJGQkY5QTc",
+          "name": "Ruiyang Ren"
+        },
+        {
+          "id": "SEM3Q0NFNzhFQkY",
+          "name": "Shangwen Lv"
+        },
+        {
+          "id": "SEM3OThEREFEQ0I",
+          "name": "Yingqi Qu"
+        },
+        {
+          "id": "SEM4NzdBRUM3QUY",
+          "name": "Jing Liu"
+        },
+        {
+          "id": "SEM3QUU4QkNDREM",
+          "name": "Wayne Xin Zhao"
+        },
+        {
+          "id": "SEM3RUNHREJBRDk",
+          "name": "Qiaoqiao She"
+        },
+        {
+          "id": "SEM4NzdERUU4R0Y",
+          "name": "Hua Wu"
+        },
+        {
+          "id": "SEM4NzdBRkRBR0I",
+          "name": "Haifeng Wang"
+        },
+        {
+          "id": "SEM3OUNEQThER0M",
+          "name": "Ji-Rong Wen"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Similarity (geometry)",
+        "Relation (database)",
+        "Dual (grammatical number)",
+        "Information retrieval",
+        "Data mining",
+        "Artificial intelligence",
+        "Art",
+        "Literature",
+        "Image (mathematics)"
+      ],
+      "doi": "10.18653/v1/2021.findings-acl.191",
+      "in_original_top_results": true,
+      "key": "doi:10.18653/v1/2021.findings-acl.191",
+      "rank": 9,
+      "retrieved_via": [
+        {
+          "api_rank": 9,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.014492753623,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014492753623,
+      "title": "PAIR: Leveraging Passage-Centric Similarity Relation for Improving Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Natural Language Processing Techniques",
+        "Speech and dialogue systems"
+      ],
+      "url": "https://doi.org/10.18653/v1/2021.findings-acl.191",
+      "year": 2021
+    },
+    {
+      "abstract": "We present Cross-lingual Open-Retrieval Answer Generation (CORA), the first unified many-to-many question answering (QA) model that can answer questions across many languages, even for ones without language-specific annotated data or knowledge sources. We introduce a new dense passage retrieval algorithm that is trained to retrieve documents across languages for a question. Combined with a multilingual autoregressive generation model, CORA answers directly in the target language without any translation or in-language retrieval modules as used in prior work. We propose an iterative training method that automatically extends annotated data available only in high-resource languages to low-resource ones. Our results show that CORA substantially outperforms the previous state of the art on multilingual open QA benchmarks across 26 languages, 9 of which are unseen during training. Our analyses show the significance of cross-lingual retrieval and generation in many languages, particularly under low-resource settings.",
+      "acemap_id": "ZEE5ODlCOTlGRkQ",
+      "authors": [
+        {
+          "id": "SEM4N0ZFQ0ZFQUE",
+          "name": "Akari Asai"
+        },
+        {
+          "id": "SEM4N0E3R0ZEOEU",
+          "name": "Xinyan Yu"
+        },
+        {
+          "id": "SEM3NzlEQ0JFQ0Q",
+          "name": "Jungo Kasai"
+        },
+        {
+          "id": "SEM3RjlBN0NHR0I",
+          "name": "Hannaneh Hajishirzi"
+        }
+      ],
+      "concepts": [
+        "Computer science",
+        "Natural language processing",
+        "Question answering",
+        "Artificial intelligence",
+        "Information retrieval",
+        "Resource (disambiguation)",
+        "Machine translation",
+        "Parallel corpora",
+        "Training set",
+        "Language model",
+        "Computer network"
+      ],
+      "doi": "10.48550/arxiv.2107.11976",
+      "in_original_top_results": true,
+      "key": "doi:10.48550/arxiv.2107.11976",
+      "rank": 10,
+      "retrieved_via": [
+        {
+          "api_rank": 10,
+          "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+          "graph_evidence": null,
+          "keyword": "dense passage retrieval",
+          "kind": "original",
+          "rrf_contribution": 0.014285714286,
+          "weight": 1.0
+        }
+      ],
+      "score": 0.014285714286,
+      "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval",
+      "topics": [
+        "Topic Modeling",
+        "Expert finding and Q&A systems",
+        "Natural Language Processing Techniques"
+      ],
+      "url": "https://doi.org/10.48550/arxiv.2107.11976",
+      "year": 2021
+    }
+  ],
+  "errors": [],
+  "metrics": {
+    "baseline_count": 10,
+    "extra_candidates_vs_original_top_results": 0,
+    "new_in_enhanced_top_k": 0,
+    "planned_searches": 1,
+    "successful_searches": 1,
+    "unique_candidates": 10
+  },
+  "plan": {
+    "expansion_policy": "original_only_to_preserve_extra_query_terms",
+    "match_type": "contained_phrase",
+    "matched_topic": {
+      "depth": 2,
+      "id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+      "label": "passage retrieval"
+    },
+    "query": "dense passage retrieval",
+    "searches": [
+      {
+        "evidence": null,
+        "keyword": "dense passage retrieval",
+        "kind": "original",
+        "weight": 1.0
+      }
+    ]
+  },
+  "ranking": {
+    "formula": "sum(weight / (rrf_k + api_rank))",
+    "method": "weighted reciprocal rank fusion",
+    "rrf_k": 60,
+    "top_k": 10
+  },
+  "requests": [
+    {
+      "cache_key": "4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192",
+      "keyword": "dense passage retrieval",
+      "reported_total": 1015,
+      "returned": 10,
+      "status": "ok"
+    }
+  ],
+  "schema_version": 1,
+  "status": "ok"
+}

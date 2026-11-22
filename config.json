@@ -1,0 +1,24 @@
+{
+  "project": "ScholarGraph: explainable knowledge-graph-enhanced academic search",
+  "cso_version": "3.5",
+  "source_sha256": "5b16a3902e90b704bc90536034665022b2b3d074c7bf3fbf4291e5d6cc0aae20",
+  "root_topic": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+  "seed_topics": [
+    "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+    "https://cso.kmi.open.ac.uk/topics/query_expansion",
+    "https://cso.kmi.open.ac.uk/topics/semantic_search",
+    "https://cso.kmi.open.ac.uk/topics/search_engines"
+  ],
+  "scope_depth": 3,
+  "max_expansions": 3,
+  "page_size": 10,
+  "top_k": 10,
+  "rrf_k": 60,
+  "original_weight": 1.0,
+  "equivalent_weight": 0.9,
+  "narrower_weight": 0.65,
+  "timeout_seconds": 25,
+  "retries": 2,
+  "request_interval_seconds": 0.5,
+  "endpoint": "https://acemap.info/api/v1/work/search"
+}
