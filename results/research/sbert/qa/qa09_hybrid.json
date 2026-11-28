@@ -1,0 +1,1125 @@
+{
+  "answer": {
+    "answerable": true,
+    "claims": [
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "We present QuAC, a dataset for Question Answering in Context that contains 14K information-seeking QA dialogs (100K questions in total).",
+            "source_id": "S1"
+          }
+        ],
+        "text": "QuAC is a dataset for Question Answering in Context containing 14K information-seeking QA dialogs with 100K questions in total."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "The dialogs involve two crowd workers: (1) a student who poses a sequence of freeform questions to learn as much as possible about a hidden Wikipedia text, and (2) a teacher who answers the questions by providing short excerpts from the text.",
+            "source_id": "S1"
+          }
+        ],
+        "text": "The dialogs involve two crowd workers: a student who asks freeform questions to learn about a hidden Wikipedia text, and a teacher who answers with short excerpts from the text."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "its questions are often more open-ended, unanswerable, or only meaningful within the dialog context",
+            "source_id": "S1"
+          }
+        ],
+        "text": "QuAC's questions are often more open-ended, unanswerable, or only meaningful within the dialog context."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "We collect the dataset in an interactive setting where two crowd workers play the roles of teacher and student. To encourage natural and diverse questions, we do not follow previous dialogstyle QA datasets that semi-automatically generate questions",
+            "source_id": "S2"
+          }
+        ],
+        "text": "The dataset was collected in an interactive setting where two crowd workers play the roles of teacher and student, without semi-automatically generating questions."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "unlike QA datasets such as SQuAD and CoQA (Reddy et al., 2018), students in do not know the answers to their questions prior to asking them, which lessens the role of string matching and simple paraphrasing in answering their questions.",
+            "source_id": "S2"
+          }
+        ],
+        "text": "Unlike datasets such as SQuAD and CoQA, students in QuAC do not know the answers to their questions prior to asking them, which lessens the role of string matching and simple paraphrasing."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "contains many challenging phenomena unique to dialog, such as coreference to previous questions and answers and open-ended questions that must be answered without repeating previous information",
+            "source_id": "S2"
+          }
+        ],
+        "text": "QuAC contains dialog-specific phenomena such as coreference to previous questions and answers and open-ended questions that must be answered without repeating previous information."
+      }
+    ],
+    "limitations": [
+      "Evidence is limited to the abstract and one full-text passage of the QuAC paper; details of the data collection procedure, annotation guidelines, and evaluation beyond the reported 20 F1 human gap are not covered.",
+      "The full-text passage contains apparent typographical omissions (e.g., 'students in do not know'), so some quoted statements are incomplete in the source text."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "QuAC is a dataset for Question Answering in Context containing 14K information-seeking QA dialogs with 100K questions in total. [S1]\n\nThe dialogs involve two crowd workers: a student who asks freeform questions to learn about a hidden Wikipedia text, and a teacher who answers with short excerpts from the text. [S1]\n\nQuAC's questions are often more open-ended, unanswerable, or only meaningful within the dialog context. [S1]\n\nThe dataset was collected in an interactive setting where two crowd workers play the roles of teacher and student, without semi-automatically generating questions. [S2]\n\nUnlike datasets such as SQuAD and CoQA, students in QuAC do not know the answers to their questions prior to asking them, which lessens the role of string matching and simple paraphrasing. [S2]\n\nQuAC contains dialog-specific phenomena such as coreference to previous questions and answers and open-ended questions that must be answered without repeating previous information. [S2]",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "32a9d4010fa9d4c7b779c80699c297734fe32b8c02322593a913901f6add1679",
+    "latency_ms": 1.48,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 651,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2113,
+      "prompt_tokens": 2241,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2892
+    }
+  },
+  "method": "hybrid",
+  "prompt_version": "grounded-claims-v1",
+  "question": "What makes QuAC a question answering in context dataset?",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "What makes QuAC a question answering in context dataset?",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "what makes quac a question answering in context dataset",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "what makes quac a question answering in context dataset",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 18.93,
+    "method": "hybrid",
+    "query": "What makes QuAC a question answering in context dataset?",
+    "results": [
+      {
+        "abstract": "We present QuAC, a dataset for Question Answering in Context that contains 14K information-seeking QA dialogs (100K questions in total). The dialogs involve two crowd workers: (1) a student who poses a sequence of freeform questions to learn as much as possible about a hidden Wikipedia text, and (2) a teacher who answers the questions by providing short excerpts from the text. QuAC introduces challenges not found in existing machine comprehension datasets: its questions are often more open-ended, unanswerable, or only meaningful within the dialog context, as we show in a detailed qualitative evaluation. We also report results for a number of reference models, including a recently state-ofthe-art reading comprehension architecture extended to model dialog context. Our best model underperforms humans by 20 F1, suggesting that there is signiﬁcant room for future work on this data. Dataset, baseline, and leaderboard available at http://quac.ai.",
+        "authors": [
+          {
+            "id": "SEM3QUM4QjlCN0M",
+            "name": "Eunsol Choi"
+          },
+          {
+            "id": "SEM4NzdFRUNHQzk",
+            "name": "He He"
+          },
+          {
+            "id": "SEM3RjlFREVHOEc",
+            "name": "Mohit Iyyer"
+          },
+          {
+            "id": "SEM3QUc5N0M5RDg",
+            "name": "Mark Yatskar"
+          },
+          {
+            "id": "SEM3OUNERUJBQkQ",
+            "name": "Wen-tau Yih"
+          },
+          {
+            "id": "SEM4NzlHRzk4Q0U",
+            "name": "Yejin Choi"
+          },
+          {
+            "id": "SEM3OUM5Q0NFRjk",
+            "name": "Percy Liang"
+          },
+          {
+            "id": "SEM3REVHOEdCNzg",
+            "name": "Luke Zettlemoyer"
+          }
+        ],
+        "cited_by_count": 691,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/d18-1241",
+        "fulltext_pages": 11,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4Q0Q5OTg",
+            "name": "Allen Institute for Artificial Intelligence"
+          },
+          {
+            "id": "UDk3OEJCRkU3OA",
+            "name": "University of Washington"
+          },
+          {
+            "id": "UEdFNzhGNzdC",
+            "name": "Stanford University"
+          },
+          {
+            "id": "UDlCRDdBQzc3",
+            "name": "University of Massachusetts Amherst"
+          }
+        ],
+        "key": "p_c8eab2b8c69adf311110",
+        "paper_id": "p_c8eab2b8c69adf311110",
+        "publication_date": "2018-01-01",
+        "rank": 1,
+        "score": 1.0,
+        "scores": {
+          "bm25": 21.26371,
+          "dense_cosine": 0.723228,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03278689
+        },
+        "title": "QuAC: Question Answering in Context",
+        "url": "https://doi.org/10.18653/v1/d18-1241",
+        "year": 2018
+      },
+      {
+        "abstract": "Question Answering and Question Generation are well-researched problems in the field of Natural Language Processing and Information Retrieval. This paper aims to demonstrate the use of novel transformer-based models like BERT, AIBERT, and DistilBERT for Question Answering System and the t5 model for Question Generation. The Question Generation task is integrated with the Question Answering System to suggest relevant questions from the input context using the transfer learning-based model. The question generation model generates questions from the context input by the user and uses different models like DistilBERT, RoBERTa for getting answers from the context. Suggested questions are ranked using BM25 scores to show the most relevant question-answer pairs on the top. The input context can be given as PDF or image(extract texts from image).",
+        "authors": [
+          {
+            "id": "SEM3OTdDN0FENzg",
+            "name": "Vijay Kumari"
+          },
+          {
+            "id": "SEM3REFDOEJCRTg",
+            "name": "Srishti Keshari"
+          },
+          {
+            "id": "SEM3QkRCOEJDQkc",
+            "name": "Yashvardhan Sharma"
+          },
+          {
+            "id": "SEM3N0dCOTlERUQ",
+            "name": "Lavika Goel"
+          }
+        ],
+        "cited_by_count": 14,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/confluence52989.2022.9734207",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEVCRUdEREJD",
+            "name": "Birla Institute of Technology and Science, Pilani"
+          },
+          {
+            "id": "UEZBOTdDR0FD",
+            "name": "Malaviya National Institute of Technology Jaipur"
+          }
+        ],
+        "key": "p_eb1f8d1facdec5797c6d",
+        "paper_id": "p_eb1f8d1facdec5797c6d",
+        "publication_date": "2022-01-27",
+        "rank": 2,
+        "score": 0.9326564,
+        "scores": {
+          "bm25": 9.3196,
+          "dense_cosine": 0.632238,
+          "graph": 0.0,
+          "hybrid_rrf": 0.0305789
+        },
+        "title": "Context-Based Question Answering System with Suggested Questions",
+        "url": "https://doi.org/10.1109/confluence52989.2022.9734207",
+        "year": 2022
+      },
+      {
+        "abstract": "Current visual question answering datasets do not consider the rich semantic information conveyed by text within an image. In this work, we present a new dataset, ST-VQA, that aims to highlight the importance of exploiting high-level semantic information present in images as textual cues in the Visual Question Answering process. We use this dataset to define a series of tasks of increasing difficulty for which reading the scene text in the context provided by the visual information is necessary to reason and generate an appropriate answer. We propose a new evaluation metric for these tasks to account both for reasoning errors as well as shortcomings of the text recognition module. In addition we put forward a series of baseline methods, which provide further insight to the newly released dataset, and set the scene for further research.",
+        "authors": [
+          {
+            "id": "SEM3OEc3RjhHQkI",
+            "name": "Ali Furkan Biten"
+          },
+          {
+            "id": "SEM3RERBOEI4REQ",
+            "name": "Rubèn Tito"
+          },
+          {
+            "id": "SEM3RUc5QzdFRkE",
+            "name": "Andrés Mafla"
+          },
+          {
+            "id": "SEM3N0ZDRDlFQjc",
+            "name": "Lluís Gómez"
+          },
+          {
+            "id": "SEM3OURFODdCRUI",
+            "name": "Marçal Rusiñol"
+          },
+          {
+            "id": "SEM3Q0E4ODlBN0U",
+            "name": "C. V. Jawahar"
+          },
+          {
+            "id": "SEM3N0E3QkVBOUc",
+            "name": "Ernest Valveny"
+          },
+          {
+            "id": "SEM3OUdBRUNFOUE",
+            "name": "Dìmosthenis Karatzas"
+          }
+        ],
+        "cited_by_count": 236,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/scene_text",
+            "confidence": 0.95,
+            "evidence": "scene text",
+            "label": "scene text",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/text_recognition",
+            "confidence": 0.85,
+            "evidence": "text recognition",
+            "label": "text recognition",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/iccv.2019.00439",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEE4QTg4QkVBOUI",
+            "name": "Artifex University"
+          },
+          {
+            "id": "UERDOEY4RkY3",
+            "name": "Indian Institute of Technology Hyderabad"
+          }
+        ],
+        "key": "p_45fdd696a25900819e74",
+        "paper_id": "p_45fdd696a25900819e74",
+        "publication_date": "2019-10-01",
+        "rank": 3,
+        "score": 0.92509191,
+        "scores": {
+          "bm25": 10.415368,
+          "dense_cosine": 0.57044,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03033088
+        },
+        "title": "Scene Text Visual Question Answering",
+        "url": "https://doi.org/10.1109/iccv.2019.00439",
+        "year": 2019
+      },
+      {
+        "abstract": "In this paper, we propose a new paradigm for the task of entity-relation extraction. We cast the task as a multi-turn question answering problem, i.e., the extraction of entities and elations is transformed to the task of identifying answer spans from the context. This multi-turn QA formalization comes with several key advantages: firstly, the question query encodes important information for the entity/relation class we want to identify; secondly, QA provides a natural way of jointly modeling entity and relation; and thirdly, it allows us to exploit the well developed machine reading comprehension (MRC) models. Experiments on the ACE and the CoNLL04 corpora demonstrate that the proposed paradigm significantly outperforms previous best models. We are able to obtain the state-of-the-art results on all of the ACE04, ACE05 and CoNLL04 datasets, increasing the SOTA results on the three datasets to 49.6 (+1.2), 60.3 (+0.7) and 69.2 (+1.4), respectively. Additionally, we construct and will release a newly developed dataset RESUME, which requires multi-step reasoning to construct entity dependencies, as opposed to the single-step dependency extraction in the triplet exaction in previous datasets. The proposed multi-turn QA model also achieves the best performance on the RESUME dataset.",
+        "authors": [
+          {
+            "id": "SEM4NzdEQzhCOEU",
+            "name": "Xiaoya Li"
+          },
+          {
+            "id": "SEM3Q0FBQkU5R0Q",
+            "name": "Fan Yin"
+          },
+          {
+            "id": "SEM3RURFOUZDQjc",
+            "name": "Zijun Sun"
+          },
+          {
+            "id": "SEM4N0FHRkdGQkE",
+            "name": "Xiayu Li"
+          },
+          {
+            "id": "SEM4N0dCREE5RkI",
+            "name": "Arianna Yuan"
+          },
+          {
+            "id": "SEM4N0FHODhCREc",
+            "name": "Duo Chai"
+          },
+          {
+            "id": "SEM3QUJEOURFOEc",
+            "name": "Mingxin Zhou"
+          },
+          {
+            "id": "SEM4NzdFQ0Y3R0c",
+            "name": "Jiwei Li"
+          }
+        ],
+        "cited_by_count": 331,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_extraction",
+            "confidence": 1.0,
+            "evidence": "information extraction",
+            "label": "information extraction",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relation_extraction",
+            "confidence": 0.95,
+            "evidence": "relation extraction",
+            "label": "relation extraction",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/p19-1129",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEVGR0ZGQUVG",
+            "name": "Renmin University of China"
+          },
+          {
+            "id": "UDk3OUE4Q0U3",
+            "name": "Peking University"
+          },
+          {
+            "id": "UEdFNzhGNzdC",
+            "name": "Stanford University"
+          },
+          {
+            "id": "UEI5ODc4Q0RDRkE",
+            "name": "Laboratoire d'Informatique de Paris-Nord"
+          }
+        ],
+        "key": "p_6ea04540feae19b487c5",
+        "paper_id": "p_6ea04540feae19b487c5",
+        "publication_date": "2019-01-01",
+        "rank": 4,
+        "score": 0.80486111,
+        "scores": {
+          "bm25": 8.782828,
+          "dense_cosine": 0.534156,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02638889
+        },
+        "title": "Entity-Relation Extraction as Multi-Turn Question Answering",
+        "url": "https://doi.org/10.18653/v1/p19-1129",
+        "year": 2019
+      },
+      {
+        "abstract": "The tremendous advancements in deep learning techniques have empowered question answering(QA) systems with the capability of dealing with various tasks. Many commercial QA systems, such as Siri, Google Home, and Alexa, have been deployed to assist people in different daily activities. However, modern QA systems are often designed to deal with different topics and task formats, which makes both the test collection and labeling tasks difficult and thus threats their quality.",
+        "authors": [
+          {
+            "id": "SEM4N0c3ODlFQzg",
+            "name": "Zixi Liu"
+          },
+          {
+            "id": "SEM3QkFHRjhFQ0Y",
+            "name": "Yang Feng"
+          },
+          {
+            "id": "SEM3Q0VERjdHRkU",
+            "name": "Yining Yin"
+          },
+          {
+            "id": "SEM3OEc3REZGRDg",
+            "name": "Jingyu Sun"
+          },
+          {
+            "id": "SEM4NzdCOTlHQUM",
+            "name": "Zhenyu Chen"
+          },
+          {
+            "id": "SEM4NzdBQThCNzc",
+            "name": "Baowen Xu"
+          }
+        ],
+        "cited_by_count": 13,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.95,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/test_collection",
+            "confidence": 0.85,
+            "evidence": "test collection",
+            "label": "test collection",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1145/3551349.3556929",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEZGOEVEREc4Qw",
+            "name": "Nanjing University"
+          }
+        ],
+        "key": "p_75436eab36b72c709e8b",
+        "paper_id": "p_75436eab36b72c709e8b",
+        "publication_date": "2022-10-10",
+        "rank": 5,
+        "score": 0.79036545,
+        "scores": {
+          "bm25": 8.971993,
+          "dense_cosine": 0.530152,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02591362
+        },
+        "title": "QATest: A Uniform Fuzzing Framework for Question Answering Systems",
+        "url": "https://doi.org/10.1145/3551349.3556929",
+        "year": 2022
+      },
+      {
+        "abstract": "Visual Question Answering (VQA) has attracted much attention in both computer vision and natural language processing communities, not least because it offers insight into the relationships between two important sources of information. Current datasets, and the models built upon them, have focused on questions which are answerable by direct analysis of the question and image alone. The set of such questions that require no external information to answer is interesting, but very limited. It excludes questions which require common sense, or basic factual knowledge to answer, for example. Here we introduce FVQA (Fact-based VQA), a VQA dataset which requires, and supports, much deeper reasoning. FVQA primarily contains questions that require external information to answer. We thus extend a conventional visual question answering dataset, which contains image-question-answer triplets, through additional image-question-answer-supporting fact tuples. Each supporting-fact is represented as a structural triplet, such as <monospace xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">&lt; Cat,CapableOf,ClimbingTrees&gt;</monospace> . We evaluate several baseline models on the FVQA dataset, and describe a novel model which is capable of reasoning about an image on the basis of supporting-facts.",
+        "authors": [
+          {
+            "id": "SEM4NzdBR0Q3R0U",
+            "name": "Peng Wang"
+          },
+          {
+            "id": "SEM3RDdHQ0ZHREc",
+            "name": "Qi Wu"
+          },
+          {
+            "id": "SEM3N0Q5R0JGREc",
+            "name": "Chunhua Shen"
+          },
+          {
+            "id": "SEM3RjlDOTc4REQ",
+            "name": "Anthony Dick"
+          },
+          {
+            "id": "SEM3OUY3OUI5RkU",
+            "name": "Anton van den Hengel"
+          }
+        ],
+        "cited_by_count": 449,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1109/tpami.2017.2754246",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhFOEJDNzdC",
+            "name": "Northwestern Polytechnical University"
+          },
+          {
+            "id": "UENERjhFRjg",
+            "name": "The University of Adelaide"
+          }
+        ],
+        "key": "p_4d5da221b173c7f39627",
+        "paper_id": "p_4d5da221b173c7f39627",
+        "publication_date": "2017-09-19",
+        "rank": 6,
+        "score": 0.7456768,
+        "scores": {
+          "bm25": 7.811736,
+          "dense_cosine": 0.538851,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02444842
+        },
+        "title": "FVQA: Fact-Based Visual Question Answering",
+        "url": "https://doi.org/10.1109/tpami.2017.2754246",
+        "year": 2017
+      },
+      {
+        "abstract": "We propose the task of free-form and open-ended Visual Question Answering (VQA). Given an image and a natural language question about the image, the task is to provide an accurate natural language answer. Mirroring real-world scenarios, such as helping the visually impaired, both the questions and answers are open-ended. Visual questions selectively target different areas of an image, including background details and underlying context. As a result, a system that succeeds at VQA typically needs a more detailed understanding of the image and complex reasoning than a system producing generic image captions. Moreover, VQA is amenable to automatic evaluation, since many open-ended answers contain only a few words or a closed set of answers that can be provided in a multiple-choice format. We provide a dataset containing ~0.25M images, ~0.76M questions, and ~10M answers (www.visualqa.org), and discuss the information it provides. Numerous baselines for VQA are provided and compared with human performance.",
+        "authors": [
+          {
+            "id": "SEM3QUI4Q0VEQTg",
+            "name": "Stanislaw Antol"
+          },
+          {
+            "id": "SEM3REFHRDc5QTg",
+            "name": "Aishwarya Agrawal"
+          },
+          {
+            "id": "SEM4Nzg3Q0NFRUM",
+            "name": "Jiasen Lu"
+          },
+          {
+            "id": "SEM3QkQ5QUM3R0Y",
+            "name": "Margaret Mitchell"
+          },
+          {
+            "id": "SEM3OEI3QUNFQzk",
+            "name": "Dhruv Batra"
+          },
+          {
+            "id": "SEM3Q0ZCQzdDQkc",
+            "name": "C. Lawrence Zitnick"
+          },
+          {
+            "id": "SEM3QzdBQjlBQkE",
+            "name": "Devi Parikh"
+          }
+        ],
+        "cited_by_count": 3997,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1109/iccv.2015.279",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEZDRzdBRkVHQw",
+            "name": "Virginia Tech"
+          },
+          {
+            "id": "UDg5Rzc5N0Q5Q0E",
+            "name": "Microsoft (United States)"
+          },
+          {
+            "id": "UDhBN0U3OEJCQg",
+            "name": "Georgia Institute of Technology"
+          },
+          {
+            "id": "UEI5ODc3R0dBQUQ",
+            "name": "Menlo School"
+          },
+          {
+            "id": "UEI5ODc4OEJCQkI",
+            "name": "Meta (United States)"
+          }
+        ],
+        "key": "p_d7b662a9289bda93efc9",
+        "paper_id": "p_d7b662a9289bda93efc9",
+        "publication_date": "2015-12-01",
+        "rank": 7,
+        "score": 0.73551655,
+        "scores": {
+          "bm25": 8.741065,
+          "dense_cosine": 0.514233,
+          "graph": 0.0,
+          "hybrid_rrf": 0.0241153
+        },
+        "title": "VQA: Visual Question Answering",
+        "url": "https://doi.org/10.1109/iccv.2015.279",
+        "year": 2015
+      },
+      {
+        "abstract": "Existing question answering (QA) datasets fail to train QA systems to perform complex reasoning and provide explanations for answers. We introduce HOTPOT QA, a new dataset with 113k Wikipedia-based question-answer pairs with four key features: (1) the questions require ﬁnding and reasoning over multiple supporting documents to answer; (2) the questions are diverse and not constrained to any pre-existing knowledge bases or knowledge schemas; (3) we provide sentence-level supporting facts required for reasoning, allowing QA systems to reason with strong supervision and explain the predictions; (4) we offer a new type of factoid comparison questions to test QA systems’ ability to extract relevant facts and perform necessary comparison. We show that H OTPOT QA is challenging for the latest QA systems, and the supporting facts enable models to improve performance and make explainable predictions.",
+        "authors": [
+          {
+            "id": "SEM3QzdBN0FFRUM",
+            "name": "Zhilin Yang"
+          },
+          {
+            "id": "SEM4NzhERjk5RUM",
+            "name": "Peng Qi"
+          },
+          {
+            "id": "SEM3OEI4OUFGQ0E",
+            "name": "Saizheng Zhang"
+          },
+          {
+            "id": "SEM3RkQ4R0Y5RDk",
+            "name": "Yoshua Bengio"
+          },
+          {
+            "id": "SEM3QzhEOEVBQkI",
+            "name": "William W. Cohen"
+          },
+          {
+            "id": "SEM3RThHRkFHR0Y",
+            "name": "Ruslan Salakhutdinov"
+          },
+          {
+            "id": "SEM3QkQ3N0Q3RUQ",
+            "name": "Christopher D. Manning"
+          }
+        ],
+        "cited_by_count": 1348,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/d18-1259",
+        "fulltext_pages": 12,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4Q0NDRjk",
+            "name": "Centre Universitaire de Mila"
+          },
+          {
+            "id": "UEdFNzhGNzdC",
+            "name": "Stanford University"
+          },
+          {
+            "id": "UEVCR0VBOEFH",
+            "name": "Carnegie Mellon University"
+          },
+          {
+            "id": "UEU3R0E4R0RE",
+            "name": "Université de Montréal"
+          },
+          {
+            "id": "UDg5RzhCOUM4Q0Y",
+            "name": "Google (United States)"
+          }
+        ],
+        "key": "p_cb25cd963f181df44ee3",
+        "paper_id": "p_cb25cd963f181df44ee3",
+        "publication_date": "2018-01-01",
+        "rank": 8,
+        "score": 0.72619048,
+        "scores": {
+          "bm25": 8.092409,
+          "dense_cosine": 0.516997,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02380952
+        },
+        "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+        "url": "https://doi.org/10.18653/v1/d18-1259",
+        "year": 2018
+      },
+      {
+        "abstract": "Question answering system is a natural language processing (NLP) task that is very important when it comes to search useful information on websites or large documents. Many language models have been evolved to provide language processing capabilities in various languages. The mBERT is the popular model used to deal with multilingual datasets throughout the world. The research focus was centric to the high resource languages such as English, Hindi, etc. due to the availability of the dataset and many other local languages are overlooked for sentiment analysis. In the present research, a question answering system is focused with Indic Bidirectional Encoder Representations from Transformers (BERT). The performance of Indic BERT with mBERT was analyzed along with the equivalent models.",
+        "authors": [
+          {
+            "id": "SEM3QUVGRkdFOUE",
+            "name": "Bineet Kumar Jha"
+          },
+          {
+            "id": "SEM3OUU4ODg3OUI",
+            "name": "Chandra Mouli Venkata Srinivas Akana"
+          },
+          {
+            "id": "SEM4NzhGRkREOUQ",
+            "name": "R. Anand"
+          }
+        ],
+        "cited_by_count": 7,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/iccmc51019.2021.9418387",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4N0JDRUE",
+            "name": "CMR University"
+          }
+        ],
+        "key": "p_3e2d0a56f9f91989a3c3",
+        "paper_id": "p_3e2d0a56f9f91989a3c3",
+        "publication_date": "2021-04-08",
+        "rank": 9,
+        "score": 0.71381223,
+        "scores": {
+          "bm25": 7.341429,
+          "dense_cosine": 0.540769,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02340368
+        },
+        "title": "Question Answering System with Indic multilingual-BERT",
+        "url": "https://doi.org/10.1109/iccmc51019.2021.9418387",
+        "year": 2021
+      },
+      {
+        "abstract": "This project proposes a simple and smart question answering system using Named Entity Recognition (NER) and Bidirectional Encoder Representations from Transformers (BERT) for communication purposes. Communication is a major factor that eases our day-to-day work. In this smart Question answering system, the system will create a customized dataset for the user based on the answers given by the user. Using NER, only the selective answers are taken, i.e., the most important answers, and then updated in the dataset. Based on that dataset, if a person then asks the system a question, the system will use BERT and CDQA (closed domain question answering) to fetch the best answer for the question asked. The resulting system will be an interactive one.",
+        "authors": [
+          {
+            "id": "SEM3Rzg3RkdFQzg",
+            "name": "Shreya Acharya"
+          },
+          {
+            "id": "SEM4N0dDQkFERTk",
+            "name": "K. Sornalakshmi"
+          },
+          {
+            "id": "SEM4N0c5Q0Y4N0U",
+            "name": "Bidisha Paul"
+          },
+          {
+            "id": "SEM4ODlGN0M5QkU",
+            "name": "Anshul Singh"
+          }
+        ],
+        "cited_by_count": 6,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/named_entity",
+            "confidence": 0.85,
+            "evidence": "named entity",
+            "label": "named entity",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/named_entity_recognition",
+            "confidence": 1.0,
+            "evidence": "named entity recognition",
+            "label": "named entity recognition",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/icosec54921.2022.9952050",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhCQzlGRDc4Rg",
+            "name": "SRM Institute of Science and Technology"
+          }
+        ],
+        "key": "p_688e79e6042460f178db",
+        "paper_id": "p_688e79e6042460f178db",
+        "publication_date": "2022-10-20",
+        "rank": 10,
+        "score": 0.69989801,
+        "scores": {
+          "bm25": 8.735296,
+          "dense_cosine": 0.50397,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02294748
+        },
+        "title": "Question Answering System using NLP and BERT",
+        "url": "https://doi.org/10.1109/icosec54921.2022.9952050",
+        "year": 2022
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 954,
+      "char_start": 0,
+      "chunk_id": "c_507a9d2b705e259babaf",
+      "citation_id": "S1",
+      "doi": "10.18653/v1/d18-1241",
+      "page": 1,
+      "paper_id": "p_c8eab2b8c69adf311110",
+      "score": 0.747907,
+      "source_file": "data/research/fulltext/D18-1241.pdf",
+      "source_sha256": "18c28ab6f048ff80e852b1f412f050e347276a1d940bf459d31d65e64396131b",
+      "source_type": "abstract",
+      "text": "We present QuAC, a dataset for Question Answering in Context that contains 14K information-seeking QA dialogs (100K questions in total). The dialogs involve two crowd workers: (1) a student who poses a sequence of freeform questions to learn as much as possible about a hidden Wikipedia text, and (2) a teacher who answers the questions by providing short excerpts from the text. QuAC introduces challenges not found in existing machine comprehension datasets: its questions are often more open-ended, unanswerable, or only meaningful within the dialog context, as we show in a detailed qualitative evaluation. We also report results for a number of reference models, including a recently state-ofthe-art reading comprehension architecture extended to model dialog context. Our best model underperforms humans by 20 F1, suggesting that there is signiﬁcant room for future work on this data. Dataset, baseline, and leaderboard available at http://quac.ai.",
+      "text_sha256": "88ab08b3ac222481556b59b1a205d6b0c622a1fd0ba1fe60c63e65d5410b5378",
+      "title": "QuAC: Question Answering in Context",
+      "url": "https://doi.org/10.18653/v1/d18-1241",
+      "year": 2018
+    },
+    {
+      "char_end": 1507,
+      "char_start": 512,
+      "chunk_id": "c_c1b6b32f7698db0c4ecb",
+      "citation_id": "S2",
+      "doi": "10.18653/v1/d18-1241",
+      "page": 2,
+      "paper_id": "p_c8eab2b8c69adf311110",
+      "score": 0.739285,
+      "source_file": "data/research/fulltext/D18-1241.pdf",
+      "source_sha256": "18c28ab6f048ff80e852b1f412f050e347276a1d940bf459d31d65e64396131b",
+      "source_type": "fulltext",
+      "text": "Comparison of the QUAC dataset to other question answering datasets. tion”), which makes the dialogs more productive. We collect the dataset in an interactive setting where two crowd workers play the roles of teacher and student. To encourage natural and diverse questions, we do not follow previous dialogstyle QA datasets that semi-automatically generate questions (Talmor and Berant, 2018; Saha et al., 2018). Furthermore, unlike QA datasets such as SQuAD and CoQA (Reddy et al., 2018), students in do not know the answers to their questions prior to asking them, which lessens the role of string matching and simple paraphrasing in answering their questions. This property makes similar to datasets that contain real user queries on search engines (Nguyen et al., 2016). contains many challenging phenomena unique to dialog, such as coreference to previous questions and answers and open-ended questions that must be answered without repeating previous information (Section 3). Additionally,",
+      "text_sha256": "47d10779b53207fe4d8402ca89493fba776181c0198e14e496ed3adfb8ac23f5",
+      "title": "QuAC: Question Answering in Context",
+      "url": "https://doi.org/10.18653/v1/d18-1241",
+      "year": 2018
+    },
+    {
+      "char_end": 850,
+      "char_start": 0,
+      "chunk_id": "c_886dccddd2f9bea22b12",
+      "citation_id": "S3",
+      "doi": "10.1109/confluence52989.2022.9734207",
+      "page": null,
+      "paper_id": "p_eb1f8d1facdec5797c6d",
+      "score": 0.567568,
+      "source_file": "data/intent_cache/b989faa2fa105971e6d1392c1bb05b9f2d60babc782cc092d6d81b46f62747e9.json",
+      "source_sha256": "e76d12d0d8b4662f880203b650130ab5b4f2e3db00af8e62100ea597269bc070",
+      "source_type": "abstract",
+      "text": "Question Answering and Question Generation are well-researched problems in the field of Natural Language Processing and Information Retrieval. This paper aims to demonstrate the use of novel transformer-based models like BERT, AIBERT, and DistilBERT for Question Answering System and the t5 model for Question Generation. The Question Generation task is integrated with the Question Answering System to suggest relevant questions from the input context using the transfer learning-based model. The question generation model generates questions from the context input by the user and uses different models like DistilBERT, RoBERTa for getting answers from the context. Suggested questions are ranked using BM25 scores to show the most relevant question-answer pairs on the top. The input context can be given as PDF or image(extract texts from image).",
+      "text_sha256": "a6a68d7ea70877f3e1370d1a8fa54570dd666b4708f1585c2a067aed813c5da8",
+      "title": "Context-Based Question Answering System with Suggested Questions",
+      "url": "https://doi.org/10.1109/confluence52989.2022.9734207",
+      "year": 2022
+    },
+    {
+      "char_end": 1339,
+      "char_start": 816,
+      "chunk_id": "c_9e97d7157be6794be299",
+      "citation_id": "S4",
+      "doi": "10.1109/tpami.2017.2754246",
+      "page": null,
+      "paper_id": "p_4d5da221b173c7f39627",
+      "score": 0.55217,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "question answering dataset, which contains image-question-answer triplets, through additional image-question-answer-supporting fact tuples. Each supporting-fact is represented as a structural triplet, such as <monospace xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">&lt; Cat,CapableOf,ClimbingTrees&gt;</monospace> . We evaluate several baseline models on the FVQA dataset, and describe a novel model which is capable of reasoning about an image on the basis of supporting-facts.",
+      "text_sha256": "957d95bf0cab2fb4e99837311f1d43f32ca255e20f1de7203f0dca7a210bbfb2",
+      "title": "FVQA: Fact-Based Visual Question Answering",
+      "url": "https://doi.org/10.1109/tpami.2017.2754246",
+      "year": 2017
+    },
+    {
+      "char_end": 847,
+      "char_start": 0,
+      "chunk_id": "c_656af7b87ea9eb1af4df",
+      "citation_id": "S5",
+      "doi": "10.1109/iccv.2019.00439",
+      "page": null,
+      "paper_id": "p_45fdd696a25900819e74",
+      "score": 0.533227,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "Current visual question answering datasets do not consider the rich semantic information conveyed by text within an image. In this work, we present a new dataset, ST-VQA, that aims to highlight the importance of exploiting high-level semantic information present in images as textual cues in the Visual Question Answering process. We use this dataset to define a series of tasks of increasing difficulty for which reading the scene text in the context provided by the visual information is necessary to reason and generate an appropriate answer. We propose a new evaluation metric for these tasks to account both for reasoning errors as well as shortcomings of the text recognition module. In addition we put forward a series of baseline methods, which provide further insight to the newly released dataset, and set the scene for further research.",
+      "text_sha256": "6d1cbdf4307a272c6bda03a720365cba395d404d464c7a601a33e835cf7e9a23",
+      "title": "Scene Text Visual Question Answering",
+      "url": "https://doi.org/10.1109/iccv.2019.00439",
+      "year": 2019
+    },
+    {
+      "char_end": 945,
+      "char_start": 0,
+      "chunk_id": "c_d13f641ab636be0c2944",
+      "citation_id": "S6",
+      "doi": "10.18653/v1/d18-1259",
+      "page": 2,
+      "paper_id": "p_cb25cd963f181df44ee3",
+      "score": 0.529988,
+      "source_file": "data/research/fulltext/D18-1259.pdf",
+      "source_sha256": "4ac04d526dfdf4a2549e4a7fcebe0c55a8ff0071b61ea53615e49c3a778f907c",
+      "source_type": "fulltext",
+      "text": "2370 over multiple paragraphs). Second, existing datasets that target multi-hop reasoning, such as QAngaroo (Welbl et al., 2018) and COMPLEX WEBQUESTIONS (Talmor and Berant, 2018), are constructed using existing knowledge bases (KBs). As a result, these datasets are constrained by the schema of the KBs they use, and therefore the diversity of questions and answers is inherently limited. Third, all of the above datasets only provide distant supervision; i.e., the systems only know what the answer is, but do not know what supporting facts lead to it. This makes it difﬁcult for models to learn about the underlying reasoning process, as well as to make explainable predictions. To address the above challenges, we aim at creating a QA dataset that requires reasoning over multiple documents, and does so in natural language, without constraining itself to an existing knowledge base or knowledge schema. We also want it to provide the system",
+      "text_sha256": "1fd53c3abc0b6ed187dedf014a5de5ed6054cf0c704eb3e069602ea7b72cea80",
+      "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+      "url": "https://doi.org/10.18653/v1/d18-1259",
+      "year": 2018
+    },
+    {
+      "char_end": 3174,
+      "char_start": 2288,
+      "chunk_id": "c_10113ed40581f7263f4a",
+      "citation_id": "S7",
+      "doi": "10.18653/v1/d18-1259",
+      "page": 2,
+      "paper_id": "p_cb25cd963f181df44ee3",
+      "score": 0.524046,
+      "source_file": "data/research/fulltext/D18-1259.pdf",
+      "source_sha256": "4ac04d526dfdf4a2549e4a7fcebe0c55a8ff0071b61ea53615e49c3a778f907c",
+      "source_type": "fulltext",
+      "text": "name comes from the ﬁrst three authors’ arriving at the main idea during a discussion at a hot pot restaurant. 2 Data Collection The main goal of our work is to collect a diverse and explainable question answering dataset that requires multi-hop reasoning. One way to do so is to deﬁne reasoning chains based on a knowledge base (Welbl et al., 2018; Talmor and Berant, 2018). However, the resulting datasets are limited by the incompleteness of entity relations and the lack of diversity in the question types. Instead, in this work, we focus on text-based question answering in order to diversify the questions and answers. The overall setting is that given some context paragraphs (e.g., a few paragraphs, or the entire Web) and a question, a QA system answers the question by extracting a span of text from the context, similar to Rajpurkar et al. (2016). We additionally ensure that",
+      "text_sha256": "36d8f997395a7017d5158143bef38fd38e0708b2e6c34294d55b20223c77c18e",
+      "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+      "url": "https://doi.org/10.18653/v1/d18-1259",
+      "year": 2018
+    },
+    {
+      "char_end": 477,
+      "char_start": 0,
+      "chunk_id": "c_a2ac684ea715f4949ef6",
+      "citation_id": "S8",
+      "doi": "10.1145/3551349.3556929",
+      "page": null,
+      "paper_id": "p_75436eab36b72c709e8b",
+      "score": 0.500993,
+      "source_file": "data/intent_cache/fb6a6e328d882d2943aa0d050ef0330fe1e93aae4439029980fc0794290e2c83.json",
+      "source_sha256": "d46a6676f6f02673f2b60460a0a48cab56b305cf2406b212a8ceb5801df7396b",
+      "source_type": "abstract",
+      "text": "The tremendous advancements in deep learning techniques have empowered question answering(QA) systems with the capability of dealing with various tasks. Many commercial QA systems, such as Siri, Google Home, and Alexa, have been deployed to assist people in different daily activities. However, modern QA systems are often designed to deal with different topics and task formats, which makes both the test collection and labeling tasks difficult and thus threats their quality.",
+      "text_sha256": "859f4894799fab11c7a1212330c10e49055dd345390aa36b5841d77408730c93",
+      "title": "QATest: A Uniform Fuzzing Framework for Question Answering Systems",
+      "url": "https://doi.org/10.1145/3551349.3556929",
+      "year": 2022
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "generation": {
+    "cache_key": "1528706b255a332ee43369e93e9be56276e5cc5721db1b38d88605ca97a03643",
+    "latency_ms": 1.03,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 358,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2914,
+      "prompt_tokens": 2914,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 3272
+    }
+  },
+  "judgement": {
+    "appropriate_abstention": false,
+    "claim_support": [
+      {
+        "index": 0,
+        "reason": "S7 quote directly states embeddings learned from a small number of questions and passages by a simple dual-encoder framework, matching the claim.",
+        "supported": true
+      },
+      {
+        "index": 1,
+        "reason": "S3 quote explicitly lists the three contributions: cross-batch negatives, denoised hard negatives, and data augmentation.",
+        "supported": true
+      },
+      {
+        "index": 2,
+        "reason": "S1 quote describes STEP 4: using cross-encoder MC to label top-k retrieved passages to build pseudo training data DU, then training dual-encoder on both manually labeled DL and augmented DU. Claim accurately paraphrases this.",
+        "supported": true
+      },
+      {
+        "index": 3,
+        "reason": "S1 quote states cross-batch negative strategy is applied through all steps for training the dual-encoder, supporting the claim.",
+        "supported": true
+      },
+      {
+        "index": 4,
+        "reason": "S7 quote states dense retriever outperforms Lucene-BM25 by 9%-19% absolute in top-20 passage retrieval accuracy across open-domain QA datasets, matching the claim.",
+        "supported": true
+      },
+      {
+        "index": 5,
+        "reason": "S3 quote states RocketQA significantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions, matching the claim.",
+        "supported": true
+      }
+    ],
+    "completeness": 2,
+    "correctness": 2,
+    "reason": "All claims are directly supported by cited passages in context. The answer covers DPR's dual-encoder training, RocketQA's three training improvements (cross-batch negatives, denoised hard negatives, data augmentation) and its cross-encoder labeling pipeline, and appropriately discloses that no head-to-head comparison exists, avoiding claims of universal superiority. This satisfies all requested aspects."
+  }
+}

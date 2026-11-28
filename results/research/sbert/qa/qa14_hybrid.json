@@ -1,0 +1,874 @@
+{
+  "answer": {
+    "answerable": false,
+    "claims": [],
+    "limitations": [
+      "No supplied evidence reports DPR accuracy on any dataset, and none concerns a private unpublished campus dataset.",
+      "The evidence covers unrelated topics (private information retrieval schemes, BM25 vs learned retrieval, GQA visual reasoning, educational question classification, and a recommender system), so no accuracy figure for DPR on an unpublished private dataset can be derived.",
+      "The retrieved evidence is insufficient for a supported answer to this question."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "当前检索到的证据不足以回答该问题。\nNo supplied evidence reports DPR accuracy on any dataset, and none concerns a private unpublished campus dataset.\nThe evidence covers unrelated topics (private information retrieval schemes, BM25 vs learned retrieval, GQA visual reasoning, educational question classification, and a recommender system), so no accuracy figure for DPR on an unpublished private dataset can be derived.\nThe retrieved evidence is insufficient for a supported answer to this question.",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "e706dd036a79c58505623fbd2ff25d983981291eb46960d9426a002cbdeb3713",
+    "latency_ms": 1.24,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 84,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1968,
+      "prompt_tokens": 2096,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2180
+    }
+  },
+  "method": "hybrid",
+  "prompt_version": "grounded-claims-v1",
+  "question": "What exact accuracy will DPR achieve on our private unpublished campus dataset?",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "What exact accuracy will DPR achieve on our private unpublished campus dataset?",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "what exact accuracy will dpr achieve on our private unpublished campus dataset",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "what exact accuracy will dpr achieve on our private unpublished campus dataset",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 20.19,
+    "method": "hybrid",
+    "query": "What exact accuracy will DPR achieve on our private unpublished campus dataset?",
+    "results": [
+      {
+        "abstract": "Publicly accessible databases are an indispensable resource for retrieving up-to-date information. But they also pose a significant risk to the privacy of the user, since a curious database operator can follow the user's queries and infer what the user is after. Indeed, in cases where the users' intentions are to be kept secret, users are often cautious about accessing the database. It can be shown that when accessing a single database, to completely guarantee the privacy of the user, the whole database should be down-loaded; namely n bits should be communicated (where n is the number of bits in the database). In this work, we investigate whether by replicating the database, more efficient solutions to the private retrieval problem can be obtained. We describe schemes that enable a user to access k replicated copies of a database ( k ≥2) and privately retrieve information stored in the database. This means that each individual server (holding a replicated copy of the database) gets no information on the identity of the item retrieved by the user. Our schemes use the replication to gain substantial saving. In particular, we present a two-server scheme with communication complexity O(n 1/3 ).",
+        "authors": [
+          {
+            "id": "SEM3Q0dGQkVGOEU",
+            "name": "Benny Chor"
+          },
+          {
+            "id": "SEM3QUQ4N0JDQkc",
+            "name": "Eyal Kushilevitz"
+          },
+          {
+            "id": "SEM3OEFER0ZGRUU",
+            "name": "Oded Goldreich"
+          },
+          {
+            "id": "SEM4NzhDOEdCOTk",
+            "name": "Madhu Sudan"
+          }
+        ],
+        "cited_by_count": 1606,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1145/293347.293350",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhFQkE3RDk4OA",
+            "name": "Technion – Israel Institute of Technology"
+          },
+          {
+            "id": "UENBR0RCQ0ZD",
+            "name": "Weizmann Institute of Science"
+          },
+          {
+            "id": "UERBR0RENzdF",
+            "name": "Massachusetts Institute of Technology"
+          }
+        ],
+        "key": "p_ba2dfeafda5175be9da2",
+        "paper_id": "p_ba2dfeafda5175be9da2",
+        "publication_date": "1998-11-01",
+        "rank": 1,
+        "score": 1.0,
+        "scores": {
+          "bm25": 9.691387,
+          "dense_cosine": 0.421505,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02964255
+        },
+        "title": "Private information retrieval",
+        "url": "https://doi.org/10.1145/293347.293350",
+        "year": 1998
+      },
+      {
+        "abstract": "We introduce GQA, a new dataset for real-world visual reasoning and compositional question answering, seeking to address key shortcomings of previous VQA datasets. We have developed a strong and robust question engine that leverages Visual Genome scene graph structures to create 22M diverse reasoning questions, which all come with functional programs that represent their semantics. We use the programs to gain tight control over the answer distribution and present a new tunable smoothing technique to mitigate question biases. Accompanying the dataset is a suite of new metrics that evaluate essential qualities such as consistency, grounding and plausibility. A careful analysis is performed for baselines as well as state-of-the-art models, providing fine-grained results for different question types and topologies. Whereas a blind LSTM obtains a mere 42.1%, and strong VQA models achieve 54.1%, human performance tops at 89.3%, offering ample opportunity for new research to explore. We hope GQA will provide an enabling resource for the next generation of models with enhanced robustness, improved consistency, and deeper semantic understanding of vision and language.",
+        "authors": [
+          {
+            "id": "SEM3OUVER0E5QTk",
+            "name": "Drew A. Hudson"
+          },
+          {
+            "id": "SEM3QkQ3N0Q3RUQ",
+            "name": "Christopher D. Manning"
+          }
+        ],
+        "cited_by_count": 1009,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1109/cvpr.2019.00686",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEdFNzhGNzdC",
+            "name": "Stanford University"
+          }
+        ],
+        "key": "p_2ef832167e1b8c639b5c",
+        "paper_id": "p_2ef832167e1b8c639b5c",
+        "publication_date": "2019-06-01",
+        "rank": 2,
+        "score": 0.95746306,
+        "scores": {
+          "bm25": 6.017854,
+          "dense_cosine": 0.4325,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02838164
+        },
+        "title": "GQA: A New Dataset for Real-World Visual Reasoning and Compositional Question Answering",
+        "url": "https://doi.org/10.1109/cvpr.2019.00686",
+        "year": 2019
+      },
+      {
+        "abstract": "This paper presents a study on classifying questions into 10 categories based on cognitive science: verification, disjunction, concept, extent, example, comparison, cause, consequence, procedural, and judgmental. These types are more related and useful for a n educational environment. The source of the question dataset is real questions asked by users on Reddit and Yahoo Answer forums. As far as we know, this study is the first to compare several pre-training models for classifying questions of these types and provide a detailed analysis of the dataset. Specifically, we used BERT for feature extraction followed by classification with Random Forest, and performed fine-tuning on BERT, XLNet, and Roberta. The experimental results show that the model with the fine-tuning pre-trained language model achieved 0.8367 accuracies and 0.8116 F1-score. Moreover, evaluation on top-2 prediction produced by the best model, Roberta, shows significant improvement in accuracy to 0.9496. Detailed error and data analysis show some issues in the dataset, opening the possibility of improving dataset quality.",
+        "authors": [
+          {
+            "id": "SEM3Q0VBN0ZHQjc",
+            "name": "Said Al Faraby"
+          },
+          {
+            "id": "SEM3RDhCRUFHNzk",
+            "name": "Adiwijaya Adiwijaya"
+          },
+          {
+            "id": "SEM3RUc3RDlBQjk",
+            "name": "Ade Romadhony"
+          }
+        ],
+        "cited_by_count": 3,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "confidence": 0.95,
+            "evidence": "question classification",
+            "label": "question classification",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/icic56845.2022.10006957",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEZEOUZHQUVBOQ",
+            "name": "Telkom University"
+          }
+        ],
+        "key": "p_d5eb39cfe11804a53cac",
+        "paper_id": "p_d5eb39cfe11804a53cac",
+        "publication_date": "2022-12-08",
+        "rank": 3,
+        "score": 0.92581822,
+        "scores": {
+          "bm25": 5.406044,
+          "dense_cosine": 0.431786,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02744361
+        },
+        "title": "Educational Question Classification with Pre-trained Language Models",
+        "url": "https://doi.org/10.1109/icic56845.2022.10006957",
+        "year": 2022
+      },
+      {
+        "abstract": "As computer science and information technology are making broad and deep impacts on our daily lives, more and more papers are being submitted to computer science journals and conferences. To help authors decide where they should submit their manuscripts, we present the Content-based Journals & Conferences Recommender System on computer science, as well as its web service at http://www.keaml.cn/prs/. This system recommends suitable journals or conferences with a priority order based on the abstract of a manuscript. To follow the fast development of computer science and technology, a web crawler is employed to continuously update the training set and the learning model. To achieve interactive online response, we propose an efficient hybrid model based on chi-square feature selection and softmax regression. Our test results show that, the system can achieve an accuracy of 61.37% and suggest the best journals or conferences in about 5 s on average.",
+        "authors": [
+          {
+            "id": "SEM4NzdBREVHQ0M",
+            "name": "Donghui Wang"
+          },
+          {
+            "id": "SEM3RURERENCOEE",
+            "name": "Yanchun Liang"
+          },
+          {
+            "id": "SEM3RjlCOUZBN0E",
+            "name": "Dong Xu"
+          },
+          {
+            "id": "SEM3QzlGQThGREc",
+            "name": "Xiaoyue Feng"
+          },
+          {
+            "id": "SEM3N0VHOEJGQkY",
+            "name": "Renchu Guan"
+          }
+        ],
+        "cited_by_count": 352,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "confidence": 1.0,
+            "evidence": "recommender system",
+            "label": "recommender system",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/web_crawler",
+            "confidence": 1.0,
+            "evidence": "web crawler",
+            "label": "web crawler",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1016/j.knosys.2018.05.001",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhHQkJDN0U4RA",
+            "name": "Jilin University"
+          },
+          {
+            "id": "UEVERkFDRDhC",
+            "name": "University of Missouri"
+          }
+        ],
+        "key": "p_7945482ed30fadc2fff2",
+        "paper_id": "p_7945482ed30fadc2fff2",
+        "publication_date": "2018-05-17",
+        "rank": 4,
+        "score": 0.83103898,
+        "scores": {
+          "bm25": 6.59546,
+          "dense_cosine": 0.380446,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02463411
+        },
+        "title": "A content-based recommender system for computer science publications",
+        "url": "https://doi.org/10.1016/j.knosys.2018.05.001",
+        "year": 2018
+      },
+      {
+        "abstract": "Day by day need for a continuous assessment on effectiveness and its accuracy of the recovery algorithm increased. Several sketch-based recovery algorithms exist in the world, but they are not optimal. In the existing work, file structures are applied to enormous databases and data warehouses to acknowledge the recovery process. The process can be sensible and may get affected by quantization blunders. However, the ambiguousness of client models exhibits inappropriate information when using customary picture recovery strategies. So the proposed method, the Sketch-based picture recovery (SBIR) approach, works with recoding and testing. Our methodology utilizes the semantics in inquiry outlines and the top positioned pictures of the essential outcomes. The proposed work applied criticism to find progressively significant information from the sketch-based image. The efficiency of the proposed method is evaluated on QMUL-Shoe dataset and Saavedra dataset. Results show that proposed algorithm improves the accuracy of the sketch-based recovery algorithm.",
+        "authors": [
+          {
+            "id": "SEM3RThCN0JFREU",
+            "name": "Sandeep Kumar"
+          },
+          {
+            "id": "SEM3RUNBQkJHN0E",
+            "name": "Arpit Jain"
+          },
+          {
+            "id": "SEM3RkM4RTdEOUU",
+            "name": "Shilpa Rani"
+          },
+          {
+            "id": "SEM4OEE5Q0dGQUE",
+            "name": "Deepika Ghai"
+          },
+          {
+            "id": "SEM3Q0NBN0U3ODg",
+            "name": "Swathi Achampeta"
+          },
+          {
+            "id": "SEM4N0Y5R0dHR0c",
+            "name": "P. Raja"
+          }
+        ],
+        "cited_by_count": 56,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 0.95,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/smart52563.2021.9676245",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEZFQ0dCQkJERw",
+            "name": "Koneru Lakshmaiah Education Foundation"
+          },
+          {
+            "id": "UDhBQkU3Q0NCRA",
+            "name": "Teerthanker Mahaveer University"
+          },
+          {
+            "id": "UEJCNzdDRUE4REc",
+            "name": "KLS Gogte Institute of Technology"
+          },
+          {
+            "id": "UDg4N0FENzhDRQ",
+            "name": "Lovely Professional University"
+          }
+        ],
+        "key": "p_b719b27726d45c4d2b52",
+        "paper_id": "p_b719b27726d45c4d2b52",
+        "publication_date": "2021-12-10",
+        "rank": 5,
+        "score": 0.82257033,
+        "scores": {
+          "bm25": 5.789946,
+          "dense_cosine": 0.384495,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02438308
+        },
+        "title": "Enhanced SBIR based Re-Ranking and Relevance Feedback",
+        "url": "https://doi.org/10.1109/smart52563.2021.9676245",
+        "year": 2021
+      },
+      {
+        "abstract": "Current query expansion models use pseudo-relevance feedback to improve first-pass retrieval effectiveness; however, this fails when the initial results are not relevant. Instead of building a language model from retrieved results, we propose Generative Relevance Feedback (GRF) that builds probabilistic feedback models from long-form text generated from Large Language Models. We study the effective methods for generating text by varying the zero-shot generation subtasks: queries, entities, facts, news articles, documents, and essays. We evaluate GRF on document retrieval benchmarks covering a diverse set of queries and document collections, and the results show that GRF methods significantly outperform previous PRF methods. Specifically, we improve MAP between 5-19% and NDCG@10 17-24% compared to RM3 expansion, and achieve state-of-the-art recall across all datasets.",
+        "authors": [
+          {
+            "id": "SEM3RkM4RkVDOTk",
+            "name": "Iain Mackie"
+          },
+          {
+            "id": "SEM3N0I5OUFEQ0I",
+            "name": "Shubham Chatterjee"
+          },
+          {
+            "id": "SEM3RThGQjlDREc",
+            "name": "Jeff Dalton"
+          }
+        ],
+        "cited_by_count": 29,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "confidence": 0.85,
+            "evidence": "pseudo relevance feedback",
+            "label": "pseudo relevance feedback",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 0.85,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_effectiveness",
+            "confidence": 0.85,
+            "evidence": "retrieval effectiveness",
+            "label": "retrieval effectiveness",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1145/3539618.3591992",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEVGRjlGRTc",
+            "name": "University of Glasgow"
+          }
+        ],
+        "key": "p_53b28f08a5def8f42263",
+        "paper_id": "p_53b28f08a5def8f42263",
+        "publication_date": "2023-07-18",
+        "rank": 6,
+        "score": 0.79067096,
+        "scores": {
+          "bm25": 3.060421,
+          "dense_cosine": 0.462196,
+          "graph": 0.0,
+          "hybrid_rrf": 0.0234375
+        },
+        "title": "Generative Relevance Feedback with Large Language Models",
+        "url": "https://doi.org/10.1145/3539618.3591992",
+        "year": 2023
+      },
+      {
+        "abstract": "In this paper a framework for Automatic Query Expansion (AQE) is proposed using distributed neural language model word2vec. Using semantic and contextual relation in a distributed and unsupervised framework, word2vec learns a low dimensional embedding for each vocabulary entry. Using such a framework, we devise a query expansion technique, where related terms to a query are obtained by K-nearest neighbor approach. We explore the performance of the AQE methods, with and without feedback query expansion, and a variant of simple K-nearest neighbor in the proposed framework. Experiments on standard TREC ad-hoc data (Disk 4, 5 with query sets 301-450, 601-700) and web data (WT10G data with query set 451-550) shows significant improvement over standard term-overlapping based retrieval methods. However the proposed method fails to achieve comparable performance with statistical co-occurrence based feedback method such as RM3. We have also found that the word2vec based query expansion methods perform similarly with and without any feedback information.",
+        "authors": [
+          {
+            "id": "SEM3NzdHQURERjc",
+            "name": "Dwaipayan Roy"
+          },
+          {
+            "id": "SEM3RUNBODc4RUI",
+            "name": "Debjyoti Paul"
+          },
+          {
+            "id": "SEM3QzlBQ0VFREI",
+            "name": "Mandar Mitra"
+          },
+          {
+            "id": "SEM3OUI4RTdHQ0Y",
+            "name": "Utpal Garain"
+          }
+        ],
+        "cited_by_count": 91,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_methods",
+            "confidence": 0.85,
+            "evidence": "retrieval methods",
+            "label": "retrieval methods",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.48550/arxiv.1606.07608",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [],
+        "key": "p_b8f85f8304935e6b0e40",
+        "paper_id": "p_b8f85f8304935e6b0e40",
+        "publication_date": "2016-01-01",
+        "rank": 7,
+        "score": 0.75997091,
+        "scores": {
+          "bm25": 2.896896,
+          "dense_cosine": 0.444893,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02252747
+        },
+        "title": "Using Word Embeddings for Automatic Query Expansion",
+        "url": "https://doi.org/10.48550/arxiv.1606.07608",
+        "year": 2016
+      },
+      {
+        "abstract": "With a large number of datasets being released and new techniques being proposed, Question answering (QA) systems have witnessed great breakthroughs in reading comprehension (RC)tasks. However, most existing methods focus on improving in-domain performance, leaving open the research question of how these mod-els and techniques can generalize to out-of-domain and unseen RC tasks. To enhance the generalization ability, we propose a multi-task learning framework that learns the shared representation across different tasks. Our model is built on top of a large pre-trained language model, such as XLNet, and then fine-tuned on multiple RC datasets. Experimental results show the effectiveness of our methods, with an average Exact Match score of 56.59 and an average F1 score of 68.98, which significantly improves the BERT-Large baseline by8.39 and 7.22, respectively",
+        "authors": [
+          {
+            "id": "SEM3RUM4RkFBN0U",
+            "name": "Dan Su"
+          },
+          {
+            "id": "SEM4NzdBRUY5N0Y",
+            "name": "Yan Xu"
+          },
+          {
+            "id": "SEM3RkNDOEQ3QTk",
+            "name": "Genta Indra Winata"
+          },
+          {
+            "id": "SEM3RUVDQTlDQUM",
+            "name": "Peng Xu"
+          },
+          {
+            "id": "SEM3RjlBODlFRDg",
+            "name": "Hyeondey Kim"
+          },
+          {
+            "id": "SEM4NzdEOUE4N0U",
+            "name": "Zihan Liu"
+          },
+          {
+            "id": "SEM3RENGQ0RCREc",
+            "name": "Pascale Fung"
+          }
+        ],
+        "cited_by_count": 66,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/d19-5827",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [],
+        "key": "p_427139cada3cf523e0e2",
+        "paper_id": "p_427139cada3cf523e0e2",
+        "publication_date": "2019-01-01",
+        "rank": 8,
+        "score": 0.72668915,
+        "scores": {
+          "bm25": 3.634773,
+          "dense_cosine": 0.396528,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02154092
+        },
+        "title": "Generalizing Question Answering System with Pre-trained Language Model Fine-tuning",
+        "url": "https://doi.org/10.18653/v1/d19-5827",
+        "year": 2019
+      },
+      {
+        "abstract": "Question classification plays an important role in question answering.Features are the key to obtain an accurate question classifier.In contrast to Li and Roth (2002)'s approach which makes use of very rich feature space, we propose a compact yet effective feature set.In particular, we propose head word feature and present two approaches to augment semantic features of such head words using WordNet.In addition, Lesk's word sense disambiguation (WSD) algorithm is adapted and the depth of hypernym feature is optimized.With further augment of other standard features such as unigrams, our linear SVM and Maximum Entropy (ME) models reach the accuracy of 89.2% and 89.0%respectively over a standard benchmark dataset, which outperform the best previously reported accuracy of 86.2%.",
+        "authors": [
+          {
+            "id": "SEM3ODhBQkc4RUU",
+            "name": "Zhiheng Huang"
+          },
+          {
+            "id": "SEM3OERDRjhBOEc",
+            "name": "Marcus Thint"
+          },
+          {
+            "id": "SEM3QTlCN0NHQzc",
+            "name": "Zengchang Qin"
+          }
+        ],
+        "cited_by_count": 185,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 0.85,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "confidence": 0.95,
+            "evidence": "question classification",
+            "label": "question classification",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.3115/1613715.1613835",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEdDQkNFQkZE",
+            "name": "University of California, Berkeley"
+          },
+          {
+            "id": "UDhBQTlGRUY3ODk",
+            "name": "BT Group (United Kingdom)"
+          }
+        ],
+        "key": "p_509649f10267761a8b58",
+        "paper_id": "p_509649f10267761a8b58",
+        "publication_date": "2008-01-01",
+        "rank": 9,
+        "score": 0.71924815,
+        "scores": {
+          "bm25": 5.297926,
+          "dense_cosine": 0.366761,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02132035
+        },
+        "title": "Question classification using head words and their hypernyms",
+        "url": "https://doi.org/10.3115/1613715.1613835",
+        "year": 2008
+      },
+      {
+        "abstract": "Recent work on open domain question answering (QA) assumes strong supervision of the supporting evidence and/or assumes a blackbox information retrieval (IR) system to retrieve evidence candidates. We argue that both are suboptimal, since gold evidence is not always available, and QA is fundamentally different from IR. We show for the ﬁrst time that it is possible to jointly learn the retriever and reader from question-answer string pairs and without any IR system. In this setting, evidence retrieval from all of Wikipedia is treated as a latent variable. Since this is impractical to learn from scratch, we pre-train the retriever with an Inverse Cloze Task. We evaluate on open versions of ﬁve QA datasets. On datasets where the questioner already knows the answer, a traditional IR system such as BM25 is sufﬁcient. On datasets where a user is genuinely seeking an answer, we show that learned retrieval is crucial, outperforming BM25 by up to 19 points in exact match.",
+        "authors": [
+          {
+            "id": "SEM3RjhGRDlGRkM",
+            "name": "Kenton Lee"
+          },
+          {
+            "id": "SEM3RURHN0JCREU",
+            "name": "Ming‐Wei Chang"
+          },
+          {
+            "id": "SEM3Q0FHQkVGRkM",
+            "name": "Kristina Toutanova"
+          }
+        ],
+        "cited_by_count": 725,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/p19-1612",
+        "fulltext_pages": 11,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDg5RzhCOUM4Q0Y",
+            "name": "Google (United States)"
+          }
+        ],
+        "key": "p_bba50970969d2fd011c7",
+        "paper_id": "p_bba50970969d2fd011c7",
+        "publication_date": "2019-01-01",
+        "rank": 10,
+        "score": 0.66861552,
+        "scores": {
+          "bm25": 3.723062,
+          "dense_cosine": 0.382997,
+          "graph": 0.0,
+          "hybrid_rrf": 0.01981947
+        },
+        "title": "Latent Retrieval for Weakly Supervised Open Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/p19-1612",
+        "year": 2019
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 919,
+      "char_start": 0,
+      "chunk_id": "c_edc163a5385d122ca73d",
+      "citation_id": "S1",
+      "doi": "10.1145/293347.293350",
+      "page": null,
+      "paper_id": "p_ba2dfeafda5175be9da2",
+      "score": 0.497438,
+      "source_file": "data/acemap_cache/84529358a6603e1c2dbb3ae83adcab2efba7837eaba8f5535308071e3bbf7549.json",
+      "source_sha256": "de58c4bc8e49159a94ccc020abd7f207dbfed9fc88944814eff2d6413f0e4861",
+      "source_type": "abstract",
+      "text": "Publicly accessible databases are an indispensable resource for retrieving up-to-date information. But they also pose a significant risk to the privacy of the user, since a curious database operator can follow the user's queries and infer what the user is after. Indeed, in cases where the users' intentions are to be kept secret, users are often cautious about accessing the database. It can be shown that when accessing a single database, to completely guarantee the privacy of the user, the whole database should be down-loaded; namely n bits should be communicated (where n is the number of bits in the database). In this work, we investigate whether by replicating the database, more efficient solutions to the private retrieval problem can be obtained. We describe schemes that enable a user to access k replicated copies of a database ( k ≥2) and privately retrieve information stored in the database. This means",
+      "text_sha256": "653a35dc15b1777ab7f39871737cab3e9e7fcb1ea824eebaf3f163659922aece",
+      "title": "Private information retrieval",
+      "url": "https://doi.org/10.1145/293347.293350",
+      "year": 1998
+    },
+    {
+      "char_end": 1209,
+      "char_start": 746,
+      "chunk_id": "c_ac967041b4846c322a1f",
+      "citation_id": "S2",
+      "doi": "10.1145/293347.293350",
+      "page": null,
+      "paper_id": "p_ba2dfeafda5175be9da2",
+      "score": 0.474458,
+      "source_file": "data/acemap_cache/84529358a6603e1c2dbb3ae83adcab2efba7837eaba8f5535308071e3bbf7549.json",
+      "source_sha256": "de58c4bc8e49159a94ccc020abd7f207dbfed9fc88944814eff2d6413f0e4861",
+      "source_type": "abstract",
+      "text": "be obtained. We describe schemes that enable a user to access k replicated copies of a database ( k ≥2) and privately retrieve information stored in the database. This means that each individual server (holding a replicated copy of the database) gets no information on the identity of the item retrieved by the user. Our schemes use the replication to gain substantial saving. In particular, we present a two-server scheme with communication complexity O(n 1/3 ).",
+      "text_sha256": "a379a8b2d061335b2b637570e6bc5a247958f5a36890f7ddca9b2f48c9dcc9d3",
+      "title": "Private information retrieval",
+      "url": "https://doi.org/10.1145/293347.293350",
+      "year": 1998
+    },
+    {
+      "char_end": 977,
+      "char_start": 755,
+      "chunk_id": "c_3c4d8a4dacb794db169a",
+      "citation_id": "S3",
+      "doi": "10.18653/v1/p19-1612",
+      "page": 1,
+      "paper_id": "p_bba50970969d2fd011c7",
+      "score": 0.460982,
+      "source_file": "data/research/fulltext/P19-1612.pdf",
+      "source_sha256": "8b3e17f84a58ce9b3183e8bcabfd8a0cc377553068540cd56fb6ff7b16b3e006",
+      "source_type": "abstract",
+      "text": "knows the answer, a traditional IR system such as BM25 is sufﬁcient. On datasets where a user is genuinely seeking an answer, we show that learned retrieval is crucial, outperforming BM25 by up to 19 points in exact match.",
+      "text_sha256": "080f876d3f11c1f05877d55fc186433e017c9860772afffdf8f0a7c00a5f8362",
+      "title": "Latent Retrieval for Weakly Supervised Open Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/p19-1612",
+      "year": 2019
+    },
+    {
+      "char_end": 1770,
+      "char_start": 791,
+      "chunk_id": "c_44c834dd36dc13ff736c",
+      "citation_id": "S4",
+      "doi": "10.18653/v1/p19-1612",
+      "page": 8,
+      "paper_id": "p_bba50970969d2fd011c7",
+      "score": 0.454386,
+      "source_file": "data/research/fulltext/P19-1612.pdf",
+      "source_sha256": "8b3e17f84a58ce9b3183e8bcabfd8a0cc377553068540cd56fb6ff7b16b3e006",
+      "source_type": "fulltext",
+      "text": "pre-trained retriever outperforms BM25 by a large marge—6 to 19 points in exact match depending on the dataset. However, in datasets where the question askers already know the answer, i.e. SQuAD and TriviaQA, the retrieval problem resembles traditional IR. In this setting, a highly compressed 128dimensional vector cannot match BM25’s ability to precisely represent every word in the evidence. The notable drop between development and test accuracy for SQuAD is a reﬂection of an artifact in the dataset—its 100k questions are derived from only 536 documents. Therefore, good retrieval targets are highly correlated between training examples, violating the IID assumption, and making it unsuitable for learned retrieval. We strongly suggest that those who are interested in end-to-end open-domain QA models no longer train and evaluate with SQuAD for this reason. 9 Analysis 9.1 Strongly supervised comparison To verify that our BM25 baseline is indeed state of the art, we also",
+      "text_sha256": "3599ded6513fe4aa1bcc22650e7bb29a155d9a95acf654d972b2bcba67b534a5",
+      "title": "Latent Retrieval for Weakly Supervised Open Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/p19-1612",
+      "year": 2019
+    },
+    {
+      "char_end": 1016,
+      "char_start": 0,
+      "chunk_id": "c_8a411b5535aafcaa543d",
+      "citation_id": "S5",
+      "doi": "10.1109/cvpr.2019.00686",
+      "page": null,
+      "paper_id": "p_2ef832167e1b8c639b5c",
+      "score": 0.423509,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "We introduce GQA, a new dataset for real-world visual reasoning and compositional question answering, seeking to address key shortcomings of previous VQA datasets. We have developed a strong and robust question engine that leverages Visual Genome scene graph structures to create 22M diverse reasoning questions, which all come with functional programs that represent their semantics. We use the programs to gain tight control over the answer distribution and present a new tunable smoothing technique to mitigate question biases. Accompanying the dataset is a suite of new metrics that evaluate essential qualities such as consistency, grounding and plausibility. A careful analysis is performed for baselines as well as state-of-the-art models, providing fine-grained results for different question types and topologies. Whereas a blind LSTM obtains a mere 42.1%, and strong VQA models achieve 54.1%, human performance tops at 89.3%, offering ample opportunity for new research to explore. We hope GQA will provide",
+      "text_sha256": "aa3325db8bc3e64f1d814f9cb9100d732383eb8fc978cbc48c0a7df540733498",
+      "title": "GQA: A New Dataset for Real-World Visual Reasoning and Compositional Question Answering",
+      "url": "https://doi.org/10.1109/cvpr.2019.00686",
+      "year": 2019
+    },
+    {
+      "char_end": 1103,
+      "char_start": 814,
+      "chunk_id": "c_ffe3df1195c7becb1ab7",
+      "citation_id": "S6",
+      "doi": "10.1109/icic56845.2022.10006957",
+      "page": null,
+      "paper_id": "p_d5eb39cfe11804a53cac",
+      "score": 0.417992,
+      "source_file": "data/intent_cache/7a9c73e5f5488cf7c3775fc023080d8c07b2afacb4d488471b7df8f86f1bddf6.json",
+      "source_sha256": "d29b585c6136e040ceb57b41ef0fb0fc9cdc4d4a479073cac44811c67b696b9e",
+      "source_type": "abstract",
+      "text": "0.8367 accuracies and 0.8116 F1-score. Moreover, evaluation on top-2 prediction produced by the best model, Roberta, shows significant improvement in accuracy to 0.9496. Detailed error and data analysis show some issues in the dataset, opening the possibility of improving dataset quality.",
+      "text_sha256": "2c5c6125e617cb0d9f2294d0e91b0fb685a60ca24e293c66f239d4f5ca7ac263",
+      "title": "Educational Question Classification with Pre-trained Language Models",
+      "url": "https://doi.org/10.1109/icic56845.2022.10006957",
+      "year": 2022
+    },
+    {
+      "char_end": 958,
+      "char_start": 0,
+      "chunk_id": "c_d1de6065b048bc5b19c8",
+      "citation_id": "S7",
+      "doi": "10.1016/j.knosys.2018.05.001",
+      "page": null,
+      "paper_id": "p_7945482ed30fadc2fff2",
+      "score": 0.413849,
+      "source_file": "data/intent_cache/7fe1f53f13c41e4d40031df1c5cfaa28c227c670a10acbf195b17f357f925256.json",
+      "source_sha256": "d305f15e1d299a52f3b26165350232815777d550fe4aa40d7d428a48e14518c7",
+      "source_type": "abstract",
+      "text": "As computer science and information technology are making broad and deep impacts on our daily lives, more and more papers are being submitted to computer science journals and conferences. To help authors decide where they should submit their manuscripts, we present the Content-based Journals & Conferences Recommender System on computer science, as well as its web service at http://www.keaml.cn/prs/. This system recommends suitable journals or conferences with a priority order based on the abstract of a manuscript. To follow the fast development of computer science and technology, a web crawler is employed to continuously update the training set and the learning model. To achieve interactive online response, we propose an efficient hybrid model based on chi-square feature selection and softmax regression. Our test results show that, the system can achieve an accuracy of 61.37% and suggest the best journals or conferences in about 5 s on average.",
+      "text_sha256": "4f36ecd8c69f56f68b479f1a2146a20fd73ae7e9bc428d21c8db776cd25634a3",
+      "title": "A content-based recommender system for computer science publications",
+      "url": "https://doi.org/10.1016/j.knosys.2018.05.001",
+      "year": 2018
+    },
+    {
+      "char_end": 1026,
+      "char_start": 0,
+      "chunk_id": "c_1c74db85301bc90465b7",
+      "citation_id": "S8",
+      "doi": "10.1109/icic56845.2022.10006957",
+      "page": null,
+      "paper_id": "p_d5eb39cfe11804a53cac",
+      "score": 0.412283,
+      "source_file": "data/intent_cache/7a9c73e5f5488cf7c3775fc023080d8c07b2afacb4d488471b7df8f86f1bddf6.json",
+      "source_sha256": "d29b585c6136e040ceb57b41ef0fb0fc9cdc4d4a479073cac44811c67b696b9e",
+      "source_type": "abstract",
+      "text": "This paper presents a study on classifying questions into 10 categories based on cognitive science: verification, disjunction, concept, extent, example, comparison, cause, consequence, procedural, and judgmental. These types are more related and useful for a n educational environment. The source of the question dataset is real questions asked by users on Reddit and Yahoo Answer forums. As far as we know, this study is the first to compare several pre-training models for classifying questions of these types and provide a detailed analysis of the dataset. Specifically, we used BERT for feature extraction followed by classification with Random Forest, and performed fine-tuning on BERT, XLNet, and Roberta. The experimental results show that the model with the fine-tuning pre-trained language model achieved 0.8367 accuracies and 0.8116 F1-score. Moreover, evaluation on top-2 prediction produced by the best model, Roberta, shows significant improvement in accuracy to 0.9496. Detailed error and data analysis show some",
+      "text_sha256": "93cdc94911f17cf44c7b98e7e9afa553425b4f437ae4da95cb48c0f2e0848d70",
+      "title": "Educational Question Classification with Pre-trained Language Models",
+      "url": "https://doi.org/10.1109/icic56845.2022.10006957",
+      "year": 2022
+    }
+  ]
+}

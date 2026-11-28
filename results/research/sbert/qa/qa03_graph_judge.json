@@ -1,0 +1,51 @@
+{
+  "generation": {
+    "cache_key": "ae515d401d689686584378db4a7b01183ad8e376bbb171ac4c956d58616b3014",
+    "latency_ms": 0.76,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 296,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2283,
+      "prompt_tokens": 2411,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2707
+    }
+  },
+  "judgement": {
+    "appropriate_abstention": false,
+    "claim_support": [
+      {
+        "index": 0,
+        "reason": "S1 explicitly states the method is a joint learning architecture of the dense passage retriever and the re-ranker, matching the claim.",
+        "supported": true
+      },
+      {
+        "index": 1,
+        "reason": "S2 directly states the introduction of dynamic listwise distillation with a unified listwise training approach for both retriever and re-ranker.",
+        "supported": true
+      },
+      {
+        "index": 2,
+        "reason": "S2 states that during dynamic distillation the retriever and re-ranker can be adaptively improved according to each other's relevance information.",
+        "supported": true
+      },
+      {
+        "index": 3,
+        "reason": "S2 states the hybrid data augmentation strategy is proposed to construct diverse training instances for the listwise training approach.",
+        "supported": true
+      },
+      {
+        "index": 4,
+        "reason": "S2 states extensive experiments show effectiveness on both MSMARCO and Natural Questions datasets.",
+        "supported": true
+      }
+    ],
+    "completeness": 2,
+    "correctness": 2,
+    "reason": "All claims are directly supported by the cited passages in context. The answer addresses both requested aspects: joint training of retriever and reranker (joint learning architecture, unified listwise training) and knowledge distillation/training interaction (dynamic listwise distillation with mutual adaptive improvement). It also notes limitations about missing loss-function details, which is a fair disclosure rather than an unsupported claim. The reference abstract is fully consistent with the answer."
+  }
+}

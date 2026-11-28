@@ -1,0 +1,1362 @@
+{
+  "answer": {
+    "answerable": true,
+    "claims": [
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "It not only effectively reduces the search space for answer extraction, but also identiﬁes the support context for users to verify the answer.",
+            "source_id": "S1"
+          }
+        ],
+        "text": "Passage retrieval reduces the search space for answer extraction and identifies support context for users to verify answers."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "each retrieved passage and its title are concatenated with the question, and processed independently from other passages by the encoder",
+            "source_id": "S2"
+          }
+        ],
+        "text": "In the generative open-domain QA setup, each retrieved passage and its title are concatenated with the question and encoded independently, and the decoder attends over the concatenation of all retrieved passage representations, performing evidence fusion."
+      },
+      {
+        "citations": [
+          "S4"
+        ],
+        "quotes": [
+          {
+            "quote": "This is evidence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.",
+            "source_id": "S4"
+          }
+        ],
+        "text": "Sequence-to-sequence models offer a flexible framework to aggregate and combine evidence from multiple passages, and performance improves as the number of retrieved passages increases."
+      },
+      {
+        "citations": [
+          "S5"
+        ],
+        "quotes": [
+          {
+            "quote": "our dense retriever outperforms a strong LuceneBM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy",
+            "source_id": "S5"
+          }
+        ],
+        "text": "Dense retrieval with learned dual-encoder embeddings outperformed a strong Lucene-BM25 system by 9%-19% absolute in top-20 passage retrieval accuracy and helped the end-to-end QA system reach new state-of-the-art on multiple benchmarks."
+      },
+      {
+        "citations": [
+          "S6"
+        ],
+        "quotes": [
+          {
+            "quote": "evidence retrieval from all of Wikipedia is treated as a latent variable",
+            "source_id": "S6"
+          }
+        ],
+        "text": "In latent retrieval, evidence retrieval from all of Wikipedia is treated as a latent variable, and the retriever is pre-trained with an Inverse Cloze Task."
+      },
+      {
+        "citations": [
+          "S3"
+        ],
+        "quotes": [
+          {
+            "quote": "On datasets where a user is genuinely seeking an answer, we show that learned retrieval is crucial, outperforming BM25 by up to 19 points in exact match.",
+            "source_id": "S3"
+          }
+        ],
+        "text": "On datasets where a user is genuinely seeking an answer, learned retrieval was reported to outperform BM25 by up to 19 points in exact match, whereas on datasets where the questioner already knows the answer, a traditional IR system such as BM25 is sufficient."
+      }
+    ],
+    "limitations": [
+      "Evidence covers retrieval and fusion mechanisms and reported retrieval/QA results, but does not provide a detailed architectural description of how latent retrieval is jointly trained with answer generation beyond the Inverse Cloze Task pre-training mention.",
+      "The 9%-19% dense-retrieval gain (S5) and the up-to-19-point exact-match gain of learned retrieval over BM25 (S3/S6) come from different papers and setups and are not directly comparable.",
+      "The query expansion paper (S7/S8) concerns document retrieval metrics and does not address open-domain answer generation or passage fusion."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "Passage retrieval reduces the search space for answer extraction and identifies support context for users to verify answers. [S1]\n\nIn the generative open-domain QA setup, each retrieved passage and its title are concatenated with the question and encoded independently, and the decoder attends over the concatenation of all retrieved passage representations, performing evidence fusion. [S2]\n\nSequence-to-sequence models offer a flexible framework to aggregate and combine evidence from multiple passages, and performance improves as the number of retrieved passages increases. [S4]\n\nDense retrieval with learned dual-encoder embeddings outperformed a strong Lucene-BM25 system by 9%-19% absolute in top-20 passage retrieval accuracy and helped the end-to-end QA system reach new state-of-the-art on multiple benchmarks. [S5]\n\nIn latent retrieval, evidence retrieval from all of Wikipedia is treated as a latent variable, and the retriever is pre-trained with an Inverse Cloze Task. [S6]\n\nOn datasets where a user is genuinely seeking an answer, learned retrieval was reported to outperform BM25 by up to 19 points in exact match, whereas on datasets where the questioner already knows the answer, a traditional IR system such as BM25 is sufficient. [S3]",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "c3ad766a62dad69dcf4110fa57981e19221bdbc4041161ee17fbecf763924806",
+    "latency_ms": 0.93,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 663,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1923,
+      "prompt_tokens": 2051,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2714
+    }
+  },
+  "method": "graph",
+  "prompt_version": "grounded-claims-v1",
+  "question": "How do latent retrieval and fusion of retrieved passages support open-domain answer generation?",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "edges": [],
+        "hops": 0,
+        "label": "content-based retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.652263879776001
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_retrieval",
+        "edges": [],
+        "hops": 0,
+        "label": "content based retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content_based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.6427873373031616
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/3d_model_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38569,
+            "target": "https://cso.kmi.open.ac.uk/topics/3d_model_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "3d model retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/3d_object_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38570,
+            "target": "https://cso.kmi.open.ac.uk/topics/3d_object_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "3d object retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_filtering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38560,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_filtering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based filtering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38565,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based image retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrieval_%28cbir%29",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38564,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrieval_%28cbir%29",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based image retrieval (cbir)",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrievals",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38552,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrievals",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based image retrievals",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_video_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38573,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_video_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based video retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_filtering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38559,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_based_filtering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content based filtering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_image_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38566,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_based_image_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content based image retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_image_retrieval_%28cbir%29",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 135275,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_based_image_retrieval_%28cbir%29",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content based image retrieval (cbir)",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_providers",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38553,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_providers",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content providers",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/fourier_descriptor",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38558,
+            "target": "https://cso.kmi.open.ac.uk/topics/fourier_descriptor",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "fourier descriptor",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/fourier_descriptors",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38557,
+            "target": "https://cso.kmi.open.ac.uk/topics/fourier_descriptors",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "fourier descriptors",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/image_collections",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38567,
+            "target": "https://cso.kmi.open.ac.uk/topics/image_collections",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "image collections",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/image_descriptors",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38568,
+            "target": "https://cso.kmi.open.ac.uk/topics/image_descriptors",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "image descriptors",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/image_indexing",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38555,
+            "target": "https://cso.kmi.open.ac.uk/topics/image_indexing",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "image indexing",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.37831305027008055
+      }
+    ],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "How do latent retrieval and fusion of retrieved passages support open-domain answer generation?",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "how do latent retrieval and fusion of retrieved passages support open-domain answer generation",
+      "sort_by": "relevance",
+      "task": "explain",
+      "topic": "how do latent retrieval and fusion of retrieved passages support open-domain answer generation",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 6.45,
+    "method": "graph",
+    "query": "How do latent retrieval and fusion of retrieved passages support open-domain answer generation?",
+    "results": [
+      {
+        "abstract": "Open-domain question answering relies on efﬁcient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dualencoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong LuceneBM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.1",
+        "authors": [
+          {
+            "id": "SEM3QTlDN0Y3REQ",
+            "name": "Vladimir Karpukhin"
+          },
+          {
+            "id": "SEM3RThFOUY4QkQ",
+            "name": "Barlas Oğuz"
+          },
+          {
+            "id": "SEM3QUc4Q0ZCOEc",
+            "name": "Sewon Min"
+          },
+          {
+            "id": "SEM3REFBRUU3Q0Y",
+            "name": "Patrick Lewis"
+          },
+          {
+            "id": "SEM3Rjk3QkRHOEI",
+            "name": "Ledell Wu"
+          },
+          {
+            "id": "SEM3OEQ4OEE3Nzk",
+            "name": "Sergey Edunov"
+          },
+          {
+            "id": "SEM3Qzg3REI5N0Y",
+            "name": "Danqi Chen"
+          },
+          {
+            "id": "SEM3RERGRUFHQTk",
+            "name": "Wen-tau Yih"
+          }
+        ],
+        "cited_by_count": 2089,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_accuracy",
+            "confidence": 0.85,
+            "evidence": "retrieval accuracy",
+            "label": "retrieval accuracy",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "confidence": 1.0,
+            "evidence": "vector space model",
+            "label": "vector space model",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "confidence": 0.85,
+            "evidence": "vector space models",
+            "label": "vector space models",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2020.emnlp-main.550",
+        "fulltext_pages": 13,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDk3OEJCRkU3OA",
+            "name": "University of Washington"
+          },
+          {
+            "id": "UDk3N0ZHRkJB",
+            "name": "Princeton University"
+          }
+        ],
+        "key": "p_adf19ba7d41b309db417",
+        "paper_id": "p_adf19ba7d41b309db417",
+        "publication_date": "2020-01-01",
+        "rank": 1,
+        "score": 0.85,
+        "scores": {
+          "bm25": 16.30212,
+          "dense_cosine": 0.609537,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03149802
+        },
+        "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+        "year": 2020
+      },
+      {
+        "abstract": "Generative models for open domain question answering have proven to be competitive, without resorting to external knowledge. While promising, this approach requires to use models with billions of parameters, which are expensive to train and query. In this paper, we investigate how much these models can beneﬁt from retrieving text passages, potentially containing evidence. We obtain state-of-theart results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method signiﬁcantly improves when increasing the number of retrieved passages. This is evidence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.",
+        "authors": [
+          {
+            "id": "SEM3N0VGOENBOUQ",
+            "name": "Gautier Izacard"
+          },
+          {
+            "id": "SEM3REdBOEQ5Qkc",
+            "name": "Édouard Grave"
+          }
+        ],
+        "cited_by_count": 580,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/2021.eacl-main.74",
+        "fulltext_pages": 7,
+        "graph_paths": [],
+        "institutions": [],
+        "key": "p_918a8b83291218dcabfb",
+        "paper_id": "p_918a8b83291218dcabfb",
+        "publication_date": "2021-01-01",
+        "rank": 2,
+        "score": 0.84516414,
+        "scores": {
+          "bm25": 21.366557,
+          "dense_cosine": 0.590268,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03131882
+        },
+        "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+        "year": 2021
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3QUI3RkJBRUI",
+            "name": "Siamak Shakeri"
+          },
+          {
+            "id": "SEM3Qjg4OEJBQkM",
+            "name": "Cícero Nogueira dos Santos"
+          },
+          {
+            "id": "SEM3Q0I3QkdGQkM",
+            "name": "Henghui Zhu"
+          },
+          {
+            "id": "SEM4NzlFRDhBN0Q",
+            "name": "Patrick Ng"
+          },
+          {
+            "id": "SEM4NzhGRzdFQ0U",
+            "name": "Nan Feng"
+          },
+          {
+            "id": "SEM4NzdCQTc3RkU",
+            "name": "Zhiguo Wang"
+          },
+          {
+            "id": "SEM4N0c5Qzc3Qjc",
+            "name": "Ramesh Nallapati"
+          },
+          {
+            "id": "SEM4N0U5QkdFQkE",
+            "name": "Bing Xiang"
+          }
+        ],
+        "cited_by_count": 57,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.95,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2020.emnlp-main.439",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4Qkc3Nzc",
+            "name": "Jacobs Institute"
+          }
+        ],
+        "key": "p_1c6efa026cc7685ce164",
+        "paper_id": "p_1c6efa026cc7685ce164",
+        "publication_date": "2020-01-01",
+        "rank": 3,
+        "score": 0.73989309,
+        "scores": {
+          "bm25": 10.226189,
+          "dense_cosine": 0.536863,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02741784
+        },
+        "title": "End-to-End Synthetic Data Generation for Domain Adaptation of Question Answering Systems",
+        "url": "https://doi.org/10.18653/v1/2020.emnlp-main.439",
+        "year": 2020
+      },
+      {
+        "abstract": "Recent work on open domain question answering (QA) assumes strong supervision of the supporting evidence and/or assumes a blackbox information retrieval (IR) system to retrieve evidence candidates. We argue that both are suboptimal, since gold evidence is not always available, and QA is fundamentally different from IR. We show for the ﬁrst time that it is possible to jointly learn the retriever and reader from question-answer string pairs and without any IR system. In this setting, evidence retrieval from all of Wikipedia is treated as a latent variable. Since this is impractical to learn from scratch, we pre-train the retriever with an Inverse Cloze Task. We evaluate on open versions of ﬁve QA datasets. On datasets where the questioner already knows the answer, a traditional IR system such as BM25 is sufﬁcient. On datasets where a user is genuinely seeking an answer, we show that learned retrieval is crucial, outperforming BM25 by up to 19 points in exact match.",
+        "authors": [
+          {
+            "id": "SEM3RjhGRDlGRkM",
+            "name": "Kenton Lee"
+          },
+          {
+            "id": "SEM3RURHN0JCREU",
+            "name": "Ming‐Wei Chang"
+          },
+          {
+            "id": "SEM3Q0FHQkVGRkM",
+            "name": "Kristina Toutanova"
+          }
+        ],
+        "cited_by_count": 725,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/p19-1612",
+        "fulltext_pages": 11,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDg5RzhCOUM4Q0Y",
+            "name": "Google (United States)"
+          }
+        ],
+        "key": "p_bba50970969d2fd011c7",
+        "paper_id": "p_bba50970969d2fd011c7",
+        "publication_date": "2019-01-01",
+        "rank": 4,
+        "score": 0.67837083,
+        "scores": {
+          "bm25": 20.183601,
+          "dense_cosine": 0.442004,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02513804
+        },
+        "title": "Latent Retrieval for Weakly Supervised Open Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/p19-1612",
+        "year": 2019
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3RDhHQzg5QkY",
+            "name": "Raviteja Anantha"
+          },
+          {
+            "id": "SEM3OUU4QUZFODg",
+            "name": "Svitlana Vakulenko"
+          },
+          {
+            "id": "SEM3N0Q4RERERUM",
+            "name": "Zhucheng Tu"
+          },
+          {
+            "id": "SEM3NzhGRkI3REI",
+            "name": "Shayne Longpre"
+          },
+          {
+            "id": "SEM4N0c4RThHQjg",
+            "name": "Stephen Pulman"
+          },
+          {
+            "id": "SEM3OEdERDhGRDc",
+            "name": "Srinivas Chappidi"
+          }
+        ],
+        "cited_by_count": 93,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/2021.naacl-main.44",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEZGRTdEQkFEQg",
+            "name": "University of Amsterdam"
+          }
+        ],
+        "key": "p_9e8028cfd9efe4cc992b",
+        "paper_id": "p_9e8028cfd9efe4cc992b",
+        "publication_date": "2021-01-01",
+        "rank": 5,
+        "score": 0.64503444,
+        "scores": {
+          "bm25": 9.430875,
+          "dense_cosine": 0.469467,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02390271
+        },
+        "title": "Open-Domain Question Answering Goes Conversational via Question Rewriting",
+        "url": "https://doi.org/10.18653/v1/2021.naacl-main.44",
+        "year": 2021
+      },
+      {
+        "abstract": "We present an information retrieval-based question answer system to answer legal questions. The system is not limited to a predefined set of questions or patterns and uses both sparse vector search and embeddings for input to a BERT-based answer re-ranking system. A combination of general domain and legal domain data is used for training. This natural question answering system is in production and is used commercially.",
+        "authors": [
+          {
+            "id": "SEM3QjdEQkU4N0M",
+            "name": "Soha Khazaeli"
+          },
+          {
+            "id": "SEM3OTlHREVDQkQ",
+            "name": "Janardhana Punuru"
+          },
+          {
+            "id": "SEM3RzdCRUNBR0E",
+            "name": "Chad Morris"
+          },
+          {
+            "id": "SEM4Nzk3OThCR0Q",
+            "name": "Sanjay Sharma"
+          },
+          {
+            "id": "SEM3RkY4Rjc5OUU",
+            "name": "Bert Staub"
+          },
+          {
+            "id": "SEM3OUdGRkE3Q0U",
+            "name": "Michael Cole"
+          },
+          {
+            "id": "SEM3Q0U4QjlGOTk",
+            "name": "Sunny Chiu-Webster"
+          },
+          {
+            "id": "SEM3QkFGREQ3RUY",
+            "name": "Dhruv Sakalley"
+          }
+        ],
+        "cited_by_count": 21,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2021.nllp-1.11",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc3R0JFRkM",
+            "name": "Lexicon Pharmaceuticals (United States)"
+          },
+          {
+            "id": "UEI5ODc4OEJCQkI",
+            "name": "Meta (United States)"
+          }
+        ],
+        "key": "p_cdeb2c17feae6188f06d",
+        "paper_id": "p_cdeb2c17feae6188f06d",
+        "publication_date": "2021-01-01",
+        "rank": 6,
+        "score": 0.60738742,
+        "scores": {
+          "bm25": 9.087877,
+          "dense_cosine": 0.449718,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02250765
+        },
+        "title": "A Free Format Legal Question Answering System",
+        "url": "https://doi.org/10.18653/v1/2021.nllp-1.11",
+        "year": 2021
+      },
+      {
+        "abstract": "Pseudo-relevance feedback mechanisms, from Rocchio to the relevance models, have shown the usefulness of expanding and reweighting the users' initial queries using information occurring in an initial set of retrieved documents, known as the pseudo-relevant set. Recently, dense retrieval -- through the use of neural contextual language models such as BERT for analysing the documents' and queries' contents and computing their relevance scores -- has shown a promising performance on several information retrieval tasks still relying on the traditional inverted index for identifying documents relevant to a query. Two different dense retrieval families have emerged: the use of single embedded representations for each passage and query (e.g. using BERT's [CLS] token), or via multiple representations (e.g. using an embedding for each token of the query and document). In this work, we conduct the first study into the potential for multiple representation dense retrieval to be enhanced using pseudo-relevance feedback. In particular, based on the pseudo-relevant set of documents identified using a first-pass dense retrieval, we extract representative feedback embeddings (using KMeans clustering) -- while ensuring that these embeddings discriminate among passages (based on IDF) -- which are then added to the query representation. These additional feedback embeddings are shown to both enhance the effectiveness of a reranking as well as an additional dense retrieval operation. Indeed, experiments on the MSMARCO passage ranking dataset show that MAP can be improved by upto 26% on the TREC 2019 query set and 10% on the TREC 2020 query set by the application of our proposed ColBERT-PRF method on a ColBERT dense retrieval approach.",
+        "authors": [
+          {
+            "id": "SEM4NzdCODhCRUI",
+            "name": "Xiao Wang"
+          },
+          {
+            "id": "SEM3Q0VEQkFDRDc",
+            "name": "Craig Macdonald"
+          },
+          {
+            "id": "SEM3OEZGR0JGQkE",
+            "name": "Nicola Tonellotto"
+          },
+          {
+            "id": "SEM3RUc3QkREN0E",
+            "name": "Iadh Ounis"
+          }
+        ],
+        "cited_by_count": 56,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "confidence": 0.95,
+            "evidence": "pseudo relevance feedback",
+            "label": "pseudo relevance feedback",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_models",
+            "confidence": 0.85,
+            "evidence": "relevance models",
+            "label": "relevance models",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1145/3471158.3472250",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEVGRjlGRTc",
+            "name": "University of Glasgow"
+          },
+          {
+            "id": "UDg3RjlHN0M3Qg",
+            "name": "University of Pisa"
+          }
+        ],
+        "key": "p_ba565863f44647a02e17",
+        "paper_id": "p_ba565863f44647a02e17",
+        "publication_date": "2021-07-11",
+        "rank": 7,
+        "score": 0.59515667,
+        "scores": {
+          "bm25": 8.353251,
+          "dense_cosine": 0.466305,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02205442
+        },
+        "title": "Pseudo-Relevance Feedback for Multiple Representation Dense Retrieval",
+        "url": "https://doi.org/10.1145/3471158.3472250",
+        "year": 2021
+      },
+      {
+        "abstract": "Current query expansion models use pseudo-relevance feedback to improve first-pass retrieval effectiveness; however, this fails when the initial results are not relevant. Instead of building a language model from retrieved results, we propose Generative Relevance Feedback (GRF) that builds probabilistic feedback models from long-form text generated from Large Language Models. We study the effective methods for generating text by varying the zero-shot generation subtasks: queries, entities, facts, news articles, documents, and essays. We evaluate GRF on document retrieval benchmarks covering a diverse set of queries and document collections, and the results show that GRF methods significantly outperform previous PRF methods. Specifically, we improve MAP between 5-19% and NDCG@10 17-24% compared to RM3 expansion, and achieve state-of-the-art recall across all datasets.",
+        "authors": [
+          {
+            "id": "SEM3RkM4RkVDOTk",
+            "name": "Iain Mackie"
+          },
+          {
+            "id": "SEM3N0I5OUFEQ0I",
+            "name": "Shubham Chatterjee"
+          },
+          {
+            "id": "SEM3RThGQjlDREc",
+            "name": "Jeff Dalton"
+          }
+        ],
+        "cited_by_count": 29,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "confidence": 0.85,
+            "evidence": "pseudo relevance feedback",
+            "label": "pseudo relevance feedback",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 0.85,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_effectiveness",
+            "confidence": 0.85,
+            "evidence": "retrieval effectiveness",
+            "label": "retrieval effectiveness",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1145/3539618.3591992",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEVGRjlGRTc",
+            "name": "University of Glasgow"
+          }
+        ],
+        "key": "p_53b28f08a5def8f42263",
+        "paper_id": "p_53b28f08a5def8f42263",
+        "publication_date": "2023-07-18",
+        "rank": 8,
+        "score": 0.57112861,
+        "scores": {
+          "bm25": 8.135068,
+          "dense_cosine": 0.44991,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02116402
+        },
+        "title": "Generative Relevance Feedback with Large Language Models",
+        "url": "https://doi.org/10.1145/3539618.3591992",
+        "year": 2023
+      },
+      {
+        "abstract": "Expanding users' query is a well-known way to improve the performance of document retrieval systems. Several approaches have been proposed in the literature, and some of them are considered as yielding state-of-the-art results in Information Retrieval. In this paper, we explore the use of text generation to automatically expand the queries. We rely on a well-known neural generative model, OpenAI's GPT-2, that comes with pre-trained models for English but can also be fine-tuned on specific corpora. Through different experiments and several datasets, we show that text generation is a very effective way to improve the performance of an IR system, with a large margin (+10 %MAP gains), and that it outperforms strong baselines also relying on query expansion (RM3). This conceptually simple approach can easily be implemented on any IR system thanks to the availability of GPT code and models.",
+        "authors": [
+          {
+            "id": "SEM3QUREQUQ5Qkc",
+            "name": "Vincent Claveau"
+          }
+        ],
+        "cited_by_count": 10,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+            "confidence": 0.85,
+            "evidence": "retrieval systems",
+            "label": "retrieval systems",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1145/3486622.3493957",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDlGNzlDOEdHQUU",
+            "name": "Institut de Recherche en Informatique et Systèmes Aléatoires"
+          },
+          {
+            "id": "UDg5R0JERThDRzc",
+            "name": "Centre National de la Recherche Scientifique"
+          }
+        ],
+        "key": "p_064ed99ee9011299a210",
+        "paper_id": "p_064ed99ee9011299a210",
+        "publication_date": "2021-12-14",
+        "rank": 9,
+        "score": 0.5696843,
+        "scores": {
+          "bm25": 8.110377,
+          "dense_cosine": 0.455663,
+          "graph": 0.0,
+          "hybrid_rrf": 0.0211105
+        },
+        "title": "Neural text generation for query expansion in information retrieval",
+        "url": "https://doi.org/10.1145/3486622.3493957",
+        "year": 2021
+      },
+      {
+        "abstract": "Information retrieval (IR) aims to obtain relevant information according to a certain user need and involves a great diversity of data such as texts, images, or videos. Query expansion techniques, as part of information retrieval (IR), are used to obtain more items, particularly documents, that are relevant to the user requirements. The user initial query is reformulated, adding meaningful terms with similar significance. In this study, a supervised query expansion technique based on an innovative use of the Multinomial Naive Bayes to extract relevant terms from the first documents retrieved by the initial query is presented. The proposed method was evaluated using MAP and R-prec on the first 5, 10, 15, and 100 retrieved documents. The improved performance of the expanded queries increased the number of relevant retrieved documents in comparison to the baseline method. We achieved more accurate document retrieval results (MAP 0.335, R-prec 0.369, P5 0.579, P10 0.469, P15 0.393, P100 0.175) as compared to the top performers in TREC2017 Precision Medicine Track.",
+        "authors": [
+          {
+            "id": "SEM4NzdFRkE3OTk",
+            "name": "Sérgio N. Silva"
+          },
+          {
+            "id": "SEM3Qjc4REY3RUM",
+            "name": "Adrián Seara Vieira"
+          },
+          {
+            "id": "SEM3QzlHQzhEQjg",
+            "name": "Pedro Celard"
+          },
+          {
+            "id": "SEM3QUI4OEREQ0I",
+            "name": "Eva Iglesias"
+          },
+          {
+            "id": "SEM3REJCQjc3QkQ",
+            "name": "L. Borrajo"
+          }
+        ],
+        "cited_by_count": 7,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.3390/app112110284",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4Q0ZBQzk",
+            "name": "Servicio Gallego de Salud"
+          },
+          {
+            "id": "UEQ5RkdHOTk",
+            "name": "Universidade de Vigo"
+          },
+          {
+            "id": "UEI5ODc3RzhCRUY",
+            "name": "Galicia Sur Biomedical Foundation"
+          }
+        ],
+        "key": "p_d50511a420ab1ba0a50f",
+        "paper_id": "p_d50511a420ab1ba0a50f",
+        "publication_date": "2021-11-02",
+        "rank": 10,
+        "score": 0.55033208,
+        "scores": {
+          "bm25": 7.080671,
+          "dense_cosine": 0.477455,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02039337
+        },
+        "title": "A Query Expansion Method Using Multinomial Naive Bayes",
+        "url": "https://doi.org/10.3390/app112110284",
+        "year": 2021
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 3964,
+      "char_start": 3587,
+      "chunk_id": "c_d64bf1d8ff0a31ee7aab",
+      "citation_id": "S1",
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "page": 8,
+      "paper_id": "p_adf19ba7d41b309db417",
+      "score": 0.655845,
+      "source_file": "data/research/fulltext/2020.emnlp-main.550.pdf",
+      "source_sha256": "2abfc7991519be2b8ce30215905516fdb593218b7bf59e50ece0d8a088a7c4d5",
+      "source_type": "fulltext",
+      "text": "EM on NQ), which should be roughly comparable to ORQA’s 5-passage setup. 7 Related Work Passage retrieval has been an important component for open-domain QA (V oorhees, 1999). It not only effectively reduces the search space for answer extraction, but also identiﬁes the support context for users to verify the answer. Strong sparse vector space models like TF-IDF or BM25 have",
+      "text_sha256": "19b5b0f95c3a56f3e6ad69aa8b8fc7a5d84c6c1469016b04f5a1521dc1365410",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "char_end": 2354,
+      "char_start": 1308,
+      "chunk_id": "c_6e0e6e7267d2372c92c0",
+      "citation_id": "S2",
+      "doi": "10.18653/v1/2021.eacl-main.74",
+      "page": 3,
+      "paper_id": "p_918a8b83291218dcabfb",
+      "score": 0.630336,
+      "source_file": "data/research/fulltext/2021.eacl-main.74.pdf",
+      "source_sha256": "a0b8708f35c78bc5799322a91e042f33233a5e48226c400843082c8a76b01175",
+      "source_type": "fulltext",
+      "text": "questions are represented as dense vector representations, computed using two BERT networks. The ranking function is the dot product between the query and passage representations. Retrieval is performed using approximate nearest neighbors with the FAISS library.3 Reading. Our generative model for open domain QA is based on a sequence-to-sequence network, pretrained on unsupervised data, such as T5 or BART (Raffel et al., 2020; Lewis et al., 2020a). The model takes as input the question, as well as the support passages, and generates the answer. More precisely, each retrieved passage and its title are concatenated with the question, and processed independently from other passages by the encoder. We add special tokensquestion:, title: and context: before the question, title and text of each passage. Finally, the decoder performs atten1lucene.apache.org 2spacy.io 3github.com/facebookresearch/faiss tion over the concatenation of the resulting representations of all the retrieved passages. The model thus performs evidence fusion in the",
+      "text_sha256": "8ef994aa256cf0e78b0b42cdd51afcf60c5eca296c7b235410b674f83c5c0451",
+      "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+      "year": 2021
+    },
+    {
+      "char_end": 977,
+      "char_start": 755,
+      "chunk_id": "c_3c4d8a4dacb794db169a",
+      "citation_id": "S3",
+      "doi": "10.18653/v1/p19-1612",
+      "page": 1,
+      "paper_id": "p_bba50970969d2fd011c7",
+      "score": 0.626729,
+      "source_file": "data/research/fulltext/P19-1612.pdf",
+      "source_sha256": "8b3e17f84a58ce9b3183e8bcabfd8a0cc377553068540cd56fb6ff7b16b3e006",
+      "source_type": "abstract",
+      "text": "knows the answer, a traditional IR system such as BM25 is sufﬁcient. On datasets where a user is genuinely seeking an answer, we show that learned retrieval is crucial, outperforming BM25 by up to 19 points in exact match.",
+      "text_sha256": "080f876d3f11c1f05877d55fc186433e017c9860772afffdf8f0a7c00a5f8362",
+      "title": "Latent Retrieval for Weakly Supervised Open Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/p19-1612",
+      "year": 2019
+    },
+    {
+      "char_end": 743,
+      "char_start": 0,
+      "chunk_id": "c_853027a1ad96a6db3148",
+      "citation_id": "S4",
+      "doi": "10.18653/v1/2021.eacl-main.74",
+      "page": 1,
+      "paper_id": "p_918a8b83291218dcabfb",
+      "score": 0.599801,
+      "source_file": "data/research/fulltext/2021.eacl-main.74.pdf",
+      "source_sha256": "a0b8708f35c78bc5799322a91e042f33233a5e48226c400843082c8a76b01175",
+      "source_type": "abstract",
+      "text": "Generative models for open domain question answering have proven to be competitive, without resorting to external knowledge. While promising, this approach requires to use models with billions of parameters, which are expensive to train and query. In this paper, we investigate how much these models can beneﬁt from retrieving text passages, potentially containing evidence. We obtain state-of-theart results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method signiﬁcantly improves when increasing the number of retrieved passages. This is evidence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.",
+      "text_sha256": "d54d2f9e72e27f2ee10bd526335551a2d156942da8c7be056b93c9947415f645",
+      "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+      "year": 2021
+    },
+    {
+      "char_end": 703,
+      "char_start": 0,
+      "chunk_id": "c_1d25de6074232cc5963b",
+      "citation_id": "S5",
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "page": 1,
+      "paper_id": "p_adf19ba7d41b309db417",
+      "score": 0.579032,
+      "source_file": "data/research/fulltext/2020.emnlp-main.550.pdf",
+      "source_sha256": "2abfc7991519be2b8ce30215905516fdb593218b7bf59e50ece0d8a088a7c4d5",
+      "source_type": "abstract",
+      "text": "Open-domain question answering relies on efﬁcient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dualencoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong LuceneBM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.1",
+      "text_sha256": "9a074748790fec543c27a789e85a8152cf7f448d917318736be4abc866026ba3",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "char_end": 1768,
+      "char_start": 846,
+      "chunk_id": "c_a7fdd92b47fc13e496e4",
+      "citation_id": "S6",
+      "doi": "10.18653/v1/p19-1612",
+      "page": 1,
+      "paper_id": "p_bba50970969d2fd011c7",
+      "score": 0.564666,
+      "source_file": "data/research/fulltext/P19-1612.pdf",
+      "source_sha256": "8b3e17f84a58ce9b3183e8bcabfd8a0cc377553068540cd56fb6ff7b16b3e006",
+      "source_type": "fulltext",
+      "text": "without any IR system. In this setting, evidence retrieval from all of Wikipedia is treated as a latent variable. Since this is impractical to learn from scratch, we pre-train the retriever with an Inverse Cloze Task. We evaluate on open versions of ﬁve QA datasets. On datasets where the questioner already knows the answer, a traditional IR system such as BM25 is sufﬁcient. On datasets where a user is genuinely seeking an answer, we show that learned retrieval is crucial, outperforming BM25 by up to 19 points in exact match. 1 Introduction Due to recent advances in reading comprehension systems, there has been a revival of interest in open domain question answering (QA), where the evidence must be retrieved from an open corpus, rather than being given as input. This presents a more realistic scenario for practical applications. Current approaches require a blackbox information retrieval (IR) system to do much",
+      "text_sha256": "77a42e70e8f7030ca7c7893d2051048350c767c5fef4caecfe2c77e5d157f052",
+      "title": "Latent Retrieval for Weakly Supervised Open Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/p19-1612",
+      "year": 2019
+    },
+    {
+      "char_end": 1076,
+      "char_start": 774,
+      "chunk_id": "c_6fa40a2ab36ca909a4e2",
+      "citation_id": "S7",
+      "doi": "10.3390/app112110284",
+      "page": null,
+      "paper_id": "p_d50511a420ab1ba0a50f",
+      "score": 0.452468,
+      "source_file": "data/intent_cache/bfd7ae19453e3310558d8b7489cde719e7d25a9e04d72b1f90766dec639032a9.json",
+      "source_sha256": "56d72d36b334cf032aa573bfc112b53821382a1ef41d4f91c0bb25571c3bbfc0",
+      "source_type": "abstract",
+      "text": "expanded queries increased the number of relevant retrieved documents in comparison to the baseline method. We achieved more accurate document retrieval results (MAP 0.335, R-prec 0.369, P5 0.579, P10 0.469, P15 0.393, P100 0.175) as compared to the top performers in TREC2017 Precision Medicine Track.",
+      "text_sha256": "3997022f22fde15b62b75a1e832e54b271e7c365023ea9984b068a271420bc57",
+      "title": "A Query Expansion Method Using Multinomial Naive Bayes",
+      "url": "https://doi.org/10.3390/app112110284",
+      "year": 2021
+    },
+    {
+      "char_end": 981,
+      "char_start": 0,
+      "chunk_id": "c_fcae4ed145a28c0a10c3",
+      "citation_id": "S8",
+      "doi": "10.3390/app112110284",
+      "page": null,
+      "paper_id": "p_d50511a420ab1ba0a50f",
+      "score": 0.425678,
+      "source_file": "data/intent_cache/bfd7ae19453e3310558d8b7489cde719e7d25a9e04d72b1f90766dec639032a9.json",
+      "source_sha256": "56d72d36b334cf032aa573bfc112b53821382a1ef41d4f91c0bb25571c3bbfc0",
+      "source_type": "abstract",
+      "text": "Information retrieval (IR) aims to obtain relevant information according to a certain user need and involves a great diversity of data such as texts, images, or videos. Query expansion techniques, as part of information retrieval (IR), are used to obtain more items, particularly documents, that are relevant to the user requirements. The user initial query is reformulated, adding meaningful terms with similar significance. In this study, a supervised query expansion technique based on an innovative use of the Multinomial Naive Bayes to extract relevant terms from the first documents retrieved by the initial query is presented. The proposed method was evaluated using MAP and R-prec on the first 5, 10, 15, and 100 retrieved documents. The improved performance of the expanded queries increased the number of relevant retrieved documents in comparison to the baseline method. We achieved more accurate document retrieval results (MAP 0.335, R-prec 0.369, P5 0.579, P10 0.469,",
+      "text_sha256": "507ac77b2ea9832cec377762b666f1722e27645d0fbff18de1e865b5bcf6d2f7",
+      "title": "A Query Expansion Method Using Multinomial Naive Bayes",
+      "url": "https://doi.org/10.3390/app112110284",
+      "year": 2021
+    }
+  ]
+}

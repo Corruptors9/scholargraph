@@ -1,0 +1,1024 @@
+{
+  "answer": {
+    "answerable": true,
+    "claims": [
+      {
+        "citations": [
+          "S6"
+        ],
+        "quotes": [
+          {
+            "quote": "we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space",
+            "source_id": "S6"
+          }
+        ],
+        "text": "coCondenser adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space during pre-training."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "model such that the CLS embeddings of two spans from the same document are close and spans from different documents are far apart",
+            "source_id": "S1"
+          }
+        ],
+        "text": "The corpus-aware objective trains the model so that CLS embeddings of two spans from the same document are close and spans from different documents are far apart."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "we propose coCondenser pre-training, which unsupervisedly learns a corpus-aware pretrained model for dense retrieval",
+            "source_id": "S1"
+          }
+        ],
+        "text": "coCondenser pre-training unsupervisedly learns a corpus-aware pretrained model for dense retrieval."
+      },
+      {
+        "citations": [
+          "S6"
+        ],
+        "quotes": [
+          {
+            "quote": "we identify and address two underlying problems of dense retrievers: i)~fragility to training data noise and ii)~requiring large batches to robustly learn the embedding space",
+            "source_id": "S6"
+          }
+        ],
+        "text": "The authors identify two underlying problems of dense retrievers: fragility to training data noise and the requirement of large batches to robustly learn the embedding space."
+      },
+      {
+        "citations": [
+          "S6"
+        ],
+        "quotes": [
+          {
+            "quote": "Retrieval experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, as well as the need for large batch training",
+            "source_id": "S6"
+          }
+        ],
+        "text": "On MS-MARCO, Natural Questions and Trivia QA, coCondenser removed the need for heavy data engineering such as augmentation, synthesis or filtering, and the need for large batch training."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+            "source_id": "S2"
+          }
+        ],
+        "text": "With simple small batch fine-tuning, coCondenser showed comparable performance to RocketQA, described as a state-of-the-art, heavily engineered system."
+      }
+    ],
+    "limitations": [
+      "Evidence covers only the coCondenser approach; no quantitative retrieval scores or ablations isolating the corpus-level contrastive loss are provided.",
+      "The comparison to RocketQA is stated as 'comparable performance' without reported metric values, and no evidence describes other corpus-aware pretraining methods for direct comparison."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "coCondenser adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space during pre-training. [S6]\n\nThe corpus-aware objective trains the model so that CLS embeddings of two spans from the same document are close and spans from different documents are far apart. [S1]\n\ncoCondenser pre-training unsupervisedly learns a corpus-aware pretrained model for dense retrieval. [S1]\n\nThe authors identify two underlying problems of dense retrievers: fragility to training data noise and the requirement of large batches to robustly learn the embedding space. [S6]\n\nOn MS-MARCO, Natural Questions and Trivia QA, coCondenser removed the need for heavy data engineering such as augmentation, synthesis or filtering, and the need for large batch training. [S6]\n\nWith simple small batch fine-tuning, coCondenser showed comparable performance to RocketQA, described as a state-of-the-art, heavily engineered system. [S2]",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "456e91c46e49f08c7cd08f57d088c1528f341b5002b00fc925e02f6858d06f5f",
+    "latency_ms": 1.15,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 574,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1900,
+      "prompt_tokens": 2028,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2602
+    }
+  },
+  "method": "hybrid",
+  "prompt_version": "grounded-claims-v1",
+  "question": "How does corpus-aware language model pretraining help dense passage retrieval?",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "How does corpus-aware language model pretraining help dense passage retrieval?",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "how does corpus-aware language model pretraining help dense passage retrieval",
+      "sort_by": "relevance",
+      "task": "explain",
+      "topic": "how does corpus-aware language model pretraining help dense passage retrieval",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 20.46,
+    "method": "hybrid",
+    "query": "How does corpus-aware language model pretraining help dense passage retrieval?",
+    "results": [
+      {
+        "abstract": "Dense passage retrieval aims to retrieve the relevant passages of a query from a large corpus based on dense representations (i.e., vectors) of the query and the passages. Recent studies have explored improving pre-trained language models to boost dense retrieval performance. This paper proposes CoT-MAE (ConTextual Masked Auto-Encoder), a simple yet effective generative pre-training method for dense passage retrieval. CoT-MAE employs an asymmetric encoder-decoder architecture that learns to compress the sentence semantics into a dense vector through self-supervised and context-supervised masked auto-encoding. Precisely, self-supervised masked auto-encoding learns to model the semantics of the tokens inside a text span, and context-supervised masked auto-encoding learns to model the semantical correlation between the text spans. We conduct experiments on large-scale passage retrieval benchmarks and show considerable improvements over strong baselines, demonstrating the high efficiency of CoT-MAE. Our code is available at https://github.com/caskcsg/ir/tree/main/cotmae.",
+        "authors": [
+          {
+            "id": "SEM4NzdER0JHQkY",
+            "name": "Desheng Wu"
+          },
+          {
+            "id": "SEM3RkRCRUZFR0Q",
+            "name": "Guangyuan Ma"
+          },
+          {
+            "id": "SEM4NzdDR0dCQkQ",
+            "name": "Meng Lin"
+          },
+          {
+            "id": "SEM3RUVGRjlGODg",
+            "name": "Zijia Lin"
+          },
+          {
+            "id": "SEM4NzdFQjhFQzc",
+            "name": "Zhongyuan Wang"
+          },
+          {
+            "id": "SEM3OEY5RkY4Rjg",
+            "name": "Songlin Hu"
+          }
+        ],
+        "cited_by_count": 14,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_performance",
+            "confidence": 0.85,
+            "evidence": "retrieval performance",
+            "label": "retrieval performance",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1609/aaai.v37i4.25598",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4Q0RCN0I",
+            "name": "Institute of Information Engineering"
+          },
+          {
+            "id": "UEI5ODc4REM3QUY",
+            "name": "University of Chinese Academy of Sciences"
+          },
+          {
+            "id": "UEJCNzhFOURGQ0c",
+            "name": "Kuaishou (China)"
+          }
+        ],
+        "key": "p_2e6e4edc3cba204af483",
+        "paper_id": "p_2e6e4edc3cba204af483",
+        "publication_date": "2023-06-26",
+        "rank": 1,
+        "score": 1.0,
+        "scores": {
+          "bm25": 20.695629,
+          "dense_cosine": 0.63523,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03175403
+        },
+        "title": "ConTextual Masked Auto-Encoder for Dense Passage Retrieval",
+        "url": "https://doi.org/10.1609/aaai.v37i4.25598",
+        "year": 2023
+      },
+      {
+        "abstract": "Recent research demonstrates the effectiveness of using fine-tuned language models~(LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered fine-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i)~fragility to training data noise and ii)~requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Retrieval experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, as well as the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+        "authors": [
+          {
+            "id": "SEM3RDdGRkNERzk",
+            "name": "Luyu Gao"
+          },
+          {
+            "id": "SEM3N0dGRUc3Qjg",
+            "name": "Jamie Callan"
+          }
+        ],
+        "cited_by_count": 57,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.48550/arxiv.2108.05540",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [],
+        "key": "p_55258e928045ae31700c",
+        "paper_id": "p_55258e928045ae31700c",
+        "publication_date": "2021-01-01",
+        "rank": 2,
+        "score": 0.98629413,
+        "scores": {
+          "bm25": 26.926298,
+          "dense_cosine": 0.585473,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03131882
+        },
+        "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+        "url": "https://doi.org/10.48550/arxiv.2108.05540",
+        "year": 2021
+      },
+      {
+        "abstract": "Recent research demonstrates the effectiveness of using ﬁne-tuned language models (LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered ﬁne-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i) fragility to training data noise and ii) requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or ﬁltering, and the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch ﬁne-tuning.1",
+        "authors": [
+          {
+            "id": "SEM3RDdGRkNERzk",
+            "name": "Luyu Gao"
+          },
+          {
+            "id": "SEM3N0dGRUc3Qjg",
+            "name": "Jamie Callan"
+          }
+        ],
+        "cited_by_count": 117,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2022.acl-long.203",
+        "fulltext_pages": 11,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEVCR0VBOEFH",
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "key": "p_6e09808bad485b729009",
+        "paper_id": "p_6e09808bad485b729009",
+        "publication_date": "2022-01-01",
+        "rank": 3,
+        "score": 0.97105509,
+        "scores": {
+          "bm25": 26.833823,
+          "dense_cosine": 0.572555,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03083491
+        },
+        "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+        "url": "https://doi.org/10.18653/v1/2022.acl-long.203",
+        "year": 2022
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM4N0E4RkNHOEQ",
+            "name": "Razieh Rahimi"
+          },
+          {
+            "id": "SEM3N0RHRjhBQUM",
+            "name": "Ali Montazeralghaem"
+          },
+          {
+            "id": "SEM3Q0NCR0JCOUY",
+            "name": "Azadeh Shakery"
+          }
+        ],
+        "cited_by_count": 32,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "confidence": 1.0,
+            "evidence": "cross-language information retrieval",
+            "label": "cross-language information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/cross_language_information_retrieval",
+            "confidence": 1.0,
+            "evidence": "cross language information retrieval",
+            "label": "cross language information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1007/s10791-020-09372-2",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDlCRDdBQzc3",
+            "name": "University of Massachusetts Amherst"
+          },
+          {
+            "id": "UDlBR0JEN0FB",
+            "name": "University of Tehran"
+          }
+        ],
+        "key": "p_6928a006c74180712199",
+        "paper_id": "p_6928a006c74180712199",
+        "publication_date": "2020-04-09",
+        "rank": 4,
+        "score": 0.93063259,
+        "scores": {
+          "bm25": 11.579811,
+          "dense_cosine": 0.729544,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02955134
+        },
+        "title": "An axiomatic approach to corpus-based cross-language information retrieval",
+        "url": "https://doi.org/10.1007/s10791-020-09372-2",
+        "year": 2020
+      },
+      {
+        "abstract": "Open-domain question answering relies on efﬁcient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dualencoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong LuceneBM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.1",
+        "authors": [
+          {
+            "id": "SEM3QTlDN0Y3REQ",
+            "name": "Vladimir Karpukhin"
+          },
+          {
+            "id": "SEM3RThFOUY4QkQ",
+            "name": "Barlas Oğuz"
+          },
+          {
+            "id": "SEM3QUc4Q0ZCOEc",
+            "name": "Sewon Min"
+          },
+          {
+            "id": "SEM3REFBRUU3Q0Y",
+            "name": "Patrick Lewis"
+          },
+          {
+            "id": "SEM3Rjk3QkRHOEI",
+            "name": "Ledell Wu"
+          },
+          {
+            "id": "SEM3OEQ4OEE3Nzk",
+            "name": "Sergey Edunov"
+          },
+          {
+            "id": "SEM3Qzg3REI5N0Y",
+            "name": "Danqi Chen"
+          },
+          {
+            "id": "SEM3RERGRUFHQTk",
+            "name": "Wen-tau Yih"
+          }
+        ],
+        "cited_by_count": 2089,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_accuracy",
+            "confidence": 0.85,
+            "evidence": "retrieval accuracy",
+            "label": "retrieval accuracy",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "confidence": 1.0,
+            "evidence": "vector space model",
+            "label": "vector space model",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "confidence": 0.85,
+            "evidence": "vector space models",
+            "label": "vector space models",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2020.emnlp-main.550",
+        "fulltext_pages": 13,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDk3OEJCRkU3OA",
+            "name": "University of Washington"
+          },
+          {
+            "id": "UDk3N0ZHRkJB",
+            "name": "Princeton University"
+          }
+        ],
+        "key": "p_adf19ba7d41b309db417",
+        "paper_id": "p_adf19ba7d41b309db417",
+        "publication_date": "2020-01-01",
+        "rank": 5,
+        "score": 0.87077597,
+        "scores": {
+          "bm25": 15.059763,
+          "dense_cosine": 0.534791,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02765065
+        },
+        "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+        "year": 2020
+      },
+      {
+        "abstract": "In this paper, we propose S IMLM ( Similarity matching with Language Model pre-training), a simple yet effective pre-training method for dense passage retrieval. It employs a simple bottleneck architecture that learns to compress the passage information into a dense vector through self-supervised pre-training. We use a replaced language modeling objective, which is inspired by ELECTRA (Clark et al., 2020), to improve the sample efﬁciency and reduce the mismatch of the input distribution between pre-training and ﬁne-tuning. S IMLM only requires access to an unlabeled corpus and is more broadly applicable when there are no labeled data or queries. We conduct experiments on several large-scale passage retrieval datasets and show substantial improvements over strong baselines under various settings. Remarkably, SIMLM even outperforms multivector approaches such as ColBERTv2 (Santhanam et al., 2021) which incurs signiﬁcantly more storage cost. Our code and model checkpoints are available at https://github.com/ microsoft/unilm/tree/master/simlm.",
+        "authors": [
+          {
+            "id": "SEM4OENENzlDN0Q",
+            "name": "Liang Wang"
+          },
+          {
+            "id": "SEM4NzdERjdHR0E",
+            "name": "Nan Yang"
+          },
+          {
+            "id": "SEM4NzdERURFRkY",
+            "name": "Xiaolong Huang"
+          },
+          {
+            "id": "SEM3QkNGODhBOEE",
+            "name": "Binxing Jiao"
+          },
+          {
+            "id": "SEM4NzdBQUI5RTk",
+            "name": "Linjun Yang"
+          },
+          {
+            "id": "SEM3RDc4OERHRzk",
+            "name": "Daxin Jiang"
+          },
+          {
+            "id": "SEM3RkdDQkRBN0E",
+            "name": "Rangan Majumder"
+          },
+          {
+            "id": "SEM3OEJERDlHQkU",
+            "name": "Furu Wei"
+          }
+        ],
+        "cited_by_count": 30,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2023.acl-long.125",
+        "fulltext_pages": 15,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4N0NERUY",
+            "name": "Microsoft (Finland)"
+          }
+        ],
+        "key": "p_a4b7b3070154df2b8bec",
+        "paper_id": "p_a4b7b3070154df2b8bec",
+        "publication_date": "2023-01-01",
+        "rank": 6,
+        "score": 0.83136943,
+        "scores": {
+          "bm25": 20.913343,
+          "dense_cosine": 0.487565,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02639933
+        },
+        "title": "SimLM: Pre-training with Representation Bottleneck for Dense Passage Retrieval",
+        "url": "https://doi.org/10.18653/v1/2023.acl-long.125",
+        "year": 2023
+      },
+      {
+        "abstract": "Continuous space word embeddings have received a great deal of attention in the natural language processing and machine learning communities for their ability to model term similarity and other relationships. We study the use of term relatedness in the context of query expansion for ad hoc information retrieval. We demonstrate that word embeddings such as word2vec and GloVe, when trained globally, underperform corpus and query speciﬁc embeddings for retrieval tasks. These results suggest that other tasks beneﬁting from global embeddings may also beneﬁt from local embeddings.",
+        "authors": [
+          {
+            "id": "SEM4NzhCRzk5Qzg",
+            "name": "Fernando Díaz"
+          },
+          {
+            "id": "SEM3QkZDQUE5OEU",
+            "name": "Bhaskar Mitra"
+          },
+          {
+            "id": "SEM3Q0M4QTlBOTg",
+            "name": "Nick Craswell"
+          }
+        ],
+        "cited_by_count": 199,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/p16-1035",
+        "fulltext_pages": 11,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4REJHQUU",
+            "name": "Microsoft Research (United Kingdom)"
+          }
+        ],
+        "key": "p_217a540dcfe50fb26d50",
+        "paper_id": "p_217a540dcfe50fb26d50",
+        "publication_date": "2016-01-01",
+        "rank": 7,
+        "score": 0.79758491,
+        "scores": {
+          "bm25": 8.930418,
+          "dense_cosine": 0.539916,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02532654
+        },
+        "title": "Query Expansion with Locally-Trained Word Embeddings",
+        "url": "https://doi.org/10.18653/v1/p16-1035",
+        "year": 2016
+      },
+      {
+        "abstract": "Generative models for open domain question answering have proven to be competitive, without resorting to external knowledge. While promising, this approach requires to use models with billions of parameters, which are expensive to train and query. In this paper, we investigate how much these models can beneﬁt from retrieving text passages, potentially containing evidence. We obtain state-of-theart results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method signiﬁcantly improves when increasing the number of retrieved passages. This is evidence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.",
+        "authors": [
+          {
+            "id": "SEM3N0VGOENBOUQ",
+            "name": "Gautier Izacard"
+          },
+          {
+            "id": "SEM3REdBOEQ5Qkc",
+            "name": "Édouard Grave"
+          }
+        ],
+        "cited_by_count": 580,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/2021.eacl-main.74",
+        "fulltext_pages": 7,
+        "graph_paths": [],
+        "institutions": [],
+        "key": "p_918a8b83291218dcabfb",
+        "paper_id": "p_918a8b83291218dcabfb",
+        "publication_date": "2021-01-01",
+        "rank": 8,
+        "score": 0.79503106,
+        "scores": {
+          "bm25": 7.853192,
+          "dense_cosine": 0.56103,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02524544
+        },
+        "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+        "year": 2021
+      },
+      {
+        "abstract": "Recently, dense passage retrieval has become a mainstream approach to ﬁnding relevant information in various natural language processing tasks. A number of studies have been devoted to improving the widely adopted dual-encoder architecture. However, most of the previous studies only consider query-centric similarity relation when learning the dual-encoder retriever. In order to capture more comprehensive similarity relations, we propose a novel approach that leverages both query-centric and PAssage-centric s Imilarity Relations (called PAIR) for dense passage retrieval. To implement our approach, we make three major technical contributions by introducing formal formulations of the two kinds of similarity relations, generating high-quality pseudo labeled data via knowledge distillation, and designing an effective two-stage training procedure that incorporates passage-centric similarity relation constraint. Extensive experiments show that our approach signiﬁcantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions datasets1.",
+        "authors": [
+          {
+            "id": "SEM3RUJGQkY5QTc",
+            "name": "Ruiyang Ren"
+          },
+          {
+            "id": "SEM3Q0NFNzhFQkY",
+            "name": "Shangwen Lv"
+          },
+          {
+            "id": "SEM3OThEREFEQ0I",
+            "name": "Yingqi Qu"
+          },
+          {
+            "id": "SEM4NzdBRUM3QUY",
+            "name": "Jing Liu"
+          },
+          {
+            "id": "SEM3QUU4QkNDREM",
+            "name": "Wayne Xin Zhao"
+          },
+          {
+            "id": "SEM3RUNHREJBRDk",
+            "name": "Qiaoqiao She"
+          },
+          {
+            "id": "SEM4NzdERUU4R0Y",
+            "name": "Hua Wu"
+          },
+          {
+            "id": "SEM4NzdBRkRBR0I",
+            "name": "Haifeng Wang"
+          },
+          {
+            "id": "SEM3OUNEQThER0M",
+            "name": "Ji-Rong Wen"
+          }
+        ],
+        "cited_by_count": 22,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2021.findings-acl.191",
+        "fulltext_pages": 11,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEVGR0ZGQUVG",
+            "name": "Renmin University of China"
+          },
+          {
+            "id": "UEI5ODc3R0Q5Qzc",
+            "name": "Beijing Institute of Big Data Research"
+          },
+          {
+            "id": "UEdGQTc4RTg5",
+            "name": "Baidu (China)"
+          }
+        ],
+        "key": "p_2aa6386b786b8343064c",
+        "paper_id": "p_2aa6386b786b8343064c",
+        "publication_date": "2021-01-01",
+        "rank": 9,
+        "score": 0.79469125,
+        "scores": {
+          "bm25": 16.286225,
+          "dense_cosine": 0.484696,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02523465
+        },
+        "title": "PAIR: Leveraging Passage-Centric Similarity Relation for Improving Dense Passage Retrieval",
+        "url": "https://doi.org/10.18653/v1/2021.findings-acl.191",
+        "year": 2021
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM4NzdCQ0M4QUY",
+            "name": "Hang Li"
+          },
+          {
+            "id": "SEM3ODlHQ0Y4RDk",
+            "name": "Shengyao Zhuang"
+          },
+          {
+            "id": "SEM3NzlFODhCQUQ",
+            "name": "Ahmed Mourad"
+          },
+          {
+            "id": "SEM3OThEOUE3ODk",
+            "name": "Xueguang Ma"
+          },
+          {
+            "id": "SEM3RjlHR0VHRUM",
+            "name": "Jimmy Lin"
+          },
+          {
+            "id": "SEM3RUQ3QTg3Nzk",
+            "name": "Guido Zuccon"
+          }
+        ],
+        "cited_by_count": 14,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "confidence": 0.95,
+            "evidence": "pseudo relevance feedback",
+            "label": "pseudo relevance feedback",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1007/978-3-030-99736-6_40",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhEQzhCQUY3OQ",
+            "name": "The University of Queensland"
+          },
+          {
+            "id": "UDhDOEVCREJGQQ",
+            "name": "University of Waterloo"
+          }
+        ],
+        "key": "p_ad706276c6b4f462e9b4",
+        "paper_id": "p_ad706276c6b4f462e9b4",
+        "publication_date": "2022-01-01",
+        "rank": 10,
+        "score": 0.76369643,
+        "scores": {
+          "bm25": 9.001954,
+          "dense_cosine": 0.518325,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02425044
+        },
+        "title": "Improving Query Representations for Dense Retrieval with Pseudo Relevance Feedback: A Reproducibility Study",
+        "url": "https://doi.org/10.1007/978-3-030-99736-6_40",
+        "year": 2022
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 4258,
+      "char_start": 3986,
+      "chunk_id": "c_f0f628fcdf845a54210b",
+      "citation_id": "S1",
+      "doi": "10.18653/v1/2022.acl-long.203",
+      "page": 1,
+      "paper_id": "p_6e09808bad485b729009",
+      "score": 0.863875,
+      "source_file": "data/research/fulltext/2022.acl-long.203.pdf",
+      "source_sha256": "ee840097ef4c5998da74aeab5f7c30737a91f703daf13a54f0686cedd6f5d477",
+      "source_type": "fulltext",
+      "text": "model such that the CLS embeddings of two spans from the same document are close and spans from different documents are far apart. Combining the two, we propose coCondenser pre-training, which unsupervisedly learns a corpus-aware pretrained model for dense retrieval. 2843",
+      "text_sha256": "30c417dd276b7370c8d676e736c0b92f355e11213a4b018acf0f8bc89f37b4c4",
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "url": "https://doi.org/10.18653/v1/2022.acl-long.203",
+      "year": 2022
+    },
+    {
+      "char_end": 1088,
+      "char_start": 866,
+      "chunk_id": "c_d9406f2fc271344b9468",
+      "citation_id": "S2",
+      "doi": "10.48550/arxiv.2108.05540",
+      "page": null,
+      "paper_id": "p_55258e928045ae31700c",
+      "score": 0.826433,
+      "source_file": "data/acemap_cache/4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192.json",
+      "source_sha256": "8ca928c8b99979438c734fbbf3effebf5e39f2885138e2ebb0201613dfb56e8d",
+      "source_type": "abstract",
+      "text": "such as augmentation, synthesis, or filtering, as well as the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+      "text_sha256": "75f30fbbdb2de8b6725f559c78d7e4d113fe15a0062f686a9f190cbfb4402981",
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "url": "https://doi.org/10.48550/arxiv.2108.05540",
+      "year": 2021
+    },
+    {
+      "char_end": 4606,
+      "char_start": 4183,
+      "chunk_id": "c_bb11e3c1cccaa3524d0f",
+      "citation_id": "S3",
+      "doi": "10.18653/v1/2021.findings-acl.191",
+      "page": 2,
+      "paper_id": "p_2aa6386b786b8343064c",
+      "score": 0.725154,
+      "source_file": "data/research/fulltext/2021.findings-acl.191.pdf",
+      "source_sha256": "a25f94825551abb28f2160d46a7c1960e526ded7632ab743ec29edb2564ad7d1",
+      "source_type": "fulltext",
+      "text": "REALM (Guu et al., 2020) proposed a new pretraining approach, which jointly trained a masked language model and a neural retriever. Different from them, our proposed approach utilizes the pseudo-labeled data via knowledge distillation in the pre-training stage, and the quality of the generated data is high (see Section 4.6). In the second category, the existing approaches ﬁne-tuned pre-trained language models on labeled",
+      "text_sha256": "345a145de60913e8b41898f01e9aac386460ac3fe7631c08740428c3f78df118",
+      "title": "PAIR: Leveraging Passage-Centric Similarity Relation for Improving Dense Passage Retrieval",
+      "url": "https://doi.org/10.18653/v1/2021.findings-acl.191",
+      "year": 2021
+    },
+    {
+      "char_end": 1083,
+      "char_start": 0,
+      "chunk_id": "c_d6836f02c08ca7cabb46",
+      "citation_id": "S4",
+      "doi": "10.1609/aaai.v37i4.25598",
+      "page": null,
+      "paper_id": "p_2e6e4edc3cba204af483",
+      "score": 0.623464,
+      "source_file": "data/acemap_cache/4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192.json",
+      "source_sha256": "8ca928c8b99979438c734fbbf3effebf5e39f2885138e2ebb0201613dfb56e8d",
+      "source_type": "abstract",
+      "text": "Dense passage retrieval aims to retrieve the relevant passages of a query from a large corpus based on dense representations (i.e., vectors) of the query and the passages. Recent studies have explored improving pre-trained language models to boost dense retrieval performance. This paper proposes CoT-MAE (ConTextual Masked Auto-Encoder), a simple yet effective generative pre-training method for dense passage retrieval. CoT-MAE employs an asymmetric encoder-decoder architecture that learns to compress the sentence semantics into a dense vector through self-supervised and context-supervised masked auto-encoding. Precisely, self-supervised masked auto-encoding learns to model the semantics of the tokens inside a text span, and context-supervised masked auto-encoding learns to model the semantical correlation between the text spans. We conduct experiments on large-scale passage retrieval benchmarks and show considerable improvements over strong baselines, demonstrating the high efficiency of CoT-MAE. Our code is available at https://github.com/caskcsg/ir/tree/main/cotmae.",
+      "text_sha256": "d7670798d9d0fd2e07d51174bfea3df975115a346e41947cacb0525e68d1b5f3",
+      "title": "ConTextual Masked Auto-Encoder for Dense Passage Retrieval",
+      "url": "https://doi.org/10.1609/aaai.v37i4.25598",
+      "year": 2023
+    },
+    {
+      "char_end": 4252,
+      "char_start": 3664,
+      "chunk_id": "c_6e74120841421e61ea73",
+      "citation_id": "S5",
+      "doi": "10.18653/v1/2023.acl-long.125",
+      "page": 8,
+      "paper_id": "p_a4b7b3070154df2b8bec",
+      "score": 0.622103,
+      "source_file": "data/research/fulltext/2023.acl-long.125.pdf",
+      "source_sha256": "c2afc6df9dfc27707bba1c54a0c703069565c3841d54d5a7001fa073a8d938e8",
+      "source_type": "fulltext",
+      "text": "pre-training, we show several examples in Table 9. The BERTbase retriever can return passages with high lexical overlap while missing some subtle but key semantic information. In the ﬁrst example, the retrieved passage by BERTbase contains keywords like “boy”, “Winnie the Pooh”, but does not answer the question. In the second example, there is no routing number in the BERTbase retrieved passage, which is the key intent of the query. Our proposed pre-training can help to learn better semantics to answer such queries. For more examples, please check out Table 14 in the Appendix. 2251",
+      "text_sha256": "7b7ec65d82b36896f39ae563f49c607fc33d424c5791e70be5fe350910a40dbb",
+      "title": "SimLM: Pre-training with Representation Bottleneck for Dense Passage Retrieval",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.125",
+      "year": 2023
+    },
+    {
+      "char_end": 1075,
+      "char_start": 0,
+      "chunk_id": "c_cb0d44d3ddb5d785df4e",
+      "citation_id": "S6",
+      "doi": "10.48550/arxiv.2108.05540",
+      "page": null,
+      "paper_id": "p_55258e928045ae31700c",
+      "score": 0.618873,
+      "source_file": "data/acemap_cache/4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192.json",
+      "source_sha256": "8ca928c8b99979438c734fbbf3effebf5e39f2885138e2ebb0201613dfb56e8d",
+      "source_type": "abstract",
+      "text": "Recent research demonstrates the effectiveness of using fine-tuned language models~(LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered fine-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i)~fragility to training data noise and ii)~requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Retrieval experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, as well as the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch",
+      "text_sha256": "19325283c110d6e43e441faa9036cdd4d21d473d80888fed82fda2f3a19d6baa",
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "url": "https://doi.org/10.48550/arxiv.2108.05540",
+      "year": 2021
+    },
+    {
+      "char_end": 4809,
+      "char_start": 4416,
+      "chunk_id": "c_3d7f9e20fd1976e45ac6",
+      "citation_id": "S7",
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "page": 2,
+      "paper_id": "p_adf19ba7d41b309db417",
+      "score": 0.578336,
+      "source_file": "data/research/fulltext/2020.emnlp-main.550.pdf",
+      "source_sha256": "2abfc7991519be2b8ce30215905516fdb593218b7bf59e50ece0d8a088a7c4d5",
+      "source_type": "fulltext",
+      "text": "of a text passage are functions of both the retriever and reader. We also experimented with natural paragraphs in our preliminary trials and found that using ﬁxed-length passages performs better in both retrieval and ﬁnal QA accuracy, as observed by Wang et al. (2019). 4Exceptions include (Seo et al., 2019) and (Roberts et al., 2020), which retrieves and generates the answers, respectively.",
+      "text_sha256": "be758bdf524cc52fcf0c68ef2c0c81657b29774259286ba6c57d784233dd67b4",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "char_end": 1055,
+      "char_start": 0,
+      "chunk_id": "c_974686483eea26b17758",
+      "citation_id": "S8",
+      "doi": "10.18653/v1/2023.acl-long.125",
+      "page": 1,
+      "paper_id": "p_a4b7b3070154df2b8bec",
+      "score": 0.514397,
+      "source_file": "data/research/fulltext/2023.acl-long.125.pdf",
+      "source_sha256": "c2afc6df9dfc27707bba1c54a0c703069565c3841d54d5a7001fa073a8d938e8",
+      "source_type": "abstract",
+      "text": "In this paper, we propose S IMLM ( Similarity matching with Language Model pre-training), a simple yet effective pre-training method for dense passage retrieval. It employs a simple bottleneck architecture that learns to compress the passage information into a dense vector through self-supervised pre-training. We use a replaced language modeling objective, which is inspired by ELECTRA (Clark et al., 2020), to improve the sample efﬁciency and reduce the mismatch of the input distribution between pre-training and ﬁne-tuning. S IMLM only requires access to an unlabeled corpus and is more broadly applicable when there are no labeled data or queries. We conduct experiments on several large-scale passage retrieval datasets and show substantial improvements over strong baselines under various settings. Remarkably, SIMLM even outperforms multivector approaches such as ColBERTv2 (Santhanam et al., 2021) which incurs signiﬁcantly more storage cost. Our code and model checkpoints are available at https://github.com/ microsoft/unilm/tree/master/simlm.",
+      "text_sha256": "faa0259c717fdcf584775ea780b9ee2cc2603cc6d83f0abccabc31acb2c0faa9",
+      "title": "SimLM: Pre-training with Representation Bottleneck for Dense Passage Retrieval",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.125",
+      "year": 2023
+    }
+  ]
+}

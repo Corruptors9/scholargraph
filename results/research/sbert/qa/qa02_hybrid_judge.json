@@ -1,0 +1,51 @@
+{
+  "generation": {
+    "cache_key": "40777995fdb7563d514b49989d719424f906e43c65fa0b18bf7a5405530480dd",
+    "latency_ms": 1.14,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 344,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 2299,
+      "prompt_tokens": 2299,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 2643
+    }
+  },
+  "judgement": {
+    "appropriate_abstention": false,
+    "claim_support": [
+      {
+        "index": 0,
+        "reason": "S4 explicitly states RocketQA introduces three training strategies: cross-batch negatives, denoised hard negatives, and data augmentation, for dense passage retrieval in open-domain QA.",
+        "supported": true
+      },
+      {
+        "index": 1,
+        "reason": "S4 states a cross-encoder is used to generate high-quality pseudo labels for unlabeled data, which are used to train the dual-encoder retriever.",
+        "supported": true
+      },
+      {
+        "index": 2,
+        "reason": "S3 states the three strategies are effective to improve dense passage retrieval performance, matching the claim.",
+        "supported": true
+      },
+      {
+        "index": 3,
+        "reason": "S1 states the retriever is initialized with the dual-encoder parameters from RocketQA's first step and the re-ranker with the cross-encoder parameters from the second step, matching the claim.",
+        "supported": true
+      },
+      {
+        "index": 4,
+        "reason": "S2 states minimizing KL-divergence to adaptively reduce the difference between retriever and re-ranker distributions so they mutually improve each other, matching the claim.",
+        "supported": true
+      }
+    ],
+    "completeness": 2,
+    "correctness": 2,
+    "reason": "The answer correctly identifies RocketQA's three training strategies (cross-batch negatives, denoised hard negatives, data augmentation) and the cross-encoder pseudo-labeling strategy, all supported by cited passages. It also notes effectiveness and mentions RocketQAv2 details. The requested aspect of 'why they improve retriever training' is only partially addressed (effectiveness shown, but not mechanistic explanations), though the answer discloses limitations about missing procedural details. Overall good correctness and completeness."
+  }
+}

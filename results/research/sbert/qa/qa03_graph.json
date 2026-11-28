@@ -1,0 +1,1239 @@
+{
+  "answer": {
+    "answerable": true,
+    "claims": [
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "our method is a joint learning architecture of the dense passage retriever and the re-ranker",
+            "source_id": "S1"
+          }
+        ],
+        "text": "RocketQAv2 is described as a joint learning architecture of the dense passage retriever and the re-ranker."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "we introduce the dynamic listwise distillation, where we design a uniﬁed listwise training approach for both the retriever and the re-ranker",
+            "source_id": "S2"
+          }
+        ],
+        "text": "The approach introduces dynamic listwise distillation, designing a unified listwise training approach for both the retriever and the re-ranker."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "During the dynamic distillation, the retriever and the re-ranker can be adaptively improved according to each other’s relevance information",
+            "source_id": "S2"
+          }
+        ],
+        "text": "During dynamic distillation, the retriever and the re-ranker can be adaptively improved according to each other's relevance information."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "We also propose a hybrid data augmentation strategy to construct diverse training instances for listwise training approach",
+            "source_id": "S2"
+          }
+        ],
+        "text": "A hybrid data augmentation strategy is proposed to construct diverse training instances for the listwise training approach."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "Extensive experiments show the effectiveness of our approach on both MSMARCO and Natural Questions datasets",
+            "source_id": "S2"
+          }
+        ],
+        "text": "The paper states that extensive experiments show the effectiveness of the approach on both MSMARCO and Natural Questions datasets."
+      }
+    ],
+    "limitations": [
+      "The supplied evidence does not provide the detailed loss functions, training schedule, or step-by-step mechanics of how the retriever and re-ranker are jointly optimized beyond the high-level description of dynamic listwise distillation and hybrid data augmentation.",
+      "No quantitative results or comparisons are included in the supplied passages."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "RocketQAv2 is described as a joint learning architecture of the dense passage retriever and the re-ranker. [S1]\n\nThe approach introduces dynamic listwise distillation, designing a unified listwise training approach for both the retriever and the re-ranker. [S2]\n\nDuring dynamic distillation, the retriever and the re-ranker can be adaptively improved according to each other's relevance information. [S2]\n\nA hybrid data augmentation strategy is proposed to construct diverse training instances for the listwise training approach. [S2]\n\nThe paper states that extensive experiments show the effectiveness of the approach on both MSMARCO and Natural Questions datasets. [S2]",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "1abd0ff037e766c7ce19766d9f309bda3a0b0f7942ba6e47dc5c64675167c2d7",
+    "latency_ms": 0.94,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 443,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1928,
+      "prompt_tokens": 2056,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2499
+    }
+  },
+  "method": "graph",
+  "prompt_version": "grounded-claims-v1",
+  "question": "How does RocketQAv2 jointly train passage retrieval and passage reranking?",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+        "edges": [],
+        "hops": 0,
+        "label": "passage retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      }
+    ],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "How does RocketQAv2 jointly train passage retrieval and passage reranking?",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "how does rocketqav2 jointly train passage retrieval and passage reranking",
+      "sort_by": "relevance",
+      "task": "explain",
+      "topic": "how does rocketqav2 jointly train passage retrieval and passage reranking",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 4.9,
+    "method": "graph",
+    "query": "How does RocketQAv2 jointly train passage retrieval and passage reranking?",
+    "results": [
+      {
+        "abstract": "In various natural language processing tasks, passage retrieval and passage re-ranking are two key procedures in ﬁnding and ranking relevant information. Since both the two procedures contribute to the ﬁnal performance, it is important to jointly optimize them in order to achieve mutual improvement. In this paper, we propose a novel joint training approach for dense passage retrieval and passage reranking. A major contribution is that we introduce the dynamic listwise distillation, where we design a uniﬁed listwise training approach for both the retriever and the re-ranker. During the dynamic distillation, the retriever and the re-ranker can be adaptively improved according to each other’s relevance information. We also propose a hybrid data augmentation strategy to construct diverse training instances for listwise training approach. Extensive experiments show the effectiveness of our approach on both MSMARCO and Natural Questions datasets. Our code is available at https:// github.com/PaddlePaddle/RocketQA.",
+        "authors": [
+          {
+            "id": "SEM3RUJGQkY5QTc",
+            "name": "Ruiyang Ren"
+          },
+          {
+            "id": "SEM3OThEREFEQ0I",
+            "name": "Yingqi Qu"
+          },
+          {
+            "id": "SEM4NzdBRUM4N0M",
+            "name": "Jing Liu"
+          },
+          {
+            "id": "SEM3QUU4QkNDREM",
+            "name": "Wayne Xin Zhao"
+          },
+          {
+            "id": "SEM3RUNHREJBRDk",
+            "name": "Qiaoqiao She"
+          },
+          {
+            "id": "SEM4NzdERUU4R0Y",
+            "name": "Hua Wu"
+          },
+          {
+            "id": "SEM4NzdBRkRBR0I",
+            "name": "Haifeng Wang"
+          },
+          {
+            "id": "SEM3OUNEQThER0M",
+            "name": "Ji-Rong Wen"
+          }
+        ],
+        "cited_by_count": 133,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2021.emnlp-main.224",
+        "fulltext_pages": 11,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEI5ODc3R0Q5Qzc",
+            "name": "Beijing Institute of Big Data Research"
+          },
+          {
+            "id": "UEVGR0ZGQUVG",
+            "name": "Renmin University of China"
+          },
+          {
+            "id": "UEdGQTc4RTg5",
+            "name": "Baidu (China)"
+          }
+        ],
+        "key": "p_e15498172fa1452a727b",
+        "paper_id": "p_e15498172fa1452a727b",
+        "publication_date": "2021-01-01",
+        "rank": 1,
+        "score": 1.0,
+        "scores": {
+          "bm25": 27.191611,
+          "dense_cosine": 0.512739,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.03278689
+        },
+        "title": "RocketQAv2: A Joint Training Method for Dense Passage Retrieval and Passage Re-ranking",
+        "url": "https://doi.org/10.18653/v1/2021.emnlp-main.224",
+        "year": 2021
+      },
+      {
+        "abstract": "In open-domain question answering, dense passage retrieval has become a new paradigm to retrieve relevant passages for ﬁnding answers. Typically, the dual-encoder architecture is adopted to learn dense representations of questions and passages for semantic matching. However, it is difﬁcult to effectively train a dual-encoder due to the challenges including the discrepancy between training and inference, the existence of unlabeled positives and limited training data. To address these challenges, we propose an optimized training approach, called RocketQA, to improving dense passage retrieval. We make three major technical contributions in RocketQA, namely crossbatch negatives, denoised hard negatives and data augmentation. The experiment results show that RocketQA signiﬁcantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions. We also conduct extensive experiments to examine the effectiveness of the three strategies in RocketQA. Besides, we demonstrate that the performance of end-to-end QA can be improved based on our RocketQA retriever 1.",
+        "authors": [
+          {
+            "id": "SEM3OThEREFEQ0I",
+            "name": "Yingqi Qu"
+          },
+          {
+            "id": "SEM3QUc3REdERkc",
+            "name": "Yuchen Ding"
+          },
+          {
+            "id": "SEM4NzdBRUM4N0M",
+            "name": "Jing Liu"
+          },
+          {
+            "id": "SEM3QkVBN0FFNzc",
+            "name": "Kai Liu"
+          },
+          {
+            "id": "SEM3RUJGQkY5QTc",
+            "name": "Ruiyang Ren"
+          },
+          {
+            "id": "SEM3QUU4QkNDREM",
+            "name": "Wayne Xin Zhao"
+          },
+          {
+            "id": "SEM3OUVHREdGRkQ",
+            "name": "Daxiang Dong"
+          },
+          {
+            "id": "SEM4NzdERUU4R0Y",
+            "name": "Hua Wu"
+          },
+          {
+            "id": "SEM4NzdBRkRBR0I",
+            "name": "Haifeng Wang"
+          }
+        ],
+        "cited_by_count": 310,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/2021.naacl-main.466",
+        "fulltext_pages": 13,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEdGQTc4RTg5",
+            "name": "Baidu (China)"
+          },
+          {
+            "id": "UEVGR0ZGQUVG",
+            "name": "Renmin University of China"
+          }
+        ],
+        "key": "p_dbd09f3dd736351cfe93",
+        "paper_id": "p_dbd09f3dd736351cfe93",
+        "publication_date": "2021-01-01",
+        "rank": 2,
+        "score": 0.9796531,
+        "scores": {
+          "bm25": 11.094092,
+          "dense_cosine": 0.400642,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.03200205
+        },
+        "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2021.naacl-main.466",
+        "year": 2021
+      },
+      {
+        "abstract": "Generative models for open domain question answering have proven to be competitive, without resorting to external knowledge. While promising, this approach requires to use models with billions of parameters, which are expensive to train and query. In this paper, we investigate how much these models can beneﬁt from retrieving text passages, potentially containing evidence. We obtain state-of-theart results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method signiﬁcantly improves when increasing the number of retrieved passages. This is evidence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.",
+        "authors": [
+          {
+            "id": "SEM3N0VGOENBOUQ",
+            "name": "Gautier Izacard"
+          },
+          {
+            "id": "SEM3REdBOEQ5Qkc",
+            "name": "Édouard Grave"
+          }
+        ],
+        "cited_by_count": 580,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/2021.eacl-main.74",
+        "fulltext_pages": 7,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [],
+        "key": "p_918a8b83291218dcabfb",
+        "paper_id": "p_918a8b83291218dcabfb",
+        "publication_date": "2021-01-01",
+        "rank": 3,
+        "score": 0.94201842,
+        "scores": {
+          "bm25": 11.033541,
+          "dense_cosine": 0.33707,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.03055037
+        },
+        "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+        "year": 2021
+      },
+      {
+        "abstract": "Open-domain question answering relies on efﬁcient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dualencoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong LuceneBM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.1",
+        "authors": [
+          {
+            "id": "SEM3QTlDN0Y3REQ",
+            "name": "Vladimir Karpukhin"
+          },
+          {
+            "id": "SEM3RThFOUY4QkQ",
+            "name": "Barlas Oğuz"
+          },
+          {
+            "id": "SEM3QUc4Q0ZCOEc",
+            "name": "Sewon Min"
+          },
+          {
+            "id": "SEM3REFBRUU3Q0Y",
+            "name": "Patrick Lewis"
+          },
+          {
+            "id": "SEM3Rjk3QkRHOEI",
+            "name": "Ledell Wu"
+          },
+          {
+            "id": "SEM3OEQ4OEE3Nzk",
+            "name": "Sergey Edunov"
+          },
+          {
+            "id": "SEM3Qzg3REI5N0Y",
+            "name": "Danqi Chen"
+          },
+          {
+            "id": "SEM3RERGRUFHQTk",
+            "name": "Wen-tau Yih"
+          }
+        ],
+        "cited_by_count": 2089,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_accuracy",
+            "confidence": 0.85,
+            "evidence": "retrieval accuracy",
+            "label": "retrieval accuracy",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "confidence": 1.0,
+            "evidence": "vector space model",
+            "label": "vector space model",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "confidence": 0.85,
+            "evidence": "vector space models",
+            "label": "vector space models",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2020.emnlp-main.550",
+        "fulltext_pages": 13,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UDk3OEJCRkU3OA",
+            "name": "University of Washington"
+          },
+          {
+            "id": "UDk3N0ZHRkJB",
+            "name": "Princeton University"
+          }
+        ],
+        "key": "p_adf19ba7d41b309db417",
+        "paper_id": "p_adf19ba7d41b309db417",
+        "publication_date": "2020-01-01",
+        "rank": 4,
+        "score": 0.91664492,
+        "scores": {
+          "bm25": 8.891208,
+          "dense_cosine": 0.374265,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.02957165
+        },
+        "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+        "year": 2020
+      },
+      {
+        "abstract": "Recently, dense passage retrieval has become a mainstream approach to ﬁnding relevant information in various natural language processing tasks. A number of studies have been devoted to improving the widely adopted dual-encoder architecture. However, most of the previous studies only consider query-centric similarity relation when learning the dual-encoder retriever. In order to capture more comprehensive similarity relations, we propose a novel approach that leverages both query-centric and PAssage-centric s Imilarity Relations (called PAIR) for dense passage retrieval. To implement our approach, we make three major technical contributions by introducing formal formulations of the two kinds of similarity relations, generating high-quality pseudo labeled data via knowledge distillation, and designing an effective two-stage training procedure that incorporates passage-centric similarity relation constraint. Extensive experiments show that our approach signiﬁcantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions datasets1.",
+        "authors": [
+          {
+            "id": "SEM3RUJGQkY5QTc",
+            "name": "Ruiyang Ren"
+          },
+          {
+            "id": "SEM3Q0NFNzhFQkY",
+            "name": "Shangwen Lv"
+          },
+          {
+            "id": "SEM3OThEREFEQ0I",
+            "name": "Yingqi Qu"
+          },
+          {
+            "id": "SEM4NzdBRUM3QUY",
+            "name": "Jing Liu"
+          },
+          {
+            "id": "SEM3QUU4QkNDREM",
+            "name": "Wayne Xin Zhao"
+          },
+          {
+            "id": "SEM3RUNHREJBRDk",
+            "name": "Qiaoqiao She"
+          },
+          {
+            "id": "SEM4NzdERUU4R0Y",
+            "name": "Hua Wu"
+          },
+          {
+            "id": "SEM4NzdBRkRBR0I",
+            "name": "Haifeng Wang"
+          },
+          {
+            "id": "SEM3OUNEQThER0M",
+            "name": "Ji-Rong Wen"
+          }
+        ],
+        "cited_by_count": 22,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2021.findings-acl.191",
+        "fulltext_pages": 11,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEVGR0ZGQUVG",
+            "name": "Renmin University of China"
+          },
+          {
+            "id": "UEI5ODc3R0Q5Qzc",
+            "name": "Beijing Institute of Big Data Research"
+          },
+          {
+            "id": "UEdGQTc4RTg5",
+            "name": "Baidu (China)"
+          }
+        ],
+        "key": "p_2aa6386b786b8343064c",
+        "paper_id": "p_2aa6386b786b8343064c",
+        "publication_date": "2021-01-01",
+        "rank": 5,
+        "score": 0.90287247,
+        "scores": {
+          "bm25": 9.108166,
+          "dense_cosine": 0.340788,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.0290404
+        },
+        "title": "PAIR: Leveraging Passage-Centric Similarity Relation for Improving Dense Passage Retrieval",
+        "url": "https://doi.org/10.18653/v1/2021.findings-acl.191",
+        "year": 2021
+      },
+      {
+        "abstract": "Recent research demonstrates the effectiveness of using fine-tuned language models~(LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered fine-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i)~fragility to training data noise and ii)~requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Retrieval experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or filtering, as well as the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+        "authors": [
+          {
+            "id": "SEM3RDdGRkNERzk",
+            "name": "Luyu Gao"
+          },
+          {
+            "id": "SEM3N0dGRUc3Qjg",
+            "name": "Jamie Callan"
+          }
+        ],
+        "cited_by_count": 57,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.48550/arxiv.2108.05540",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [],
+        "key": "p_55258e928045ae31700c",
+        "paper_id": "p_55258e928045ae31700c",
+        "publication_date": "2021-01-01",
+        "rank": 6,
+        "score": 0.88121795,
+        "scores": {
+          "bm25": 10.54794,
+          "dense_cosine": 0.29449,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.02820513
+        },
+        "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+        "url": "https://doi.org/10.48550/arxiv.2108.05540",
+        "year": 2021
+      },
+      {
+        "abstract": "In this paper, we propose S IMLM ( Similarity matching with Language Model pre-training), a simple yet effective pre-training method for dense passage retrieval. It employs a simple bottleneck architecture that learns to compress the passage information into a dense vector through self-supervised pre-training. We use a replaced language modeling objective, which is inspired by ELECTRA (Clark et al., 2020), to improve the sample efﬁciency and reduce the mismatch of the input distribution between pre-training and ﬁne-tuning. S IMLM only requires access to an unlabeled corpus and is more broadly applicable when there are no labeled data or queries. We conduct experiments on several large-scale passage retrieval datasets and show substantial improvements over strong baselines under various settings. Remarkably, SIMLM even outperforms multivector approaches such as ColBERTv2 (Santhanam et al., 2021) which incurs signiﬁcantly more storage cost. Our code and model checkpoints are available at https://github.com/ microsoft/unilm/tree/master/simlm.",
+        "authors": [
+          {
+            "id": "SEM4OENENzlDN0Q",
+            "name": "Liang Wang"
+          },
+          {
+            "id": "SEM4NzdERjdHR0E",
+            "name": "Nan Yang"
+          },
+          {
+            "id": "SEM4NzdERURFRkY",
+            "name": "Xiaolong Huang"
+          },
+          {
+            "id": "SEM3QkNGODhBOEE",
+            "name": "Binxing Jiao"
+          },
+          {
+            "id": "SEM4NzdBQUI5RTk",
+            "name": "Linjun Yang"
+          },
+          {
+            "id": "SEM3RDc4OERHRzk",
+            "name": "Daxin Jiang"
+          },
+          {
+            "id": "SEM3RkdDQkRBN0E",
+            "name": "Rangan Majumder"
+          },
+          {
+            "id": "SEM3OEJERDlHQkU",
+            "name": "Furu Wei"
+          }
+        ],
+        "cited_by_count": 30,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2023.acl-long.125",
+        "fulltext_pages": 15,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEI5ODc4N0NERUY",
+            "name": "Microsoft (Finland)"
+          }
+        ],
+        "key": "p_a4b7b3070154df2b8bec",
+        "paper_id": "p_a4b7b3070154df2b8bec",
+        "publication_date": "2023-01-01",
+        "rank": 7,
+        "score": 0.83235498,
+        "scores": {
+          "bm25": 8.59968,
+          "dense_cosine": 0.294514,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.02632035
+        },
+        "title": "SimLM: Pre-training with Representation Bottleneck for Dense Passage Retrieval",
+        "url": "https://doi.org/10.18653/v1/2023.acl-long.125",
+        "year": 2023
+      },
+      {
+        "abstract": "Pseudo-Relevance Feedback (PRF) assumes that the top results retrieved by a first-stage ranker are relevant to the original query and uses them to improve the query representation for a second round of retrieval. This assumption however is often not correct: some or even all of the feedback documents may be irrelevant. Indeed, the effectiveness of PRF methods may well depend on the quality of the feedback signal and thus on the effectiveness of the first-stage ranker. This aspect however has received little attention before.",
+        "authors": [
+          {
+            "id": "SEM4NzdCQ0M4QUY",
+            "name": "Hang Li"
+          },
+          {
+            "id": "SEM3NzlFODhCQUQ",
+            "name": "Ahmed Mourad"
+          },
+          {
+            "id": "SEM3RkVFQUFFQzc",
+            "name": "Bevan Koopman"
+          },
+          {
+            "id": "SEM3RUQ3QTg3Nzk",
+            "name": "Guido Zuccon"
+          }
+        ],
+        "cited_by_count": 4,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "confidence": 0.95,
+            "evidence": "pseudo relevance feedback",
+            "label": "pseudo relevance feedback",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1145/3477495.3531822",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UDhEQzhCQUY3OQ",
+            "name": "The University of Queensland"
+          },
+          {
+            "id": "UDg5RzlGRUNERUc",
+            "name": "Commonwealth Scientific and Industrial Research Organisation"
+          }
+        ],
+        "key": "p_10515788bc242b513118",
+        "paper_id": "p_10515788bc242b513118",
+        "publication_date": "2022-07-06",
+        "rank": 8,
+        "score": 0.77891752,
+        "scores": {
+          "bm25": 14.386116,
+          "dense_cosine": 0.245265,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.02425911
+        },
+        "title": "How Does Feedback Signal Quality Impact Effectiveness of Pseudo Relevance Feedback for Passage Retrieval",
+        "url": "https://doi.org/10.1145/3477495.3531822",
+        "year": 2022
+      },
+      {
+        "abstract": "Recent research demonstrates the effectiveness of using ﬁne-tuned language models (LM) for dense retrieval. However, dense retrievers are hard to train, typically requiring heavily engineered ﬁne-tuning pipelines to realize their full potential. In this paper, we identify and address two underlying problems of dense retrievers: i) fragility to training data noise and ii) requiring large batches to robustly learn the embedding space. We use the recently proposed Condenser pre-training architecture, which learns to condense information into the dense vector through LM pre-training. On top of it, we propose coCondenser, which adds an unsupervised corpus-level contrastive loss to warm up the passage embedding space. Experiments on MS-MARCO, Natural Question, and Trivia QA datasets show that coCondenser removes the need for heavy data engineering such as augmentation, synthesis, or ﬁltering, and the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch ﬁne-tuning.1",
+        "authors": [
+          {
+            "id": "SEM3RDdGRkNERzk",
+            "name": "Luyu Gao"
+          },
+          {
+            "id": "SEM3N0dGRUc3Qjg",
+            "name": "Jamie Callan"
+          }
+        ],
+        "cited_by_count": 117,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2022.acl-long.203",
+        "fulltext_pages": 11,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEVCR0VBOEFH",
+            "name": "Carnegie Mellon University"
+          }
+        ],
+        "key": "p_6e09808bad485b729009",
+        "paper_id": "p_6e09808bad485b729009",
+        "publication_date": "2022-01-01",
+        "rank": 9,
+        "score": 0.76629441,
+        "scores": {
+          "bm25": 10.434958,
+          "dense_cosine": 0.253895,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.0237722
+        },
+        "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+        "url": "https://doi.org/10.18653/v1/2022.acl-long.203",
+        "year": 2022
+      },
+      {
+        "abstract": "Dense passage retrieval aims to retrieve the relevant passages of a query from a large corpus based on dense representations (i.e., vectors) of the query and the passages. Recent studies have explored improving pre-trained language models to boost dense retrieval performance. This paper proposes CoT-MAE (ConTextual Masked Auto-Encoder), a simple yet effective generative pre-training method for dense passage retrieval. CoT-MAE employs an asymmetric encoder-decoder architecture that learns to compress the sentence semantics into a dense vector through self-supervised and context-supervised masked auto-encoding. Precisely, self-supervised masked auto-encoding learns to model the semantics of the tokens inside a text span, and context-supervised masked auto-encoding learns to model the semantical correlation between the text spans. We conduct experiments on large-scale passage retrieval benchmarks and show considerable improvements over strong baselines, demonstrating the high efficiency of CoT-MAE. Our code is available at https://github.com/caskcsg/ir/tree/main/cotmae.",
+        "authors": [
+          {
+            "id": "SEM4NzdER0JHQkY",
+            "name": "Desheng Wu"
+          },
+          {
+            "id": "SEM3RkRCRUZFR0Q",
+            "name": "Guangyuan Ma"
+          },
+          {
+            "id": "SEM4NzdDR0dCQkQ",
+            "name": "Meng Lin"
+          },
+          {
+            "id": "SEM3RUVGRjlGODg",
+            "name": "Zijia Lin"
+          },
+          {
+            "id": "SEM4NzdFQjhFQzc",
+            "name": "Zhongyuan Wang"
+          },
+          {
+            "id": "SEM3OEY5RkY4Rjg",
+            "name": "Songlin Hu"
+          }
+        ],
+        "cited_by_count": 14,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_performance",
+            "confidence": 0.85,
+            "evidence": "retrieval performance",
+            "label": "retrieval performance",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1609/aaai.v37i4.25598",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 3.85859,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEI5ODc4Q0RCN0I",
+            "name": "Institute of Information Engineering"
+          },
+          {
+            "id": "UEI5ODc4REM3QUY",
+            "name": "University of Chinese Academy of Sciences"
+          },
+          {
+            "id": "UEJCNzhFOURGQ0c",
+            "name": "Kuaishou (China)"
+          }
+        ],
+        "key": "p_2e6e4edc3cba204af483",
+        "paper_id": "p_2e6e4edc3cba204af483",
+        "publication_date": "2023-06-26",
+        "rank": 10,
+        "score": 0.75203687,
+        "scores": {
+          "bm25": 8.665119,
+          "dense_cosine": 0.263303,
+          "graph": 3.85859,
+          "hybrid_rrf": 0.02322225
+        },
+        "title": "ConTextual Masked Auto-Encoder for Dense Passage Retrieval",
+        "url": "https://doi.org/10.1609/aaai.v37i4.25598",
+        "year": 2023
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 4467,
+      "char_start": 3944,
+      "chunk_id": "c_99911a5f1e0133553029",
+      "citation_id": "S1",
+      "doi": "10.18653/v1/2021.emnlp-main.224",
+      "page": 2,
+      "paper_id": "p_e15498172fa1452a727b",
+      "score": 0.759312,
+      "source_file": "data/research/fulltext/2021.emnlp-main.224.pdf",
+      "source_sha256": "12a28cf6d606fe9050303411ae0f167fd141174e1fc03063595f3c518e77d300",
+      "source_type": "fulltext",
+      "text": "jointly train the retriever and the reader for Open-domain Question Answering (Guu et al., 2020; Sachan et al., 2021; Karpukhin et al., 2020). Different from the prior studies, our method is a joint learning architecture of the dense passage retriever and the re-ranker. 3 Methodology In this section, we describe a novel joint training approach for dense passage retrieval and passage re-ranking (called RocketQAv2) 3.1 Overview In this work, we consider two tasks including dense passage retrieval and passage re-ranking,",
+      "text_sha256": "31d4a4ee1d551ba85d0fae13d5f2de28b63acd0da8d510b53bd5882232fb9006",
+      "title": "RocketQAv2: A Joint Training Method for Dense Passage Retrieval and Passage Re-ranking",
+      "url": "https://doi.org/10.18653/v1/2021.emnlp-main.224",
+      "year": 2021
+    },
+    {
+      "char_end": 1022,
+      "char_start": 0,
+      "chunk_id": "c_b925e948ee0e461c1607",
+      "citation_id": "S2",
+      "doi": "10.18653/v1/2021.emnlp-main.224",
+      "page": 1,
+      "paper_id": "p_e15498172fa1452a727b",
+      "score": 0.630852,
+      "source_file": "data/research/fulltext/2021.emnlp-main.224.pdf",
+      "source_sha256": "12a28cf6d606fe9050303411ae0f167fd141174e1fc03063595f3c518e77d300",
+      "source_type": "abstract",
+      "text": "In various natural language processing tasks, passage retrieval and passage re-ranking are two key procedures in ﬁnding and ranking relevant information. Since both the two procedures contribute to the ﬁnal performance, it is important to jointly optimize them in order to achieve mutual improvement. In this paper, we propose a novel joint training approach for dense passage retrieval and passage reranking. A major contribution is that we introduce the dynamic listwise distillation, where we design a uniﬁed listwise training approach for both the retriever and the re-ranker. During the dynamic distillation, the retriever and the re-ranker can be adaptively improved according to each other’s relevance information. We also propose a hybrid data augmentation strategy to construct diverse training instances for listwise training approach. Extensive experiments show the effectiveness of our approach on both MSMARCO and Natural Questions datasets. Our code is available at https:// github.com/PaddlePaddle/RocketQA.",
+      "text_sha256": "d33b0f9698c883e9f232d12be08e14f9461245e070c2a7a9957acce455bd8a92",
+      "title": "RocketQAv2: A Joint Training Method for Dense Passage Retrieval and Passage Re-ranking",
+      "url": "https://doi.org/10.18653/v1/2021.emnlp-main.224",
+      "year": 2021
+    },
+    {
+      "char_end": 4152,
+      "char_start": 3715,
+      "chunk_id": "c_30756d219537ab8b6f57",
+      "citation_id": "S3",
+      "doi": "10.18653/v1/2021.naacl-main.466",
+      "page": 5,
+      "paper_id": "p_dbd09f3dd736351cfe93",
+      "score": 0.477227,
+      "source_file": "data/research/fulltext/2021.naacl-main.466.pdf",
+      "source_sha256": "41cb8b3dd810a37625eb61abeedd49f1151131c5f1c56287167b41c8866eebb6",
+      "source_type": "fulltext",
+      "text": "by the cross-encoder MC with high conﬁdence scores will be selected. • STEP 4: Construct pseudo training data DU by using MC to label the top-k passages retrieved by M (1)D from C for each question q∈ QU, and then train a dual-encoder M (2)D on both the manually labeled training data DL and the automatically augmented training data DU. Note that the cross-batch negative strategy is applied through all the steps for training the dual-",
+      "text_sha256": "d7a0f46904648d3538ffbdfaa9cebe7f267e6dbfa05e11bc5b55177c5b0ce895",
+      "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2021.naacl-main.466",
+      "year": 2021
+    },
+    {
+      "char_end": 4606,
+      "char_start": 4183,
+      "chunk_id": "c_bb11e3c1cccaa3524d0f",
+      "citation_id": "S4",
+      "doi": "10.18653/v1/2021.findings-acl.191",
+      "page": 2,
+      "paper_id": "p_2aa6386b786b8343064c",
+      "score": 0.471864,
+      "source_file": "data/research/fulltext/2021.findings-acl.191.pdf",
+      "source_sha256": "a25f94825551abb28f2160d46a7c1960e526ded7632ab743ec29edb2564ad7d1",
+      "source_type": "fulltext",
+      "text": "REALM (Guu et al., 2020) proposed a new pretraining approach, which jointly trained a masked language model and a neural retriever. Different from them, our proposed approach utilizes the pseudo-labeled data via knowledge distillation in the pre-training stage, and the quality of the generated data is high (see Section 4.6). In the second category, the existing approaches ﬁne-tuned pre-trained language models on labeled",
+      "text_sha256": "345a145de60913e8b41898f01e9aac386460ac3fe7631c08740428c3f78df118",
+      "title": "PAIR: Leveraging Passage-Centric Similarity Relation for Improving Dense Passage Retrieval",
+      "url": "https://doi.org/10.18653/v1/2021.findings-acl.191",
+      "year": 2021
+    },
+    {
+      "char_end": 2771,
+      "char_start": 2294,
+      "chunk_id": "c_e914e4e32f11adc36c4c",
+      "citation_id": "S5",
+      "doi": "10.18653/v1/2022.acl-long.203",
+      "page": 5,
+      "paper_id": "p_6e09808bad485b729009",
+      "score": 0.429785,
+      "source_file": "data/research/fulltext/2022.acl-long.203.pdf",
+      "source_sha256": "ee840097ef4c5998da74aeab5f7c30737a91f703daf13a54f0686cedd6f5d477",
+      "source_type": "fulltext",
+      "text": "We added gradient caching to DPR to deal with memory constraints. The models are trained only on each task’s corresponding training set. We note that RocketQA is trained on a concatenation of several datasets (Qu et al., 2021). Model Validation Since for dense retrieval, validating a checkpoint requires encoding the full corpus, evaluating a checkpoint becomes very costly. Due to our computation resource limitation, we follow the suggestion in the DPR toolkit and take 2847",
+      "text_sha256": "5284617395d5a484db284014b64d8abef2c28709adfcbfe96a6025d7f1d8a4e6",
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "url": "https://doi.org/10.18653/v1/2022.acl-long.203",
+      "year": 2022
+    },
+    {
+      "char_end": 1728,
+      "char_start": 802,
+      "chunk_id": "c_feb556de1725e2739dd5",
+      "citation_id": "S6",
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "page": 6,
+      "paper_id": "p_adf19ba7d41b309db417",
+      "score": 0.413305,
+      "source_file": "data/research/fulltext/2020.emnlp-main.550.pdf",
+      "source_sha256": "2abfc7991519be2b8ce30215905516fdb593218b7bf59e50ece0d8a088a7c4d5",
+      "source_type": "fulltext",
+      "text": "the standard 1-of-N training setting, where each question in the batch is paired with a positive passage and its own set of n negative passages (Eq. (2)). We ﬁnd that the choice of negatives — random, BM25 or gold passages (positive passages from other questions) — does not impact the top-k accuracy much in this setting whenk≥ 20. The middle bock is the in-batch negative training (Section 3.2) setting. We ﬁnd that using a similar conﬁguration (7 gold negative passages), in-batch negative training improves the results substantially. The key difference between the two is whether the gold negative passages come from the same batch or from the whole training set. Effectively, in-batch negative training is an easy and memory-efﬁcient way to reuse the negative examples already in the batch rather than creating new ones. It produces more pairs and thus increases the number of training examples, which might contribute to",
+      "text_sha256": "16eb779750a324e93a93fb93382b7fe3f2b1286be447236836ab4866804e4c6f",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "char_end": 1088,
+      "char_start": 866,
+      "chunk_id": "c_d9406f2fc271344b9468",
+      "citation_id": "S7",
+      "doi": "10.48550/arxiv.2108.05540",
+      "page": null,
+      "paper_id": "p_55258e928045ae31700c",
+      "score": 0.406286,
+      "source_file": "data/acemap_cache/4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192.json",
+      "source_sha256": "8ca928c8b99979438c734fbbf3effebf5e39f2885138e2ebb0201613dfb56e8d",
+      "source_type": "abstract",
+      "text": "such as augmentation, synthesis, or filtering, as well as the need for large batch training. It shows comparable performance to RocketQA, a state-of-the-art, heavily engineered system, using simple small batch fine-tuning.",
+      "text_sha256": "75f30fbbdb2de8b6725f559c78d7e4d113fe15a0062f686a9f190cbfb4402981",
+      "title": "Unsupervised Corpus Aware Language Model Pre-training for Dense Passage Retrieval",
+      "url": "https://doi.org/10.48550/arxiv.2108.05540",
+      "year": 2021
+    },
+    {
+      "char_end": 1086,
+      "char_start": 0,
+      "chunk_id": "c_b89b1cbdd12733265694",
+      "citation_id": "S8",
+      "doi": "10.18653/v1/2021.naacl-main.466",
+      "page": 1,
+      "paper_id": "p_dbd09f3dd736351cfe93",
+      "score": 0.391239,
+      "source_file": "data/research/fulltext/2021.naacl-main.466.pdf",
+      "source_sha256": "41cb8b3dd810a37625eb61abeedd49f1151131c5f1c56287167b41c8866eebb6",
+      "source_type": "abstract",
+      "text": "In open-domain question answering, dense passage retrieval has become a new paradigm to retrieve relevant passages for ﬁnding answers. Typically, the dual-encoder architecture is adopted to learn dense representations of questions and passages for semantic matching. However, it is difﬁcult to effectively train a dual-encoder due to the challenges including the discrepancy between training and inference, the existence of unlabeled positives and limited training data. To address these challenges, we propose an optimized training approach, called RocketQA, to improving dense passage retrieval. We make three major technical contributions in RocketQA, namely crossbatch negatives, denoised hard negatives and data augmentation. The experiment results show that RocketQA signiﬁcantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions. We also conduct extensive experiments to examine the effectiveness of the three strategies in RocketQA. Besides, we demonstrate that the performance of end-to-end QA can be improved based on our RocketQA retriever 1.",
+      "text_sha256": "7c1b25d45c674a3c497bf8db3420d7b25bed96d997de255748e6987c860e948f",
+      "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2021.naacl-main.466",
+      "year": 2021
+    }
+  ]
+}

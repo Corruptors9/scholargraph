@@ -1,0 +1,56 @@
+{
+  "generation": {
+    "cache_key": "61a2be3a4d0bb8f4e4335c379e0fde54e5f10ffbd906da3936127c1e4b76ffab",
+    "latency_ms": 0.86,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 330,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2596,
+      "prompt_tokens": 2724,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 3054
+    }
+  },
+  "judgement": {
+    "appropriate_abstention": false,
+    "claim_support": [
+      {
+        "index": 0,
+        "reason": "S7 quote directly states query2doc generates pseudo-documents by few-shot prompting LLMs and expands the query with them.",
+        "supported": true
+      },
+      {
+        "index": 1,
+        "reason": "S7 quote directly states BM25 boost of 3% to 15% on MS-MARCO and TREC DL without fine-tuning.",
+        "supported": true
+      },
+      {
+        "index": 2,
+        "reason": "S2 quote directly states globally trained word2vec/GloVe underperform corpus- and query-specific embeddings for retrieval.",
+        "supported": true
+      },
+      {
+        "index": 3,
+        "reason": "S1 conclusion quote directly states results highlight value of locally-training word embeddings in a query-specific manner.",
+        "supported": true
+      },
+      {
+        "index": 4,
+        "reason": "S8 quote states significant improvement over term-overlapping retrieval but failure to match RM3; claim accurately reflects this.",
+        "supported": true
+      },
+      {
+        "index": 5,
+        "reason": "S3 quote states retrieval performance significantly better than using only the query when expanding the original query with CBOW over the corpus.",
+        "supported": true
+      }
+    ],
+    "completeness": 1,
+    "correctness": 2,
+    "reason": "All claims are supported by cited passages in context. The answer accurately describes both methods and their different sources of expansion information (LLM-generated pseudo-documents vs. locally-trained embeddings), and appropriately notes the lack of head-to-head comparison. However, it does not explicitly frame the comparison around the 'different sources of expansion information' aspect as directly as possible, and the answer is somewhat claim-list oriented rather than a synthesized comparison; completeness is partial."
+  }
+}

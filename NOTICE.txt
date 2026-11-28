@@ -21,10 +21,36 @@ Acemap scholarly metadata was obtained from the public endpoint: https://acemap.
 preserved for reproducibility, with request URLs, UTC collection times
 and SHA-256 checksums in data/acemap_cache/manifest.json. Original scholarly
 metadata and linked papers remain attributable to their respective sources.
-No full-text PDFs were downloaded; no additional license is asserted for the
-Acemap snapshots or linked publications.
+No additional license is asserted for the Acemap snapshots or linked publications.
 
 data/intent_cache contains 21 additional real responses for seven English and
 Chinese intent smoke cases (raw queries at size 10; topic/expansion requests at
 size 50). Original metadata, UTC timestamps and SHA-256 checksums are recorded
 in its manifest. Intent filtering does not modify the preserved API responses.
+
+RESEARCH CORPUS AND EVIDENCE GRAPH
+
+data/research derives normalized papers, source-positioned passages, and heuristic
+concept alignments from the preserved API responses and 20 ACL-hosted papers.
+Original ACL PDF bytes, authors, DOIs, URLs, download times and SHA-256 values are
+recorded in data/research/fulltext_manifest.json. All selected ACL papers were
+published in or after 2016 and are covered by Creative Commons Attribution 4.0
+according to https://aclanthology.org/faq/copyright/ . Text extraction, abstract
+enrichment, chunking and graph alignment are transformations by this project.
+Original creators retain attribution; no endorsement is claimed.
+
+The multilingual MiniLM model is provided by sentence-transformers under Apache
+2.0: https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 .
+Model revision and runtime versions are pinned in data/research/model_manifest.json.
+Weights are downloaded to a local ignored cache; they are not distributed here.
+
+data/benchmarks/cisi contains the public CISI research test collection distributed
+by the University of Glasgow and derived indexes for reproducible evaluation.
+Source: https://ir.dcs.gla.ac.uk/resources/test_collections/cisi/ . The unchanged
+source archive has its own provenance manifest. No additional license is asserted.
+Upstream relevance assessments are used only for evaluation, never as graph edges,
+query text, or retrieval features. The .X reference fields are excluded.
+
+Saved model responses and LLM-assisted relevance suggestions are project artifacts,
+not independent human annotations or authoritative factual judgments. Raw public
+evidence remains attributable to its respective original sources.

@@ -1,0 +1,195 @@
+{
+  "aggregates": {
+    "dev": {
+      "bm25": {
+        "latency_ms": 3.3950000000000005,
+        "mrr10_grade2": 0.9,
+        "pooled_ndcg10": 0.8606916211576754,
+        "pooled_recall10_grade2": 0.7521212121212122,
+        "precision10_grade2": 0.73
+      },
+      "dense": {
+        "latency_ms": 3.0040000000000004,
+        "mrr10_grade2": 0.775,
+        "pooled_ndcg10": 0.7076592440910767,
+        "pooled_recall10_grade2": 0.5032575757575758,
+        "precision10_grade2": 0.51
+      },
+      "expansion": {
+        "latency_ms": 4.295,
+        "mrr10_grade2": 0.9,
+        "pooled_ndcg10": 0.8172903418759656,
+        "pooled_recall10_grade2": 0.6296212121212121,
+        "precision10_grade2": 0.62
+      },
+      "graph": {
+        "latency_ms": 6.003,
+        "mrr10_grade2": 0.9,
+        "pooled_ndcg10": 0.8153091110359455,
+        "pooled_recall10_grade2": 0.608030303030303,
+        "precision10_grade2": 0.6
+      },
+      "graph_no_gate": {
+        "latency_ms": 5.776999999999999,
+        "mrr10_grade2": 0.9,
+        "pooled_ndcg10": 0.817528628398351,
+        "pooled_recall10_grade2": 0.608030303030303,
+        "precision10_grade2": 0.6
+      },
+      "graph_no_rerank": {
+        "latency_ms": 5.768000000000001,
+        "mrr10_grade2": 0.9,
+        "pooled_ndcg10": 0.7987930138320769,
+        "pooled_recall10_grade2": 0.611439393939394,
+        "precision10_grade2": 0.6
+      },
+      "graph_onehop": {
+        "latency_ms": 5.5329999999999995,
+        "mrr10_grade2": 0.9,
+        "pooled_ndcg10": 0.8153091110359455,
+        "pooled_recall10_grade2": 0.608030303030303,
+        "precision10_grade2": 0.6
+      },
+      "hybrid": {
+        "latency_ms": 3.214,
+        "mrr10_grade2": 0.9,
+        "pooled_ndcg10": 0.7987930138320769,
+        "pooled_recall10_grade2": 0.611439393939394,
+        "precision10_grade2": 0.6
+      }
+    },
+    "test": {
+      "bm25": {
+        "latency_ms": 5.3345,
+        "mrr10_grade2": 0.9550000000000001,
+        "pooled_ndcg10": 0.83650224913642,
+        "pooled_recall10_grade2": 0.874707792207792,
+        "precision10_grade2": 0.3399999999999999
+      },
+      "dense": {
+        "latency_ms": 5.0065,
+        "mrr10_grade2": 0.5416666666666666,
+        "pooled_ndcg10": 0.5389370585120044,
+        "pooled_recall10_grade2": 0.416823593073593,
+        "precision10_grade2": 0.17500000000000002
+      },
+      "expansion": {
+        "latency_ms": 5.794,
+        "mrr10_grade2": 0.7833333333333334,
+        "pooled_ndcg10": 0.7368291459680083,
+        "pooled_recall10_grade2": 0.7039935064935066,
+        "precision10_grade2": 0.285
+      },
+      "graph": {
+        "latency_ms": 8.087,
+        "mrr10_grade2": 0.7571428571428571,
+        "pooled_ndcg10": 0.7316312660137433,
+        "pooled_recall10_grade2": 0.7130194805194805,
+        "precision10_grade2": 0.29
+      },
+      "graph_no_gate": {
+        "latency_ms": 7.8225,
+        "mrr10_grade2": 0.7571428571428571,
+        "pooled_ndcg10": 0.7296088797670112,
+        "pooled_recall10_grade2": 0.7058766233766234,
+        "precision10_grade2": 0.28500000000000003
+      },
+      "graph_no_rerank": {
+        "latency_ms": 7.988499999999999,
+        "mrr10_grade2": 0.7833333333333334,
+        "pooled_ndcg10": 0.735026167633841,
+        "pooled_recall10_grade2": 0.7039935064935066,
+        "precision10_grade2": 0.285
+      },
+      "graph_onehop": {
+        "latency_ms": 7.700999999999998,
+        "mrr10_grade2": 0.7571428571428571,
+        "pooled_ndcg10": 0.7316312660137433,
+        "pooled_recall10_grade2": 0.7130194805194805,
+        "precision10_grade2": 0.29
+      },
+      "hybrid": {
+        "latency_ms": 4.7604999999999995,
+        "mrr10_grade2": 0.7833333333333334,
+        "pooled_ndcg10": 0.735026167633841,
+        "pooled_recall10_grade2": 0.7039935064935066,
+        "precision10_grade2": 0.285
+      }
+    }
+  },
+  "candidate_budget": 80,
+  "encoder": "sbert",
+  "graph_vs_hybrid": {
+    "dev": {
+      "ci95": [
+        -0.010516735081563464,
+        0.045015935396157725
+      ],
+      "losses": 1,
+      "mean_delta": 0.016516097203868495,
+      "queries": 10,
+      "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+      "ties": 4,
+      "wins": 5
+    },
+    "test": {
+      "ci95": [
+        -0.03253627566949917,
+        0.02085588638341471
+      ],
+      "losses": 6,
+      "mean_delta": -0.0033949016200977623,
+      "queries": 20,
+      "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+      "ties": 6,
+      "wins": 8
+    }
+  },
+  "graph_weight": 0.15,
+  "human_review_pending": true,
+  "inputs_sha256": {
+    "config": "685919d7764ff18b13e7818264650c9ce381a9c7f72b8be58c74d803ccc74e62",
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "labels": "4ebff0d4a65ebbb2437fda9ade9f32ff85e6f1fdef8127f0f6332571e55ff11c",
+    "qa_queries": "d5158d4157afdb964ec90f3e0ec2d0873b9f4df853235b3967f02866afe47ae4",
+    "queries": "3d2b0409e681e12a7273047e39349bd5b09efa1e820855d4ea63687b9871d1ee"
+  },
+  "label_model": "deepseek-flash",
+  "label_source": "LLM-assisted, blinded pooled judgments; not independent human ground truth",
+  "labels": 518,
+  "latency_scope": "Warm ranking after a shared query embedding; excludes initialization, downloads, API generation and common embedding preparation.",
+  "methods": [
+    "bm25",
+    "dense",
+    "hybrid",
+    "expansion",
+    "graph",
+    "graph_no_rerank",
+    "graph_no_gate",
+    "graph_onehop"
+  ],
+  "qa": {
+    "graph": {
+      "appropriate_abstentions": 2,
+      "citation_precision_llm_judged": 1.0,
+      "displayed_claims": 70,
+      "mean_completeness_answerable": 1.8461538461538463,
+      "mean_correctness_answerable": 2.0,
+      "questions": 15,
+      "reference_unanswerable": 2
+    },
+    "hybrid": {
+      "appropriate_abstentions": 2,
+      "citation_precision_llm_judged": 1.0,
+      "displayed_claims": 69,
+      "mean_completeness_answerable": 1.8461538461538463,
+      "mean_correctness_answerable": 2.0,
+      "questions": 15,
+      "reference_unanswerable": 2
+    }
+  },
+  "qa_judging": "Same provider/model judges blinded answers against source passages and AI-curated reference aspects; requires human review. Citation precision concerns displayed claims, so also report rejected/withheld claims and completeness.",
+  "queries": 30,
+  "schema_version": 1,
+  "scope": "Exploratory evaluation on a curated local corpus. nDCG/recall use the judged top-10 pool, not all relevant documents. All method top-10s must be judged. No test-set parameter tuning was performed."
+}

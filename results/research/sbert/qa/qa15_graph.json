@@ -1,0 +1,1107 @@
+{
+  "answer": {
+    "answerable": false,
+    "claims": [],
+    "limitations": [
+      "None of the supplied evidence addresses the clinical treatment of acute appendicitis; the sources concern health recommender systems, clinical NLP, semantic search over EHRs, and medical question-answering benchmarks.",
+      "No evidence on antibiotics versus appendectomy, surgical approaches, or treatment guidelines for appendicitis is present.",
+      "The retrieved evidence is insufficient for a supported answer to this question."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "当前检索到的证据不足以回答该问题。\nNone of the supplied evidence addresses the clinical treatment of acute appendicitis; the sources concern health recommender systems, clinical NLP, semantic search over EHRs, and medical question-answering benchmarks.\nNo evidence on antibiotics versus appendectomy, surgical approaches, or treatment guidelines for appendicitis is present.\nThe retrieved evidence is insufficient for a supported answer to this question.",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "879e88b428694cafdf20db6d6bb9b7c32f516ceddf23ebd21a24a6ff1f0fe931",
+    "latency_ms": 0.76,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 77,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2071,
+      "prompt_tokens": 2199,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2276
+    }
+  },
+  "method": "graph",
+  "prompt_version": "grounded-claims-v1",
+  "question": "What is the best clinical treatment for acute appendicitis?",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "What is the best clinical treatment for acute appendicitis?",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "what is the best clinical treatment for acute appendicitis",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "what is the best clinical treatment for acute appendicitis",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 4.74,
+    "method": "graph",
+    "query": "What is the best clinical treatment for acute appendicitis?",
+    "results": [
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM4NzdDOERFRkU",
+            "name": "Yong-gang Cao"
+          },
+          {
+            "id": "SEM3QkU3Q0c5QkI",
+            "name": "Feifan Liu"
+          },
+          {
+            "id": "SEM4NzlGQ0Y4ODk",
+            "name": "Pippa Simpson"
+          },
+          {
+            "id": "SEM3RDk4RkRCOEU",
+            "name": "Lamont Antieau"
+          },
+          {
+            "id": "SEM3OTc3QUNFN0U",
+            "name": "Andrew Bennett"
+          },
+          {
+            "id": "SEM3RkM4RDc5RkI",
+            "name": "James J. Cimino"
+          },
+          {
+            "id": "SEM3QThEQ0RHQUE",
+            "name": "John Ely"
+          },
+          {
+            "id": "SEM3OEVENzhGN0Q",
+            "name": "Hong Yu"
+          }
+        ],
+        "cited_by_count": 228,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/automatic_summarization",
+            "confidence": 1.0,
+            "evidence": "automatic summarization",
+            "label": "automatic summarization",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1016/j.jbi.2011.01.004",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEJBQ0VHN0ZF",
+            "name": "University of Wisconsin–Milwaukee"
+          },
+          {
+            "id": "UDk3QkE3RjlFOA",
+            "name": "Medical College of Wisconsin"
+          },
+          {
+            "id": "UDlFR0dGRkRER0M",
+            "name": "Veterans Health Administration"
+          },
+          {
+            "id": "UEI5ODc4Q0NEQkU",
+            "name": "National Institutes of Health Clinical Center"
+          },
+          {
+            "id": "UDlGNzk5OERGQzg",
+            "name": "University of Iowa Hospitals and Clinics"
+          }
+        ],
+        "key": "p_ede767e33af28b2a57a4",
+        "paper_id": "p_ede767e33af28b2a57a4",
+        "publication_date": "2011-01-22",
+        "rank": 1,
+        "score": 0.85,
+        "scores": {
+          "bm25": 8.18298,
+          "dense_cosine": 0.297273,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03226646
+        },
+        "title": "AskHERMES: An online question answering system for complex clinical questions",
+        "url": "https://doi.org/10.1016/j.jbi.2011.01.004",
+        "year": 2011
+      },
+      {
+        "abstract": "In today’s digital world healthcare is one core area of the medical domain. A healthcare system is required to analyze a large amount of patient data which helps to derive insights and assist the prediction of diseases. This system should be intelligent in order to predict a health condition by analyzing a patient’s lifestyle, physical health records and social activities. The health recommender system (HRS) is becoming an important platform for healthcare services. In this context, health intelligent systems have become indispensable tools in decision making processes in the healthcare sector. Their main objective is to ensure the availability of the valuable information at the right time by ensuring information quality, trustworthiness, authentication and privacy concerns. As people use social networks to understand their health condition, so the health recommender system is very important to derive outcomes such as recommending diagnoses, health insurance, clinical pathway-based treatment methods and alternative medicines based on the patient’s health profile. Recent research which targets the utilization of large volumes of medical data while combining multimodal data from disparate sources is discussed which reduces the workload and cost in health care. In the healthcare sector, big data analytics using recommender systems have an important role in terms of decision-making processes with respect to a patient’s health. This paper gives a proposed intelligent HRS using Restricted Boltzmann Machine (RBM)-Convolutional Neural Network (CNN) deep learning method, which provides an insight into how big data analytics can be used for the implementation of an effective health recommender engine, and illustrates an opportunity for the health care industry to transition from a traditional scenario to a more personalized paradigm in a tele-health environment. By considering Root Square Mean Error (RSME) and Mean Absolute Error (MAE) values, the proposed deep learning method (RBM-CNN) presents fewer errors compared to other approaches.",
+        "authors": [
+          {
+            "id": "SEM3RUJERjg4N0c",
+            "name": "Abhaya Kumar Sahoo"
+          },
+          {
+            "id": "SEM3RkdFODc4R0E",
+            "name": "Chittaranjan Pradhan"
+          },
+          {
+            "id": "SEM3N0ZHQUFCQUM",
+            "name": "Rabindra K. Barik"
+          },
+          {
+            "id": "SEM3QUFFNzhDOEE",
+            "name": "Harishchandra Dubey"
+          }
+        ],
+        "cited_by_count": 158,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering",
+            "confidence": 1.0,
+            "evidence": "collaborative filtering",
+            "label": "collaborative filtering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "confidence": 1.0,
+            "evidence": "recommender system",
+            "label": "recommender system",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "confidence": 0.85,
+            "evidence": "recommender systems",
+            "label": "recommender systems",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.3390/computation7020025",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UERFQUNFR0M4",
+            "name": "KIIT University"
+          },
+          {
+            "id": "UDhEOUNFRUE4Rw",
+            "name": "The University of Texas at Dallas"
+          }
+        ],
+        "key": "p_00a9acd11855c5c42b98",
+        "paper_id": "p_00a9acd11855c5c42b98",
+        "publication_date": "2019-05-22",
+        "rank": 2,
+        "score": 0.81132643,
+        "scores": {
+          "bm25": 6.036314,
+          "dense_cosine": 0.19558,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03079839
+        },
+        "title": "DeepReco: Deep Learning Based Health Recommender System Using Collaborative Filtering",
+        "url": "https://doi.org/10.3390/computation7020025",
+        "year": 2019
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3ODc5RUdEN0U",
+            "name": "Hercules Dalianis"
+          }
+        ],
+        "cited_by_count": 119,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/text_mining",
+            "confidence": 0.95,
+            "evidence": "text mining",
+            "label": "text mining",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1007/978-3-319-78503-5",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4RDdFNzg",
+            "name": "Kista Photonics Research Center"
+          },
+          {
+            "id": "UDhEOENHQURGQg",
+            "name": "Stockholm University"
+          }
+        ],
+        "key": "p_6e7f047d7676c5eb7801",
+        "paper_id": "p_6e7f047d7676c5eb7801",
+        "publication_date": "2018-01-01",
+        "rank": 3,
+        "score": 0.77613137,
+        "scores": {
+          "bm25": 8.452438,
+          "dense_cosine": 0.161034,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02946237
+        },
+        "title": "Clinical Text Mining",
+        "url": "https://doi.org/10.1007/978-3-319-78503-5",
+        "year": 2018
+      },
+      {
+        "abstract": "Abstract Objective Unlocking the data contained within both structured and unstructured components of electronic health records (EHRs) has the potential to provide a step change in data available for secondary research use, generation of actionable medical insights, hospital management, and trial recruitment. To achieve this, we implemented SemEHR, an open source semantic search and analytics tool for EHRs. Methods SemEHR implements a generic information extraction (IE) and retrieval infrastructure by identifying contextualized mentions of a wide range of biomedical concepts within EHRs. Natural language processing annotations are further assembled at the patient level and extended with EHR-specific knowledge to generate a timeline for each patient. The semantic data are serviced via ontology-based search and analytics interfaces. Results SemEHR has been deployed at a number of UK hospitals, including the Clinical Record Interactive Search, an anonymized replica of the EHR of the UK South London and Maudsley National Health Service Foundation Trust, one of Europe’s largest providers of mental health services. In 2 Clinical Record Interactive Search–based studies, SemEHR achieved 93% (hepatitis C) and 99% (HIV) F-measure results in identifying true positive patients. At King’s College Hospital in London, as part of the CogStack program (github.com/cogstack), SemEHR is being used to recruit patients into the UK Department of Health 100 000 Genomes Project (genomicsengland.co.uk). The validation study suggests that the tool can validate previously recruited cases and is very fast at searching phenotypes; time for recruitment criteria checking was reduced from days to minutes. Validated on open intensive care EHR data, Medical Information Mart for Intensive Care III, the vital signs extracted by SemEHR can achieve around 97% accuracy. Conclusion Results from the multiple case studies demonstrate SemEHR’s efficiency: weeks or months of work can be done within hours or minutes in some cases. SemEHR provides a more comprehensive view of patients, bringing in more and unexpected insight compared to study-oriented bespoke IE systems. SemEHR is open source, available at https://github.com/CogStack/SemEHR.",
+        "authors": [
+          {
+            "id": "SEM3QkFGOThGN0Q",
+            "name": "Honghan Wu"
+          },
+          {
+            "id": "SEM3Q0NHQzdBR0U",
+            "name": "Giulia Toti"
+          },
+          {
+            "id": "SEM3OUZFRjdCREU",
+            "name": "Katherine I. Morley"
+          },
+          {
+            "id": "SEM3OEFEQzhGREM",
+            "name": "Zina Ibrahim"
+          },
+          {
+            "id": "SEM3RDg5R0FGQUM",
+            "name": "Amos Folarin"
+          },
+          {
+            "id": "SEM3Q0Q4Q0c3N0I",
+            "name": "Richard Jackson"
+          },
+          {
+            "id": "SEM3REM4OEZFQ0M",
+            "name": "Ismail E. Kartoglu"
+          },
+          {
+            "id": "SEM3OURGQUFFN0M",
+            "name": "Asha Agrawal"
+          },
+          {
+            "id": "SEM3RkdFQkdBQUM",
+            "name": "Clive Stringer"
+          },
+          {
+            "id": "SEM3OEVHNzlER0U",
+            "name": "Darren Gale"
+          },
+          {
+            "id": "SEM3RjhHREVGQ0E",
+            "name": "Genevieve Gorrell"
+          },
+          {
+            "id": "SEM3RkE5QkdGQkE",
+            "name": "Angus Roberts"
+          },
+          {
+            "id": "SEM3Q0VERTlFNzk",
+            "name": "Matthew Broadbent"
+          },
+          {
+            "id": "SEM3REU4QkVHRkc",
+            "name": "Robert Stewart"
+          },
+          {
+            "id": "SEM3RERHOEZCREc",
+            "name": "Richard Dobson"
+          }
+        ],
+        "cited_by_count": 123,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_extraction",
+            "confidence": 0.85,
+            "evidence": "information extraction",
+            "label": "information extraction",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "confidence": 0.95,
+            "evidence": "semantic search",
+            "label": "semantic search",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1093/jamia/ocx160",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDk3N0ZCQzg5Qw",
+            "name": "Nanjing University of Information Science and Technology"
+          },
+          {
+            "id": "UDhGQUdBQ0VDQQ",
+            "name": "King's College London"
+          },
+          {
+            "id": "UDhEQ0VFR0NHQw",
+            "name": "The University of Melbourne"
+          },
+          {
+            "id": "UEI5ODc4QkFHNzk",
+            "name": "Farr Institute"
+          },
+          {
+            "id": "UEJDODlHOUNB",
+            "name": "University College London"
+          },
+          {
+            "id": "UEI5ODc4N0FBOTg",
+            "name": "InterDigital (United Kingdom)"
+          },
+          {
+            "id": "UEI5ODc4ODg4QUM",
+            "name": "King's College Hospital NHS Foundation Trust"
+          },
+          {
+            "id": "UEc4OEFEOTlE",
+            "name": "University of Sheffield"
+          },
+          {
+            "id": "UDk3N0E5QUc5QQ",
+            "name": "South London and Maudsley NHS Foundation Trust"
+          }
+        ],
+        "key": "p_1a8e5d3fc9efad68c2a4",
+        "paper_id": "p_1a8e5d3fc9efad68c2a4",
+        "publication_date": "2018-01-08",
+        "rank": 4,
+        "score": 0.72653702,
+        "scores": {
+          "bm25": 7.075297,
+          "dense_cosine": 0.137176,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02757974
+        },
+        "title": "SemEHR: A general-purpose semantic search system to surface semantic data from clinical notes for tailored care, trial recruitment, and clinical research*",
+        "url": "https://doi.org/10.1093/jamia/ocx160",
+        "year": 2018
+      },
+      {
+        "abstract": "Background Clinical narratives represent the main form of communication within health care, providing a personalized account of patient history and assessments, and offering rich information for clinical decision making. Natural language processing (NLP) has repeatedly demonstrated its feasibility to unlock evidence buried in clinical narratives. Machine learning can facilitate rapid development of NLP tools by leveraging large amounts of text data. Objective The main aim of this study was to provide systematic evidence on the properties of text data used to train machine learning approaches to clinical NLP. We also investigated the types of NLP tasks that have been supported by machine learning and how they can be applied in clinical practice. Methods Our methodology was based on the guidelines for performing systematic reviews. In August 2018, we used PubMed, a multifaceted interface, to perform a literature search against MEDLINE. We identified 110 relevant studies and extracted information about text data used to support machine learning, NLP tasks supported, and their clinical applications. The data properties considered included their size, provenance, collection methods, annotation, and any relevant statistics. Results The majority of datasets used to train machine learning models included only hundreds or thousands of documents. Only 10 studies used tens of thousands of documents, with a handful of studies utilizing more. Relatively small datasets were utilized for training even when much larger datasets were available. The main reason for such poor data utilization is the annotation bottleneck faced by supervised machine learning algorithms. Active learning was explored to iteratively sample a subset of data for manual annotation as a strategy for minimizing the annotation effort while maximizing the predictive performance of the model. Supervised learning was successfully used where clinical codes integrated with free-text notes into electronic health records were utilized as class labels. Similarly, distant supervision was used to utilize an existing knowledge base to automatically annotate raw text. Where manual annotation was unavoidable, crowdsourcing was explored, but it remains unsuitable because of the sensitive nature of data considered. Besides the small volume, training data were typically sourced from a small number of institutions, thus offering no hard evidence about the transferability of machine learning models. The majority of studies focused on text classification. Most commonly, the classification results were used to support phenotyping, prognosis, care improvement, resource management, and surveillance. Conclusions We identified the data annotation bottleneck as one of the key obstacles to machine learning approaches in clinical NLP. Active learning and distant supervision were explored as a way of saving the annotation efforts. Future research in this field would benefit from alternatives such as data augmentation and transfer learning, or unsupervised learning, which do not require data annotation.",
+        "authors": [
+          {
+            "id": "SEM3OERBQkNFQkM",
+            "name": "‪Irena Spasić"
+          },
+          {
+            "id": "SEM3N0NHODk3RDc",
+            "name": "Goran Nenadić"
+          }
+        ],
+        "cited_by_count": 299,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/text_classification",
+            "confidence": 0.85,
+            "evidence": "text classification",
+            "label": "text classification",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/text_data",
+            "confidence": 0.95,
+            "evidence": "text data",
+            "label": "text data",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.2196/17984",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEVHQzg3OEVD",
+            "name": "Cardiff University"
+          },
+          {
+            "id": "UDlGQjdFQTg4",
+            "name": "University of Manchester"
+          }
+        ],
+        "key": "p_162f2976fa002ce2c7fb",
+        "paper_id": "p_162f2976fa002ce2c7fb",
+        "publication_date": "2020-03-31",
+        "rank": 5,
+        "score": 0.68601941,
+        "scores": {
+          "bm25": 7.430177,
+          "dense_cosine": 0.111217,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02604167
+        },
+        "title": "Clinical Text Data in Machine Learning: Systematic Review",
+        "url": "https://doi.org/10.2196/17984",
+        "year": 2020
+      },
+      {
+        "abstract": "Recent artificial intelligence (AI) systems have reached milestones in \"grand challenges\" ranging from Go to protein-folding. The capability to retrieve medical knowledge, reason over it, and answer medical questions comparably to physicians has long been viewed as one such grand challenge. Large language models (LLMs) have catalyzed significant progress in medical question answering; Med-PaLM was the first model to exceed a \"passing\" score in US Medical Licensing Examination (USMLE) style questions with a score of 67.2% on the MedQA dataset. However, this and other prior work suggested significant room for improvement, especially when models' answers were compared to clinicians' answers. Here we present Med-PaLM 2, which bridges these gaps by leveraging a combination of base LLM improvements (PaLM 2), medical domain finetuning, and prompting strategies including a novel ensemble refinement approach. Med-PaLM 2 scored up to 86.5% on the MedQA dataset, improving upon Med-PaLM by over 19% and setting a new state-of-the-art. We also observed performance approaching or exceeding state-of-the-art across MedMCQA, PubMedQA, and MMLU clinical topics datasets. We performed detailed human evaluations on long-form questions along multiple axes relevant to clinical applications. In pairwise comparative ranking of 1066 consumer medical questions, physicians preferred Med-PaLM 2 answers to those produced by physicians on eight of nine axes pertaining to clinical utility (p < 0.001). We also observed significant improvements compared to Med-PaLM on every evaluation axis (p < 0.001) on newly introduced datasets of 240 long-form \"adversarial\" questions to probe LLM limitations. While further studies are necessary to validate the efficacy of these models in real-world settings, these results highlight rapid progress towards physician-level performance in medical question answering.",
+        "authors": [
+          {
+            "id": "SEM3OUVCQ0JDOEM",
+            "name": "Karan Singhal"
+          },
+          {
+            "id": "SEM3Q0c5OEFFR0M",
+            "name": "Tao Tu"
+          },
+          {
+            "id": "SEM3Q0VHQTlHQUc",
+            "name": "Juraj Gottweis"
+          },
+          {
+            "id": "SEM3Q0ZBR0dCOUY",
+            "name": "Rory Sayres"
+          },
+          {
+            "id": "SEM3RURGOURFQkc",
+            "name": "Ellery Wulczyn"
+          },
+          {
+            "id": "SEM4NzhBOENFRUQ",
+            "name": "Le Hou"
+          },
+          {
+            "id": "SEM3QThCRkdEREU",
+            "name": "Kevin Clark"
+          },
+          {
+            "id": "SEM3OThGODlEQUU",
+            "name": "Stephen Pfohl"
+          },
+          {
+            "id": "SEM3REdDQ0U4R0I",
+            "name": "Heather Cole-Lewis"
+          },
+          {
+            "id": "SEM3OUU5QTc5Q0c",
+            "name": "Darlene Neal"
+          },
+          {
+            "id": "SEM3OUNEOUQ3RkU",
+            "name": "Mike Schaekermann"
+          },
+          {
+            "id": "SEM4NzhDOTlGR0Y",
+            "name": "Amy Wang"
+          },
+          {
+            "id": "SEM4NzlHR0c3Nzg",
+            "name": "Mohamed Amin"
+          },
+          {
+            "id": "SEM3RzhHRTdFOUI",
+            "name": "Sami Lachgar"
+          },
+          {
+            "id": "SEM3RkRBRDhFOTk",
+            "name": "P. Mansfield"
+          },
+          {
+            "id": "SEM3QUJDNzdCQTc",
+            "name": "Sushant Prakash"
+          },
+          {
+            "id": "SEM3OUY3Nzg5Rjk",
+            "name": "Bradley Green"
+          },
+          {
+            "id": "SEM3OUY4RUZFQjg",
+            "name": "Ewa Dominowska"
+          },
+          {
+            "id": "SEM3QkJER0ZHR0Y",
+            "name": "Blaise Agüera y Arcas"
+          },
+          {
+            "id": "SEM3Q0U4R0M4QkM",
+            "name": "Nenad Tomašev"
+          },
+          {
+            "id": "SEM3RUZFRkJHRUQ",
+            "name": "Yun Liu"
+          },
+          {
+            "id": "SEM3RDdHRjlBQUU",
+            "name": "Renee Wong"
+          },
+          {
+            "id": "SEM3ODc4RTg4N0Q",
+            "name": "Christopher Semturs"
+          },
+          {
+            "id": "SEM3REE5Nzg3OTk",
+            "name": "S. Sara Mahdavi"
+          },
+          {
+            "id": "SEM3QkFGRDlBOEQ",
+            "name": "Joëlle Barral"
+          },
+          {
+            "id": "SEM4N0c5OUE3OTc",
+            "name": "Dale A. Webster"
+          },
+          {
+            "id": "SEM3REZHQ0NBRjg",
+            "name": "Greg S. Corrado"
+          },
+          {
+            "id": "SEM3REM4OUY3RDc",
+            "name": "Yossi Matias"
+          },
+          {
+            "id": "SEM3QkVCREFDRzg",
+            "name": "Shekoofeh Azizi"
+          },
+          {
+            "id": "SEM3N0FDN0dBQjk",
+            "name": "Alan Karthikesalingam"
+          },
+          {
+            "id": "SEM4N0E5QUJDREE",
+            "name": "Vivek Natarajan"
+          }
+        ],
+        "cited_by_count": 227,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.48550/arxiv.2305.09617",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [],
+        "key": "p_c929fe86bdbf62d1dfe7",
+        "paper_id": "p_c929fe86bdbf62d1dfe7",
+        "publication_date": "2023-01-01",
+        "rank": 6,
+        "score": 0.62472483,
+        "scores": {
+          "bm25": 5.506121,
+          "dense_cosine": 0.098343,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02371489
+        },
+        "title": "Towards Expert-Level Medical Question Answering with Large Language Models",
+        "url": "https://doi.org/10.48550/arxiv.2305.09617",
+        "year": 2023
+      },
+      {
+        "abstract": "We introduce PubMedQA, a novel biomedical question answering (QA) dataset collected from PubMed abstracts. The task of PubMedQA is to answer research questions with yes/no/maybe (e.g.: Do preoperative statins reduce atrial ﬁbrillation after coronary artery bypass grafting?) using the corresponding abstracts. PubMedQA has 1k expert-annotated, 61.2k unlabeled and 211.3k artiﬁcially generated QA instances. Each PubMedQA instance is composed of (1) a question which is either an existing research article title or derived from one, (2) a context which is the corresponding abstract without its conclusion, (3) a long answer, which is the conclusion of the abstract and, presumably, answers the research question, and (4) a yes/no/maybe answer which summarizes the conclusion. PubMedQA is the ﬁrst QA dataset where reasoning over biomedical research texts, especially their quantitative contents, is required to answer the questions. Our best performing model, multi-phase ﬁne-tuning of BioBERT with long answer bag-of-word statistics as additional supervision, achieves 68.1% accuracy, compared to single human performance of 78.0% accuracy and majority-baseline of 55.2% accuracy, leaving much room for improvement. PubMedQA is publicly available at https://pubmedqa.github.io.",
+        "authors": [
+          {
+            "id": "SEM4NzdEODhDRTg",
+            "name": "Qiao Jin"
+          },
+          {
+            "id": "SEM3Q0M3QUFCOTg",
+            "name": "Bhuwan Dhingra"
+          },
+          {
+            "id": "SEM3QkdCOUNBREE",
+            "name": "Zheng­ping Liu"
+          },
+          {
+            "id": "SEM4ODk4RUU3RUc",
+            "name": "William Cohen"
+          },
+          {
+            "id": "SEM3QkRDOEM5Q0c",
+            "name": "Xinghua Lu"
+          }
+        ],
+        "cited_by_count": 359,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/d19-1259",
+        "fulltext_pages": 11,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhFNzk3OEE4RQ",
+            "name": "University of Pittsburgh"
+          },
+          {
+            "id": "UEVCR0VBOEFH",
+            "name": "Carnegie Mellon University"
+          },
+          {
+            "id": "UDg5RzhCOUM4Q0Y",
+            "name": "Google (United States)"
+          }
+        ],
+        "key": "p_cd2f25d29dfa587d1492",
+        "paper_id": "p_cd2f25d29dfa587d1492",
+        "publication_date": "2019-01-01",
+        "rank": 7,
+        "score": 0.57735942,
+        "scores": {
+          "bm25": 2.132888,
+          "dense_cosine": 0.163824,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02191687
+        },
+        "title": "PubMedQA: A Dataset for Biomedical Research Question Answering",
+        "url": "https://doi.org/10.18653/v1/d19-1259",
+        "year": 2019
+      },
+      {
+        "abstract": "Content-based image medical retrieval (CBMIR) is a technique for retrieving medical images on the basis of automatically derived image features such as colour, texture and shape. There are many applications of CBMIR, such as teaching, research, diagnosis and electronic patient records. The retrieval performance of a CBMIR system depends mainly on the representation of image features, which researchers have studied extensively for decades. Although a number of methods and approaches have been suggested, it remains one of the most challenging problems in current (CBMIR) studies, largely due to the well-known \"semantic gap\" issue that exists between machine-captured low-level image features and human-perceived high-level semantic concepts. There have been many techniques proposed to bridge this gap. This study proposes a novel relevance feedback retrieval method (RFRM) for CBMIR. The feedback implemented here is based on voting values performed by each class in the image repository. Here, eighteen using colour moments and GLCM texture features were extracted to represent each image and eight common similarity coefficients were used as similarity measures. After briefly researching using a single random image query, the top images retrieved from each class are used as voters to select the most effective similarity coefficient that will be used for the final searching process. Our proposed method is implemented on the Kvasir dataset, which has 4,000 images divided into eight classes and was recently widely used for gastrointestinal disease detection. Intensive statistical analysis of the results shows that our proposed RFRM method has the best performance for enhancing both recall and precision when it uses any group of similarity coefficients.",
+        "authors": [
+          {
+            "id": "SEM4NzhGOERGRzg",
+            "name": "Ali Ahmed"
+          }
+        ],
+        "cited_by_count": 45,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/automatic_image_annotation",
+            "confidence": 1.0,
+            "evidence": "automatic image annotation",
+            "label": "automatic image annotation",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrieval",
+            "confidence": 1.0,
+            "evidence": "content-based image retrieval",
+            "label": "content-based image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_image_retrieval",
+            "confidence": 1.0,
+            "evidence": "content based image retrieval",
+            "label": "content based image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_features",
+            "confidence": 0.85,
+            "evidence": "image features",
+            "label": "image features",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/low-level_image_features",
+            "confidence": 0.85,
+            "evidence": "low-level image features",
+            "label": "low-level image features",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_performance",
+            "confidence": 0.85,
+            "evidence": "retrieval performance",
+            "label": "retrieval performance",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/access.2020.2990557",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhGQzhEQUVGRA",
+            "name": "King Abdulaziz University"
+          }
+        ],
+        "key": "p_453823417b9fac1dec69",
+        "paper_id": "p_453823417b9fac1dec69",
+        "publication_date": "2020-01-01",
+        "rank": 8,
+        "score": 0.53143223,
+        "scores": {
+          "bm25": 1.852959,
+          "dense_cosine": 0.152785,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02017345
+        },
+        "title": "Implementing Relevance Feedback for Content-Based Medical Image Retrieval",
+        "url": "https://doi.org/10.1109/access.2020.2990557",
+        "year": 2020
+      },
+      {
+        "abstract": "Question answering (QA) in the legal domain has gained increasing popularity for people to seek legal advice. However, existing QA systems struggle to comprehend the legal context and provide jurisdictionally relevant answers due to the lack of domain expertise. In this paper, we develop an Artificial Intelligence Law Assistant (AILA) for question answering in the domain of Chinese laws. AILA system automatically comprehends users' natural language queries with the help of the legal knowledge graph (KG) and provides the best matching answers for given queries. In addition, AILA provides visual cues to interpret the input queries and candidate answers based on the legal KG. Experimental results on a large-scale legal QA corpus show the effectiveness of AILA. To the best of our knowledge, AILA is the first Chinese legal QA system which integrates the domain knowledge from legal KG to comprehend the questions and answers for ranking QA pairs. AILA is available at http://bmilab.ticp.io:48478/.",
+        "authors": [
+          {
+            "id": "SEM4NzhCRzdGQ0c",
+            "name": "Weiyi Huang"
+          },
+          {
+            "id": "SEM4NzhHQTg4Rzg",
+            "name": "Jiahao Jiang"
+          },
+          {
+            "id": "SEM3ODdHRUJCRkU",
+            "name": "Qiang Qu"
+          },
+          {
+            "id": "SEM3Q0I3REU3RkY",
+            "name": "Min Yang"
+          }
+        ],
+        "cited_by_count": 15,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.24963/ijcai.2020/762",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4REM3QUY",
+            "name": "University of Chinese Academy of Sciences"
+          },
+          {
+            "id": "UEI5ODc4QkNFRDg",
+            "name": "Shenzhen Institutes of Advanced Technology"
+          }
+        ],
+        "key": "p_8bbe8aa7115f2a59ade2",
+        "paper_id": "p_8bbe8aa7115f2a59ade2",
+        "publication_date": "2020-07-01",
+        "rank": 9,
+        "score": 0.53001836,
+        "scores": {
+          "bm25": 3.251689,
+          "dense_cosine": 0.081193,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02011978
+        },
+        "title": "AILA: A Question Answering System in the Legal Domain",
+        "url": "https://doi.org/10.24963/ijcai.2020/762",
+        "year": 2020
+      },
+      {
+        "abstract": "We introduce Adam, an algorithm for first-order gradient-based optimization of stochastic objective functions, based on adaptive estimates of lower-order moments. The method is straightforward to implement, is computationally efficient, has little memory requirements, is invariant to diagonal rescaling of the gradients, and is well suited for problems that are large in terms of data and/or parameters. The method is also appropriate for non-stationary objectives and problems with very noisy and/or sparse gradients. The hyper-parameters have intuitive interpretations and typically require little tuning. Some connections to related algorithms, on which Adam was inspired, are discussed. We also analyze the theoretical convergence properties of the algorithm and provide a regret bound on the convergence rate that is comparable to the best known results under the online convex optimization framework. Empirical results demonstrate that Adam works well in practice and compares favorably to other stochastic optimization methods. Finally, we discuss AdaMax, a variant of Adam based on the infinity norm.",
+        "authors": [
+          {
+            "id": "SEM3OUI3RENGOEM",
+            "name": "Diederik P. Kingma"
+          },
+          {
+            "id": "SEM3ODk5RURBOUU",
+            "name": "Jimmy Ba"
+          }
+        ],
+        "cited_by_count": 85816,
+        "concept_links": [],
+        "doi": null,
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEZGRTdEQkFEQg",
+            "name": "University of Amsterdam"
+          },
+          {
+            "id": "UDhGQzlEOEVDNw",
+            "name": "University of Toronto"
+          }
+        ],
+        "key": "p_56cd9c507b061921ad94",
+        "paper_id": "p_56cd9c507b061921ad94",
+        "publication_date": "2014-12-22",
+        "rank": 10,
+        "score": 0.50961442,
+        "scores": {
+          "bm25": 2.410322,
+          "dense_cosine": 0.096914,
+          "graph": 0.0,
+          "hybrid_rrf": 0.01934524
+        },
+        "title": "Adam: A Method for Stochastic Optimization",
+        "url": null,
+        "year": 2014
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 1040,
+      "char_start": 0,
+      "chunk_id": "c_958fb028bb693497c70b",
+      "citation_id": "S1",
+      "doi": "10.3390/computation7020025",
+      "page": null,
+      "paper_id": "p_00a9acd11855c5c42b98",
+      "score": 0.321531,
+      "source_file": "data/intent_cache/7fe1f53f13c41e4d40031df1c5cfaa28c227c670a10acbf195b17f357f925256.json",
+      "source_sha256": "d305f15e1d299a52f3b26165350232815777d550fe4aa40d7d428a48e14518c7",
+      "source_type": "abstract",
+      "text": "In today’s digital world healthcare is one core area of the medical domain. A healthcare system is required to analyze a large amount of patient data which helps to derive insights and assist the prediction of diseases. This system should be intelligent in order to predict a health condition by analyzing a patient’s lifestyle, physical health records and social activities. The health recommender system (HRS) is becoming an important platform for healthcare services. In this context, health intelligent systems have become indispensable tools in decision making processes in the healthcare sector. Their main objective is to ensure the availability of the valuable information at the right time by ensuring information quality, trustworthiness, authentication and privacy concerns. As people use social networks to understand their health condition, so the health recommender system is very important to derive outcomes such as recommending diagnoses, health insurance, clinical pathway-based treatment methods and alternative medicines",
+      "text_sha256": "9c7e9a5c233bd3b50f8b80c67b40ab443f431f0de5efd2fd27eba4cfd0b2faeb",
+      "title": "DeepReco: Deep Learning Based Health Recommender System Using Collaborative Filtering",
+      "url": "https://doi.org/10.3390/computation7020025",
+      "year": 2019
+    },
+    {
+      "char_end": 1476,
+      "char_start": 828,
+      "chunk_id": "c_ca2431947250d94c3486",
+      "citation_id": "S2",
+      "doi": "10.18653/v1/d19-1259",
+      "page": 9,
+      "paper_id": "p_cd2f25d29dfa587d1492",
+      "score": 0.272938,
+      "source_file": "data/research/fulltext/D19-1259.pdf",
+      "source_sha256": "05d2c994c3a0cbf02967ed83cd22a319722e81039bb998f9b8c92e6a13f302da",
+      "source_type": "fulltext",
+      "text": "supervision of long answers. Learning a harder but more informative auxiliary task of long answer generation might lead to further improvements. Articles of PubMedQA are biased towards clinical study-related topics (described in Appendix B), so PubMedQA has the potential to assist evidence-based medicine, which seeks to make clinical decisions based on evidence of high quality clinical studies. Generally, PubMedQA can serve as a benchmark for testing scientiﬁc reasoning abilities of machine reading comprehension models. 7 Acknowledgement We are grateful for the anonymous reviewers of EMNLP who gave us very valuable comments and suggestions.",
+      "text_sha256": "9db1de99bb3b2f635e72b829ddab8c47fdcd8df478174a39b8d4656778e6c7d4",
+      "title": "PubMedQA: A Dataset for Biomedical Research Question Answering",
+      "url": "https://doi.org/10.18653/v1/d19-1259",
+      "year": 2019
+    },
+    {
+      "char_end": 1019,
+      "char_start": 0,
+      "chunk_id": "c_6db8a922322bf7c94977",
+      "citation_id": "S3",
+      "doi": "10.2196/17984",
+      "page": null,
+      "paper_id": "p_162f2976fa002ce2c7fb",
+      "score": 0.262035,
+      "source_file": "data/acemap_cache/c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe.json",
+      "source_sha256": "dbe88f2dd3c39b276b690711d0975c9876b2576586b15d634549ef520a22e1ac",
+      "source_type": "abstract",
+      "text": "Background Clinical narratives represent the main form of communication within health care, providing a personalized account of patient history and assessments, and offering rich information for clinical decision making. Natural language processing (NLP) has repeatedly demonstrated its feasibility to unlock evidence buried in clinical narratives. Machine learning can facilitate rapid development of NLP tools by leveraging large amounts of text data. Objective The main aim of this study was to provide systematic evidence on the properties of text data used to train machine learning approaches to clinical NLP. We also investigated the types of NLP tasks that have been supported by machine learning and how they can be applied in clinical practice. Methods Our methodology was based on the guidelines for performing systematic reviews. In August 2018, we used PubMed, a multifaceted interface, to perform a literature search against MEDLINE. We identified 110 relevant studies and extracted information about text",
+      "text_sha256": "7f97b2c473e6c831515eef62b6a66f74d460e4a549cb25763580b397fc0870d6",
+      "title": "Clinical Text Data in Machine Learning: Systematic Review",
+      "url": "https://doi.org/10.2196/17984",
+      "year": 2020
+    },
+    {
+      "char_end": 1058,
+      "char_start": 0,
+      "chunk_id": "c_1fbf2d58a1a1d1511651",
+      "citation_id": "S4",
+      "doi": "10.1093/jamia/ocx160",
+      "page": null,
+      "paper_id": "p_1a8e5d3fc9efad68c2a4",
+      "score": 0.228499,
+      "source_file": "data/intent_cache/57906f04c07dd884ba031dc1b96f8f352cfa3cd27ec1fcdac00b045cb9ef50c4.json",
+      "source_sha256": "067df5f0ec9441ccb808863b7785f9e474806866eb23d1c7205346e3e24ac03a",
+      "source_type": "abstract",
+      "text": "Abstract Objective Unlocking the data contained within both structured and unstructured components of electronic health records (EHRs) has the potential to provide a step change in data available for secondary research use, generation of actionable medical insights, hospital management, and trial recruitment. To achieve this, we implemented SemEHR, an open source semantic search and analytics tool for EHRs. Methods SemEHR implements a generic information extraction (IE) and retrieval infrastructure by identifying contextualized mentions of a wide range of biomedical concepts within EHRs. Natural language processing annotations are further assembled at the patient level and extended with EHR-specific knowledge to generate a timeline for each patient. The semantic data are serviced via ontology-based search and analytics interfaces. Results SemEHR has been deployed at a number of UK hospitals, including the Clinical Record Interactive Search, an anonymized replica of the EHR of the UK South London and Maudsley National Health Service Foundation",
+      "text_sha256": "c37396d2793816c874b9d1ba84f08c8fc193d9eb9ac82c2a032409056805a57f",
+      "title": "SemEHR: A general-purpose semantic search system to surface semantic data from clinical notes for tailored care, trial recruitment, and clinical research*",
+      "url": "https://doi.org/10.1093/jamia/ocx160",
+      "year": 2018
+    },
+    {
+      "char_end": 1896,
+      "char_start": 822,
+      "chunk_id": "c_2f5d4b8cba1f71369519",
+      "citation_id": "S5",
+      "doi": "10.48550/arxiv.2305.09617",
+      "page": null,
+      "paper_id": "p_c929fe86bdbf62d1dfe7",
+      "score": 0.216526,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "domain finetuning, and prompting strategies including a novel ensemble refinement approach. Med-PaLM 2 scored up to 86.5% on the MedQA dataset, improving upon Med-PaLM by over 19% and setting a new state-of-the-art. We also observed performance approaching or exceeding state-of-the-art across MedMCQA, PubMedQA, and MMLU clinical topics datasets. We performed detailed human evaluations on long-form questions along multiple axes relevant to clinical applications. In pairwise comparative ranking of 1066 consumer medical questions, physicians preferred Med-PaLM 2 answers to those produced by physicians on eight of nine axes pertaining to clinical utility (p < 0.001). We also observed significant improvements compared to Med-PaLM on every evaluation axis (p < 0.001) on newly introduced datasets of 240 long-form \"adversarial\" questions to probe LLM limitations. While further studies are necessary to validate the efficacy of these models in real-world settings, these results highlight rapid progress towards physician-level performance in medical question answering.",
+      "text_sha256": "5c2f18358064570d7d5c0052942dd89d6329a950e13c71464e0414d2fe92a44c",
+      "title": "Towards Expert-Level Medical Question Answering with Large Language Models",
+      "url": "https://doi.org/10.48550/arxiv.2305.09617",
+      "year": 2023
+    },
+    {
+      "char_end": 1854,
+      "char_start": 807,
+      "chunk_id": "c_9d79692bb01b7ad440f8",
+      "citation_id": "S6",
+      "doi": "10.3390/computation7020025",
+      "page": null,
+      "paper_id": "p_00a9acd11855c5c42b98",
+      "score": 0.213028,
+      "source_file": "data/intent_cache/7fe1f53f13c41e4d40031df1c5cfaa28c227c670a10acbf195b17f357f925256.json",
+      "source_sha256": "d305f15e1d299a52f3b26165350232815777d550fe4aa40d7d428a48e14518c7",
+      "source_type": "abstract",
+      "text": "networks to understand their health condition, so the health recommender system is very important to derive outcomes such as recommending diagnoses, health insurance, clinical pathway-based treatment methods and alternative medicines based on the patient’s health profile. Recent research which targets the utilization of large volumes of medical data while combining multimodal data from disparate sources is discussed which reduces the workload and cost in health care. In the healthcare sector, big data analytics using recommender systems have an important role in terms of decision-making processes with respect to a patient’s health. This paper gives a proposed intelligent HRS using Restricted Boltzmann Machine (RBM)-Convolutional Neural Network (CNN) deep learning method, which provides an insight into how big data analytics can be used for the implementation of an effective health recommender engine, and illustrates an opportunity for the health care industry to transition from a traditional scenario to a more personalized paradigm",
+      "text_sha256": "fccc6cefbcb31d874a72d0903d9464ed100ba86e03d23af125a6c2dcbfc84ee8",
+      "title": "DeepReco: Deep Learning Based Health Recommender System Using Collaborative Filtering",
+      "url": "https://doi.org/10.3390/computation7020025",
+      "year": 2019
+    },
+    {
+      "char_end": 3085,
+      "char_start": 2494,
+      "chunk_id": "c_4816c4c6b30008d6dc1b",
+      "citation_id": "S7",
+      "doi": "10.2196/17984",
+      "page": null,
+      "paper_id": "p_162f2976fa002ce2c7fb",
+      "score": 0.205176,
+      "source_file": "data/acemap_cache/c2c287444e0773175d375d3f78104bffc2ac0e1f64f3f280dea74ed3efc86bbe.json",
+      "source_sha256": "dbe88f2dd3c39b276b690711d0975c9876b2576586b15d634549ef520a22e1ac",
+      "source_type": "abstract",
+      "text": "of studies focused on text classification. Most commonly, the classification results were used to support phenotyping, prognosis, care improvement, resource management, and surveillance. Conclusions We identified the data annotation bottleneck as one of the key obstacles to machine learning approaches in clinical NLP. Active learning and distant supervision were explored as a way of saving the annotation efforts. Future research in this field would benefit from alternatives such as data augmentation and transfer learning, or unsupervised learning, which do not require data annotation.",
+      "text_sha256": "a271be3f31c71a10fb14e5cd97dcba4e990bf597786b197527f846f7c5a07e41",
+      "title": "Clinical Text Data in Machine Learning: Systematic Review",
+      "url": "https://doi.org/10.2196/17984",
+      "year": 2020
+    },
+    {
+      "char_end": 2234,
+      "char_start": 1685,
+      "chunk_id": "c_a5f225b3efb2ee42df51",
+      "citation_id": "S8",
+      "doi": "10.1093/jamia/ocx160",
+      "page": null,
+      "paper_id": "p_1a8e5d3fc9efad68c2a4",
+      "score": 0.179325,
+      "source_file": "data/intent_cache/57906f04c07dd884ba031dc1b96f8f352cfa3cd27ec1fcdac00b045cb9ef50c4.json",
+      "source_sha256": "067df5f0ec9441ccb808863b7785f9e474806866eb23d1c7205346e3e24ac03a",
+      "source_type": "abstract",
+      "text": "days to minutes. Validated on open intensive care EHR data, Medical Information Mart for Intensive Care III, the vital signs extracted by SemEHR can achieve around 97% accuracy. Conclusion Results from the multiple case studies demonstrate SemEHR’s efficiency: weeks or months of work can be done within hours or minutes in some cases. SemEHR provides a more comprehensive view of patients, bringing in more and unexpected insight compared to study-oriented bespoke IE systems. SemEHR is open source, available at https://github.com/CogStack/SemEHR.",
+      "text_sha256": "45cc10506a4d8c4efd598d26b60ef2de33532e2b41b3d0632af4d15269123916",
+      "title": "SemEHR: A general-purpose semantic search system to surface semantic data from clinical notes for tailored care, trial recruitment, and clinical research*",
+      "url": "https://doi.org/10.1093/jamia/ocx160",
+      "year": 2018
+    }
+  ]
+}

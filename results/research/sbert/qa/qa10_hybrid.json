@@ -1,0 +1,1042 @@
+{
+  "answer": {
+    "answerable": true,
+    "claims": [
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "given a QA context (question and answer choice), methods need to (i) identify relevant knowledge from large KGs, and (ii) perform joint reasoning over the QA context and KG",
+            "source_id": "S2"
+          }
+        ],
+        "text": "QA-GNN addresses two challenges: identifying relevant knowledge from large KGs and performing joint reasoning over the QA context and KG."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "relevance scoring, where we use LMs to estimate the importance of KG nodes relative to the given QA context",
+            "source_id": "S2"
+          }
+        ],
+        "text": "QA-GNN uses relevance scoring, in which LMs estimate the importance of KG nodes relative to the given QA context."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "joint reasoning, where we connect the QA context and KG to form a joint graph, and mutually update their representations through graph-based message passing",
+            "source_id": "S2"
+          }
+        ],
+        "text": "For joint reasoning, QA-GNN connects the QA context and KG into a joint graph and mutually updates their representations through graph-based message passing."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "We evaluate QA-GNN on the CommonsenseQA and OpenBookQA datasets, and show its improvement over existing LM and LM+KG models",
+            "source_id": "S2"
+          }
+        ],
+        "text": "QA-GNN was evaluated on CommonsenseQA and OpenBookQA, showing improvement over existing LM and LM+KG models."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "its capability to perform interpretable and structured reasoning, e.g., correctly handling negation in questions",
+            "source_id": "S2"
+          }
+        ],
+        "text": "The paper reports that QA-GNN can perform interpretable and structured reasoning, such as correctly handling negation in questions."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "the QA contextz attends to “elevator” and “basement” in the KG, “elevator” and “basement” both attend strongly to “building”, and “building” attends to “ofﬁce building”, which is our ﬁnal answer",
+            "source_id": "S1"
+          }
+        ],
+        "text": "An example attention path shows the QA context node attending to KG entities such as \"elevator\" and \"basement,\" which attend to \"building,\" which in turn attends to the final answer \"office building.\""
+      }
+    ],
+    "limitations": [
+      "Evidence is limited to the abstract and one full-text page of QA-GNN; architectural details such as the specific LM backbone, graph construction procedure, and training objective are not provided.",
+      "No quantitative results or comparison numbers are included in the supplied passages."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "QA-GNN addresses two challenges: identifying relevant knowledge from large KGs and performing joint reasoning over the QA context and KG. [S2]\n\nQA-GNN uses relevance scoring, in which LMs estimate the importance of KG nodes relative to the given QA context. [S2]\n\nFor joint reasoning, QA-GNN connects the QA context and KG into a joint graph and mutually updates their representations through graph-based message passing. [S2]\n\nQA-GNN was evaluated on CommonsenseQA and OpenBookQA, showing improvement over existing LM and LM+KG models. [S2]\n\nThe paper reports that QA-GNN can perform interpretable and structured reasoning, such as correctly handling negation in questions. [S2]\n\nAn example attention path shows the QA context node attending to KG entities such as \"elevator\" and \"basement,\" which attend to \"building,\" which in turn attends to the final answer \"office building.\" [S1]",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "dfd8790b51a60bd98631cbe65597600bbf1b18386a41111761df42051a16c7f3",
+    "latency_ms": 1.1,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 579,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2040,
+      "prompt_tokens": 2168,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2747
+    }
+  },
+  "method": "hybrid",
+  "prompt_version": "grounded-claims-v1",
+  "question": "How does QA-GNN combine language models and knowledge graphs for question answering?",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "How does QA-GNN combine language models and knowledge graphs for question answering?",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "how does qa-gnn combine language models and knowledge graphs for question answering",
+      "sort_by": "relevance",
+      "task": "explain",
+      "topic": "how does qa-gnn combine language models and knowledge graphs for question answering",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 19.82,
+    "method": "hybrid",
+    "query": "How does QA-GNN combine language models and knowledge graphs for question answering?",
+    "results": [
+      {
+        "abstract": "Question Answering (QA) is a subfield of Natural Language Processing (NLP) and computer science focused on building systems that automatically answer questions from humans in natural language. This survey summarizes the history and current state of the field and is intended as an introductory overview of QA systems. After discussing QA history, this paper summarizes the different approaches to the architecture of QA systems -- whether they are closed or open-domain and whether they are text-based, knowledge-based, or hybrid systems. Lastly, some common datasets in this field are introduced and different evaluation metrics are discussed.",
+        "authors": [
+          {
+            "id": "SEM3N0NFRUZBQUI",
+            "name": "Michael Caballero"
+          }
+        ],
+        "cited_by_count": 14,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.95,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.5121/ijaia.2021.12501",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEdDQkNFQkZE",
+            "name": "University of California, Berkeley"
+          }
+        ],
+        "key": "p_ea460afee4ff2e93467c",
+        "paper_id": "p_ea460afee4ff2e93467c",
+        "publication_date": "2021-09-30",
+        "rank": 1,
+        "score": 1.0,
+        "scores": {
+          "bm25": 13.773332,
+          "dense_cosine": 0.713542,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02991071
+        },
+        "title": "A Brief Survey of Question Answering Systems",
+        "url": "https://doi.org/10.5121/ijaia.2021.12501",
+        "year": 2021
+      },
+      {
+        "abstract": "Knowledge graph (KG) is known to be helpful for the task of question answering (QA), since it provides well-structured relational information between entities, and allows one to further infer indirect facts. However, it is challenging to build QA systems which can learn to reason over knowledge graphs based on question-answer pairs alone. First, when people ask questions, their expressions are noisy (for example, typos in texts, or variations in pronunciations), which is non-trivial for the QA system to match those mentioned entities to the knowledge graph. Second, many questions require multi-hop logic reasoning over the knowledge graph to retrieve the answers. To address these challenges, we propose a novel and unified deep learning architecture, and an end-to-end variational learning algorithm which can handle noise in questions, and learn multi-hop reasoning simultaneously. Our method achieves state-of-the-art performance on a recent benchmark dataset in the literature. We also derive a series of new benchmark datasets, including questions for multi-hop reasoning, questions paraphrased by neural translation model, and questions in human voice. Our method yields very promising results on all these challenging datasets.",
+        "authors": [
+          {
+            "id": "SEM4NzdFQ0M4RUQ",
+            "name": "Yuyu Zhang"
+          },
+          {
+            "id": "SEM3Qjc5REdEQ0Y",
+            "name": "Hanjun Dai"
+          },
+          {
+            "id": "SEM3N0VDQTk3N0I",
+            "name": "Zornitsa Kozareva"
+          },
+          {
+            "id": "SEM3Nzc5QkM4Qzc",
+            "name": "Alexander J. Smola"
+          },
+          {
+            "id": "SEM4NzlGR0Y4OEM",
+            "name": "Le Song"
+          }
+        ],
+        "cited_by_count": 345,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1609/aaai.v32i1.12057",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhBN0U3OEJCQg",
+            "name": "Georgia Institute of Technology"
+          },
+          {
+            "id": "UDhBODhERkY3Qjc",
+            "name": "Amazon (United States)"
+          }
+        ],
+        "key": "p_0953f8070a4636fa62e1",
+        "paper_id": "p_0953f8070a4636fa62e1",
+        "publication_date": "2018-04-26",
+        "rank": 2,
+        "score": 0.96454217,
+        "scores": {
+          "bm25": 14.892574,
+          "dense_cosine": 0.654058,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02885015
+        },
+        "title": "Variational Reasoning for Question Answering With Knowledge Graph",
+        "url": "https://doi.org/10.1609/aaai.v32i1.12057",
+        "year": 2018
+      },
+      {
+        "abstract": "The problem of answering questions using knowledge from pre-trained language models (LMs) and knowledge graphs (KGs) presents two challenges: given a QA context (question and answer choice), methods need to (i) identify relevant knowledge from large KGs, and (ii) perform joint reasoning over the QA context and KG. Here we propose a new model, QA-GNN, which addresses the above challenges through two key innovations: (i) relevance scoring, where we use LMs to estimate the importance of KG nodes relative to the given QA context, and (ii) joint reasoning, where we connect the QA context and KG to form a joint graph, and mutually update their representations through graph-based message passing. We evaluate QA-GNN on the CommonsenseQA and OpenBookQA datasets, and show its improvement over existing LM and LM+KG models, as well as its capability to perform interpretable and structured reasoning, e.g., correctly handling negation in questions.",
+        "authors": [
+          {
+            "id": "SEM3N0NGR0ZEQUI",
+            "name": "Michihiro Yasunaga"
+          },
+          {
+            "id": "SEM4N0E4R0ZDRUY",
+            "name": "Hongyu Ren"
+          },
+          {
+            "id": "SEM3RkZCODc3N0Y",
+            "name": "Antoine Bosselut"
+          },
+          {
+            "id": "SEM3OUM5Q0NFRjk",
+            "name": "Percy Liang"
+          },
+          {
+            "id": "SEM3Rzg5RTlFQUY",
+            "name": "Jure Leskovec"
+          }
+        ],
+        "cited_by_count": 372,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/2021.naacl-main.45",
+        "fulltext_pages": 12,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEdFNzhGNzdC",
+            "name": "Stanford University"
+          }
+        ],
+        "key": "p_9246fde3467a833d375f",
+        "paper_id": "p_9246fde3467a833d375f",
+        "publication_date": "2021-01-01",
+        "rank": 3,
+        "score": 0.93236474,
+        "scores": {
+          "bm25": 31.953071,
+          "dense_cosine": 0.624762,
+          "graph": 0.0,
+          "hybrid_rrf": 0.0278877
+        },
+        "title": "QA-GNN: Reasoning with Language Models and Knowledge Graphs for Question Answering",
+        "url": "https://doi.org/10.18653/v1/2021.naacl-main.45",
+        "year": 2021
+      },
+      {
+        "abstract": "In recent years, Question Answering (QA) systems have increasingly become very popular in many sectors. This study aims to use a knowledge graph and deep learning to develop a QA system for tourism in Vietnam. First, the QA system replies to a user's question about a place in Vietnam. Then, the QA describes it in detail such as when the place was discovered, why the place's name was called like that, and so on. Finally, the system recommends some related tourist attractions to users. Meanwhile, deep learning is used to solve a simple natural language answer, and a knowledge graph is used to infer a natural language answering list related to entities in the question. The study experiments on a manual dataset collected from Vietnamese tourism websites. As a result, the QA system combining the two above approaches provides more information than other systems have done before. Besides that, the system gets 0.83 F1, 0.87 precision on the test set.",
+        "authors": [
+          {
+            "id": "SEM3RERBR0JEN0c",
+            "name": "Phuc Do"
+          },
+          {
+            "id": "SEM3OTdCREFHQjk",
+            "name": "Truong H. V. Phan"
+          },
+          {
+            "id": "SEM3RTg5RDhHQkY",
+            "name": "Brij B. Gupta"
+          }
+        ],
+        "cited_by_count": 42,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1145/3453651",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDg5QUNEQzc5QQ",
+            "name": "Vietnam National University Ho Chi Minh City"
+          },
+          {
+            "id": "UEI5ODc4OUFHR0E",
+            "name": "Van Lang University"
+          },
+          {
+            "id": "UDg3QzdHQkU4Qw",
+            "name": "National Institute of Technology Kurukshetra"
+          }
+        ],
+        "key": "p_95467a2632f35d5e04af",
+        "paper_id": "p_95467a2632f35d5e04af",
+        "publication_date": "2021-06-30",
+        "rank": 4,
+        "score": 0.89232503,
+        "scores": {
+          "bm25": 14.640769,
+          "dense_cosine": 0.62508,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02669008
+        },
+        "title": "Developing a Vietnamese Tourism Question Answering System Using Knowledge Graph and Deep Learning",
+        "url": "https://doi.org/10.1145/3453651",
+        "year": 2021
+      },
+      {
+        "abstract": "We present Cross-lingual Open-Retrieval Answer Generation (CORA), the first unified many-to-many question answering (QA) model that can answer questions across many languages, even for ones without language-specific annotated data or knowledge sources. We introduce a new dense passage retrieval algorithm that is trained to retrieve documents across languages for a question. Combined with a multilingual autoregressive generation model, CORA answers directly in the target language without any translation or in-language retrieval modules as used in prior work. We propose an iterative training method that automatically extends annotated data available only in high-resource languages to low-resource ones. Our results show that CORA substantially outperforms the previous state of the art on multilingual open QA benchmarks across 26 languages, 9 of which are unseen during training. Our analyses show the significance of cross-lingual retrieval and generation in many languages, particularly under low-resource settings.",
+        "authors": [
+          {
+            "id": "SEM4N0ZFQ0ZFQUE",
+            "name": "Akari Asai"
+          },
+          {
+            "id": "SEM4N0E3R0ZEOEU",
+            "name": "Xinyan Yu"
+          },
+          {
+            "id": "SEM3NzlEQ0JFQ0Q",
+            "name": "Jungo Kasai"
+          },
+          {
+            "id": "SEM3RjlBN0NHR0I",
+            "name": "Hannaneh Hajishirzi"
+          }
+        ],
+        "cited_by_count": 31,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.48550/arxiv.2107.11976",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [],
+        "key": "p_e6e733f8fa42c135e8f4",
+        "paper_id": "p_e6e733f8fa42c135e8f4",
+        "publication_date": "2021-01-01",
+        "rank": 5,
+        "score": 0.88041326,
+        "scores": {
+          "bm25": 11.958238,
+          "dense_cosine": 0.668536,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02633379
+        },
+        "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval",
+        "url": "https://doi.org/10.48550/arxiv.2107.11976",
+        "year": 2021
+      },
+      {
+        "abstract": "Question answering systems have become prominent in all areas, while in the medical domain it has been challenging because of the abundant domain knowledge. Retrieval based approach has become promising as large pretrained language models come forth. This study focuses on building a retrieval-based medical question answering system, tackling the challenge with large language models and knowledge extensions via graphs. We first retrieve an extensive but coarse set of answers via Elasticsearch efficiently. Then, we utilize semantic matching with pretrained language models to achieve a fine-grained ranking enhanced with named entity recognition and knowledge graphs to exploit the relation of the entities in question and answer. A new architecture based on siamese structures for answer selection is proposed. To evaluate the approach, we train and test the model on two Chinese data sets, NLPCC2017 and cMedQA. We also conduct experiments on two English data sets, TREC-QA and WikiQA. Our model achieves consistent improvement as compared to strong baselines on all data sets. Qualification studies with cMedQA and our in-house data set show that our system gains highly competitive performance. The proposed medical question answering system outperforms baseline models and systems in quantification and qualification evaluations.",
+        "authors": [
+          {
+            "id": "SEM4ODlBN0VBOUQ",
+            "name": "Quan Guo"
+          },
+          {
+            "id": "SEM3QUVHREY4RkE",
+            "name": "Shuai Cao"
+          },
+          {
+            "id": "SEM4NzdBRkY4RkY",
+            "name": "Yi Zhang"
+          }
+        ],
+        "cited_by_count": 51,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/named_entity",
+            "confidence": 0.85,
+            "evidence": "named entity",
+            "label": "named entity",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/named_entity_recognition",
+            "confidence": 0.85,
+            "evidence": "named entity recognition",
+            "label": "named entity recognition",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.85,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1002/int.22955",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDlCOEZDR0VE",
+            "name": "Sichuan University"
+          }
+        ],
+        "key": "p_992fdefe54935cc38bb7",
+        "paper_id": "p_992fdefe54935cc38bb7",
+        "publication_date": "2022-07-11",
+        "rank": 6,
+        "score": 0.84880258,
+        "scores": {
+          "bm25": 21.56241,
+          "dense_cosine": 0.594439,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02538829
+        },
+        "title": "A medical question answering system using large language models and knowledge graphs",
+        "url": "https://doi.org/10.1002/int.22955",
+        "year": 2022
+      },
+      {
+        "abstract": "To meet the high-efficiency question answering needs of existing patients and doctors, this system integrates medical professional knowledge, knowledge graphs, and question answering systems that conduct man-machine dialogue through natural language. This system locates the medical field, uses crawler technology to use vertical medical websites as data sources, and uses diseases as the core entity to construct a knowledge graph containing 44,000 knowledge entities of 7 types and 300,000 entities of 11 kinds. It is stored in the Neo4j graph database, using rule-based matching methods and string-matching algorithms to construct a domain lexicon to classify and query questions. This system has specific practical value in the medical field knowledge graph and question answering system.",
+        "authors": [
+          {
+            "id": "SEM3QTg5QkY3Qzc",
+            "name": "Zhixue Jiang"
+          },
+          {
+            "id": "SEM3QUE4QUdGN0Q",
+            "name": "Chengying Chi"
+          },
+          {
+            "id": "SEM3RkVDQkNDOUI",
+            "name": "Yunyun Zhan"
+          }
+        ],
+        "cited_by_count": 59,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.85,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/access.2021.3055371",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDg4Qjg4RThEQg",
+            "name": "University of Science and Technology Liaoning"
+          },
+          {
+            "id": "UEI5ODc4QkJHOUM",
+            "name": "Technological University Dublin"
+          }
+        ],
+        "key": "p_8eb013737b60435baed0",
+        "paper_id": "p_8eb013737b60435baed0",
+        "publication_date": "2021-01-01",
+        "rank": 7,
+        "score": 0.84653485,
+        "scores": {
+          "bm25": 13.745024,
+          "dense_cosine": 0.622294,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02532046
+        },
+        "title": "Research on Medical Question Answering System Based on Knowledge Graph",
+        "url": "https://doi.org/10.1109/access.2021.3055371",
+        "year": 2021
+      },
+      {
+        "abstract": "Visual Question Answering (VQA) has emerged as an important problem spanning Computer Vision, Natural Language Processing and Artificial Intelligence (AI). In conventional VQA, one may ask questions about an image which can be answered purely based on its content. For example, given an image with people in it, a typical VQA question may inquire about the number of people in the image. More recently, there is growing interest in answering questions which require commonsense knowledge involving common nouns (e.g., cats, dogs, microphones) present in the image. In spite of this progress, the important problem of answering questions requiring world knowledge about named entities (e.g., Barack Obama, White House, United Nations) in the image has not been addressed in prior research. We address this gap in this paper, and introduce KVQA – the first dataset for the task of (world) knowledge-aware VQA. KVQA consists of 183K question-answer pairs involving more than 18K named entities and 24K images. Questions in this dataset require multi-entity, multi-relation, and multi-hop reasoning over large Knowledge Graphs (KG) to arrive at an answer. To the best of our knowledge, KVQA is the largest dataset for exploring VQA over KG. Further, we also provide baseline performances using state-of-the-art methods on KVQA.",
+        "authors": [
+          {
+            "id": "SEM3N0Q4N0VDQzk",
+            "name": "Sanket Shah"
+          },
+          {
+            "id": "SEM3RUNEOThBOUY",
+            "name": "Anand Mishra"
+          },
+          {
+            "id": "SEM3OENDREM4N0Y",
+            "name": "Naganand Yadati"
+          },
+          {
+            "id": "SEM3QUFER0Q4R0I",
+            "name": "Partha Talukdar"
+          }
+        ],
+        "cited_by_count": 140,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/named_entities",
+            "confidence": 0.85,
+            "evidence": "named entities",
+            "label": "named entities",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1609/aaai.v33i01.33018876",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UERDOEY4RkY3",
+            "name": "Indian Institute of Technology Hyderabad"
+          },
+          {
+            "id": "UENHOUU3QjhC",
+            "name": "Indian Institute of Science Bangalore"
+          }
+        ],
+        "key": "p_427e1d8429b25c6af3ce",
+        "paper_id": "p_427e1d8429b25c6af3ce",
+        "publication_date": "2019-07-17",
+        "rank": 8,
+        "score": 0.82550212,
+        "scores": {
+          "bm25": 12.565603,
+          "dense_cosine": 0.63297,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02469136
+        },
+        "title": "KVQA: Knowledge-Aware Visual Question Answering",
+        "url": "https://doi.org/10.1609/aaai.v33i01.33018876",
+        "year": 2019
+      },
+      {
+        "abstract": "Question Answering (QA) Systems is an automated approach to retrieve correct responses to the questions asked by human in natural language. The fundamental thought behind QA system is to assist man-machine interaction. In this paper, we propose taxonomy for characterizing Question Answer (QA) systems, briefly survey major QA systems described in literature and provide a qualitative analysis of them. Finally, a comparison between these approaches based on certain features of QA system found critical in our study has been done, in order to bring an insight to research scope in this direction.",
+        "authors": [
+          {
+            "id": "SEM3Q0dBRkJGODc",
+            "name": "Sanjay K. Dwivedi"
+          },
+          {
+            "id": "SEM4N0E3NzhDQ0c",
+            "name": "Vaishali Singh"
+          }
+        ],
+        "cited_by_count": 97,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1016/j.protcy.2013.12.378",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [],
+        "key": "p_55ae0cd33b63edbcac7c",
+        "paper_id": "p_55ae0cd33b63edbcac7c",
+        "publication_date": "2013-01-01",
+        "rank": 9,
+        "score": 0.81555558,
+        "scores": {
+          "bm25": 11.611224,
+          "dense_cosine": 0.645909,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02439385
+        },
+        "title": "Research and Reviews in Question Answering System",
+        "url": "https://doi.org/10.1016/j.protcy.2013.12.378",
+        "year": 2013
+      },
+      {
+        "abstract": "This paper describes the implementation and evaluation of a proof-of-concept Question Answering (QA) system for accessing chemical data from knowledge graphs (KGs) which offer data from chemical kinetics to the chemical and physical properties of species. We trained the question classification and named the entity recognition models that specialize in interpreting chemistry questions. The system has a novel design which applies a topic model to identify the question-to-ontology affiliation to handle ontologies with different structures. The topic model also helps the system to provide answers with a higher quality. Moreover, a new method that automatically generates training questions from ontologies is also implemented. The question set generated for training contains 432,989 questions under 11 types. Such a training set has been proven to be effective for training both the question classification model and the named entity recognition model. We evaluated the system using other KGQA systems as baselines. The system outperforms the chosen KGQA system answering chemistry-related questions. The QA system is also compared to the Google search engine and the WolframAlpha engine. It shows that the QA system can answer certain types of questions better than the search engines.",
+        "authors": [
+          {
+            "id": "SEM3RjhCRkdFOUE",
+            "name": "Xiaochi Zhou"
+          },
+          {
+            "id": "SEM3Q0ZFREJCREc",
+            "name": "Daniel Nurkowski"
+          },
+          {
+            "id": "SEM3Q0VGOThCRUM",
+            "name": "Sebastian Mosbach"
+          },
+          {
+            "id": "SEM3RENHOTdCOUM",
+            "name": "Jethro Akroyd"
+          },
+          {
+            "id": "SEM3RDlDRThEN0I",
+            "name": "Markus Kraft"
+          }
+        ],
+        "cited_by_count": 23,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/named_entity",
+            "confidence": 0.85,
+            "evidence": "named entity",
+            "label": "named entity",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/named_entity_recognition",
+            "confidence": 0.85,
+            "evidence": "named entity recognition",
+            "label": "named entity recognition",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "confidence": 0.85,
+            "evidence": "question classification",
+            "label": "question classification",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_engine",
+            "confidence": 1.0,
+            "evidence": "search engine",
+            "label": "search engine",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_engines",
+            "confidence": 0.85,
+            "evidence": "search engines",
+            "label": "search engines",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1021/acs.jcim.1c00275",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDlCOEVCRw",
+            "name": "University of Cambridge"
+          },
+          {
+            "id": "UEI5ODc4QzdGQUQ",
+            "name": "CMCL Innovations (United Kingdom)"
+          },
+          {
+            "id": "UDhFOURFQzc3Qw",
+            "name": "Nanyang Technological University"
+          },
+          {
+            "id": "UEI5ODc4N0RHQ0I",
+            "name": "The Cambridge Centre for Advanced Research and Education in Singapore"
+          }
+        ],
+        "key": "p_135fae151d413289f4ee",
+        "paper_id": "p_135fae151d413289f4ee",
+        "publication_date": "2021-08-02",
+        "rank": 10,
+        "score": 0.79529952,
+        "scores": {
+          "bm25": 15.227673,
+          "dense_cosine": 0.587012,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02378798
+        },
+        "title": "Question Answering System for Chemistry",
+        "url": "https://doi.org/10.1021/acs.jcim.1c00275",
+        "year": 2021
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 5942,
+      "char_start": 5608,
+      "chunk_id": "c_5782914ce6901a52284f",
+      "citation_id": "S1",
+      "doi": "10.18653/v1/2021.naacl-main.45",
+      "page": 6,
+      "paper_id": "p_9246fde3467a833d375f",
+      "score": 0.789601,
+      "source_file": "data/research/fulltext/2021.naacl-main.45.pdf",
+      "source_sha256": "9b1f3b2b2c78c1678f15ac495f64fc496339babfb65ea78d04f734a512c35eeb",
+      "source_type": "fulltext",
+      "text": "context node (Z; purple) toQuestion entity nodes (blue) to Other (gray) or Answer choice entity nodes (orange), which reveals that the QA contextz attends to “elevator” and “basement” in the KG, “elevator” and “basement” both attend strongly to “building”, and “building” attends to “ofﬁce building”, which is our ﬁnal answer. In (b),",
+      "text_sha256": "4e099037762ca932d6f99a573e01b9100fd5463b1a0d78effd216b96777f5879",
+      "title": "QA-GNN: Reasoning with Language Models and Knowledge Graphs for Question Answering",
+      "url": "https://doi.org/10.18653/v1/2021.naacl-main.45",
+      "year": 2021
+    },
+    {
+      "char_end": 948,
+      "char_start": 0,
+      "chunk_id": "c_1c2780fdc8f793776356",
+      "citation_id": "S2",
+      "doi": "10.18653/v1/2021.naacl-main.45",
+      "page": 1,
+      "paper_id": "p_9246fde3467a833d375f",
+      "score": 0.71143,
+      "source_file": "data/research/fulltext/2021.naacl-main.45.pdf",
+      "source_sha256": "9b1f3b2b2c78c1678f15ac495f64fc496339babfb65ea78d04f734a512c35eeb",
+      "source_type": "abstract",
+      "text": "The problem of answering questions using knowledge from pre-trained language models (LMs) and knowledge graphs (KGs) presents two challenges: given a QA context (question and answer choice), methods need to (i) identify relevant knowledge from large KGs, and (ii) perform joint reasoning over the QA context and KG. Here we propose a new model, QA-GNN, which addresses the above challenges through two key innovations: (i) relevance scoring, where we use LMs to estimate the importance of KG nodes relative to the given QA context, and (ii) joint reasoning, where we connect the QA context and KG to form a joint graph, and mutually update their representations through graph-based message passing. We evaluate QA-GNN on the CommonsenseQA and OpenBookQA datasets, and show its improvement over existing LM and LM+KG models, as well as its capability to perform interpretable and structured reasoning, e.g., correctly handling negation in questions.",
+      "text_sha256": "e23d87ddf7c43a6a82b5e0dd2c72581d2c706fad054393922d6cf8a1f97a613c",
+      "title": "QA-GNN: Reasoning with Language Models and Knowledge Graphs for Question Answering",
+      "url": "https://doi.org/10.18653/v1/2021.naacl-main.45",
+      "year": 2021
+    },
+    {
+      "char_end": 1338,
+      "char_start": 828,
+      "chunk_id": "c_e680bf43bb11edacde15",
+      "citation_id": "S3",
+      "doi": "10.1002/int.22955",
+      "page": null,
+      "paper_id": "p_992fdefe54935cc38bb7",
+      "score": 0.660535,
+      "source_file": "data/acemap_cache/9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d.json",
+      "source_sha256": "7174d1f13042af8f5c8e9f60180b195c080c96fa031bf067b0e5865f091ada2e",
+      "source_type": "abstract",
+      "text": "the approach, we train and test the model on two Chinese data sets, NLPCC2017 and cMedQA. We also conduct experiments on two English data sets, TREC-QA and WikiQA. Our model achieves consistent improvement as compared to strong baselines on all data sets. Qualification studies with cMedQA and our in-house data set show that our system gains highly competitive performance. The proposed medical question answering system outperforms baseline models and systems in quantification and qualification evaluations.",
+      "text_sha256": "2ec96303a827ba989f40bb69c4b2f05e18e76f3cf8e70e0cf1f0cffe4f5fa0ee",
+      "title": "A medical question answering system using large language models and knowledge graphs",
+      "url": "https://doi.org/10.1002/int.22955",
+      "year": 2022
+    },
+    {
+      "char_end": 1001,
+      "char_start": 0,
+      "chunk_id": "c_a3e2588e51a3fe5ff4ca",
+      "citation_id": "S4",
+      "doi": "10.1002/int.22955",
+      "page": null,
+      "paper_id": "p_992fdefe54935cc38bb7",
+      "score": 0.650225,
+      "source_file": "data/acemap_cache/9e99a35a090d8068937677357f12a6ab0fbd84b5d8e06dc995590b28d82f187d.json",
+      "source_sha256": "7174d1f13042af8f5c8e9f60180b195c080c96fa031bf067b0e5865f091ada2e",
+      "source_type": "abstract",
+      "text": "Question answering systems have become prominent in all areas, while in the medical domain it has been challenging because of the abundant domain knowledge. Retrieval based approach has become promising as large pretrained language models come forth. This study focuses on building a retrieval-based medical question answering system, tackling the challenge with large language models and knowledge extensions via graphs. We first retrieve an extensive but coarse set of answers via Elasticsearch efficiently. Then, we utilize semantic matching with pretrained language models to achieve a fine-grained ranking enhanced with named entity recognition and knowledge graphs to exploit the relation of the entities in question and answer. A new architecture based on siamese structures for answer selection is proposed. To evaluate the approach, we train and test the model on two Chinese data sets, NLPCC2017 and cMedQA. We also conduct experiments on two English data sets, TREC-QA and WikiQA. Our model",
+      "text_sha256": "65125134df72af29c5c1d51c5e7e5fd92c9bec1f02af852c9f5e2a0bfc272e53",
+      "title": "A medical question answering system using large language models and knowledge graphs",
+      "url": "https://doi.org/10.1002/int.22955",
+      "year": 2022
+    },
+    {
+      "char_end": 644,
+      "char_start": 0,
+      "chunk_id": "c_a84d67b32999cca6b650",
+      "citation_id": "S5",
+      "doi": "10.5121/ijaia.2021.12501",
+      "page": null,
+      "paper_id": "p_ea460afee4ff2e93467c",
+      "score": 0.643286,
+      "source_file": "data/intent_cache/fb6a6e328d882d2943aa0d050ef0330fe1e93aae4439029980fc0794290e2c83.json",
+      "source_sha256": "d46a6676f6f02673f2b60460a0a48cab56b305cf2406b212a8ceb5801df7396b",
+      "source_type": "abstract",
+      "text": "Question Answering (QA) is a subfield of Natural Language Processing (NLP) and computer science focused on building systems that automatically answer questions from humans in natural language. This survey summarizes the history and current state of the field and is intended as an introductory overview of QA systems. After discussing QA history, this paper summarizes the different approaches to the architecture of QA systems -- whether they are closed or open-domain and whether they are text-based, knowledge-based, or hybrid systems. Lastly, some common datasets in this field are introduced and different evaluation metrics are discussed.",
+      "text_sha256": "d903d845935721e8679cbdb29520fc55ba70b8e7d73e93278d267f88143a971b",
+      "title": "A Brief Survey of Question Answering Systems",
+      "url": "https://doi.org/10.5121/ijaia.2021.12501",
+      "year": 2021
+    },
+    {
+      "char_end": 1015,
+      "char_start": 0,
+      "chunk_id": "c_7fd1606e3d458f5513d8",
+      "citation_id": "S6",
+      "doi": "10.1609/aaai.v32i1.12057",
+      "page": null,
+      "paper_id": "p_0953f8070a4636fa62e1",
+      "score": 0.634951,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "Knowledge graph (KG) is known to be helpful for the task of question answering (QA), since it provides well-structured relational information between entities, and allows one to further infer indirect facts. However, it is challenging to build QA systems which can learn to reason over knowledge graphs based on question-answer pairs alone. First, when people ask questions, their expressions are noisy (for example, typos in texts, or variations in pronunciations), which is non-trivial for the QA system to match those mentioned entities to the knowledge graph. Second, many questions require multi-hop logic reasoning over the knowledge graph to retrieve the answers. To address these challenges, we propose a novel and unified deep learning architecture, and an end-to-end variational learning algorithm which can handle noise in questions, and learn multi-hop reasoning simultaneously. Our method achieves state-of-the-art performance on a recent benchmark dataset in the literature. We also derive a series of",
+      "text_sha256": "800cc276376a27810c85b3865f232f912422bdd96bfd20baecef288c69ebf1b2",
+      "title": "Variational Reasoning for Question Answering With Knowledge Graph",
+      "url": "https://doi.org/10.1609/aaai.v32i1.12057",
+      "year": 2018
+    },
+    {
+      "char_end": 1025,
+      "char_start": 0,
+      "chunk_id": "c_a03daf39b3cdb91e1922",
+      "citation_id": "S7",
+      "doi": "10.48550/arxiv.2107.11976",
+      "page": null,
+      "paper_id": "p_e6e733f8fa42c135e8f4",
+      "score": 0.595413,
+      "source_file": "data/acemap_cache/4676ea1e694699758b61db7332b85e5541d00445eb409851428f69a915eb4192.json",
+      "source_sha256": "8ca928c8b99979438c734fbbf3effebf5e39f2885138e2ebb0201613dfb56e8d",
+      "source_type": "abstract",
+      "text": "We present Cross-lingual Open-Retrieval Answer Generation (CORA), the first unified many-to-many question answering (QA) model that can answer questions across many languages, even for ones without language-specific annotated data or knowledge sources. We introduce a new dense passage retrieval algorithm that is trained to retrieve documents across languages for a question. Combined with a multilingual autoregressive generation model, CORA answers directly in the target language without any translation or in-language retrieval modules as used in prior work. We propose an iterative training method that automatically extends annotated data available only in high-resource languages to low-resource ones. Our results show that CORA substantially outperforms the previous state of the art on multilingual open QA benchmarks across 26 languages, 9 of which are unseen during training. Our analyses show the significance of cross-lingual retrieval and generation in many languages, particularly under low-resource settings.",
+      "text_sha256": "d1b6442e2ccac22541022740825ad03f2d222a515b763b9cc48fa16b69f4218a",
+      "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval",
+      "url": "https://doi.org/10.48550/arxiv.2107.11976",
+      "year": 2021
+    },
+    {
+      "char_end": 903,
+      "char_start": 0,
+      "chunk_id": "c_2bc9c4c757ad6ea013e3",
+      "citation_id": "S8",
+      "doi": "10.1145/3453651",
+      "page": null,
+      "paper_id": "p_95467a2632f35d5e04af",
+      "score": 0.58922,
+      "source_file": "data/intent_cache/b989faa2fa105971e6d1392c1bb05b9f2d60babc782cc092d6d81b46f62747e9.json",
+      "source_sha256": "e76d12d0d8b4662f880203b650130ab5b4f2e3db00af8e62100ea597269bc070",
+      "source_type": "abstract",
+      "text": "In recent years, Question Answering (QA) systems have increasingly become very popular in many sectors. This study aims to use a knowledge graph and deep learning to develop a QA system for tourism in Vietnam. First, the QA system replies to a user's question about a place in Vietnam. Then, the QA describes it in detail such as when the place was discovered, why the place's name was called like that, and so on. Finally, the system recommends some related tourist attractions to users. Meanwhile, deep learning is used to solve a simple natural language answer, and a knowledge graph is used to infer a natural language answering list related to entities in the question. The study experiments on a manual dataset collected from Vietnamese tourism websites. As a result, the QA system combining the two above approaches provides more information than other systems have done before. Besides that, the",
+      "text_sha256": "77422bb4b039e0599fd48529a8ed0d53a809f95f6a7057fda879908361dd3b6b",
+      "title": "Developing a Vietnamese Tourism Question Answering System Using Knowledge Graph and Deep Learning",
+      "url": "https://doi.org/10.1145/3453651",
+      "year": 2021
+    }
+  ]
+}

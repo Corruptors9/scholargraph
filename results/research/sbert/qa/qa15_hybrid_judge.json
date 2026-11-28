@@ -1,0 +1,25 @@
+{
+  "generation": {
+    "cache_key": "8038806894f6ca8dab3284a7f2f74a6e3b89dd2d91924d3f65c1d0a022fa77fb",
+    "latency_ms": 0.94,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 105,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1850,
+      "prompt_tokens": 1978,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2083
+    }
+  },
+  "judgement": {
+    "appropriate_abstention": true,
+    "claim_support": [],
+    "completeness": 2,
+    "correctness": 2,
+    "reason": "The answer correctly abstains: the question asks for a clinical treatment recommendation for acute appendicitis, but the retrieved evidence concerns health recommender systems, clinical NLP, semantic EHR search, and medical QA benchmarks—none addresses appendicitis treatment. The answer supplies no unsupported substantive treatment claim and explicitly discloses the evidence gap, matching the required abstention. No claims to verify."
+  }
+}

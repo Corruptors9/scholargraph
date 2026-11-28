@@ -1,0 +1,56 @@
+{
+  "generation": {
+    "cache_key": "32ad4046837e2d87351ce1ca03eb715fa88f7278e6298ec6bc43153c83403ee8",
+    "latency_ms": 0.96,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 337,
+      "prompt_cache_hit_tokens": 256,
+      "prompt_cache_miss_tokens": 2022,
+      "prompt_tokens": 2278,
+      "prompt_tokens_details": {
+        "cached_tokens": 256
+      },
+      "total_tokens": 2615
+    }
+  },
+  "judgement": {
+    "appropriate_abstention": false,
+    "claim_support": [
+      {
+        "index": 0,
+        "reason": "S1 conclusion explicitly states a simple and effective method for query expansion with word embeddings and highlights the value of locally-training embeddings in a query-specific manner.",
+        "supported": true
+      },
+      {
+        "index": 1,
+        "reason": "S2 abstract directly states globally trained word2vec/GloVe underperform corpus- and query-specific embeddings for retrieval tasks.",
+        "supported": true
+      },
+      {
+        "index": 2,
+        "reason": "S2 abstract directly states other tasks benefiting from global embeddings may also benefit from local embeddings.",
+        "supported": true
+      },
+      {
+        "index": 3,
+        "reason": "S3 text describes using Word2Vec CBOW over the entire corpus to select semantically related terms, used either to expand the query or integrate with a pseudo-feedback relevance model.",
+        "supported": true
+      },
+      {
+        "index": 4,
+        "reason": "S3 states in the former case (expanding original query) retrieval performance is significantly better than using only the query.",
+        "supported": true
+      },
+      {
+        "index": 5,
+        "reason": "S8 describes K-nearest neighbor query expansion over word2vec and states it fails to achieve comparable performance with statistical co-occurrence feedback methods such as RM3.",
+        "supported": true
+      }
+    ],
+    "completeness": 1,
+    "correctness": 2,
+    "reason": "All claims are supported by the cited passages in context. The answer addresses locally trained embeddings and query expansion terms, but the requested aspect of how expansion terms are selected/weighted in the locally-trained approach is only partially covered; the answer relies on high-level conclusions and related work rather than detailed mechanics, which it discloses as a limitation. Correctness is good; completeness is partial."
+  }
+}

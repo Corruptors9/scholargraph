@@ -1,0 +1,1593 @@
+{
+  "answer": {
+    "answerable": true,
+    "claims": [
+      {
+        "citations": [
+          "S7"
+        ],
+        "quotes": [
+          {
+            "quote": "where embeddings are learned from a small number of questions and passages by a simple dualencoder framework",
+            "source_id": "S7"
+          }
+        ],
+        "text": "DPR trains a dense retriever using a simple dual-encoder framework with embeddings learned from a small number of questions and passages."
+      },
+      {
+        "citations": [
+          "S3"
+        ],
+        "quotes": [
+          {
+            "quote": "We make three major technical contributions in RocketQA, namely crossbatch negatives, denoised hard negatives and data augmentation.",
+            "source_id": "S3"
+          }
+        ],
+        "text": "RocketQA proposes an optimized training approach with three technical contributions: cross-batch negatives, denoised hard negatives, and data augmentation."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "Construct pseudo training data DU by using MC to label the top-k passages retrieved by M (1)D from C for each question q∈ QU, and then train a dual-encoder M (2)D on both the manually labeled training data DL and the automatically augmented training data DU.",
+            "source_id": "S1"
+          }
+        ],
+        "text": "RocketQA's training pipeline uses a cross-encoder to label top-k retrieved passages to construct pseudo training data, then trains a dual-encoder on both manually labeled and automatically augmented data."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "Note that the cross-batch negative strategy is applied through all the steps for training the dual-",
+            "source_id": "S1"
+          }
+        ],
+        "text": "RocketQA applies the cross-batch negative strategy through all steps of training the dual-encoder."
+      },
+      {
+        "citations": [
+          "S7"
+        ],
+        "quotes": [
+          {
+            "quote": "our dense retriever outperforms a strong LuceneBM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy",
+            "source_id": "S7"
+          }
+        ],
+        "text": "DPR reports that its dense retriever outperforms a strong Lucene-BM25 system by 9%-19% absolute in top-20 passage retrieval accuracy across open-domain QA datasets."
+      },
+      {
+        "citations": [
+          "S3"
+        ],
+        "quotes": [
+          {
+            "quote": "The experiment results show that RocketQA signiﬁcantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions.",
+            "source_id": "S3"
+          }
+        ],
+        "text": "RocketQA reports that it significantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions."
+      }
+    ],
+    "limitations": [
+      "The supplied evidence does not contain a direct head-to-head comparison of DPR and RocketQA on the same datasets or metrics, so no claim of relative superiority between the two methods can be made.",
+      "DPR's full-text passage discusses pipeline vs. joint training and reader passage counts, but does not describe its negative sampling or data augmentation details in the supplied text.",
+      "RocketQA's abstract states it outperforms previous state-of-the-art models, but the supplied evidence does not specify whether DPR was among the compared baselines."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "DPR trains a dense retriever using a simple dual-encoder framework with embeddings learned from a small number of questions and passages. [S7]\n\nRocketQA proposes an optimized training approach with three technical contributions: cross-batch negatives, denoised hard negatives, and data augmentation. [S3]\n\nRocketQA's training pipeline uses a cross-encoder to label top-k retrieved passages to construct pseudo training data, then trains a dual-encoder on both manually labeled and automatically augmented data. [S1]\n\nRocketQA applies the cross-batch negative strategy through all steps of training the dual-encoder. [S1]\n\nDPR reports that its dense retriever outperforms a strong Lucene-BM25 system by 9%-19% absolute in top-20 passage retrieval accuracy across open-domain QA datasets. [S7]\n\nRocketQA reports that it significantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions. [S3]",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "4f33769b72f933120ce136e8f09ed8467a1eb79ad2a856f52b77b753b85e6ff9",
+    "latency_ms": 0.9,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 625,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2043,
+      "prompt_tokens": 2171,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2796
+    }
+  },
+  "method": "graph",
+  "prompt_version": "grounded-claims-v1",
+  "question": "Compare the retrieval training approaches of DPR and RocketQA for open-domain question answering.",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "edges": [],
+        "hops": 0,
+        "label": "question answering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/answer_extraction",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1293,
+            "target": "https://cso.kmi.open.ac.uk/topics/answer_extraction",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "answer extraction",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/complex_questions",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1296,
+            "target": "https://cso.kmi.open.ac.uk/topics/complex_questions",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "complex questions",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1295,
+            "target": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "passage retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1291,
+            "target": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "qa system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question classification",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      }
+    ],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "Compare the retrieval training approaches of DPR and RocketQA for open-domain question answering.",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "compare the retrieval training approaches of dpr and rocketqa for open-domain question answering.",
+      "sort_by": "relevance",
+      "task": "compare",
+      "topic": "compare the retrieval training approaches of dpr and rocketqa for open-domain question answering.",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 7.24,
+    "method": "graph",
+    "query": "Compare the retrieval training approaches of DPR and RocketQA for open-domain question answering.",
+    "results": [
+      {
+        "abstract": "Open-domain question answering relies on efﬁcient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dualencoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong LuceneBM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.1",
+        "authors": [
+          {
+            "id": "SEM3QTlDN0Y3REQ",
+            "name": "Vladimir Karpukhin"
+          },
+          {
+            "id": "SEM3RThFOUY4QkQ",
+            "name": "Barlas Oğuz"
+          },
+          {
+            "id": "SEM3QUc4Q0ZCOEc",
+            "name": "Sewon Min"
+          },
+          {
+            "id": "SEM3REFBRUU3Q0Y",
+            "name": "Patrick Lewis"
+          },
+          {
+            "id": "SEM3Rjk3QkRHOEI",
+            "name": "Ledell Wu"
+          },
+          {
+            "id": "SEM3OEQ4OEE3Nzk",
+            "name": "Sergey Edunov"
+          },
+          {
+            "id": "SEM3Qzg3REI5N0Y",
+            "name": "Danqi Chen"
+          },
+          {
+            "id": "SEM3RERGRUFHQTk",
+            "name": "Wen-tau Yih"
+          }
+        ],
+        "cited_by_count": 2089,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_accuracy",
+            "confidence": 0.85,
+            "evidence": "retrieval accuracy",
+            "label": "retrieval accuracy",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "confidence": 1.0,
+            "evidence": "vector space model",
+            "label": "vector space model",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "confidence": 0.85,
+            "evidence": "vector space models",
+            "label": "vector space models",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2020.emnlp-main.550",
+        "fulltext_pages": 13,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 2.237982,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1295,
+                "target": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "contribution": 1.806737,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1291,
+                "target": "https://cso.kmi.open.ac.uk/topics/qa_system",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "qa system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+              "confidence": 0.85,
+              "evidence": "qa system",
+              "label": "qa system",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UDk3OEJCRkU3OA",
+            "name": "University of Washington"
+          },
+          {
+            "id": "UDk3N0ZHRkJB",
+            "name": "Princeton University"
+          }
+        ],
+        "key": "p_adf19ba7d41b309db417",
+        "paper_id": "p_adf19ba7d41b309db417",
+        "publication_date": "2020-01-01",
+        "rank": 1,
+        "score": 0.95360059,
+        "scores": {
+          "bm25": 16.789313,
+          "dense_cosine": 0.587265,
+          "graph": 5.71599,
+          "hybrid_rrf": 0.03200205
+        },
+        "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+        "year": 2020
+      },
+      {
+        "abstract": "In open-domain question answering, dense passage retrieval has become a new paradigm to retrieve relevant passages for ﬁnding answers. Typically, the dual-encoder architecture is adopted to learn dense representations of questions and passages for semantic matching. However, it is difﬁcult to effectively train a dual-encoder due to the challenges including the discrepancy between training and inference, the existence of unlabeled positives and limited training data. To address these challenges, we propose an optimized training approach, called RocketQA, to improving dense passage retrieval. We make three major technical contributions in RocketQA, namely crossbatch negatives, denoised hard negatives and data augmentation. The experiment results show that RocketQA signiﬁcantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions. We also conduct extensive experiments to examine the effectiveness of the three strategies in RocketQA. Besides, we demonstrate that the performance of end-to-end QA can be improved based on our RocketQA retriever 1.",
+        "authors": [
+          {
+            "id": "SEM3OThEREFEQ0I",
+            "name": "Yingqi Qu"
+          },
+          {
+            "id": "SEM3QUc3REdERkc",
+            "name": "Yuchen Ding"
+          },
+          {
+            "id": "SEM4NzdBRUM4N0M",
+            "name": "Jing Liu"
+          },
+          {
+            "id": "SEM3QkVBN0FFNzc",
+            "name": "Kai Liu"
+          },
+          {
+            "id": "SEM3RUJGQkY5QTc",
+            "name": "Ruiyang Ren"
+          },
+          {
+            "id": "SEM3QUU4QkNDREM",
+            "name": "Wayne Xin Zhao"
+          },
+          {
+            "id": "SEM3OUVHREdGRkQ",
+            "name": "Daxiang Dong"
+          },
+          {
+            "id": "SEM4NzdERUU4R0Y",
+            "name": "Hua Wu"
+          },
+          {
+            "id": "SEM4NzdBRkRBR0I",
+            "name": "Haifeng Wang"
+          }
+        ],
+        "cited_by_count": 310,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/2021.naacl-main.466",
+        "fulltext_pages": 13,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 2.237982,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1295,
+                "target": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEdGQTc4RTg5",
+            "name": "Baidu (China)"
+          },
+          {
+            "id": "UEVGR0ZGQUVG",
+            "name": "Renmin University of China"
+          }
+        ],
+        "key": "p_dbd09f3dd736351cfe93",
+        "paper_id": "p_dbd09f3dd736351cfe93",
+        "publication_date": "2021-01-01",
+        "rank": 2,
+        "score": 0.91490466,
+        "scores": {
+          "bm25": 28.969867,
+          "dense_cosine": 0.582113,
+          "graph": 3.909252,
+          "hybrid_rrf": 0.03177806
+        },
+        "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2021.naacl-main.466",
+        "year": 2021
+      },
+      {
+        "abstract": "Generative models for open domain question answering have proven to be competitive, without resorting to external knowledge. While promising, this approach requires to use models with billions of parameters, which are expensive to train and query. In this paper, we investigate how much these models can beneﬁt from retrieving text passages, potentially containing evidence. We obtain state-of-theart results on the Natural Questions and TriviaQA open benchmarks. Interestingly, we observe that the performance of this method signiﬁcantly improves when increasing the number of retrieved passages. This is evidence that sequence-to-sequence models offers a ﬂexible framework to efﬁciently aggregate and combine evidence from multiple passages.",
+        "authors": [
+          {
+            "id": "SEM3N0VGOENBOUQ",
+            "name": "Gautier Izacard"
+          },
+          {
+            "id": "SEM3REdBOEQ5Qkc",
+            "name": "Édouard Grave"
+          }
+        ],
+        "cited_by_count": 580,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/2021.eacl-main.74",
+        "fulltext_pages": 7,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 2.237982,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1295,
+                "target": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [],
+        "key": "p_918a8b83291218dcabfb",
+        "paper_id": "p_918a8b83291218dcabfb",
+        "publication_date": "2021-01-01",
+        "rank": 3,
+        "score": 0.83841144,
+        "scores": {
+          "bm25": 15.971524,
+          "dense_cosine": 0.540249,
+          "graph": 3.909252,
+          "hybrid_rrf": 0.02889813
+        },
+        "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+        "year": 2021
+      },
+      {
+        "abstract": "In various natural language processing tasks, passage retrieval and passage re-ranking are two key procedures in ﬁnding and ranking relevant information. Since both the two procedures contribute to the ﬁnal performance, it is important to jointly optimize them in order to achieve mutual improvement. In this paper, we propose a novel joint training approach for dense passage retrieval and passage reranking. A major contribution is that we introduce the dynamic listwise distillation, where we design a uniﬁed listwise training approach for both the retriever and the re-ranker. During the dynamic distillation, the retriever and the re-ranker can be adaptively improved according to each other’s relevance information. We also propose a hybrid data augmentation strategy to construct diverse training instances for listwise training approach. Extensive experiments show the effectiveness of our approach on both MSMARCO and Natural Questions datasets. Our code is available at https:// github.com/PaddlePaddle/RocketQA.",
+        "authors": [
+          {
+            "id": "SEM3RUJGQkY5QTc",
+            "name": "Ruiyang Ren"
+          },
+          {
+            "id": "SEM3OThEREFEQ0I",
+            "name": "Yingqi Qu"
+          },
+          {
+            "id": "SEM4NzdBRUM4N0M",
+            "name": "Jing Liu"
+          },
+          {
+            "id": "SEM3QUU4QkNDREM",
+            "name": "Wayne Xin Zhao"
+          },
+          {
+            "id": "SEM3RUNHREJBRDk",
+            "name": "Qiaoqiao She"
+          },
+          {
+            "id": "SEM4NzdERUU4R0Y",
+            "name": "Hua Wu"
+          },
+          {
+            "id": "SEM4NzdBRkRBR0I",
+            "name": "Haifeng Wang"
+          },
+          {
+            "id": "SEM3OUNEQThER0M",
+            "name": "Ji-Rong Wen"
+          }
+        ],
+        "cited_by_count": 133,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2021.emnlp-main.224",
+        "fulltext_pages": 11,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 2.237982,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1295,
+                "target": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEI5ODc3R0Q5Qzc",
+            "name": "Beijing Institute of Big Data Research"
+          },
+          {
+            "id": "UEVGR0ZGQUVG",
+            "name": "Renmin University of China"
+          },
+          {
+            "id": "UEdGQTc4RTg5",
+            "name": "Baidu (China)"
+          }
+        ],
+        "key": "p_e15498172fa1452a727b",
+        "paper_id": "p_e15498172fa1452a727b",
+        "publication_date": "2021-01-01",
+        "rank": 4,
+        "score": 0.78758525,
+        "scores": {
+          "bm25": 11.817889,
+          "dense_cosine": 0.582556,
+          "graph": 2.237982,
+          "hybrid_rrf": 0.028125
+        },
+        "title": "RocketQAv2: A Joint Training Method for Dense Passage Retrieval and Passage Re-ranking",
+        "url": "https://doi.org/10.18653/v1/2021.emnlp-main.224",
+        "year": 2021
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3RDhHQzg5QkY",
+            "name": "Raviteja Anantha"
+          },
+          {
+            "id": "SEM3OUU4QUZFODg",
+            "name": "Svitlana Vakulenko"
+          },
+          {
+            "id": "SEM3N0Q4RERERUM",
+            "name": "Zhucheng Tu"
+          },
+          {
+            "id": "SEM3NzhGRkI3REI",
+            "name": "Shayne Longpre"
+          },
+          {
+            "id": "SEM4N0c4RThHQjg",
+            "name": "Stephen Pulman"
+          },
+          {
+            "id": "SEM3OEdERDhGRDc",
+            "name": "Srinivas Chappidi"
+          }
+        ],
+        "cited_by_count": 93,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/2021.naacl-main.44",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEZGRTdEQkFEQg",
+            "name": "University of Amsterdam"
+          }
+        ],
+        "key": "p_9e8028cfd9efe4cc992b",
+        "paper_id": "p_9e8028cfd9efe4cc992b",
+        "publication_date": "2021-01-01",
+        "rank": 5,
+        "score": 0.72784763,
+        "scores": {
+          "bm25": 14.931757,
+          "dense_cosine": 0.510361,
+          "graph": 1.67127,
+          "hybrid_rrf": 0.02626263
+        },
+        "title": "Open-Domain Question Answering Goes Conversational via Question Rewriting",
+        "url": "https://doi.org/10.18653/v1/2021.naacl-main.44",
+        "year": 2021
+      },
+      {
+        "abstract": "Question Answering (QA) system in information retrieval is a task of automatically answering a correct answer to the questions asked by human in natural language using either a pre-structured database or a collection of natural language documents. It presents only the requested information instead of searching full documents like search engine. As information in day to day life is increasing, so to retrieve the exact fragment of information even for a simple query requires large and expensive resources. This is the paper which describes the different methodology and implementation details of question answering system for general language and also proposes the closed domain QA System for handling documents related to education acts sections to retrieve more precise answers using NLP techniques.",
+        "authors": [
+          {
+            "id": "SEM3RDdCN0U4REI",
+            "name": "Sweta P. Lende"
+          },
+          {
+            "id": "SEM3Rzg5QTdDREY",
+            "name": "M. M. Raghuwanshi"
+          }
+        ],
+        "cited_by_count": 65,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_engine",
+            "confidence": 0.85,
+            "evidence": "search engine",
+            "label": "search engine",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/startup.2016.7583963",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "contribution": 2.264907,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1290,
+                "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "question answering system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+              "confidence": 0.95,
+              "evidence": "question answering system",
+              "label": "question answering system",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "contribution": 1.806737,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1291,
+                "target": "https://cso.kmi.open.ac.uk/topics/qa_system",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "qa system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+              "confidence": 0.85,
+              "evidence": "qa system",
+              "label": "qa system",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEI5ODc4N0Q5Q0M",
+            "name": "Yashwantrao Chavan Maharashtra Open University"
+          }
+        ],
+        "key": "p_4c6f79cfd48e9cb69bd1",
+        "paper_id": "p_4c6f79cfd48e9cb69bd1",
+        "publication_date": "2016-02-01",
+        "rank": 6,
+        "score": 0.68897252,
+        "scores": {
+          "bm25": 9.011736,
+          "dense_cosine": 0.516807,
+          "graph": 5.742915,
+          "hybrid_rrf": 0.02202057
+        },
+        "title": "Question answering system on education acts using NLP techniques",
+        "url": "https://doi.org/10.1109/startup.2016.7583963",
+        "year": 2016
+      },
+      {
+        "abstract": "Recent work on open domain question answering (QA) assumes strong supervision of the supporting evidence and/or assumes a blackbox information retrieval (IR) system to retrieve evidence candidates. We argue that both are suboptimal, since gold evidence is not always available, and QA is fundamentally different from IR. We show for the ﬁrst time that it is possible to jointly learn the retriever and reader from question-answer string pairs and without any IR system. In this setting, evidence retrieval from all of Wikipedia is treated as a latent variable. Since this is impractical to learn from scratch, we pre-train the retriever with an Inverse Cloze Task. We evaluate on open versions of ﬁve QA datasets. On datasets where the questioner already knows the answer, a traditional IR system such as BM25 is sufﬁcient. On datasets where a user is genuinely seeking an answer, we show that learned retrieval is crucial, outperforming BM25 by up to 19 points in exact match.",
+        "authors": [
+          {
+            "id": "SEM3RjhGRDlGRkM",
+            "name": "Kenton Lee"
+          },
+          {
+            "id": "SEM3RURHN0JCREU",
+            "name": "Ming‐Wei Chang"
+          },
+          {
+            "id": "SEM3Q0FHQkVGRkM",
+            "name": "Kristina Toutanova"
+          }
+        ],
+        "cited_by_count": 725,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/p19-1612",
+        "fulltext_pages": 11,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UDg5RzhCOUM4Q0Y",
+            "name": "Google (United States)"
+          }
+        ],
+        "key": "p_bba50970969d2fd011c7",
+        "paper_id": "p_bba50970969d2fd011c7",
+        "publication_date": "2019-01-01",
+        "rank": 7,
+        "score": 0.68245377,
+        "scores": {
+          "bm25": 16.007392,
+          "dense_cosine": 0.485088,
+          "graph": 1.67127,
+          "hybrid_rrf": 0.02455357
+        },
+        "title": "Latent Retrieval for Weakly Supervised Open Domain Question Answering",
+        "url": "https://doi.org/10.18653/v1/p19-1612",
+        "year": 2019
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3QUI3RkJBRUI",
+            "name": "Siamak Shakeri"
+          },
+          {
+            "id": "SEM3Qjg4OEJBQkM",
+            "name": "Cícero Nogueira dos Santos"
+          },
+          {
+            "id": "SEM3Q0I3QkdGQkM",
+            "name": "Henghui Zhu"
+          },
+          {
+            "id": "SEM4NzlFRDhBN0Q",
+            "name": "Patrick Ng"
+          },
+          {
+            "id": "SEM4NzhGRzdFQ0U",
+            "name": "Nan Feng"
+          },
+          {
+            "id": "SEM4NzdCQTc3RkU",
+            "name": "Zhiguo Wang"
+          },
+          {
+            "id": "SEM4N0c5Qzc3Qjc",
+            "name": "Ramesh Nallapati"
+          },
+          {
+            "id": "SEM4N0U5QkdFQkE",
+            "name": "Bing Xiang"
+          }
+        ],
+        "cited_by_count": 57,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.95,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2020.emnlp-main.439",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "contribution": 2.187077,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1289,
+                "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "question answering systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+              "confidence": 0.95,
+              "evidence": "question answering systems",
+              "label": "question answering systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEI5ODc4Qkc3Nzc",
+            "name": "Jacobs Institute"
+          }
+        ],
+        "key": "p_1c6efa026cc7685ce164",
+        "paper_id": "p_1c6efa026cc7685ce164",
+        "publication_date": "2020-01-01",
+        "rank": 8,
+        "score": 0.68181793,
+        "scores": {
+          "bm25": 9.645441,
+          "dense_cosine": 0.519765,
+          "graph": 3.858347,
+          "hybrid_rrf": 0.0230372
+        },
+        "title": "End-to-End Synthetic Data Generation for Domain Adaptation of Question Answering Systems",
+        "url": "https://doi.org/10.18653/v1/2020.emnlp-main.439",
+        "year": 2020
+      },
+      {
+        "abstract": "We present Cross-lingual Open-Retrieval Answer Generation (CORA), the first unified many-to-many question answering (QA) model that can answer questions across many languages, even for ones without language-specific annotated data or knowledge sources. We introduce a new dense passage retrieval algorithm that is trained to retrieve documents across languages for a question. Combined with a multilingual autoregressive generation model, CORA answers directly in the target language without any translation or in-language retrieval modules as used in prior work. We propose an iterative training method that automatically extends annotated data available only in high-resource languages to low-resource ones. Our results show that CORA substantially outperforms the previous state of the art on multilingual open QA benchmarks across 26 languages, 9 of which are unseen during training. Our analyses show the significance of cross-lingual retrieval and generation in many languages, particularly under low-resource settings.",
+        "authors": [
+          {
+            "id": "SEM4N0ZFQ0ZFQUE",
+            "name": "Akari Asai"
+          },
+          {
+            "id": "SEM4N0E3R0ZEOEU",
+            "name": "Xinyan Yu"
+          },
+          {
+            "id": "SEM3NzlEQ0JFQ0Q",
+            "name": "Jungo Kasai"
+          },
+          {
+            "id": "SEM3RjlBN0NHR0I",
+            "name": "Hannaneh Hajishirzi"
+          }
+        ],
+        "cited_by_count": 31,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "confidence": 0.95,
+            "evidence": "passage retrieval",
+            "label": "passage retrieval",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.48550/arxiv.2107.11976",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 2.237982,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1295,
+                "target": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [],
+        "key": "p_e6e733f8fa42c135e8f4",
+        "paper_id": "p_e6e733f8fa42c135e8f4",
+        "publication_date": "2021-01-01",
+        "rank": 9,
+        "score": 0.65619169,
+        "scores": {
+          "bm25": 13.895712,
+          "dense_cosine": 0.471403,
+          "graph": 3.909252,
+          "hybrid_rrf": 0.02203765
+        },
+        "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval",
+        "url": "https://doi.org/10.48550/arxiv.2107.11976",
+        "year": 2021
+      },
+      {
+        "abstract": "We present an information retrieval-based question answer system to answer legal questions. The system is not limited to a predefined set of questions or patterns and uses both sparse vector search and embeddings for input to a BERT-based answer re-ranking system. A combination of general domain and legal domain data is used for training. This natural question answering system is in production and is used commercially.",
+        "authors": [
+          {
+            "id": "SEM3QjdEQkU4N0M",
+            "name": "Soha Khazaeli"
+          },
+          {
+            "id": "SEM3OTlHREVDQkQ",
+            "name": "Janardhana Punuru"
+          },
+          {
+            "id": "SEM3RzdCRUNBR0E",
+            "name": "Chad Morris"
+          },
+          {
+            "id": "SEM4Nzk3OThCR0Q",
+            "name": "Sanjay Sharma"
+          },
+          {
+            "id": "SEM3RkY4Rjc5OUU",
+            "name": "Bert Staub"
+          },
+          {
+            "id": "SEM3OUdGRkE3Q0U",
+            "name": "Michael Cole"
+          },
+          {
+            "id": "SEM3Q0U4QjlGOTk",
+            "name": "Sunny Chiu-Webster"
+          },
+          {
+            "id": "SEM3QkFGREQ3RUY",
+            "name": "Dhruv Sakalley"
+          }
+        ],
+        "cited_by_count": 21,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.18653/v1/2021.nllp-1.11",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "contribution": 2.264907,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1290,
+                "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "question answering system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+              "confidence": 0.95,
+              "evidence": "question answering system",
+              "label": "question answering system",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEI5ODc3R0JFRkM",
+            "name": "Lexicon Pharmaceuticals (United States)"
+          },
+          {
+            "id": "UEI5ODc4OEJCQkI",
+            "name": "Meta (United States)"
+          }
+        ],
+        "key": "p_cdeb2c17feae6188f06d",
+        "paper_id": "p_cdeb2c17feae6188f06d",
+        "publication_date": "2021-01-01",
+        "rank": 10,
+        "score": 0.64514306,
+        "scores": {
+          "bm25": 13.80592,
+          "dense_cosine": 0.466912,
+          "graph": 3.936177,
+          "hybrid_rrf": 0.0216033
+        },
+        "title": "A Free Format Legal Question Answering System",
+        "url": "https://doi.org/10.18653/v1/2021.nllp-1.11",
+        "year": 2021
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 4152,
+      "char_start": 3715,
+      "chunk_id": "c_30756d219537ab8b6f57",
+      "citation_id": "S1",
+      "doi": "10.18653/v1/2021.naacl-main.466",
+      "page": 5,
+      "paper_id": "p_dbd09f3dd736351cfe93",
+      "score": 0.735906,
+      "source_file": "data/research/fulltext/2021.naacl-main.466.pdf",
+      "source_sha256": "41cb8b3dd810a37625eb61abeedd49f1151131c5f1c56287167b41c8866eebb6",
+      "source_type": "fulltext",
+      "text": "by the cross-encoder MC with high conﬁdence scores will be selected. • STEP 4: Construct pseudo training data DU by using MC to label the top-k passages retrieved by M (1)D from C for each question q∈ QU, and then train a dual-encoder M (2)D on both the manually labeled training data DL and the automatically augmented training data DU. Note that the cross-batch negative strategy is applied through all the steps for training the dual-",
+      "text_sha256": "d7a0f46904648d3538ffbdfaa9cebe7f267e6dbfa05e11bc5b55177c5b0ce895",
+      "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2021.naacl-main.466",
+      "year": 2021
+    },
+    {
+      "char_end": 3097,
+      "char_start": 2162,
+      "chunk_id": "c_5cbb673d0f9b3428e318",
+      "citation_id": "S2",
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "page": 8,
+      "paper_id": "p_adf19ba7d41b309db417",
+      "score": 0.69726,
+      "source_file": "data/research/fulltext/2020.emnlp-main.550.pdf",
+      "source_sha256": "2abfc7991519be2b8ce30215905516fdb593218b7bf59e50ece0d8a088a7c4d5",
+      "source_type": "fulltext",
+      "text": "only when the target training sets are small. Although the results of DPR on WQ and TREC in the single-dataset setting are less competitive, adding more question–answer pairs helps boost the performance, achieving the new state of the art. To compare our pipeline training approach with joint learning, we run an ablation on Natural Questions where the retriever and reader are jointly trained, following Lee et al. (2019). This approach obtains a score of 39.8 EM, which suggests that our strategy of training a strong retriever and reader in isolation can leverage effectively available supervision, while outperforming a comparable joint training approach with a simpler design (Appendix D). One thing worth noticing is that our reader does consider more passages compared to ORQA, although it is not completely clear how much more time it takes for inference. While DPR processes up to 100 passages for each question, the reader is",
+      "text_sha256": "38270066ff3fe97896e34487cab334932414035bd9e850af945cfd5beca0ff66",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "char_end": 1086,
+      "char_start": 0,
+      "chunk_id": "c_b89b1cbdd12733265694",
+      "citation_id": "S3",
+      "doi": "10.18653/v1/2021.naacl-main.466",
+      "page": 1,
+      "paper_id": "p_dbd09f3dd736351cfe93",
+      "score": 0.644062,
+      "source_file": "data/research/fulltext/2021.naacl-main.466.pdf",
+      "source_sha256": "41cb8b3dd810a37625eb61abeedd49f1151131c5f1c56287167b41c8866eebb6",
+      "source_type": "abstract",
+      "text": "In open-domain question answering, dense passage retrieval has become a new paradigm to retrieve relevant passages for ﬁnding answers. Typically, the dual-encoder architecture is adopted to learn dense representations of questions and passages for semantic matching. However, it is difﬁcult to effectively train a dual-encoder due to the challenges including the discrepancy between training and inference, the existence of unlabeled positives and limited training data. To address these challenges, we propose an optimized training approach, called RocketQA, to improving dense passage retrieval. We make three major technical contributions in RocketQA, namely crossbatch negatives, denoised hard negatives and data augmentation. The experiment results show that RocketQA signiﬁcantly outperforms previous state-of-the-art models on both MSMARCO and Natural Questions. We also conduct extensive experiments to examine the effectiveness of the three strategies in RocketQA. Besides, we demonstrate that the performance of end-to-end QA can be improved based on our RocketQA retriever 1.",
+      "text_sha256": "7c1b25d45c674a3c497bf8db3420d7b25bed96d997de255748e6987c860e948f",
+      "title": "RocketQA: An Optimized Training Approach to Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2021.naacl-main.466",
+      "year": 2021
+    },
+    {
+      "char_end": 4467,
+      "char_start": 3944,
+      "chunk_id": "c_99911a5f1e0133553029",
+      "citation_id": "S4",
+      "doi": "10.18653/v1/2021.emnlp-main.224",
+      "page": 2,
+      "paper_id": "p_e15498172fa1452a727b",
+      "score": 0.634539,
+      "source_file": "data/research/fulltext/2021.emnlp-main.224.pdf",
+      "source_sha256": "12a28cf6d606fe9050303411ae0f167fd141174e1fc03063595f3c518e77d300",
+      "source_type": "fulltext",
+      "text": "jointly train the retriever and the reader for Open-domain Question Answering (Guu et al., 2020; Sachan et al., 2021; Karpukhin et al., 2020). Different from the prior studies, our method is a joint learning architecture of the dense passage retriever and the re-ranker. 3 Methodology In this section, we describe a novel joint training approach for dense passage retrieval and passage re-ranking (called RocketQAv2) 3.1 Overview In this work, we consider two tasks including dense passage retrieval and passage re-ranking,",
+      "text_sha256": "31d4a4ee1d551ba85d0fae13d5f2de28b63acd0da8d510b53bd5882232fb9006",
+      "title": "RocketQAv2: A Joint Training Method for Dense Passage Retrieval and Passage Re-ranking",
+      "url": "https://doi.org/10.18653/v1/2021.emnlp-main.224",
+      "year": 2021
+    },
+    {
+      "char_end": 977,
+      "char_start": 755,
+      "chunk_id": "c_3c4d8a4dacb794db169a",
+      "citation_id": "S5",
+      "doi": "10.18653/v1/p19-1612",
+      "page": 1,
+      "paper_id": "p_bba50970969d2fd011c7",
+      "score": 0.603022,
+      "source_file": "data/research/fulltext/P19-1612.pdf",
+      "source_sha256": "8b3e17f84a58ce9b3183e8bcabfd8a0cc377553068540cd56fb6ff7b16b3e006",
+      "source_type": "abstract",
+      "text": "knows the answer, a traditional IR system such as BM25 is sufﬁcient. On datasets where a user is genuinely seeking an answer, we show that learned retrieval is crucial, outperforming BM25 by up to 19 points in exact match.",
+      "text_sha256": "080f876d3f11c1f05877d55fc186433e017c9860772afffdf8f0a7c00a5f8362",
+      "title": "Latent Retrieval for Weakly Supervised Open Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/p19-1612",
+      "year": 2019
+    },
+    {
+      "char_end": 3145,
+      "char_start": 2143,
+      "chunk_id": "c_bb4df3b967e9cb30af01",
+      "citation_id": "S6",
+      "doi": "10.18653/v1/2021.eacl-main.74",
+      "page": 4,
+      "paper_id": "p_918a8b83291218dcabfb",
+      "score": 0.598465,
+      "source_file": "data/research/fulltext/2021.eacl-main.74.pdf",
+      "source_sha256": "a0b8708f35c78bc5799322a91e042f33233a5e48226c400843082c8a76b01175",
+      "source_type": "fulltext",
+      "text": "answer. For TriviaQA, answers in uppercase are normalized by converting all letters in lowercase except the ﬁrst letter of each word, using the title Python string method. For both training and testing, we retrieve 100 passages (unless said otherwise), and truncate them to 250 word pieces. Following the results of Karpukhin et al. (2020), passages are retrieved with DPR for NQ and TriviaQA, and with BM25 for SQuAD. We generate answers by using greedy decoding. Comparison to state-of-the-art. In table 1, we compare the results obtained by Fusion-in-Decoder with existing approaches for open domain question answering. We observe that while conceptually simple, this method outperforms existing work on the NaturalQuestion and TriviaQA benchmarks. In particular, generative models seem to perform well when evidence from multiple passages need to be aggregated, compared to extractive approaches. Our method also performs better than other generative models, showing that scaling to large number of",
+      "text_sha256": "ce5291e520b1c41291e0b1803e2f34061debc2bcf5cd876253952b3120dc74b4",
+      "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2021.eacl-main.74",
+      "year": 2021
+    },
+    {
+      "char_end": 703,
+      "char_start": 0,
+      "chunk_id": "c_1d25de6074232cc5963b",
+      "citation_id": "S7",
+      "doi": "10.18653/v1/2020.emnlp-main.550",
+      "page": 1,
+      "paper_id": "p_adf19ba7d41b309db417",
+      "score": 0.57519,
+      "source_file": "data/research/fulltext/2020.emnlp-main.550.pdf",
+      "source_sha256": "2abfc7991519be2b8ce30215905516fdb593218b7bf59e50ece0d8a088a7c4d5",
+      "source_type": "abstract",
+      "text": "Open-domain question answering relies on efﬁcient passage retrieval to select candidate contexts, where traditional sparse vector space models, such as TF-IDF or BM25, are the de facto method. In this work, we show that retrieval can be practically implemented using dense representations alone, where embeddings are learned from a small number of questions and passages by a simple dualencoder framework. When evaluated on a wide range of open-domain QA datasets, our dense retriever outperforms a strong LuceneBM25 system greatly by 9%-19% absolute in terms of top-20 passage retrieval accuracy, and helps our end-to-end QA system establish new state-of-the-art on multiple open-domain QA benchmarks.1",
+      "text_sha256": "9a074748790fec543c27a789e85a8152cf7f448d917318736be4abc866026ba3",
+      "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/2020.emnlp-main.550",
+      "year": 2020
+    },
+    {
+      "char_end": 4642,
+      "char_start": 3808,
+      "chunk_id": "c_202bb668036e87ef36fd",
+      "citation_id": "S8",
+      "doi": "10.18653/v1/p19-1612",
+      "page": 9,
+      "paper_id": "p_bba50970969d2fd011c7",
+      "score": 0.571501,
+      "source_file": "data/research/fulltext/P19-1612.pdf",
+      "source_sha256": "8b3e17f84a58ce9b3183e8bcabfd8a0cc377553068540cd56fb6ff7b16b3e006",
+      "source_type": "fulltext",
+      "text": "from Logeswaran and Lee (2018). Consulting external evidence sources with latent retrieval has also been explored in information extraction (Narasimhan et al., 2016). In comparison, we are able to learn a much more expressive retriever due to the strong inductive biases from ICT pre-training. 11 Conclusion We presented ORQA, the ﬁrst open domain question answering system where the retriever and reader are jointly learned end-to-end using only question-answer pairs and without any IR system. This is made possible by pre-training the retriever using an Inverse Cloze Task (ICT). Experiments show that learning to retrieve is crucial when the questions reﬂect an information need, i.e. the question writers do not already know the answer. Acknowledgements We thank the Google AI Language Team for valuable suggestions and feedback.",
+      "text_sha256": "b1f2f8468817f37bd653bbaa11b13c53b669037e7df3c6a69a88ec1408bc8a02",
+      "title": "Latent Retrieval for Weakly Supervised Open Domain Question Answering",
+      "url": "https://doi.org/10.18653/v1/p19-1612",
+      "year": 2019
+    }
+  ]
+}

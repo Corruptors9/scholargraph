@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "reference_year": 2026,
+  "corpus_dir": "data/research",
+  "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "embedding_revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "embedding_max_tokens": 256,
+  "chunk_words": 150,
+  "chunk_overlap_words": 30,
+  "candidate_budget": 80,
+  "rrf_k": 60,
+  "graph_max_hops": 2,
+  "graph_max_concepts": 24,
+  "graph_semantic_gate": 0.2,
+  "graph_weight": 0.15,
+  "evidence_max_chunks": 8,
+  "evidence_max_per_paper": 2,
+  "evidence_max_chars": 14000
+}

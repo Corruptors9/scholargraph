@@ -1,0 +1,59 @@
+{
+  "purpose": "connectivity_test",
+  "request": {
+    "body": {
+      "max_tokens": 100,
+      "messages": [
+        {
+          "content": "Return valid JSON only. Cite the provided text exactly.",
+          "role": "system"
+        },
+        {
+          "content": "Evidence S1: Dense Passage Retrieval uses a dual-encoder framework. Return JSON with supported=true and source=S1.",
+          "role": "user"
+        }
+      ],
+      "model": "deepseek-flash",
+      "response_format": {
+        "type": "json_object"
+      },
+      "stream": false,
+      "temperature": 0
+    },
+    "endpoint": "https://api.deepseek.com/chat/completions"
+  },
+  "response": {
+    "choices": [
+      {
+        "finish_reason": "length",
+        "index": 0,
+        "logprobs": null,
+        "message": {
+          "content": "",
+          "reasoning_content": "We need answer JSON only. Need respond evidence S1 says Dense Passage Retrieval uses dual-encoder framework. Request return JSON with supported=true and source=S1. Need valid JSON only. Probably {\"supported\": true, \"source\": \"S1\"}. Cite provided text exactly? They ask cite provided text exactly. But schema maybe include quote? \"Return JSON with supported=true and source=S1.\" Need valid JSON only. Could include \"evidence\": \"Dense Passage Retrieval uses a",
+          "role": "assistant"
+        }
+      }
+    ],
+    "created": 1795863820,
+    "id": "ef984c5a-c3ac-42b9-8730-e062fb1eb0da",
+    "model": "deepseek-flash",
+    "object": "chat.completion",
+    "system_fingerprint": "bc19ba97cbe016479903222bb1578db6",
+    "usage": {
+      "completion_tokens": 100,
+      "completion_tokens_details": {
+        "reasoning_tokens": 100
+      },
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 89,
+      "prompt_tokens": 89,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 189
+    }
+  },
+  "response_sha256": "0d087bd0653a78ebd7b212a4305ba515585e871dc0eef1e99f4e00b82b1f39b8",
+  "schema_version": 1
+}

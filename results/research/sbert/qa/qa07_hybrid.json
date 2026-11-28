@@ -1,0 +1,1055 @@
+{
+  "answer": {
+    "answerable": true,
+    "claims": [
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "We study the use of term relatedness in the context of query expansion for ad hoc information retrieval.",
+            "source_id": "S2"
+          }
+        ],
+        "text": "The paper studies the use of term relatedness, derived from continuous space word embeddings, in the context of query expansion for ad hoc information retrieval."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "We demonstrate that word embeddings such as word2vec and GloVe, when trained globally, underperform corpus and query speciﬁc embeddings for retrieval tasks.",
+            "source_id": "S2"
+          }
+        ],
+        "text": "Word embeddings such as word2vec and GloVe, when trained globally, were reported to underperform corpus and query specific embeddings for retrieval tasks."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "Importantly, our results highlight the value of locally-training word embeddings in a query-speciﬁc manner.",
+            "source_id": "S1"
+          }
+        ],
+        "text": "The authors highlight the value of locally-training word embeddings in a query-specific manner for query expansion."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "We have demonstrated a simple and eﬀective method for performing query expansion with word embeddings.",
+            "source_id": "S1"
+          }
+        ],
+        "text": "The authors conclude they have demonstrated a simple and effective method for performing query expansion with word embeddings."
+      },
+      {
+        "citations": [
+          "S3"
+        ],
+        "quotes": [
+          {
+            "quote": "Using Word2Vec's CBOW embedding approach, applied over the entire corpus on which search is performed, we select terms that are semantically related to the query.",
+            "source_id": "S3"
+          }
+        ],
+        "text": "A separate study used Word2Vec's CBOW embedding approach applied over the entire corpus to select terms semantically related to the query, either expanding the query or integrating them with a pseudo-feedback-based relevance model."
+      }
+    ],
+    "limitations": [
+      "The evidence does not describe the detailed mechanics of how locally-trained embeddings are constructed or how expansion terms are selected/scored in the locally-trained approach; only high-level statements are provided.",
+      "The comparison between global and local embeddings is reported only as an abstract-level result from one paper (S2); no specific datasets, metrics, or numbers are given in the supplied evidence.",
+      "S3 uses corpus-wide (not query-specific local) embeddings, so its results are not directly comparable to the locally-trained approach."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "The paper studies the use of term relatedness, derived from continuous space word embeddings, in the context of query expansion for ad hoc information retrieval. [S2]\n\nWord embeddings such as word2vec and GloVe, when trained globally, were reported to underperform corpus and query specific embeddings for retrieval tasks. [S2]\n\nThe authors highlight the value of locally-training word embeddings in a query-specific manner for query expansion. [S1]\n\nThe authors conclude they have demonstrated a simple and effective method for performing query expansion with word embeddings. [S1]\n\nA separate study used Word2Vec's CBOW embedding approach applied over the entire corpus to select terms semantically related to the query, either expanding the query or integrating them with a pseudo-feedback-based relevance model. [S3]",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "6137261e1777b91a86b2c39ff569a369df6a1fb7ce0c6e70ade2dd6a437c0140",
+    "latency_ms": 1.16,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 502,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1800,
+      "prompt_tokens": 1928,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2430
+    }
+  },
+  "method": "hybrid",
+  "prompt_version": "grounded-claims-v1",
+  "question": "How are locally trained word embeddings used for query expansion?",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "How are locally trained word embeddings used for query expansion?",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "how are locally trained word embeddings used for query expansion",
+      "sort_by": "relevance",
+      "task": "explain",
+      "topic": "how are locally trained word embeddings used for query expansion",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 19.83,
+    "method": "hybrid",
+    "query": "How are locally trained word embeddings used for query expansion?",
+    "results": [
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3QkU5QUJGQkU",
+            "name": "Ayyoob Imani"
+          },
+          {
+            "id": "SEM3QjhDNzg5RkI",
+            "name": "Amir Hossein Vakili"
+          },
+          {
+            "id": "SEM3ODg3RUVGRzk",
+            "name": "Ali Montazer"
+          },
+          {
+            "id": "SEM3Q0NCR0JCOUY",
+            "name": "Azadeh Shakery"
+          }
+        ],
+        "cited_by_count": 39,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_optimization",
+            "confidence": 1.0,
+            "evidence": "query optimization",
+            "label": "query optimization",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_engine",
+            "confidence": 1.0,
+            "evidence": "search engine",
+            "label": "search engine",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1007/978-3-030-15719-7_26",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDlBR0JEN0FB",
+            "name": "University of Tehran"
+          },
+          {
+            "id": "UDlCRDdBQzc3",
+            "name": "University of Massachusetts Amherst"
+          }
+        ],
+        "key": "p_1ae059dcf68780472145",
+        "paper_id": "p_1ae059dcf68780472145",
+        "publication_date": "2019-01-01",
+        "rank": 1,
+        "score": 1.0,
+        "scores": {
+          "bm25": 18.388608,
+          "dense_cosine": 0.833818,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03252247
+        },
+        "title": "Deep Neural Networks for Query Expansion Using Word Embeddings",
+        "url": "https://doi.org/10.1007/978-3-030-15719-7_26",
+        "year": 2019
+      },
+      {
+        "abstract": "Continuous space word embeddings have received a great deal of attention in the natural language processing and machine learning communities for their ability to model term similarity and other relationships. We study the use of term relatedness in the context of query expansion for ad hoc information retrieval. We demonstrate that word embeddings such as word2vec and GloVe, when trained globally, underperform corpus and query speciﬁc embeddings for retrieval tasks. These results suggest that other tasks beneﬁting from global embeddings may also beneﬁt from local embeddings.",
+        "authors": [
+          {
+            "id": "SEM4NzhCRzk5Qzg",
+            "name": "Fernando Díaz"
+          },
+          {
+            "id": "SEM3QkZDQUE5OEU",
+            "name": "Bhaskar Mitra"
+          },
+          {
+            "id": "SEM3Q0M4QTlBOTg",
+            "name": "Nick Craswell"
+          }
+        ],
+        "cited_by_count": 199,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/p16-1035",
+        "fulltext_pages": 11,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEI5ODc4REJHQUU",
+            "name": "Microsoft Research (United Kingdom)"
+          }
+        ],
+        "key": "p_217a540dcfe50fb26d50",
+        "paper_id": "p_217a540dcfe50fb26d50",
+        "publication_date": "2016-01-01",
+        "rank": 2,
+        "score": 0.99212802,
+        "scores": {
+          "bm25": 31.727219,
+          "dense_cosine": 0.772138,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03226646
+        },
+        "title": "Query Expansion with Locally-Trained Word Embeddings",
+        "url": "https://doi.org/10.18653/v1/p16-1035",
+        "year": 2016
+      },
+      {
+        "abstract": "We present a suite of query expansion methods that are based on word embeddings. Using Word2Vec's CBOW embedding approach, applied over the entire corpus on which search is performed, we select terms that are semantically related to the query. Our methods either use the terms to expand the original query or integrate them with the effective pseudo-feedback-based relevance model. In the former case, retrieval performance is significantly better than that of using only the query, and in the latter case the performance is significantly better than that of the relevance model.",
+        "authors": [
+          {
+            "id": "SEM3RTdCQ0Q4QUM",
+            "name": "Saar Kuzi"
+          },
+          {
+            "id": "SEM3RDhCQ0Y4RUE",
+            "name": "Anna Shtok"
+          },
+          {
+            "id": "SEM3Qjg5ODdHN0I",
+            "name": "Oren Kurland"
+          }
+        ],
+        "cited_by_count": 199,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_optimization",
+            "confidence": 1.0,
+            "evidence": "query optimization",
+            "label": "query optimization",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_performance",
+            "confidence": 0.85,
+            "evidence": "retrieval performance",
+            "label": "retrieval performance",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_engine",
+            "confidence": 1.0,
+            "evidence": "search engine",
+            "label": "search engine",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1145/2983323.2983876",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhFQkE3RDk4OA",
+            "name": "Technion – Israel Institute of Technology"
+          }
+        ],
+        "key": "p_57d428ce30b78e779835",
+        "paper_id": "p_57d428ce30b78e779835",
+        "publication_date": "2016-10-24",
+        "rank": 3,
+        "score": 0.98399794,
+        "scores": {
+          "bm25": 17.878006,
+          "dense_cosine": 0.787764,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03200205
+        },
+        "title": "Query Expansion Using Word Embeddings",
+        "url": "https://doi.org/10.1145/2983323.2983876",
+        "year": 2016
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3RkRFR0JFOEE",
+            "name": "Massimo Esposito"
+          },
+          {
+            "id": "SEM3N0JDR0E4R0Y",
+            "name": "Emanuele Damiano"
+          },
+          {
+            "id": "SEM3QUZGQ0M3Rjg",
+            "name": "Aniello Minutolo"
+          },
+          {
+            "id": "SEM3OUM4Q0U3OUM",
+            "name": "Giuseppe De Pietro"
+          },
+          {
+            "id": "SEM3QjlDR0VGQkc",
+            "name": "Hamido Fujita"
+          }
+        ],
+        "cited_by_count": 124,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 0.95,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "title_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1016/j.ins.2019.12.002",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [],
+        "key": "p_e2b7fc4ae5643897ce5c",
+        "paper_id": "p_e2b7fc4ae5643897ce5c",
+        "publication_date": "2019-12-03",
+        "rank": 4,
+        "score": 0.94631529,
+        "scores": {
+          "bm25": 17.824856,
+          "dense_cosine": 0.718317,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03077652
+        },
+        "title": "Hybrid query expansion using lexical resources and word embeddings for sentence retrieval in question answering",
+        "url": "https://doi.org/10.1016/j.ins.2019.12.002",
+        "year": 2019
+      },
+      {
+        "abstract": "Recently, many query expansion methods have been proposed to improve the results of search applications. However, many of these search applications still lack better results and many attributed due to query expansion issues. This paper enhanced the query expansion method based on unigram model with Okapi BM25and word embedding using Glove. A Glove model captured the semantic similarity by mapping various words based on unigram with Okapi BM25 results. The results indicate that our proposed method based on Glove model word embedding can significantly improve query expansion methods using Arberry dataset.",
+        "authors": [
+          {
+            "id": "SEM3RkE4Q0ZDQzc",
+            "name": "Nuhu Yusuf"
+          },
+          {
+            "id": "SEM3RkJDRUNEQjc",
+            "name": "Mohd Amin Mohd Yunus"
+          },
+          {
+            "id": "SEM3Qzk3N0JFQ0Y",
+            "name": "Norfaradilla Wahid"
+          },
+          {
+            "id": "SEM3RTg5QTdDR0U",
+            "name": "Noorhaniza Wahid"
+          },
+          {
+            "id": "SEM3N0RFQTdBN0I",
+            "name": "Nazri Mohd Nawi"
+          },
+          {
+            "id": "SEM3RUNHRTdCOUQ",
+            "name": "Noor Azah Samsudin"
+          }
+        ],
+        "cited_by_count": 9,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_optimization",
+            "confidence": 1.0,
+            "evidence": "query optimization",
+            "label": "query optimization",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_engine",
+            "confidence": 1.0,
+            "evidence": "search engine",
+            "label": "search engine",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1109/icsengt.2019.8906317",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEdBNzdFOUFEOA",
+            "name": "Tun Hussein Onn University of Malaysia"
+          }
+        ],
+        "key": "p_08d4aefa239f1d014946",
+        "paper_id": "p_08d4aefa239f1d014946",
+        "publication_date": "2019-10-01",
+        "rank": 5,
+        "score": 0.92605971,
+        "scores": {
+          "bm25": 12.408484,
+          "dense_cosine": 0.759735,
+          "graph": 0.0,
+          "hybrid_rrf": 0.03011775
+        },
+        "title": "Enhancing Query Expansion Method Using Word Embedding",
+        "url": "https://doi.org/10.1109/icsengt.2019.8906317",
+        "year": 2019
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3NzlERzdEQkY",
+            "name": "Shahrzad Naseri"
+          },
+          {
+            "id": "SEM3RThGQjlDREc",
+            "name": "Jeff Dalton"
+          },
+          {
+            "id": "SEM3Q0dCRkdHRjg",
+            "name": "Andrew Yates"
+          },
+          {
+            "id": "SEM3QUI3RTc5OEY",
+            "name": "James Allan"
+          }
+        ],
+        "cited_by_count": 24,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "confidence": 1.0,
+            "evidence": "image retrieval",
+            "label": "image retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+            "confidence": 1.0,
+            "evidence": "relevance feedback",
+            "label": "relevance feedback",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1007/978-3-030-72113-8_31",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDlCRDdBQzc3",
+            "name": "University of Massachusetts Amherst"
+          },
+          {
+            "id": "UEVGRjlGRTc",
+            "name": "University of Glasgow"
+          },
+          {
+            "id": "UEI5ODc4N0dFODk",
+            "name": "Max Planck Institute for Informatics"
+          }
+        ],
+        "key": "p_98aae8b6f4b64c2c05a2",
+        "paper_id": "p_98aae8b6f4b64c2c05a2",
+        "publication_date": "2021-01-01",
+        "rank": 6,
+        "score": 0.91150101,
+        "scores": {
+          "bm25": 13.533861,
+          "dense_cosine": 0.691923,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02964427
+        },
+        "title": "CEQE: Contextualized Embeddings for Query Expansion",
+        "url": "https://doi.org/10.1007/978-3-030-72113-8_31",
+        "year": 2021
+      },
+      {
+        "abstract": "Source code search plays an important role in software maintenance. The effectiveness of source code search not only relies on the search technique, but also on the quality of the query. In practice, software systems are large, thus it is difficult for a developer to format an accurate query to express what really in her/his mind, especially when the maintainer and the original developer are not the same person. When a query performs poorly, it has to be reformulated. But the words used in a query may be different from those that have similar semantics in the source code, i.e., the synonyms, which will affect the accuracy of code search results. To address this issue, we propose an approach that extends a query with synonyms generated from WordNet. Our approach extracts natural language phrases from source code identifiers, matches expanded queries with these phrases, and sorts the search results. It allows developers to explore word usage in a piece of software, helps them quickly identify relevant program elements for investigation or quickly recognize alternative words for query reformulation. Our initial empirical study on search tasks performed on the JavaScript/ECMAScript interpreter and compiler, Rhino, shows that the synonyms used to expand the queries help recommend good alternative queries. Our approach also improves the precision and recall of Conquer, a state-of-the-art query expansion/reformulation technique, by 5% and 8% respectively.",
+        "authors": [
+          {
+            "id": "SEM4ODc3RjdERDc",
+            "name": "Meili Lu"
+          },
+          {
+            "id": "SEM3N0RHRERCRkQ",
+            "name": "Xiaobing Sun"
+          },
+          {
+            "id": "SEM4NzdEREJGQUE",
+            "name": "Shaowei Wang"
+          },
+          {
+            "id": "SEM3Rjg3QUREOTk",
+            "name": "David Lo"
+          },
+          {
+            "id": "SEM4N0dDRjg5OUM",
+            "name": "Yucong Duan"
+          }
+        ],
+        "cited_by_count": 143,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_engine",
+            "confidence": 1.0,
+            "evidence": "search engine",
+            "label": "search engine",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_tasks",
+            "confidence": 0.85,
+            "evidence": "search tasks",
+            "label": "search tasks",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/saner.2015.7081874",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEVGR0VGRDg5",
+            "name": "Yangzhou University"
+          },
+          {
+            "id": "UEZGOEVEREc4Qw",
+            "name": "Nanjing University"
+          },
+          {
+            "id": "UEVHRkc4OURF",
+            "name": "Singapore Management University"
+          },
+          {
+            "id": "UDk3R0I5OTdB",
+            "name": "Hainan University"
+          }
+        ],
+        "key": "p_0b70244ce81e5d515144",
+        "paper_id": "p_0b70244ce81e5d515144",
+        "publication_date": "2015-03-01",
+        "rank": 7,
+        "score": 0.84826014,
+        "scores": {
+          "bm25": 10.636044,
+          "dense_cosine": 0.628915,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02758752
+        },
+        "title": "Query expansion via WordNet for effective code search",
+        "url": "https://doi.org/10.1109/saner.2015.7081874",
+        "year": 2015
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3QzhGR0Q5RTk",
+            "name": "Mohammed Osman Gani"
+          },
+          {
+            "id": "SEM3RjhHOURDRUY",
+            "name": "Ramesh Kumar Ayyasamy"
+          },
+          {
+            "id": "SEM3OThFRkZBQkI",
+            "name": "Anbuselvan Sangodiah"
+          },
+          {
+            "id": "SEM3OTk3OUc4Nzc",
+            "name": "Yong Tien Fui"
+          }
+        ],
+        "cited_by_count": 21,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_classification",
+            "confidence": 1.0,
+            "evidence": "document classification",
+            "label": "document classification",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "confidence": 0.95,
+            "evidence": "question classification",
+            "label": "question classification",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1007/s10639-023-11842-1",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEdBOERGOEJENw",
+            "name": "Universiti Tunku Abdul Rahman"
+          },
+          {
+            "id": "UEI5ODc4QkZDOTg",
+            "name": "Quest International University Perak"
+          }
+        ],
+        "key": "p_55869dbfe9e869cb1aff",
+        "paper_id": "p_55869dbfe9e869cb1aff",
+        "publication_date": "2023-05-02",
+        "rank": 8,
+        "score": 0.83764848,
+        "scores": {
+          "bm25": 9.746366,
+          "dense_cosine": 0.673836,
+          "graph": 0.0,
+          "hybrid_rrf": 0.0272424
+        },
+        "title": "Bloom’s Taxonomy-based exam question classification: The outcome of CNN and optimal pre-trained word embedding technique",
+        "url": "https://doi.org/10.1007/s10639-023-11842-1",
+        "year": 2023
+      },
+      {
+        "abstract": "Query expansion is commonly used to combat the vocabulary mismatch problem, it bridges the disparity between the vocabulary used in the corpus and search queries. However, if expansion terms are not chosen carefully, there is a risk of including spurious expansion terms, which can broaden the potential interpretations of the modified query. Unintentionally increasing the semantic ambiguity in this way is known as query drift.",
+        "authors": [
+          {
+            "id": "SEM3OEc4OUZGQUI",
+            "name": "Reuben Crimp"
+          },
+          {
+            "id": "SEM3QzdHN0FFOUI",
+            "name": "Andrew Trotman"
+          }
+        ],
+        "cited_by_count": 6,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "confidence": 1.0,
+            "evidence": "query expansion",
+            "label": "query expansion",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_optimization",
+            "confidence": 1.0,
+            "evidence": "query optimization",
+            "label": "query optimization",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_engine",
+            "confidence": 1.0,
+            "evidence": "search engine",
+            "label": "search engine",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/search_queries",
+            "confidence": 0.85,
+            "evidence": "search queries",
+            "label": "search queries",
+            "method": "abstract_exact_phrase"
+          }
+        ],
+        "doi": "10.1145/3291992.3292000",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UEY3OUY4RUdD",
+            "name": "University of Otago"
+          }
+        ],
+        "key": "p_ca8d12b87dae32c1cd12",
+        "paper_id": "p_ca8d12b87dae32c1cd12",
+        "publication_date": "2018-12-04",
+        "rank": 9,
+        "score": 0.837028,
+        "scores": {
+          "bm25": 9.972456,
+          "dense_cosine": 0.667306,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02722222
+        },
+        "title": "Refining Query Expansion Terms using Query Context",
+        "url": "https://doi.org/10.1145/3291992.3292000",
+        "year": 2018
+      },
+      {
+        "abstract": "Cross-Language Information Retrieval (CLIR) has become an important problem to solve in the recent years due to the growth of content in multiple languages in the Web. One of the standard methods is to use query translation from source to target language. In this paper, we propose an approach based on word embeddings, a method that captures contextual clues for a particular word in the source language and gives those words as translations that occur in a similar context in the target language. Once we obtain the word embeddings of the source and target language pairs, we learn a projection from source to target word embeddings, making use of a dictionary with word translation pairs. We then propose various methods of query translation and aggregation. The advantage of this approach is that it does not require the corpora to be aligned (which is difficult to obtain for resource-scarce languages), a dictionary with word translation pairs is enough to train the word vectors for translation. We experiment with Forum for Information Retrieval and Evaluation (FIRE) 2008 and 2012 datasets for Hindi to English CLIR. The proposed word embedding based approach outperforms the basic dictionary based approach by 70% and when the word embeddings are combined with the dictionary, the hybrid approach beats the baseline dictionary based method by 77%. It outperforms the English monolingual baseline by 15%, when combined with the translations obtained from Google Translate and Dictionary.",
+        "authors": [
+          {
+            "id": "SEM3RUFHN0JBOEM",
+            "name": "Paheli Bhattacharya"
+          },
+          {
+            "id": "SEM4N0E5OEE4R0Y",
+            "name": "Pawan Goyal"
+          },
+          {
+            "id": "SEM3OUI5OEdHRjg",
+            "name": "Sudeshna Sarkar"
+          }
+        ],
+        "cited_by_count": 34,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "confidence": 1.0,
+            "evidence": "cross-language information retrieval",
+            "label": "cross-language information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/cross_language_information_retrieval",
+            "confidence": 1.0,
+            "evidence": "cross language information retrieval",
+            "label": "cross language information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_translation",
+            "confidence": 0.95,
+            "evidence": "query translation",
+            "label": "query translation",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.13053/cys-20-3-2462",
+        "fulltext_pages": 0,
+        "graph_paths": [],
+        "institutions": [
+          {
+            "id": "UDhCQ0ZHQkY5RQ",
+            "name": "Indian Institute of Technology Kharagpur"
+          }
+        ],
+        "key": "p_e6681fcedeacda7eaf94",
+        "paper_id": "p_e6681fcedeacda7eaf94",
+        "publication_date": "2016-09-30",
+        "rank": 10,
+        "score": 0.82066568,
+        "scores": {
+          "bm25": 13.204513,
+          "dense_cosine": 0.585959,
+          "graph": 0.0,
+          "hybrid_rrf": 0.02669008
+        },
+        "title": "Using Word Embeddings for Query Translation for Hindi to English Cross Language Information Retrieval",
+        "url": "https://doi.org/10.13053/cys-20-3-2462",
+        "year": 2016
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 1443,
+      "char_start": 807,
+      "chunk_id": "c_3d8af3fddc11e6da82ff",
+      "citation_id": "S1",
+      "doi": "10.18653/v1/p16-1035",
+      "page": 9,
+      "paper_id": "p_217a540dcfe50fb26d50",
+      "score": 0.873422,
+      "source_file": "data/research/fulltext/P16-1035.pdf",
+      "source_sha256": "e5f4f630f3fef169ea62d1431b390ae1f4999b4af7d8382508cd35a0bdd02054",
+      "source_type": "fulltext",
+      "text": "Conclusion We have demonstrated a simple and eﬀective method for performing query expansion with word embeddings. Importantly, our results highlight the value of locally-training word embeddings in a query-speciﬁc manner. The strength of these results suggests that other research adopting global embedding vectors should consider local embeddings as a potentially superior representation. Instead of using a “Sriracha sauce of deep learning,” as embedding techniques like word2vec have been called, we contend that the situation sometimes requires, say, that we make a b´ echamel or a mole verde or a sambal—or otherwise learn to cook.",
+      "text_sha256": "1956f5c811d455df98d3d68c522f83f05b1dbc436f502ddd58848187e1b08c17",
+      "title": "Query Expansion with Locally-Trained Word Embeddings",
+      "url": "https://doi.org/10.18653/v1/p16-1035",
+      "year": 2016
+    },
+    {
+      "char_end": 581,
+      "char_start": 0,
+      "chunk_id": "c_2a1c8b4353bf98b45b47",
+      "citation_id": "S2",
+      "doi": "10.18653/v1/p16-1035",
+      "page": 1,
+      "paper_id": "p_217a540dcfe50fb26d50",
+      "score": 0.829104,
+      "source_file": "data/research/fulltext/P16-1035.pdf",
+      "source_sha256": "e5f4f630f3fef169ea62d1431b390ae1f4999b4af7d8382508cd35a0bdd02054",
+      "source_type": "abstract",
+      "text": "Continuous space word embeddings have received a great deal of attention in the natural language processing and machine learning communities for their ability to model term similarity and other relationships. We study the use of term relatedness in the context of query expansion for ad hoc information retrieval. We demonstrate that word embeddings such as word2vec and GloVe, when trained globally, underperform corpus and query speciﬁc embeddings for retrieval tasks. These results suggest that other tasks beneﬁting from global embeddings may also beneﬁt from local embeddings.",
+      "text_sha256": "821ad5176dfd61f53c20bc1c58e922063eef2e4eeb8d978a7ac53a4d091a0c57",
+      "title": "Query Expansion with Locally-Trained Word Embeddings",
+      "url": "https://doi.org/10.18653/v1/p16-1035",
+      "year": 2016
+    },
+    {
+      "char_end": 579,
+      "char_start": 0,
+      "chunk_id": "c_8b524e55fe3783f82b0b",
+      "citation_id": "S3",
+      "doi": "10.1145/2983323.2983876",
+      "page": null,
+      "paper_id": "p_57d428ce30b78e779835",
+      "score": 0.75202,
+      "source_file": "data/acemap_cache/e9a012a5f2dd9ef1de4f395934db21afcb2b40fbd743fa790be8526dc978ebc7.json",
+      "source_sha256": "bb6432bbc620247cc51735469ae22916d2a0a7a7217a73bff2745b641052a5b3",
+      "source_type": "abstract",
+      "text": "We present a suite of query expansion methods that are based on word embeddings. Using Word2Vec's CBOW embedding approach, applied over the entire corpus on which search is performed, we select terms that are semantically related to the query. Our methods either use the terms to expand the original query or integrate them with the effective pseudo-feedback-based relevance model. In the former case, retrieval performance is significantly better than that of using only the query, and in the latter case the performance is significantly better than that of the relevance model.",
+      "text_sha256": "ba1cdf1358a169e35c3d19676530c8e007df0a88e9650e4d50fc281c388cf402",
+      "title": "Query Expansion Using Word Embeddings",
+      "url": "https://doi.org/10.1145/2983323.2983876",
+      "year": 2016
+    },
+    {
+      "char_end": 610,
+      "char_start": 0,
+      "chunk_id": "c_8c1c93eef4b489c4b78e",
+      "citation_id": "S4",
+      "doi": "10.1109/icsengt.2019.8906317",
+      "page": null,
+      "paper_id": "p_08d4aefa239f1d014946",
+      "score": 0.694875,
+      "source_file": "data/intent_cache/bfd7ae19453e3310558d8b7489cde719e7d25a9e04d72b1f90766dec639032a9.json",
+      "source_sha256": "56d72d36b334cf032aa573bfc112b53821382a1ef41d4f91c0bb25571c3bbfc0",
+      "source_type": "abstract",
+      "text": "Recently, many query expansion methods have been proposed to improve the results of search applications. However, many of these search applications still lack better results and many attributed due to query expansion issues. This paper enhanced the query expansion method based on unigram model with Okapi BM25and word embedding using Glove. A Glove model captured the semantic similarity by mapping various words based on unigram with Okapi BM25 results. The results indicate that our proposed method based on Glove model word embedding can significantly improve query expansion methods using Arberry dataset.",
+      "text_sha256": "4511875ebd24d6eca4b55d19c62966becbe8eb7249c9f7f692e12c7e6987727a",
+      "title": "Enhancing Query Expansion Method Using Word Embedding",
+      "url": "https://doi.org/10.1109/icsengt.2019.8906317",
+      "year": 2019
+    },
+    {
+      "char_end": 1472,
+      "char_start": 705,
+      "chunk_id": "c_56b4d89dcfd293c28b46",
+      "citation_id": "S5",
+      "doi": "10.1109/saner.2015.7081874",
+      "page": null,
+      "paper_id": "p_0b70244ce81e5d515144",
+      "score": 0.641537,
+      "source_file": "data/intent_cache/bfd7ae19453e3310558d8b7489cde719e7d25a9e04d72b1f90766dec639032a9.json",
+      "source_sha256": "56d72d36b334cf032aa573bfc112b53821382a1ef41d4f91c0bb25571c3bbfc0",
+      "source_type": "abstract",
+      "text": "extends a query with synonyms generated from WordNet. Our approach extracts natural language phrases from source code identifiers, matches expanded queries with these phrases, and sorts the search results. It allows developers to explore word usage in a piece of software, helps them quickly identify relevant program elements for investigation or quickly recognize alternative words for query reformulation. Our initial empirical study on search tasks performed on the JavaScript/ECMAScript interpreter and compiler, Rhino, shows that the synonyms used to expand the queries help recommend good alternative queries. Our approach also improves the precision and recall of Conquer, a state-of-the-art query expansion/reformulation technique, by 5% and 8% respectively.",
+      "text_sha256": "8a67f44b4226c67f15933fd06fb3743746b72f4abc34442253e6e0c093453112",
+      "title": "Query expansion via WordNet for effective code search",
+      "url": "https://doi.org/10.1109/saner.2015.7081874",
+      "year": 2015
+    },
+    {
+      "char_end": 429,
+      "char_start": 0,
+      "chunk_id": "c_7da44a2a9947a4f30ec7",
+      "citation_id": "S6",
+      "doi": "10.1145/3291992.3292000",
+      "page": null,
+      "paper_id": "p_ca8d12b87dae32c1cd12",
+      "score": 0.61051,
+      "source_file": "data/intent_cache/acd5cd34e533e2bd24daf085efbe0964b92ea37b2de46c7b21c6d9a3490236d0.json",
+      "source_sha256": "41c1a81368794e48ee6c5c2e9b48065f0ca1959e19fe5676ae3df39cf71e3748",
+      "source_type": "abstract",
+      "text": "Query expansion is commonly used to combat the vocabulary mismatch problem, it bridges the disparity between the vocabulary used in the corpus and search queries. However, if expansion terms are not chosen carefully, there is a risk of including spurious expansion terms, which can broaden the potential interpretations of the modified query. Unintentionally increasing the semantic ambiguity in this way is known as query drift.",
+      "text_sha256": "dac86022bc1f5fc6a6904835613090b2c4904af8de2162e28d351d96bb3da269",
+      "title": "Refining Query Expansion Terms using Query Context",
+      "url": "https://doi.org/10.1145/3291992.3292000",
+      "year": 2018
+    },
+    {
+      "char_end": 910,
+      "char_start": 0,
+      "chunk_id": "c_612f5677912568f06738",
+      "citation_id": "S7",
+      "doi": "10.13053/cys-20-3-2462",
+      "page": null,
+      "paper_id": "p_e6681fcedeacda7eaf94",
+      "score": 0.571196,
+      "source_file": "data/acemap_cache/6909a0293517d3dda3633923fd27bd88072daff14277b7f8988617918f9d5e97.json",
+      "source_sha256": "ec8b574ae7965bf104a9152cad5bc41c1bd39631849330871e9fb656acc3b6d3",
+      "source_type": "abstract",
+      "text": "Cross-Language Information Retrieval (CLIR) has become an important problem to solve in the recent years due to the growth of content in multiple languages in the Web. One of the standard methods is to use query translation from source to target language. In this paper, we propose an approach based on word embeddings, a method that captures contextual clues for a particular word in the source language and gives those words as translations that occur in a similar context in the target language. Once we obtain the word embeddings of the source and target language pairs, we learn a projection from source to target word embeddings, making use of a dictionary with word translation pairs. We then propose various methods of query translation and aggregation. The advantage of this approach is that it does not require the corpora to be aligned (which is difficult to obtain for resource-scarce languages), a",
+      "text_sha256": "a0c1f673c82979bad5a5528cf8fe2cc215be8468635c8016662cef321ed53aa7",
+      "title": "Using Word Embeddings for Query Translation for Hindi to English Cross Language Information Retrieval",
+      "url": "https://doi.org/10.13053/cys-20-3-2462",
+      "year": 2016
+    },
+    {
+      "char_end": 913,
+      "char_start": 0,
+      "chunk_id": "c_359504aaba63396f85b1",
+      "citation_id": "S8",
+      "doi": "10.1109/saner.2015.7081874",
+      "page": null,
+      "paper_id": "p_0b70244ce81e5d515144",
+      "score": 0.54543,
+      "source_file": "data/intent_cache/bfd7ae19453e3310558d8b7489cde719e7d25a9e04d72b1f90766dec639032a9.json",
+      "source_sha256": "56d72d36b334cf032aa573bfc112b53821382a1ef41d4f91c0bb25571c3bbfc0",
+      "source_type": "abstract",
+      "text": "Source code search plays an important role in software maintenance. The effectiveness of source code search not only relies on the search technique, but also on the quality of the query. In practice, software systems are large, thus it is difficult for a developer to format an accurate query to express what really in her/his mind, especially when the maintainer and the original developer are not the same person. When a query performs poorly, it has to be reformulated. But the words used in a query may be different from those that have similar semantics in the source code, i.e., the synonyms, which will affect the accuracy of code search results. To address this issue, we propose an approach that extends a query with synonyms generated from WordNet. Our approach extracts natural language phrases from source code identifiers, matches expanded queries with these phrases, and sorts the search results. It",
+      "text_sha256": "a77301ff240ac8ed084cafd9e774c4a836f32ba8bfc62b6c0962b77100eeb74c",
+      "title": "Query expansion via WordNet for effective code search",
+      "url": "https://doi.org/10.1109/saner.2015.7081874",
+      "year": 2015
+    }
+  ]
+}

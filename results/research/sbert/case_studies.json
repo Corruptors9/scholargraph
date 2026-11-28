@@ -1,0 +1,1891 @@
+{
+  "losses": [
+    {
+      "category": "compositional",
+      "changed_papers": [
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "contribution": 2.178532,
+              "edges": [],
+              "hops": 0,
+              "label": "query expansion",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                "confidence": 1.0,
+                "evidence": "query expansion",
+                "label": "query expansion",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_terms",
+              "contribution": 2.038334,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "source_row": 1741,
+                  "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "query terms",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_terms",
+                "confidence": 0.85,
+                "evidence": "query terms",
+                "label": "query terms",
+                "method": "abstract_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "contribution": 1.530289,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "source_row": 1742,
+                  "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "pseudo relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                "confidence": 0.95,
+                "evidence": "pseudo relevance feedback",
+                "label": "pseudo relevance feedback",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            }
+          ],
+          "graph_rank": 1,
+          "hybrid_rank": 4,
+          "paper_id": "p_d6f9cb0767b86b3d61c2",
+          "scores": {
+            "bm25": 17.605121,
+            "dense_cosine": 0.549515,
+            "graph": 5.747155,
+            "hybrid_rrf": 0.02711925
+          },
+          "title": "Word-embedding-based pseudo-relevance feedback for Arabic information retrieval"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "contribution": 2.178532,
+              "edges": [],
+              "hops": 0,
+              "label": "query expansion",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                "confidence": 1.0,
+                "evidence": "query expansion",
+                "label": "query expansion",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 2,
+          "hybrid_rank": 1,
+          "paper_id": "p_34fd62de040e3b182cde",
+          "scores": {
+            "bm25": 24.124678,
+            "dense_cosine": 0.616836,
+            "graph": 2.178532,
+            "hybrid_rrf": 0.02990696
+          },
+          "title": "Query2doc: Query Expansion with Large Language Models"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "contribution": 2.178532,
+              "edges": [],
+              "hops": 0,
+              "label": "query expansion",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                "confidence": 1.0,
+                "evidence": "query expansion",
+                "label": "query expansion",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_terms",
+              "contribution": 2.038334,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "source_row": 1741,
+                  "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "query terms",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_terms",
+                "confidence": 0.85,
+                "evidence": "query terms",
+                "label": "query terms",
+                "method": "abstract_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            }
+          ],
+          "graph_rank": 4,
+          "hybrid_rank": 8,
+          "paper_id": "p_93d9bfec314965f86ccb",
+          "scores": {
+            "bm25": 14.934207,
+            "dense_cosine": 0.564772,
+            "graph": 4.216866,
+            "hybrid_rrf": 0.02627963
+          },
+          "title": "A query expansion method based on topic modeling and DBpedia features"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "contribution": 2.178532,
+              "edges": [],
+              "hops": 0,
+              "label": "query expansion",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                "confidence": 1.0,
+                "evidence": "query expansion",
+                "label": "query expansion",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "contribution": 1.530289,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "source_row": 1742,
+                  "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "pseudo relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                "confidence": 0.95,
+                "evidence": "pseudo relevance feedback",
+                "label": "pseudo relevance feedback",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            }
+          ],
+          "graph_rank": 5,
+          "hybrid_rank": 7,
+          "paper_id": "p_ef4973ecc4df0c2a3b74",
+          "scores": {
+            "bm25": 14.463736,
+            "dense_cosine": 0.602955,
+            "graph": 3.708822,
+            "hybrid_rrf": 0.02649123
+          },
+          "title": "Query expansion using pseudo relevance feedback on wikipedia"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "contribution": 2.178532,
+              "edges": [],
+              "hops": 0,
+              "label": "query expansion",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                "confidence": 1.0,
+                "evidence": "query expansion",
+                "label": "query expansion",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 6,
+          "hybrid_rank": 2,
+          "paper_id": "p_e88b24031143db1b2a96",
+          "scores": {
+            "bm25": 14.12599,
+            "dense_cosine": 0.653909,
+            "graph": 2.178532,
+            "hybrid_rrf": 0.0275836
+          },
+          "title": "Improving query expansion using pseudo-relevant web knowledge for information retrieval"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "contribution": 1.851753,
+              "edges": [],
+              "hops": 0,
+              "label": "query expansion",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                "confidence": 0.85,
+                "evidence": "query expansion",
+                "label": "query expansion",
+                "method": "abstract_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "contribution": 1.369206,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "source_row": 1742,
+                  "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "pseudo relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                "confidence": 0.85,
+                "evidence": "pseudo relevance feedback",
+                "label": "pseudo relevance feedback",
+                "method": "abstract_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            }
+          ],
+          "graph_rank": 7,
+          "hybrid_rank": 6,
+          "paper_id": "p_53b28f08a5def8f42263",
+          "scores": {
+            "bm25": 20.140182,
+            "dense_cosine": 0.523024,
+            "graph": 3.220959,
+            "hybrid_rrf": 0.0266257
+          },
+          "title": "Generative Relevance Feedback with Large Language Models"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "contribution": 2.178532,
+              "edges": [],
+              "hops": 0,
+              "label": "query expansion",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                "confidence": 1.0,
+                "evidence": "query expansion",
+                "label": "query expansion",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 8,
+          "hybrid_rank": 5,
+          "paper_id": "p_57d428ce30b78e779835",
+          "scores": {
+            "bm25": 12.439416,
+            "dense_cosine": 0.658262,
+            "graph": 2.178532,
+            "hybrid_rrf": 0.02674825
+          },
+          "title": "Query Expansion Using Word Embeddings"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "contribution": 2.178532,
+              "edges": [],
+              "hops": 0,
+              "label": "query expansion",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                "confidence": 1.0,
+                "evidence": "query expansion",
+                "label": "query expansion",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "contribution": 1.530289,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "source_row": 1742,
+                  "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "pseudo relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                "confidence": 0.95,
+                "evidence": "pseudo relevance feedback",
+                "label": "pseudo relevance feedback",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            }
+          ],
+          "graph_rank": 9,
+          "hybrid_rank": null,
+          "paper_id": "p_ba565863f44647a02e17",
+          "scores": {
+            "bm25": 14.795119,
+            "dense_cosine": 0.521921,
+            "graph": 3.708822,
+            "hybrid_rrf": 0.0244152
+          },
+          "title": "Pseudo-Relevance Feedback for Multiple Representation Dense Retrieval"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "contribution": 2.178532,
+              "edges": [],
+              "hops": 0,
+              "label": "query expansion",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                "confidence": 1.0,
+                "evidence": "query expansion",
+                "label": "query expansion",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "contribution": 1.530289,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "source_row": 1742,
+                  "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "pseudo relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                "confidence": 0.95,
+                "evidence": "pseudo relevance feedback",
+                "label": "pseudo relevance feedback",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            }
+          ],
+          "graph_rank": 10,
+          "hybrid_rank": null,
+          "paper_id": "p_e12128fbfa09a2d7322e",
+          "scores": {
+            "bm25": 14.236805,
+            "dense_cosine": 0.537253,
+            "graph": 3.708822,
+            "hybrid_rrf": 0.02397602
+          },
+          "title": "Pseudo-relevance feedback based query expansion using boosting algorithm"
+        }
+      ],
+      "delta": -0.16975123831057493,
+      "graph_ndcg10": 0.5786331160719281,
+      "hybrid_ndcg10": 0.7483843543825031,
+      "id": "r11",
+      "query": "query expansion using large language models and generated pseudo documents",
+      "removed_from_top10": [
+        "BERT-QE: Contextualized Query Expansion for Document Re-ranking",
+        "A new approach for query expansion using Wikipedia and WordNet"
+      ],
+      "split": "test"
+    },
+    {
+      "category": "compositional",
+      "changed_papers": [
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "contribution": 2.237982,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "source_row": 1295,
+                  "target": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "passage retrieval",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+                "confidence": 0.95,
+                "evidence": "passage retrieval",
+                "label": "passage retrieval",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "contribution": 1.67127,
+              "edges": [],
+              "hops": 0,
+              "label": "question answering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "confidence": 1.0,
+                "evidence": "question answering",
+                "label": "question answering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 1,
+          "hybrid_rank": 2,
+          "paper_id": "p_e6e733f8fa42c135e8f4",
+          "scores": {
+            "bm25": 22.058799,
+            "dense_cosine": 0.602281,
+            "graph": 3.909252,
+            "hybrid_rrf": 0.02964255
+          },
+          "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "contribution": 1.67127,
+              "edges": [],
+              "hops": 0,
+              "label": "question answering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "confidence": 1.0,
+                "evidence": "question answering",
+                "label": "question answering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 2,
+          "hybrid_rank": 1,
+          "paper_id": "p_477b138debf85fd26645",
+          "scores": {
+            "bm25": 30.252454,
+            "dense_cosine": 0.605636,
+            "graph": 1.67127,
+            "hybrid_rrf": 0.03028233
+          },
+          "title": "MLQA: Evaluating Cross-lingual Extractive Question Answering"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "contribution": 1.67127,
+              "edges": [],
+              "hops": 0,
+              "label": "question answering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "confidence": 1.0,
+                "evidence": "question answering",
+                "label": "question answering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+              "contribution": 1.615251,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "source_row": 1292,
+                  "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "question classification",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+                "confidence": 0.95,
+                "evidence": "question classification",
+                "label": "question classification",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            }
+          ],
+          "graph_rank": 10,
+          "hybrid_rank": null,
+          "paper_id": "p_192886341eb9c66ac147",
+          "scores": {
+            "bm25": 5.90669,
+            "dense_cosine": 0.553456,
+            "graph": 3.286521,
+            "hybrid_rrf": 0.02415248
+          },
+          "title": "A comparative analysis on question classification task based on deep learning approaches"
+        }
+      ],
+      "delta": -0.15697959873243295,
+      "graph_ndcg10": 0.788584097001992,
+      "hybrid_ndcg10": 0.9455636957344249,
+      "id": "r20",
+      "query": "cross lingual extractive question answering benchmarks",
+      "removed_from_top10": [
+        "Learning to Enrich Query Representation with Pseudo-Relevance Feedback for Cross-lingual Retrieval"
+      ],
+      "split": "test"
+    },
+    {
+      "category": "compositional",
+      "changed_papers": [
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+              "contribution": 2.264907,
+              "edges": [
+                {
+                  "relation": "relatedEquivalent",
+                  "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "source_row": 1290,
+                  "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "question answering system",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+                "confidence": 0.95,
+                "evidence": "question answering system",
+                "label": "question answering system",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.88
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "contribution": 1.67127,
+              "edges": [],
+              "hops": 0,
+              "label": "question answering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "confidence": 1.0,
+                "evidence": "question answering",
+                "label": "question answering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 2,
+          "hybrid_rank": 4,
+          "paper_id": "p_eb1f8d1facdec5797c6d",
+          "scores": {
+            "bm25": 10.956674,
+            "dense_cosine": 0.602762,
+            "graph": 3.936177,
+            "hybrid_rrf": 0.03015873
+          },
+          "title": "Context-Based Question Answering System with Suggested Questions"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "contribution": 1.67127,
+              "edges": [],
+              "hops": 0,
+              "label": "question answering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "confidence": 1.0,
+                "evidence": "question answering",
+                "label": "question answering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 3,
+          "hybrid_rank": 2,
+          "paper_id": "p_9e8028cfd9efe4cc992b",
+          "scores": {
+            "bm25": 12.772371,
+            "dense_cosine": 0.723782,
+            "graph": 1.67127,
+            "hybrid_rrf": 0.03177806
+          },
+          "title": "Open-Domain Question Answering Goes Conversational via Question Rewriting"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+              "contribution": 1.956858,
+              "edges": [
+                {
+                  "relation": "relatedEquivalent",
+                  "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "source_row": 1289,
+                  "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "question answering systems",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+                "confidence": 0.85,
+                "evidence": "question answering systems",
+                "label": "question answering systems",
+                "method": "abstract_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.88
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "contribution": 1.67127,
+              "edges": [],
+              "hops": 0,
+              "label": "question answering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "confidence": 1.0,
+                "evidence": "question answering",
+                "label": "question answering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 4,
+          "hybrid_rank": 3,
+          "paper_id": "p_4429c95f28f8ce0799af",
+          "scores": {
+            "bm25": 16.422152,
+            "dense_cosine": 0.543722,
+            "graph": 3.628128,
+            "hybrid_rrf": 0.03028233
+          },
+          "title": "CoQA: A Conversational Question Answering Challenge"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+              "contribution": 2.264907,
+              "edges": [
+                {
+                  "relation": "relatedEquivalent",
+                  "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "source_row": 1290,
+                  "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "question answering system",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+                "confidence": 0.95,
+                "evidence": "question answering system",
+                "label": "question answering system",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.88
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "contribution": 1.67127,
+              "edges": [],
+              "hops": 0,
+              "label": "question answering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "confidence": 1.0,
+                "evidence": "question answering",
+                "label": "question answering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 8,
+          "hybrid_rank": 9,
+          "paper_id": "p_22936e761bf575ac5d89",
+          "scores": {
+            "bm25": 7.426196,
+            "dense_cosine": 0.534606,
+            "graph": 3.936177,
+            "hybrid_rrf": 0.02448127
+          },
+          "title": "Deep learning based Bengali question answering system using semantic textual similarity"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+              "contribution": 2.264907,
+              "edges": [
+                {
+                  "relation": "relatedEquivalent",
+                  "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "source_row": 1290,
+                  "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "question answering system",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+                "confidence": 0.95,
+                "evidence": "question answering system",
+                "label": "question answering system",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.88
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "contribution": 1.67127,
+              "edges": [],
+              "hops": 0,
+              "label": "question answering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "confidence": 1.0,
+                "evidence": "question answering",
+                "label": "question answering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 9,
+          "hybrid_rank": 10,
+          "paper_id": "p_9e0d730b4d8c8facbded",
+          "scores": {
+            "bm25": 7.664841,
+            "dense_cosine": 0.528853,
+            "graph": 3.936177,
+            "hybrid_rrf": 0.02439024
+          },
+          "title": "A question answering system in hadith using linguistic knowledge"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "contribution": 1.67127,
+              "edges": [],
+              "hops": 0,
+              "label": "question answering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "confidence": 1.0,
+                "evidence": "question answering",
+                "label": "question answering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 10,
+          "hybrid_rank": 8,
+          "paper_id": "p_e01c48fc8a70f6f9fd84",
+          "scores": {
+            "bm25": 12.257712,
+            "dense_cosine": 0.493227,
+            "graph": 1.67127,
+            "hybrid_rrf": 0.02486025
+          },
+          "title": "Open-Retrieval Conversational Question Answering"
+        }
+      ],
+      "delta": -0.04058582540642908,
+      "graph_ndcg10": 0.8335901147070327,
+      "hybrid_ndcg10": 0.8741759401134618,
+      "id": "r15",
+      "query": "conversational question answering using dialogue context",
+      "removed_from_top10": [],
+      "split": "test"
+    }
+  ],
+  "selection": "Post-hoc illustrations: three largest test-query improvements and three largest declines; not confirmatory evidence",
+  "wins": [
+    {
+      "category": "compositional",
+      "changed_papers": [
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "contribution": 3.99391,
+              "edges": [],
+              "hops": 0,
+              "label": "document clustering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "confidence": 1.0,
+                "evidence": "document clustering",
+                "label": "document clustering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "contribution": 2.478033,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                  "source_row": 997,
+                  "target": "https://cso.kmi.open.ac.uk/topics/document_representation",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "document representation",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+                "confidence": 0.95,
+                "evidence": "document representation",
+                "label": "document representation",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            }
+          ],
+          "graph_rank": 1,
+          "hybrid_rank": 5,
+          "paper_id": "p_3c56f9b572d5bbacbf53",
+          "scores": {
+            "bm25": 10.275093,
+            "dense_cosine": 0.847138,
+            "graph": 6.471943,
+            "hybrid_rrf": 0.0308862
+          },
+          "title": "Bag-of-concepts: Comprehending document representation through clustering words in distributed representation"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "contribution": 3.99391,
+              "edges": [],
+              "hops": 0,
+              "label": "document clustering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "confidence": 1.0,
+                "evidence": "document clustering",
+                "label": "document clustering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 2,
+          "hybrid_rank": 1,
+          "paper_id": "p_470d06453d8fe65520fb",
+          "scores": {
+            "bm25": 12.950815,
+            "dense_cosine": 0.684962,
+            "graph": 3.99391,
+            "hybrid_rrf": 0.03200205
+          },
+          "title": "Text document clustering using Spectral Clustering algorithm with Particle Swarm Optimization"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "contribution": 3.99391,
+              "edges": [],
+              "hops": 0,
+              "label": "document clustering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "confidence": 1.0,
+                "evidence": "document clustering",
+                "label": "document clustering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 3,
+          "hybrid_rank": 2,
+          "paper_id": "p_a3fc0efa557ad7fb673d",
+          "scores": {
+            "bm25": 12.95616,
+            "dense_cosine": 0.621621,
+            "graph": 3.99391,
+            "hybrid_rrf": 0.03151365
+          },
+          "title": "Document clustering based on non-negative matrix factorization"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "contribution": 3.99391,
+              "edges": [],
+              "hops": 0,
+              "label": "document clustering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "confidence": 1.0,
+                "evidence": "document clustering",
+                "label": "document clustering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 4,
+          "hybrid_rank": 3,
+          "paper_id": "p_3a05b9071e37c2ca2a4a",
+          "scores": {
+            "bm25": 12.308335,
+            "dense_cosine": 0.632336,
+            "graph": 3.99391,
+            "hybrid_rrf": 0.03149802
+          },
+          "title": "Efficient text document clustering approach using multi-search Arithmetic Optimization Algorithm"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "contribution": 3.99391,
+              "edges": [],
+              "hops": 0,
+              "label": "document clustering",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "confidence": 1.0,
+                "evidence": "document clustering",
+                "label": "document clustering",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 5,
+          "hybrid_rank": 4,
+          "paper_id": "p_f584f3fb6028fcde9bfc",
+          "scores": {
+            "bm25": 14.527351,
+            "dense_cosine": 0.588603,
+            "graph": 3.99391,
+            "hybrid_rrf": 0.03131882
+          },
+          "title": "Document clustering using locality preserving indexing"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+              "contribution": 2.420661,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                  "source_row": 998,
+                  "target": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "document similarity",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+                "confidence": 0.95,
+                "evidence": "document similarity",
+                "label": "document similarity",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            }
+          ],
+          "graph_rank": 9,
+          "hybrid_rank": 10,
+          "paper_id": "p_b440184258b528db322a",
+          "scores": {
+            "bm25": 6.982312,
+            "dense_cosine": 0.628615,
+            "graph": 2.420661,
+            "hybrid_rrf": 0.02661401
+          },
+          "title": "Computing inter-document similarity with Context Semantic Analysis"
+        },
+        {
+          "graph_paths": [],
+          "graph_rank": 10,
+          "hybrid_rank": 9,
+          "paper_id": "p_254397fdaf82225d87ed",
+          "scores": {
+            "bm25": 9.064595,
+            "dense_cosine": 0.53108,
+            "graph": 0.0,
+            "hybrid_rrf": 0.02667141
+          },
+          "title": "A Semantic Search Engine for Historical Handwritten Document Images"
+        }
+      ],
+      "delta": 0.0919389171077225,
+      "graph_ndcg10": 0.8304944151279101,
+      "hybrid_ndcg10": 0.7385554980201876,
+      "id": "r13",
+      "query": "document clustering using semantic representations",
+      "removed_from_top10": [],
+      "split": "test"
+    },
+    {
+      "category": "terminology",
+      "changed_papers": [
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "contribution": 2.587185,
+              "edges": [],
+              "hops": 0,
+              "label": "relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+                "confidence": 1.0,
+                "evidence": "relevance feedback",
+                "label": "relevance feedback",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "contribution": 1.530289,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+                  "source_row": 34206,
+                  "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "pseudo relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                "confidence": 0.95,
+                "evidence": "pseudo relevance feedback",
+                "label": "pseudo relevance feedback",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+              "contribution": 1.492383,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                  "source_row": 76746,
+                  "target": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "image retrieval",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+                "confidence": 1.0,
+                "evidence": "image retrieval",
+                "label": "image retrieval",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "contribution": 0.897201,
+              "edges": [],
+              "hops": 0,
+              "label": "information retrieval",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "confidence": 1.0,
+                "evidence": "information retrieval",
+                "label": "information retrieval",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 7,
+          "hybrid_rank": 8,
+          "paper_id": "p_c06f4238b1f5cce7f5c5",
+          "scores": {
+            "bm25": 11.292781,
+            "dense_cosine": 0.611268,
+            "graph": 6.507059,
+            "hybrid_rrf": 0.0245408
+          },
+          "title": "ColBERT-FairPRF: Towards Fair Pseudo-Relevance Feedback in Dense Retrieval"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "contribution": 2.587185,
+              "edges": [],
+              "hops": 0,
+              "label": "relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+                "confidence": 1.0,
+                "evidence": "relevance feedback",
+                "label": "relevance feedback",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "contribution": 1.530289,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+                  "source_row": 34206,
+                  "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "pseudo relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                "confidence": 0.95,
+                "evidence": "pseudo relevance feedback",
+                "label": "pseudo relevance feedback",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+              "contribution": 1.492383,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                  "source_row": 76746,
+                  "target": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "image retrieval",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+                "confidence": 1.0,
+                "evidence": "image retrieval",
+                "label": "image retrieval",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "contribution": 0.897201,
+              "edges": [],
+              "hops": 0,
+              "label": "information retrieval",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "confidence": 1.0,
+                "evidence": "information retrieval",
+                "label": "information retrieval",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 8,
+          "hybrid_rank": 9,
+          "paper_id": "p_44c33f7140eb4bc11f2d",
+          "scores": {
+            "bm25": 11.292781,
+            "dense_cosine": 0.582108,
+            "graph": 6.507059,
+            "hybrid_rrf": 0.02370932
+          },
+          "title": "Lexical paraphrasing and pseudo relevance feedback for biomedical document retrieval"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "contribution": 2.587185,
+              "edges": [],
+              "hops": 0,
+              "label": "relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+                "confidence": 1.0,
+                "evidence": "relevance feedback",
+                "label": "relevance feedback",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "contribution": 1.530289,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+                  "source_row": 34206,
+                  "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "pseudo relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                "confidence": 0.95,
+                "evidence": "pseudo relevance feedback",
+                "label": "pseudo relevance feedback",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+              "contribution": 1.492383,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                  "source_row": 76746,
+                  "target": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "image retrieval",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+                "confidence": 1.0,
+                "evidence": "image retrieval",
+                "label": "image retrieval",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "contribution": 0.897201,
+              "edges": [],
+              "hops": 0,
+              "label": "information retrieval",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "confidence": 1.0,
+                "evidence": "information retrieval",
+                "label": "information retrieval",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 9,
+          "hybrid_rank": 10,
+          "paper_id": "p_6e828ba2d2b4fd21ce8a",
+          "scores": {
+            "bm25": 8.405027,
+            "dense_cosine": 0.687563,
+            "graph": 6.507059,
+            "hybrid_rrf": 0.02362103
+          },
+          "title": "End-to-end pseudo relevance feedback based vertical web search queries recommendation"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "contribution": 2.587185,
+              "edges": [],
+              "hops": 0,
+              "label": "relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+                "confidence": 1.0,
+                "evidence": "relevance feedback",
+                "label": "relevance feedback",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+              "contribution": 1.492383,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                  "source_row": 76746,
+                  "target": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "image retrieval",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+                "confidence": 1.0,
+                "evidence": "image retrieval",
+                "label": "image retrieval",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "contribution": 1.369206,
+              "edges": [
+                {
+                  "relation": "superTopicOf",
+                  "source": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+                  "source_row": 34206,
+                  "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                  "traversal": "forward"
+                }
+              ],
+              "hops": 1,
+              "label": "pseudo relevance feedback",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+                "confidence": 0.85,
+                "evidence": "pseudo relevance feedback",
+                "label": "pseudo relevance feedback",
+                "method": "abstract_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.58
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "contribution": 0.897201,
+              "edges": [],
+              "hops": 0,
+              "label": "information retrieval",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "confidence": 1.0,
+                "evidence": "information retrieval",
+                "label": "information retrieval",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 10,
+          "hybrid_rank": null,
+          "paper_id": "p_53b28f08a5def8f42263",
+          "scores": {
+            "bm25": 12.477808,
+            "dense_cosine": 0.525327,
+            "graph": 6.345976,
+            "hybrid_rrf": 0.02346003
+          },
+          "title": "Generative Relevance Feedback with Large Language Models"
+        }
+      ],
+      "delta": 0.06949029960747632,
+      "graph_ndcg10": 0.9095430364058891,
+      "hybrid_ndcg10": 0.8400527367984127,
+      "id": "r22",
+      "query": "relevance feedback methods for information retrieval",
+      "removed_from_top10": [
+        "On the effect of relevance scales in crowdsourcing relevance assessments for Information Retrieval evaluation"
+      ],
+      "split": "test"
+    },
+    {
+      "category": "terminology",
+      "changed_papers": [
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "contribution": 4.002693,
+              "edges": [],
+              "hops": 0,
+              "label": "vector space models",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "confidence": 0.95,
+                "evidence": "vector space models",
+                "label": "vector space models",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "contribution": 3.185143,
+              "edges": [
+                {
+                  "relation": "preferentialEquivalent",
+                  "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                  "source_row": 122542,
+                  "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                  "traversal": "reverse"
+                }
+              ],
+              "hops": 1,
+              "label": "vector space model",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "confidence": 1.0,
+                "evidence": "vector space model",
+                "label": "vector space model",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.88
+            }
+          ],
+          "graph_rank": 3,
+          "hybrid_rank": 8,
+          "paper_id": "p_983a052c7b4fc5f1adfa",
+          "scores": {
+            "bm25": 15.212054,
+            "dense_cosine": 0.404654,
+            "graph": 7.187836,
+            "hybrid_rrf": 0.02762329
+          },
+          "title": "Vector Space Models of Word Meaning and Phrase Meaning: A Survey"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "contribution": 4.002693,
+              "edges": [],
+              "hops": 0,
+              "label": "vector space models",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "confidence": 0.95,
+                "evidence": "vector space models",
+                "label": "vector space models",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 4,
+          "hybrid_rank": 3,
+          "paper_id": "p_f7aea60a2f0689c4e63e",
+          "scores": {
+            "bm25": 13.956317,
+            "dense_cosine": 0.533656,
+            "graph": 4.002693,
+            "hybrid_rrf": 0.02963126
+          },
+          "title": "Extractive Summarization using Continuous Vector Space Models"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "contribution": 3.581357,
+              "edges": [],
+              "hops": 0,
+              "label": "vector space models",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "confidence": 0.85,
+                "evidence": "vector space models",
+                "label": "vector space models",
+                "method": "abstract_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "contribution": 3.185143,
+              "edges": [
+                {
+                  "relation": "preferentialEquivalent",
+                  "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                  "source_row": 122542,
+                  "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                  "traversal": "reverse"
+                }
+              ],
+              "hops": 1,
+              "label": "vector space model",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "confidence": 1.0,
+                "evidence": "vector space model",
+                "label": "vector space model",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.88
+            }
+          ],
+          "graph_rank": 7,
+          "hybrid_rank": 10,
+          "paper_id": "p_21818bce47aef1f9bbe8",
+          "scores": {
+            "bm25": 11.057733,
+            "dense_cosine": 0.505644,
+            "graph": 6.7665,
+            "hybrid_rrf": 0.02707152
+          },
+          "title": "A Systematic Study of Semantic Vector Space Model Parameters"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "contribution": 4.002693,
+              "edges": [],
+              "hops": 0,
+              "label": "vector space models",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "confidence": 0.95,
+                "evidence": "vector space models",
+                "label": "vector space models",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "contribution": 3.185143,
+              "edges": [
+                {
+                  "relation": "preferentialEquivalent",
+                  "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                  "source_row": 122542,
+                  "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                  "traversal": "reverse"
+                }
+              ],
+              "hops": 1,
+              "label": "vector space model",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "confidence": 1.0,
+                "evidence": "vector space model",
+                "label": "vector space model",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.88
+            }
+          ],
+          "graph_rank": 8,
+          "hybrid_rank": null,
+          "paper_id": "p_4b4263cfa75b72ed515d",
+          "scores": {
+            "bm25": 14.241439,
+            "dense_cosine": 0.379186,
+            "graph": 7.187836,
+            "hybrid_rrf": 0.02515152
+          },
+          "title": "A new similarity measure for vector space models in text classification and information retrieval"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+              "contribution": 4.095633,
+              "edges": [
+                {
+                  "relation": "preferentialEquivalent",
+                  "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+                  "source_row": 135121,
+                  "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                  "traversal": "reverse"
+                }
+              ],
+              "hops": 1,
+              "label": "vector space model (vsm)",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+                "confidence": 0.95,
+                "evidence": "vector space model (vsm)",
+                "label": "vector space model (vsm)",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.88
+            },
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "contribution": 3.185143,
+              "edges": [
+                {
+                  "relation": "preferentialEquivalent",
+                  "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                  "source_row": 122542,
+                  "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                  "traversal": "reverse"
+                }
+              ],
+              "hops": 1,
+              "label": "vector space model",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "confidence": 1.0,
+                "evidence": "vector space model",
+                "label": "vector space model",
+                "method": "metadata_label"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "seed_alignment": "exact_phrase",
+              "weight": 0.88
+            }
+          ],
+          "graph_rank": 9,
+          "hybrid_rank": null,
+          "paper_id": "p_34815b11fb017f0e2b13",
+          "scores": {
+            "bm25": 12.19154,
+            "dense_cosine": 0.398082,
+            "graph": 7.280776,
+            "hybrid_rrf": 0.02468764
+          },
+          "title": "Applying Vector Space Model (VSM) Techniques in Information Retrieval for Arabic Language"
+        },
+        {
+          "graph_paths": [
+            {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "contribution": 4.272471,
+              "edges": [],
+              "hops": 0,
+              "label": "document representation",
+              "paper_alignment": {
+                "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+                "confidence": 0.95,
+                "evidence": "document representation",
+                "label": "document representation",
+                "method": "title_exact_phrase"
+              },
+              "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "seed_alignment": "exact_phrase",
+              "weight": 1.0
+            }
+          ],
+          "graph_rank": 10,
+          "hybrid_rank": null,
+          "paper_id": "p_3c56f9b572d5bbacbf53",
+          "scores": {
+            "bm25": 9.386794,
+            "dense_cosine": 0.618948,
+            "graph": 4.272471,
+            "hybrid_rrf": 0.02698864
+          },
+          "title": "Bag-of-concepts: Comprehending document representation through clustering words in distributed representation"
+        }
+      ],
+      "delta": 0.06707099272144623,
+      "graph_ndcg10": 0.6324243773911907,
+      "hybrid_ndcg10": 0.5653533846697445,
+      "id": "r21",
+      "query": "vector space models for document representation and indexing",
+      "removed_from_top10": [
+        "Document clustering using locality preserving indexing",
+        "Text summarization using topic-based vector space model and semantic measure",
+        "DL-VSM based document indexing approach for information retrieval"
+      ],
+      "split": "test"
+    }
+  ]
+}

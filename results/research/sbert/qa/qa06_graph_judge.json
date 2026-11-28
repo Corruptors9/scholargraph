@@ -1,0 +1,56 @@
+{
+  "generation": {
+    "cache_key": "30b951c285743f3bb89f190472ffa171dd462cd1971dd68aeb49c8c00a833688",
+    "latency_ms": 0.74,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 311,
+      "prompt_cache_hit_tokens": 0,
+      "prompt_cache_miss_tokens": 1825,
+      "prompt_tokens": 1825,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "total_tokens": 2136
+    }
+  },
+  "judgement": {
+    "appropriate_abstention": false,
+    "claim_support": [
+      {
+        "index": 0,
+        "reason": "S2 explicitly states the method generates pseudo-documents by few-shot prompting LLMs and then expands the query with them, matching the claim.",
+        "supported": true
+      },
+      {
+        "index": 1,
+        "reason": "S2 states the approach aims to improve both sparse and dense retrieval systems.",
+        "supported": true
+      },
+      {
+        "index": 2,
+        "reason": "S2 states LLMs are trained on web-scale corpora, adept at knowledge memorization, and pseudo-documents contain relevant info aiding disambiguation and guiding retrievers.",
+        "supported": true
+      },
+      {
+        "index": 3,
+        "reason": "S2 states query2doc boosts BM25 by 3% to 15% on MS-MARCO and TREC DL without fine-tuning.",
+        "supported": true
+      },
+      {
+        "index": 4,
+        "reason": "S2 states the method benefits state-of-the-art dense retrievers in in-domain and out-of-domain results.",
+        "supported": true
+      },
+      {
+        "index": 5,
+        "reason": "S1 states zero-shot out-of-domain results are mixed, DBpedia sees largest improvements, and NFCorpus/Scifact show minor decrease in ranking quality.",
+        "supported": true
+      }
+    ],
+    "completeness": 2,
+    "correctness": 2,
+    "reason": "The answer accurately describes Query2doc's use of LLMs: few-shot prompting to generate pseudo-documents and expanding the original query with them, covering both requested aspects. All claims are supported by the cited evidence, and the answer appropriately notes limitations about missing implementation details."
+  }
+}

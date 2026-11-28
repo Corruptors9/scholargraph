@@ -1,0 +1,25 @@
+{
+  "generation": {
+    "cache_key": "5ab38bf3df44d7627fb8e212c0956225cf013bfdeffdbca420a62b600c6e8331",
+    "latency_ms": 0.85,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 181,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1722,
+      "prompt_tokens": 1850,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2031
+    }
+  },
+  "judgement": {
+    "appropriate_abstention": true,
+    "claim_support": [],
+    "completeness": 0,
+    "correctness": 0,
+    "reason": "The question asks for an exact accuracy of DPR on a private unpublished campus dataset, which is unanswerable from the supplied evidence. The answer correctly abstains, states it is not answerable, provides no unsupported substantive claims, and explains that no evidence reports DPR accuracy on any dataset, let alone the private one. The evidence indeed covers unrelated topics (PIR schemes, BM25 vs learned retrieval, GQA, educational question classification, recommender systems) and contains no DPR accuracy figures. Since reference_answerable is false and the answer abstains without supplying an unsupported substantive answer, appropriate_abstention is true. Correctness and completeness are scored 0 because no substantive answer is expected or provided for an unanswerable question."
+  }
+}

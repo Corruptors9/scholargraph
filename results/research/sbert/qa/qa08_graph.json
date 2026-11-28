@@ -1,0 +1,1444 @@
+{
+  "answer": {
+    "answerable": true,
+    "claims": [
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "we provide sentence-level supporting facts required for reasoning, allowing QA systems to reason with strong supervision and explain the predictions",
+            "source_id": "S2"
+          }
+        ],
+        "text": "HotpotQA provides sentence-level supporting facts required for reasoning, allowing QA systems to reason with strong supervision and explain their predictions."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "the supporting facts enable models to improve performance and make explainable predictions",
+            "source_id": "S2"
+          }
+        ],
+        "text": "The authors state that the supporting facts enable models to improve performance and make explainable predictions."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "Existing question answering (QA) datasets fail to train QA systems to perform complex reasoning and provide explanations for answers.",
+            "source_id": "S2"
+          }
+        ],
+        "text": "HotpotQA was motivated by existing QA datasets failing to train systems to perform complex reasoning and provide explanations for answers."
+      },
+      {
+        "citations": [
+          "S2"
+        ],
+        "quotes": [
+          {
+            "quote": "the questions require ﬁnding and reasoning over multiple supporting documents to answer",
+            "source_id": "S2"
+          }
+        ],
+        "text": "HotpotQA questions require finding and reasoning over multiple supporting documents to answer."
+      },
+      {
+        "citations": [
+          "S1"
+        ],
+        "quotes": [
+          {
+            "quote": "For each example, we choose the answer and supporting fact reference that maximize the F1 score to report the ﬁnal metrics to reduce the effect of ambiguity",
+            "source_id": "S1"
+          }
+        ],
+        "text": "In human evaluation, the answer and supporting fact reference that maximize F1 score were chosen for each example to reduce the effect of ambiguity."
+      }
+    ],
+    "limitations": [
+      "Evidence does not detail the annotation process or criteria used to select supporting facts beyond the abstract and one full-text passage.",
+      "The claim that supporting facts improve model performance is reported by the authors in the abstract; specific quantitative results are not included in the supplied evidence."
+    ],
+    "validation": {
+      "all_displayed_citation_ids_exist": true,
+      "all_displayed_quotes_match_source": true,
+      "rejected_claims": [],
+      "semantic_support": "not established by string checks; inspect evidence or use separate judging"
+    }
+  },
+  "answer_text": "HotpotQA provides sentence-level supporting facts required for reasoning, allowing QA systems to reason with strong supervision and explain their predictions. [S2]\n\nThe authors state that the supporting facts enable models to improve performance and make explainable predictions. [S2]\n\nHotpotQA was motivated by existing QA datasets failing to train systems to perform complex reasoning and provide explanations for answers. [S2]\n\nHotpotQA questions require finding and reasoning over multiple supporting documents to answer. [S2]\n\nIn human evaluation, the answer and supporting fact reference that maximize F1 score were chosen for each example to reduce the effect of ambiguity. [S1]",
+  "encoder": "sbert",
+  "generation": {
+    "cache_key": "a34adef0511e56957afbc56ae102e055d9c3221e16e135863372f4a09d7d6e9f",
+    "latency_ms": 0.83,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 404,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 1865,
+      "prompt_tokens": 1993,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2397
+    }
+  },
+  "method": "graph",
+  "prompt_version": "grounded-claims-v1",
+  "question": "Why does HotpotQA include supporting facts for multi-hop question answering?",
+  "retrieval": {
+    "candidate_budget": 80,
+    "candidate_count": 80,
+    "concept_paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "edges": [],
+        "hops": 0,
+        "label": "question answering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/complex_questions",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1296,
+            "target": "https://cso.kmi.open.ac.uk/topics/complex_questions",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "complex questions",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1291,
+            "target": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "qa system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question classification",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      }
+    ],
+    "eligible_papers": 799,
+    "encoder": "sbert",
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "Why does HotpotQA include supporting facts for multi-hop question answering?",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "why does hotpotqa include supporting facts for multi-hop question answering",
+      "sort_by": "relevance",
+      "task": "explain",
+      "topic": "why does hotpotqa include supporting facts for multi-hop question answering",
+      "year_from": null,
+      "year_to": null
+    },
+    "latency_ms": 6.54,
+    "method": "graph",
+    "query": "Why does HotpotQA include supporting facts for multi-hop question answering?",
+    "results": [
+      {
+        "abstract": "Existing question answering (QA) datasets fail to train QA systems to perform complex reasoning and provide explanations for answers. We introduce HOTPOT QA, a new dataset with 113k Wikipedia-based question-answer pairs with four key features: (1) the questions require ﬁnding and reasoning over multiple supporting documents to answer; (2) the questions are diverse and not constrained to any pre-existing knowledge bases or knowledge schemas; (3) we provide sentence-level supporting facts required for reasoning, allowing QA systems to reason with strong supervision and explain the predictions; (4) we offer a new type of factoid comparison questions to test QA systems’ ability to extract relevant facts and perform necessary comparison. We show that H OTPOT QA is challenging for the latest QA systems, and the supporting facts enable models to improve performance and make explainable predictions.",
+        "authors": [
+          {
+            "id": "SEM3QzdBN0FFRUM",
+            "name": "Zhilin Yang"
+          },
+          {
+            "id": "SEM4NzhERjk5RUM",
+            "name": "Peng Qi"
+          },
+          {
+            "id": "SEM3OEI4OUFGQ0E",
+            "name": "Saizheng Zhang"
+          },
+          {
+            "id": "SEM3RkQ4R0Y5RDk",
+            "name": "Yoshua Bengio"
+          },
+          {
+            "id": "SEM3QzhEOEVBQkI",
+            "name": "William W. Cohen"
+          },
+          {
+            "id": "SEM3RThHRkFHR0Y",
+            "name": "Ruslan Salakhutdinov"
+          },
+          {
+            "id": "SEM3QkQ3N0Q3RUQ",
+            "name": "Christopher D. Manning"
+          }
+        ],
+        "cited_by_count": 1348,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.18653/v1/d18-1259",
+        "fulltext_pages": 12,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEI5ODc4Q0NDRjk",
+            "name": "Centre Universitaire de Mila"
+          },
+          {
+            "id": "UEdFNzhGNzdC",
+            "name": "Stanford University"
+          },
+          {
+            "id": "UEVCR0VBOEFH",
+            "name": "Carnegie Mellon University"
+          },
+          {
+            "id": "UEU3R0E4R0RE",
+            "name": "Université de Montréal"
+          },
+          {
+            "id": "UDg5RzhCOUM4Q0Y",
+            "name": "Google (United States)"
+          }
+        ],
+        "key": "p_cb25cd963f181df44ee3",
+        "paper_id": "p_cb25cd963f181df44ee3",
+        "publication_date": "2018-01-01",
+        "rank": 1,
+        "score": 0.88259285,
+        "scores": {
+          "bm25": 39.403922,
+          "dense_cosine": 0.641813,
+          "graph": 1.67127,
+          "hybrid_rrf": 0.03278689
+        },
+        "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+        "url": "https://doi.org/10.18653/v1/d18-1259",
+        "year": 2018
+      },
+      {
+        "abstract": "Visual Question Answering (VQA) has attracted much attention in both computer vision and natural language processing communities, not least because it offers insight into the relationships between two important sources of information. Current datasets, and the models built upon them, have focused on questions which are answerable by direct analysis of the question and image alone. The set of such questions that require no external information to answer is interesting, but very limited. It excludes questions which require common sense, or basic factual knowledge to answer, for example. Here we introduce FVQA (Fact-based VQA), a VQA dataset which requires, and supports, much deeper reasoning. FVQA primarily contains questions that require external information to answer. We thus extend a conventional visual question answering dataset, which contains image-question-answer triplets, through additional image-question-answer-supporting fact tuples. Each supporting-fact is represented as a structural triplet, such as <monospace xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">&lt; Cat,CapableOf,ClimbingTrees&gt;</monospace> . We evaluate several baseline models on the FVQA dataset, and describe a novel model which is capable of reasoning about an image on the basis of supporting-facts.",
+        "authors": [
+          {
+            "id": "SEM4NzdBR0Q3R0U",
+            "name": "Peng Wang"
+          },
+          {
+            "id": "SEM3RDdHQ0ZHREc",
+            "name": "Qi Wu"
+          },
+          {
+            "id": "SEM3N0Q5R0JGREc",
+            "name": "Chunhua Shen"
+          },
+          {
+            "id": "SEM3RjlDOTc4REQ",
+            "name": "Anthony Dick"
+          },
+          {
+            "id": "SEM3OUY3OUI5RkU",
+            "name": "Anton van den Hengel"
+          }
+        ],
+        "cited_by_count": 449,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1109/tpami.2017.2754246",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UDhFOEJDNzdC",
+            "name": "Northwestern Polytechnical University"
+          },
+          {
+            "id": "UENERjhFRjg",
+            "name": "The University of Adelaide"
+          }
+        ],
+        "key": "p_4d5da221b173c7f39627",
+        "paper_id": "p_4d5da221b173c7f39627",
+        "publication_date": "2017-09-19",
+        "rank": 2,
+        "score": 0.86224595,
+        "scores": {
+          "bm25": 14.968013,
+          "dense_cosine": 0.521587,
+          "graph": 1.67127,
+          "hybrid_rrf": 0.03200205
+        },
+        "title": "FVQA: Fact-Based Visual Question Answering",
+        "url": "https://doi.org/10.1109/tpami.2017.2754246",
+        "year": 2017
+      },
+      {
+        "abstract": "Knowledge graph (KG) is known to be helpful for the task of question answering (QA), since it provides well-structured relational information between entities, and allows one to further infer indirect facts. However, it is challenging to build QA systems which can learn to reason over knowledge graphs based on question-answer pairs alone. First, when people ask questions, their expressions are noisy (for example, typos in texts, or variations in pronunciations), which is non-trivial for the QA system to match those mentioned entities to the knowledge graph. Second, many questions require multi-hop logic reasoning over the knowledge graph to retrieve the answers. To address these challenges, we propose a novel and unified deep learning architecture, and an end-to-end variational learning algorithm which can handle noise in questions, and learn multi-hop reasoning simultaneously. Our method achieves state-of-the-art performance on a recent benchmark dataset in the literature. We also derive a series of new benchmark datasets, including questions for multi-hop reasoning, questions paraphrased by neural translation model, and questions in human voice. Our method yields very promising results on all these challenging datasets.",
+        "authors": [
+          {
+            "id": "SEM4NzdFQ0M4RUQ",
+            "name": "Yuyu Zhang"
+          },
+          {
+            "id": "SEM3Qjc5REdEQ0Y",
+            "name": "Hanjun Dai"
+          },
+          {
+            "id": "SEM3N0VDQTk3N0I",
+            "name": "Zornitsa Kozareva"
+          },
+          {
+            "id": "SEM3Nzc5QkM4Qzc",
+            "name": "Alexander J. Smola"
+          },
+          {
+            "id": "SEM4NzlGR0Y4OEM",
+            "name": "Le Song"
+          }
+        ],
+        "cited_by_count": 345,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "confidence": 0.85,
+            "evidence": "qa system",
+            "label": "qa system",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1609/aaai.v32i1.12057",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "contribution": 1.806737,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1291,
+                "target": "https://cso.kmi.open.ac.uk/topics/qa_system",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "qa system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+              "confidence": 0.85,
+              "evidence": "qa system",
+              "label": "qa system",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UDhBN0U3OEJCQg",
+            "name": "Georgia Institute of Technology"
+          },
+          {
+            "id": "UDhBODhERkY3Qjc",
+            "name": "Amazon (United States)"
+          }
+        ],
+        "key": "p_0953f8070a4636fa62e1",
+        "paper_id": "p_0953f8070a4636fa62e1",
+        "publication_date": "2018-04-26",
+        "rank": 3,
+        "score": 0.82266103,
+        "scores": {
+          "bm25": 19.944568,
+          "dense_cosine": 0.430451,
+          "graph": 3.478008,
+          "hybrid_rrf": 0.02911605
+        },
+        "title": "Variational Reasoning for Question Answering With Knowledge Graph",
+        "url": "https://doi.org/10.1609/aaai.v32i1.12057",
+        "year": 2018
+      },
+      {
+        "abstract": "Visual Question Answering (VQA) has emerged as an important problem spanning Computer Vision, Natural Language Processing and Artificial Intelligence (AI). In conventional VQA, one may ask questions about an image which can be answered purely based on its content. For example, given an image with people in it, a typical VQA question may inquire about the number of people in the image. More recently, there is growing interest in answering questions which require commonsense knowledge involving common nouns (e.g., cats, dogs, microphones) present in the image. In spite of this progress, the important problem of answering questions requiring world knowledge about named entities (e.g., Barack Obama, White House, United Nations) in the image has not been addressed in prior research. We address this gap in this paper, and introduce KVQA – the first dataset for the task of (world) knowledge-aware VQA. KVQA consists of 183K question-answer pairs involving more than 18K named entities and 24K images. Questions in this dataset require multi-entity, multi-relation, and multi-hop reasoning over large Knowledge Graphs (KG) to arrive at an answer. To the best of our knowledge, KVQA is the largest dataset for exploring VQA over KG. Further, we also provide baseline performances using state-of-the-art methods on KVQA.",
+        "authors": [
+          {
+            "id": "SEM3N0Q4N0VDQzk",
+            "name": "Sanket Shah"
+          },
+          {
+            "id": "SEM3RUNEOThBOUY",
+            "name": "Anand Mishra"
+          },
+          {
+            "id": "SEM3OENDREM4N0Y",
+            "name": "Naganand Yadati"
+          },
+          {
+            "id": "SEM3QUFER0Q4R0I",
+            "name": "Partha Talukdar"
+          }
+        ],
+        "cited_by_count": 140,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/named_entities",
+            "confidence": 0.85,
+            "evidence": "named entities",
+            "label": "named entities",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1609/aaai.v33i01.33018876",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UERDOEY4RkY3",
+            "name": "Indian Institute of Technology Hyderabad"
+          },
+          {
+            "id": "UENHOUU3QjhC",
+            "name": "Indian Institute of Science Bangalore"
+          }
+        ],
+        "key": "p_427e1d8429b25c6af3ce",
+        "paper_id": "p_427e1d8429b25c6af3ce",
+        "publication_date": "2019-07-17",
+        "rank": 4,
+        "score": 0.80802812,
+        "scores": {
+          "bm25": 12.738785,
+          "dense_cosine": 0.445537,
+          "graph": 1.67127,
+          "hybrid_rrf": 0.02991071
+        },
+        "title": "KVQA: Knowledge-Aware Visual Question Answering",
+        "url": "https://doi.org/10.1609/aaai.v33i01.33018876",
+        "year": 2019
+      },
+      {
+        "abstract": "The intelligent question answering (IQA) system can accurately capture users' search intention by understanding the natural language questions, searching relevant content efficiently from a massive knowledge-base, and returning the answer directly to the user. Since the IQA system can save inestimable time and workforce in data search and reasoning, it has received more and more attention in data science and artificial intelligence. This article introduced a domain knowledge graph using the graph database and graph computing technologies from massive heterogeneous data in electric power. It then proposed an IQA system based on the electrical power knowledge graph to extract the intent and constraints of natural interrogation based on the natural language processing (NLP) method, to construct graph data query statements via knowledge reasoning, and to complete the accurate knowledge search and analysis to provide users with an intuitive visualization. This method thoroughly combined knowledge graph and graph computing characteristics, realized high-speed multi-hop knowledge correlation reasoning analysis in tremendous knowledge. The proposed work can also provide a basis for the context-aware intelligent question and answer.",
+        "authors": [
+          {
+            "id": "SEM3OEZCOUJDRkM",
+            "name": "Yachen Tang"
+          },
+          {
+            "id": "SEM3N0RHOUZHR0Q",
+            "name": "Haiyun Han"
+          },
+          {
+            "id": "SEM3OUZBQjhFQkE",
+            "name": "Xianmao Yu"
+          },
+          {
+            "id": "SEM4NzlGRjlBRUY",
+            "name": "Jing Zhao"
+          },
+          {
+            "id": "SEM4NzdFQUVBOUY",
+            "name": "Guangyi Liu"
+          },
+          {
+            "id": "SEM3RkVFRjk4Rkc",
+            "name": "Longfei Wei"
+          }
+        ],
+        "cited_by_count": 23,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/natural_language_questions",
+            "confidence": 0.85,
+            "evidence": "natural language questions",
+            "label": "natural language questions",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "confidence": 0.95,
+            "evidence": "question answering system",
+            "label": "question answering system",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1109/pesgm46819.2021.9638018",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "contribution": 2.264907,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1290,
+                "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "question answering system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+              "confidence": 0.95,
+              "evidence": "question answering system",
+              "label": "question answering system",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEZERTlDQTlH",
+            "name": "Hitachi Global Storage Technologies (United States)"
+          }
+        ],
+        "key": "p_1fea118e29b7ec92e1dd",
+        "paper_id": "p_1fea118e29b7ec92e1dd",
+        "publication_date": "2021-07-26",
+        "rank": 5,
+        "score": 0.78572428,
+        "scores": {
+          "bm25": 11.090906,
+          "dense_cosine": 0.418361,
+          "graph": 3.936177,
+          "hybrid_rrf": 0.02734664
+        },
+        "title": "An Intelligent Question Answering System based on Power Knowledge Graph",
+        "url": "https://doi.org/10.1109/pesgm46819.2021.9638018",
+        "year": 2021
+      },
+      {
+        "abstract": "Abstract Question answering (QA) systems provide a way of querying the information available in various formats including, but not limited to, unstructured and structured data in natural languages. It constitutes a considerable part of conversational artificial intelligence (AI) which has led to the introduction of a special research topic on conversational question answering (CQA), wherein a system is required to understand the given context and then engages in multi-turn QA to satisfy a user’s information needs. While the focus of most of the existing research work is subjected to single-turn QA, the field of multi-turn QA has recently grasped attention and prominence owing to the availability of large-scale, multi-turn QA datasets and the development of pre-trained language models. With a good amount of models and research papers adding to the literature every year recently, there is a dire need of arranging and presenting the related work in a unified manner to streamline future research. This survey is an effort to present a comprehensive review of the state-of-the-art research trends of CQA primarily based on reviewed papers over the recent years. Our findings show that there has been a trend shift from single-turn to multi-turn QA which empowers the field of Conversational AI from different perspectives. This survey is intended to provide an epitome for the research community with the hope of laying a strong foundation for the field of CQA.",
+        "authors": [
+          {
+            "id": "SEM3RUM3ODlENzg",
+            "name": "Munazza Zaib"
+          },
+          {
+            "id": "SEM3RTdER0VERDc",
+            "name": "Wei Emma Zhang"
+          },
+          {
+            "id": "SEM3RjdFQkI3Rzk",
+            "name": "Quan Z. Sheng"
+          },
+          {
+            "id": "SEM3RkRGQ0ZEN0Y",
+            "name": "Adnan Mahmood"
+          },
+          {
+            "id": "SEM4NzdBQ0JDRTg",
+            "name": "Yang Zhang"
+          }
+        ],
+        "cited_by_count": 85,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_needs",
+            "confidence": 0.85,
+            "evidence": "information needs",
+            "label": "information needs",
+            "method": "abstract_exact_phrase"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          }
+        ],
+        "doi": "10.1007/s10115-022-01744-y",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEdHN0JBQ0dB",
+            "name": "Macquarie University"
+          },
+          {
+            "id": "UENERjhFRjg",
+            "name": "The University of Adelaide"
+          }
+        ],
+        "key": "p_32f39326ae518540e51e",
+        "paper_id": "p_32f39326ae518540e51e",
+        "publication_date": "2022-09-06",
+        "rank": 6,
+        "score": 0.69528008,
+        "scores": {
+          "bm25": 8.718723,
+          "dense_cosine": 0.41727,
+          "graph": 1.67127,
+          "hybrid_rrf": 0.02556171
+        },
+        "title": "Conversational question answering: a survey",
+        "url": "https://doi.org/10.1007/s10115-022-01744-y",
+        "year": 2022
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3RUFEREJDQ0U",
+            "name": "Dennis Diefenbach"
+          },
+          {
+            "id": "SEM3QTc5REY3REI",
+            "name": "Vanessa López"
+          },
+          {
+            "id": "SEM3QUJCQkJHQ0Y",
+            "name": "Kamal Singh"
+          },
+          {
+            "id": "SEM3OTdCNzhEOUc",
+            "name": "Pierre Maret"
+          }
+        ],
+        "cited_by_count": 327,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.95,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1007/s10115-017-1100-y",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "contribution": 2.187077,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1289,
+                "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "question answering systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+              "confidence": 0.95,
+              "evidence": "question answering systems",
+              "label": "question answering systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UDg3N0NBOThBQg",
+            "name": "Université Claude Bernard Lyon 1"
+          },
+          {
+            "id": "UDg5R0JERThDRzc",
+            "name": "Centre National de la Recherche Scientifique"
+          },
+          {
+            "id": "UEI5ODc3RkNGRkU",
+            "name": "Laboratoire Hubert Curien"
+          },
+          {
+            "id": "UEI5ODc4QkNFRkI",
+            "name": "IBM Research - Ireland"
+          }
+        ],
+        "key": "p_a7baa74b77abeda24aeb",
+        "paper_id": "p_a7baa74b77abeda24aeb",
+        "publication_date": "2017-09-25",
+        "rank": 7,
+        "score": 0.68929188,
+        "scores": {
+          "bm25": 5.299672,
+          "dense_cosine": 0.471505,
+          "graph": 3.858347,
+          "hybrid_rrf": 0.02368552
+        },
+        "title": "Core techniques of question answering systems over knowledge bases: a survey",
+        "url": "https://doi.org/10.1007/s10115-017-1100-y",
+        "year": 2017
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3QkNEQ0M4RDg",
+            "name": "Eleftherios Dimitrakis"
+          },
+          {
+            "id": "SEM3QjdFRUE5OTk",
+            "name": "Konstantinos Sgontzos"
+          },
+          {
+            "id": "SEM3Q0M3OENDQTg",
+            "name": "Yannis Tzitzikas"
+          }
+        ],
+        "cited_by_count": 108,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.95,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1007/s10844-019-00584-7",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "contribution": 2.187077,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1289,
+                "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "question answering systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+              "confidence": 0.95,
+              "evidence": "question answering systems",
+              "label": "question answering systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UEI5ODc4OUVBQkY",
+            "name": "FORTH Institute of Electronic Structure and Laser"
+          },
+          {
+            "id": "UEI5ODc4OThFRUM",
+            "name": "FORTH Institute of Computer Science"
+          }
+        ],
+        "key": "p_e635758352045c1e9b84",
+        "paper_id": "p_e635758352045c1e9b84",
+        "publication_date": "2019-12-04",
+        "rank": 8,
+        "score": 0.67468518,
+        "scores": {
+          "bm25": 5.34191,
+          "dense_cosine": 0.462546,
+          "graph": 3.858347,
+          "hybrid_rrf": 0.02312209
+        },
+        "title": "A survey on question answering systems over linked data and documents",
+        "url": "https://doi.org/10.1007/s10844-019-00584-7",
+        "year": 2019
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3QzhCRUU5REU",
+            "name": "Eduardo G. Cortes"
+          },
+          {
+            "id": "SEM3QjlBRUdBQzg",
+            "name": "Vinicius Woloszyn"
+          },
+          {
+            "id": "SEM3ODlFNzlCQkY",
+            "name": "Dante Augusto Couto Barone"
+          },
+          {
+            "id": "SEM3RUM3Nzg5RkI",
+            "name": "Sebastian Möller"
+          },
+          {
+            "id": "SEM3ODlFRERCRjg",
+            "name": "Renata Vieira"
+          }
+        ],
+        "cited_by_count": 13,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.95,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1007/s10844-021-00655-8",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "contribution": 2.187077,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1289,
+                "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "question answering systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+              "confidence": 0.95,
+              "evidence": "question answering systems",
+              "label": "question answering systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [
+          {
+            "id": "UDhBN0JCOUU5QQ",
+            "name": "Universidade Federal do Rio Grande do Sul"
+          },
+          {
+            "id": "UEJDRUVFRjk",
+            "name": "Technische Universität Berlin"
+          },
+          {
+            "id": "UDk4RjdBQUU5",
+            "name": "University of Évora"
+          }
+        ],
+        "key": "p_6b9fd0b6afd6b6e5e201",
+        "paper_id": "p_6b9fd0b6afd6b6e5e201",
+        "publication_date": "2021-09-25",
+        "rank": 9,
+        "score": 0.67218177,
+        "scores": {
+          "bm25": 5.299672,
+          "dense_cosine": 0.466666,
+          "graph": 3.858347,
+          "hybrid_rrf": 0.02302553
+        },
+        "title": "A systematic review of question answering systems for non-factoid questions",
+        "url": "https://doi.org/10.1007/s10844-021-00655-8",
+        "year": 2021
+      },
+      {
+        "abstract": "",
+        "authors": [
+          {
+            "id": "SEM3RkY5RzdGQUI",
+            "name": "Navin Sabharwal"
+          },
+          {
+            "id": "SEM3OERCQTlGNzk",
+            "name": "Amit Agrawal"
+          }
+        ],
+        "cited_by_count": 11,
+        "concept_links": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "confidence": 1.0,
+            "evidence": "information retrieval",
+            "label": "information retrieval",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "confidence": 1.0,
+            "evidence": "question answering",
+            "label": "question answering",
+            "method": "metadata_label"
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "confidence": 0.95,
+            "evidence": "question answering systems",
+            "label": "question answering systems",
+            "method": "title_exact_phrase"
+          }
+        ],
+        "doi": "10.1007/978-1-4842-6664-9",
+        "fulltext_pages": 0,
+        "graph_paths": [
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "contribution": 2.187077,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1289,
+                "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "question answering systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+              "confidence": 0.95,
+              "evidence": "question answering systems",
+              "label": "question answering systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          },
+          {
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.67127,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "institutions": [],
+        "key": "p_405b8ac21c4ea23ec716",
+        "paper_id": "p_405b8ac21c4ea23ec716",
+        "publication_date": "2021-01-01",
+        "rank": 10,
+        "score": 0.65875558,
+        "scores": {
+          "bm25": 5.428438,
+          "dense_cosine": 0.435392,
+          "graph": 3.858347,
+          "hybrid_rrf": 0.02250765
+        },
+        "title": "Hands-on Question Answering Systems with BERT",
+        "url": "https://doi.org/10.1007/978-1-4842-6664-9",
+        "year": 2021
+      }
+    ],
+    "scope": "Fixed local corpus; graph paths explain retrieval and do not prove factual claims."
+  },
+  "schema_version": 1,
+  "sources": [
+    {
+      "char_end": 3995,
+      "char_start": 3746,
+      "chunk_id": "c_cac579fce6d946592afc",
+      "citation_id": "S1",
+      "doi": "10.18653/v1/d18-1259",
+      "page": 8,
+      "paper_id": "p_cb25cd963f181df44ee3",
+      "score": 0.762895,
+      "source_file": "data/research/fulltext/D18-1259.pdf",
+      "source_sha256": "4ac04d526dfdf4a2549e4a7fcebe0c55a8ff0071b61ea53615e49c3a778f907c",
+      "source_type": "fulltext",
+      "text": "and supporting facts as references, to evaluate human performance. For each example, we choose the answer and supporting fact reference that maximize the F1 score to report the ﬁnal metrics to reduce the effect of ambiguity (Rajpurkar et al., 2016).",
+      "text_sha256": "40fe0f4e6bad02690eba8fc350e6af069de7e65dbcbce4f15f31cec4cee1c2ba",
+      "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+      "url": "https://doi.org/10.18653/v1/d18-1259",
+      "year": 2018
+    },
+    {
+      "char_end": 904,
+      "char_start": 0,
+      "chunk_id": "c_4138acb14591f8fd450c",
+      "citation_id": "S2",
+      "doi": "10.18653/v1/d18-1259",
+      "page": 1,
+      "paper_id": "p_cb25cd963f181df44ee3",
+      "score": 0.68634,
+      "source_file": "data/research/fulltext/D18-1259.pdf",
+      "source_sha256": "4ac04d526dfdf4a2549e4a7fcebe0c55a8ff0071b61ea53615e49c3a778f907c",
+      "source_type": "abstract",
+      "text": "Existing question answering (QA) datasets fail to train QA systems to perform complex reasoning and provide explanations for answers. We introduce HOTPOT QA, a new dataset with 113k Wikipedia-based question-answer pairs with four key features: (1) the questions require ﬁnding and reasoning over multiple supporting documents to answer; (2) the questions are diverse and not constrained to any pre-existing knowledge bases or knowledge schemas; (3) we provide sentence-level supporting facts required for reasoning, allowing QA systems to reason with strong supervision and explain the predictions; (4) we offer a new type of factoid comparison questions to test QA systems’ ability to extract relevant facts and perform necessary comparison. We show that H OTPOT QA is challenging for the latest QA systems, and the supporting facts enable models to improve performance and make explainable predictions.",
+      "text_sha256": "7b8c731afad754b8c783c6d642a725e0063127baf309bc4504d5cabe29e8f133",
+      "title": "HotpotQA: A Dataset for Diverse, Explainable Multi-hop Question Answering",
+      "url": "https://doi.org/10.18653/v1/d18-1259",
+      "year": 2018
+    },
+    {
+      "char_end": 1339,
+      "char_start": 816,
+      "chunk_id": "c_9e97d7157be6794be299",
+      "citation_id": "S3",
+      "doi": "10.1109/tpami.2017.2754246",
+      "page": null,
+      "paper_id": "p_4d5da221b173c7f39627",
+      "score": 0.521741,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "question answering dataset, which contains image-question-answer triplets, through additional image-question-answer-supporting fact tuples. Each supporting-fact is represented as a structural triplet, such as <monospace xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">&lt; Cat,CapableOf,ClimbingTrees&gt;</monospace> . We evaluate several baseline models on the FVQA dataset, and describe a novel model which is capable of reasoning about an image on the basis of supporting-facts.",
+      "text_sha256": "957d95bf0cab2fb4e99837311f1d43f32ca255e20f1de7203f0dca7a210bbfb2",
+      "title": "FVQA: Fact-Based Visual Question Answering",
+      "url": "https://doi.org/10.1109/tpami.2017.2754246",
+      "year": 2017
+    },
+    {
+      "char_end": 1015,
+      "char_start": 0,
+      "chunk_id": "c_7fd1606e3d458f5513d8",
+      "citation_id": "S4",
+      "doi": "10.1609/aaai.v32i1.12057",
+      "page": null,
+      "paper_id": "p_0953f8070a4636fa62e1",
+      "score": 0.454875,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "Knowledge graph (KG) is known to be helpful for the task of question answering (QA), since it provides well-structured relational information between entities, and allows one to further infer indirect facts. However, it is challenging to build QA systems which can learn to reason over knowledge graphs based on question-answer pairs alone. First, when people ask questions, their expressions are noisy (for example, typos in texts, or variations in pronunciations), which is non-trivial for the QA system to match those mentioned entities to the knowledge graph. Second, many questions require multi-hop logic reasoning over the knowledge graph to retrieve the answers. To address these challenges, we propose a novel and unified deep learning architecture, and an end-to-end variational learning algorithm which can handle noise in questions, and learn multi-hop reasoning simultaneously. Our method achieves state-of-the-art performance on a recent benchmark dataset in the literature. We also derive a series of",
+      "text_sha256": "800cc276376a27810c85b3865f232f912422bdd96bfd20baecef288c69ebf1b2",
+      "title": "Variational Reasoning for Question Answering With Knowledge Graph",
+      "url": "https://doi.org/10.1609/aaai.v32i1.12057",
+      "year": 2018
+    },
+    {
+      "char_end": 1196,
+      "char_start": 0,
+      "chunk_id": "c_55f6cd490e570ef05e81",
+      "citation_id": "S5",
+      "doi": "10.1109/tpami.2017.2754246",
+      "page": null,
+      "paper_id": "p_4d5da221b173c7f39627",
+      "score": 0.452531,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "Visual Question Answering (VQA) has attracted much attention in both computer vision and natural language processing communities, not least because it offers insight into the relationships between two important sources of information. Current datasets, and the models built upon them, have focused on questions which are answerable by direct analysis of the question and image alone. The set of such questions that require no external information to answer is interesting, but very limited. It excludes questions which require common sense, or basic factual knowledge to answer, for example. Here we introduce FVQA (Fact-based VQA), a VQA dataset which requires, and supports, much deeper reasoning. FVQA primarily contains questions that require external information to answer. We thus extend a conventional visual question answering dataset, which contains image-question-answer triplets, through additional image-question-answer-supporting fact tuples. Each supporting-fact is represented as a structural triplet, such as <monospace xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" xmlns:xlink=\"http://www.w3.org/1999/xlink\">&lt; Cat,CapableOf,ClimbingTrees&gt;</monospace> . We evaluate several",
+      "text_sha256": "2dd209acd943e2232eb43c79ffd498021b344469a6ff7dda7a287bd1c4ea59bc",
+      "title": "FVQA: Fact-Based Visual Question Answering",
+      "url": "https://doi.org/10.1109/tpami.2017.2754246",
+      "year": 2017
+    },
+    {
+      "char_end": 1323,
+      "char_start": 789,
+      "chunk_id": "c_faa01500f9eda8c0bf0a",
+      "citation_id": "S6",
+      "doi": "10.1609/aaai.v33i01.33018876",
+      "page": null,
+      "paper_id": "p_427e1d8429b25c6af3ce",
+      "score": 0.422176,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "We address this gap in this paper, and introduce KVQA – the first dataset for the task of (world) knowledge-aware VQA. KVQA consists of 183K question-answer pairs involving more than 18K named entities and 24K images. Questions in this dataset require multi-entity, multi-relation, and multi-hop reasoning over large Knowledge Graphs (KG) to arrive at an answer. To the best of our knowledge, KVQA is the largest dataset for exploring VQA over KG. Further, we also provide baseline performances using state-of-the-art methods on KVQA.",
+      "text_sha256": "d8a59f72b5a53847e4a836986b78377793ed97cbb76a48a7001e0770b3dac62c",
+      "title": "KVQA: Knowledge-Aware Visual Question Answering",
+      "url": "https://doi.org/10.1609/aaai.v33i01.33018876",
+      "year": 2019
+    },
+    {
+      "char_end": 1243,
+      "char_start": 831,
+      "chunk_id": "c_86cbcf81cb8b10e42878",
+      "citation_id": "S7",
+      "doi": "10.1109/pesgm46819.2021.9638018",
+      "page": null,
+      "paper_id": "p_1fea118e29b7ec92e1dd",
+      "score": 0.410376,
+      "source_file": "data/intent_cache/b989faa2fa105971e6d1392c1bb05b9f2d60babc782cc092d6d81b46f62747e9.json",
+      "source_sha256": "e76d12d0d8b4662f880203b650130ab5b4f2e3db00af8e62100ea597269bc070",
+      "source_type": "abstract",
+      "text": "via knowledge reasoning, and to complete the accurate knowledge search and analysis to provide users with an intuitive visualization. This method thoroughly combined knowledge graph and graph computing characteristics, realized high-speed multi-hop knowledge correlation reasoning analysis in tremendous knowledge. The proposed work can also provide a basis for the context-aware intelligent question and answer.",
+      "text_sha256": "dffb7229f092da4807215853376603fcbb63447abedf8e5a829cb315b2a4aafb",
+      "title": "An Intelligent Question Answering System based on Power Knowledge Graph",
+      "url": "https://doi.org/10.1109/pesgm46819.2021.9638018",
+      "year": 2021
+    },
+    {
+      "char_end": 1241,
+      "char_start": 808,
+      "chunk_id": "c_1f04c1a9bb99e5da9515",
+      "citation_id": "S8",
+      "doi": "10.1609/aaai.v32i1.12057",
+      "page": null,
+      "paper_id": "p_0953f8070a4636fa62e1",
+      "score": 0.394679,
+      "source_file": "data/intent_cache/bf7512f1754fd58f7792542ef96b14188bddcee13124474162ba844620b7c406.json",
+      "source_sha256": "a96f20c472fa5ea833443779389f82cc30cd67eeac99792bddfdedf45dc95641",
+      "source_type": "abstract",
+      "text": "which can handle noise in questions, and learn multi-hop reasoning simultaneously. Our method achieves state-of-the-art performance on a recent benchmark dataset in the literature. We also derive a series of new benchmark datasets, including questions for multi-hop reasoning, questions paraphrased by neural translation model, and questions in human voice. Our method yields very promising results on all these challenging datasets.",
+      "text_sha256": "81e89f14b7021a841c04c49bce961ee6f44ff2f5921791811d71277e1d025ee9",
+      "title": "Variational Reasoning for Question Answering With Knowledge Graph",
+      "url": "https://doi.org/10.1609/aaai.v32i1.12057",
+      "year": 2018
+    }
+  ]
+}

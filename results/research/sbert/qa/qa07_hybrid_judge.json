@@ -1,0 +1,51 @@
+{
+  "generation": {
+    "cache_key": "c7ef23726b83e599f0d65bdf6d0e67535a73ed383bf8d2fc4a624ef25e557411",
+    "latency_ms": 1.07,
+    "model": "deepseek-flash",
+    "replayed": true,
+    "usage": {
+      "completion_tokens": 301,
+      "prompt_cache_hit_tokens": 128,
+      "prompt_cache_miss_tokens": 2126,
+      "prompt_tokens": 2254,
+      "prompt_tokens_details": {
+        "cached_tokens": 128
+      },
+      "total_tokens": 2555
+    }
+  },
+  "judgement": {
+    "appropriate_abstention": false,
+    "claim_support": [
+      {
+        "index": 0,
+        "reason": "S2 directly states the study of term relatedness in the context of query expansion for ad hoc IR, matching the claim.",
+        "supported": true
+      },
+      {
+        "index": 1,
+        "reason": "S2 explicitly states that globally trained word2vec/GloVe embeddings underperform corpus and query-specific embeddings for retrieval tasks.",
+        "supported": true
+      },
+      {
+        "index": 2,
+        "reason": "S1 conclusion explicitly highlights the value of locally-training word embeddings in a query-specific manner, matching the claim.",
+        "supported": true
+      },
+      {
+        "index": 3,
+        "reason": "S1 conclusion states they demonstrated a simple and effective method for performing query expansion with word embeddings.",
+        "supported": true
+      },
+      {
+        "index": 4,
+        "reason": "S3 states Word2Vec's CBOW applied over the entire corpus is used to select semantically related terms, and methods either expand the query or integrate with a pseudo-feedback relevance model.",
+        "supported": true
+      }
+    ],
+    "completeness": 1,
+    "correctness": 2,
+    "reason": "All claims are supported by the cited passages in context. The answer correctly captures the high-level use of locally-trained embeddings for query expansion and the global-vs-local comparison. However, it does not describe the detailed mechanics of how locally-trained embeddings are constructed or how expansion terms are selected/scored, which the requested aspect 'query expansion terms' arguably calls for; the answer itself acknowledges this limitation. Thus correctness is good but completeness is partial."
+  }
+}

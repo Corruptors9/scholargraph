@@ -1,0 +1,87 @@
+{
+  "aggregates": {
+    "bm25": {
+      "mrr10": 0.5338450292397662,
+      "ndcg10": 0.30485742872156657,
+      "precision10": 0.2697368421052632,
+      "recall10": 0.11176041345416297,
+      "warm_ranking_latency_ms": 9.039342105263156
+    },
+    "dense": {
+      "mrr10": 0.536466165413534,
+      "ndcg10": 0.31836565483428503,
+      "precision10": 0.28815789473684217,
+      "recall10": 0.09306515981039162,
+      "warm_ranking_latency_ms": 8.479078947368421
+    },
+    "expansion": {
+      "mrr10": 0.5903665413533834,
+      "ndcg10": 0.36753775489552326,
+      "precision10": 0.32894736842105265,
+      "recall10": 0.1320675439579937,
+      "warm_ranking_latency_ms": 8.35763157894737
+    },
+    "graph": {
+      "mrr10": 0.5926691729323309,
+      "ndcg10": 0.36110554318490334,
+      "precision10": 0.32236842105263164,
+      "recall10": 0.13006627279680955,
+      "warm_ranking_latency_ms": 11.883026315789474
+    },
+    "graph_no_gate": {
+      "mrr10": 0.5955200501253133,
+      "ndcg10": 0.3593076523691303,
+      "precision10": 0.31842105263157894,
+      "recall10": 0.1294413129613234,
+      "warm_ranking_latency_ms": 11.219868421052633
+    },
+    "graph_no_rerank": {
+      "mrr10": 0.5903665413533834,
+      "ndcg10": 0.36753775489552326,
+      "precision10": 0.32894736842105265,
+      "recall10": 0.1320675439579937,
+      "warm_ranking_latency_ms": 11.765394736842106
+    },
+    "graph_onehop": {
+      "mrr10": 0.5926691729323309,
+      "ndcg10": 0.36110554318490334,
+      "precision10": 0.32236842105263164,
+      "recall10": 0.13006627279680955,
+      "warm_ranking_latency_ms": 11.465263157894736
+    },
+    "hybrid": {
+      "mrr10": 0.5903665413533834,
+      "ndcg10": 0.36753775489552326,
+      "precision10": 0.32894736842105265,
+      "recall10": 0.1320675439579937,
+      "warm_ranking_latency_ms": 7.921842105263155
+    }
+  },
+  "candidate_budget": 80,
+  "dataset": "CISI",
+  "evaluated_queries": 76,
+  "graph_vs_hybrid": {
+    "ci95": [
+      -0.01725369177097854,
+      0.0034385613385260706
+    ],
+    "losses": 20,
+    "mean_delta": -0.006432211710619872,
+    "queries": 76,
+    "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+    "ties": 48,
+    "wins": 8
+  },
+  "graph_weight": 0.15,
+  "inputs_sha256": {
+    "config": "685919d7764ff18b13e7818264650c9ce381a9c7f72b8be58c74d803ccc74e62",
+    "corpus": "87b47f1deab9b22498fccf055e2b0d8e3a11028a80f7c8d0f408ff53ab65a0f6",
+    "qrels": "ebd85e5ef72323ff07cb99b76459975e7c807c65486229f36ef7cd76fb9d8630",
+    "queries": "b8fd9c6167b6d26bcb559b4a7884886305f77715ed80cfedc86f149589435034"
+  },
+  "judgments": "Original upstream CISI relevance assessments; no LLM labels",
+  "papers": 1460,
+  "query_policy": "Verbatim W field; no intent filtering; never use X query-reference field",
+  "scope": "Independent external information-science benchmark; historical abstracts and terminology differ from the Acemap corpus. All queries with upstream qrels are evaluated with the same fixed settings. This is not an Acemap relevance gold standard.",
+  "source": "University of Glasgow IR test collections"
+}
