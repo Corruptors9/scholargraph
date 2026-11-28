@@ -1,0 +1,2098 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "independently encoding questions and passages for open domain dense retrieval"
+  },
+  "features": {
+    "bm25": [
+      24.387025265011193,
+      9.001953649286616,
+      19.819230933666038,
+      9.14430746463565,
+      20.430176445361454,
+      9.43087499105254,
+      8.489619335773625,
+      4.428271240717269,
+      24.330639553673436,
+      2.688383393065783,
+      2.605963754492613,
+      2.646532040778697,
+      15.44466590975705,
+      2.731579659296445,
+      13.351216894412099,
+      12.119776236842219,
+      0.0,
+      0.0,
+      12.066163841649034,
+      0.0,
+      11.190328542290528,
+      0.0,
+      11.16656078313449,
+      10.815522869091136,
+      2.7537025583474586,
+      10.167501521251298,
+      2.688383393065783,
+      9.92645989645795,
+      2.7537025583474586,
+      2.7761867273545775,
+      9.9098416239294,
+      9.904737017666159,
+      2.731579659296445,
+      0.0,
+      2.688383393065783,
+      9.032731398425767,
+      2.6672935591478595,
+      8.97418752412272,
+      2.5861424626689016,
+      0.0,
+      8.960861623115747,
+      8.734793294996448,
+      2.7990410885498522,
+      8.592547284500224,
+      2.731579659296445,
+      8.54230543666053,
+      0.0,
+      0.0,
+      8.467521029209532,
+      8.428648065242172,
+      0.0,
+      8.321544618988497,
+      0.0,
+      8.298416736737554,
+      8.196475434950809,
+      0.0,
+      7.84453561810846,
+      2.6260912306037962,
+      2.6672935591478595,
+      7.677698558725188,
+      7.620959976957417,
+      0.0,
+      0.0,
+      7.512663251002323,
+      3.3930615304722256,
+      7.422495915911023,
+      7.2717585689502515,
+      2.688383393065783,
+      0.0,
+      7.197662033625411,
+      0.0,
+      7.176474899537784,
+      0.0,
+      7.169860411915467,
+      7.0549907476792155,
+      0.0,
+      2.7761867273545775,
+      7.03349357625196,
+      6.9325726930578,
+      0.0
+    ],
+    "budget": 80,
+    "ce": [
+      2.83984375,
+      -4.953125,
+      -0.98193359375,
+      -6.30078125,
+      0.1602783203125,
+      -4.046875,
+      -5.41015625,
+      -5.21484375,
+      2.748046875,
+      -6.4921875,
+      -6.88671875,
+      -6.5625,
+      -1.4140625,
+      -5.85546875,
+      -1.533203125,
+      -3.197265625,
+      -10.953125,
+      -7.8515625,
+      -3.123046875,
+      -8.9140625,
+      -3.140625,
+      -8.1875,
+      -4.25390625,
+      -2.560546875,
+      -5.98828125,
+      -3.25,
+      -6.3984375,
+      -2.1640625,
+      -6.42578125,
+      -6.546875,
+      -3.66015625,
+      -2.462890625,
+      -7.609375,
+      -8.515625,
+      -4.52734375,
+      -3.212890625,
+      -7.2421875,
+      -3.314453125,
+      -7.79296875,
+      -9.890625,
+      -1.8359375,
+      -5.88671875,
+      -3.123046875,
+      -3.044921875,
+      -7.28515625,
+      -3.787109375,
+      -7.59375,
+      -8.171875,
+      -3.232421875,
+      -2.021484375,
+      -8.3671875,
+      -5.75390625,
+      -7.96875,
+      -2.025390625,
+      -4.0625,
+      -8.5,
+      -6.37109375,
+      -7.84765625,
+      -6.87109375,
+      -4.6796875,
+      -5.25390625,
+      -11.0078125,
+      -7.37109375,
+      -4.875,
+      -7.2578125,
+      -3.853515625,
+      -5.40234375,
+      -7.10546875,
+      -9.515625,
+      -7.40234375,
+      -8.5625,
+      -7.0078125,
+      -9.078125,
+      -5.48046875,
+      -3.828125,
+      -4.78125,
+      -5.078125,
+      -7.3828125,
+      -4.9375,
+      -9.9296875
+    ],
+    "dense": [
+      0.015384615384615385,
+      0.01639344262295082,
+      0.011494252873563218,
+      0.01282051282051282,
+      0.0078125,
+      0.007462686567164179,
+      0.008620689655172414,
+      0.011627906976744186,
+      0.0,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.015625,
+      0.0,
+      0.015151515151515152,
+      0.0,
+      0.0,
+      0.014925373134328358,
+      0.014705882352941176,
+      0.0,
+      0.014492753623188406,
+      0.0,
+      0.014285714285714285,
+      0.0,
+      0.0,
+      0.014084507042253521,
+      0.0,
+      0.013888888888888888,
+      0.0,
+      0.0136986301369863,
+      0.013513513513513514,
+      0.0,
+      0.0,
+      0.013333333333333334,
+      0.013157894736842105,
+      0.012987012987012988,
+      0.0,
+      0.012658227848101266,
+      0.0,
+      0.0125,
+      0.012345679012345678,
+      0.0,
+      0.0,
+      0.012195121951219513,
+      0.0,
+      0.012048192771084338,
+      0.0,
+      0.011904761904761904,
+      0.011764705882352941,
+      0.0,
+      0.0,
+      0.011363636363636364,
+      0.0,
+      0.011235955056179775,
+      0.0,
+      0.0,
+      0.011111111111111112,
+      0.0,
+      0.01098901098901099,
+      0.010869565217391304,
+      0.0,
+      0.0,
+      0.010752688172043012,
+      0.010638297872340425,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.0,
+      0.010416666666666666,
+      0.010309278350515464,
+      0.0,
+      0.01020408163265306,
+      0.0,
+      0.010101010101010102,
+      0.0,
+      0.0,
+      0.01,
+      0.009900990099009901,
+      0.0,
+      0.0,
+      0.00980392156862745
+    ],
+    "dense_cosine": [
+      0.6364521384239197,
+      0.6664698719978333,
+      0.5593669414520264,
+      0.5790809988975525,
+      0.4846118688583374,
+      0.47451868653297424,
+      0.49276289343833923,
+      0.564231812953949,
+      0.28715062141418457,
+      0.6543514728546143,
+      0.6518197059631348,
+      0.6411957740783691,
+      0.3336995840072632,
+      0.6298470497131348,
+      0.36660653352737427,
+      0.2549496293067932,
+      0.6288025379180908,
+      0.628538966178894,
+      0.4574446678161621,
+      0.617631196975708,
+      0.4054446816444397,
+      0.6003389358520508,
+      0.332322359085083,
+      0.4190487861633301,
+      0.5997120141983032,
+      0.35224470496177673,
+      0.5988970994949341,
+      0.3103322386741638,
+      0.5975687503814697,
+      0.5949770212173462,
+      0.27338743209838867,
+      0.3344401717185974,
+      0.5936145186424255,
+      0.5870625972747803,
+      0.579117476940155,
+      0.33014461398124695,
+      0.5786579847335815,
+      0.3875916600227356,
+      0.5768149495124817,
+      0.5752068161964417,
+      0.4418228566646576,
+      0.33046597242355347,
+      0.5733262896537781,
+      0.4032517671585083,
+      0.5701439380645752,
+      0.4411579668521881,
+      0.5695892572402954,
+      0.5665416717529297,
+      0.3523426055908203,
+      0.4429178237915039,
+      0.5583521723747253,
+      0.2654867470264435,
+      0.5576467514038086,
+      0.23719295859336853,
+      0.3407730758190155,
+      0.5563972592353821,
+      0.2954739034175873,
+      0.5551919937133789,
+      0.5501836538314819,
+      0.2798846960067749,
+      0.4633789360523224,
+      0.5494617223739624,
+      0.5451275110244751,
+      0.38024744391441345,
+      0.5401409268379211,
+      0.23379383981227875,
+      0.21040919423103333,
+      0.5309446454048157,
+      0.5307632088661194,
+      0.2938520312309265,
+      0.5298386216163635,
+      0.4451712369918823,
+      0.5282755494117737,
+      0.28167518973350525,
+      0.2738766074180603,
+      0.5261790752410889,
+      0.5245629549026489,
+      0.296625554561615,
+      0.31769001483917236,
+      0.521247923374176
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.6321090844764181,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.7729042768478394
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1955217953816959,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.8329397439956665
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.49963559023443005,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6187338829040527
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1955217953816959,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.658161997795105
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5216968336254773,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.4692237377166748
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1982272386421394,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.4490373730659485
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.23500346876975917,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.48552578687667847
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.09503925884824327,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.628463625907898
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.6321090844764181,
+        "matched_facets": [
+          "dual_encoder"
+        ],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.07430124282836914
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.8087029457092285
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.8036394119262695
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.7823915481567383
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3937490340238353,
+        "matched_facets": [
+          "dual_encoder"
+        ],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.16739916801452637
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.7596940994262695
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.37562568395740015,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.23321306705474854
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3381914485636553,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.009899258613586426
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "contribution": 0.6218489587306976,
+            "edges": [],
+            "hops": 0,
+            "label": "semantic search engines",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+              "confidence": 0.95,
+              "evidence": "semantic search engines",
+              "label": "semantic search engines",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.6545778512954712
+          }
+        ],
+        "graph_support": 0.3109244793653488,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.7576050758361816
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "contribution": 0.5760285091400147,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+                "source_row": 132781,
+                "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "semantic search",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+              "confidence": 1.0,
+              "evidence": "semantic search",
+              "label": "semantic search",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.5760285091400147
+          }
+        ],
+        "graph_support": 0.28801425457000734,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.7570779323577881
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3569659370524706,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.4148893356323242
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "contribution": 0.5760285091400147,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+                "source_row": 132781,
+                "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "semantic search",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+              "confidence": 1.0,
+              "evidence": "semantic search",
+              "label": "semantic search",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.5760285091400147
+          }
+        ],
+        "graph_support": 0.28801425457000734,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.735262393951416
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2612755397818472,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.3108893632888794
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.7006778717041016
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3381914485636553,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.16464471817016602
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "contribution": 0.5760285091400147,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+                "source_row": 132781,
+                "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "semantic search",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+              "confidence": 1.0,
+              "evidence": "semantic search",
+              "label": "semantic search",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.5760285091400147
+          }
+        ],
+        "graph_support": 0.28801425457000734,
+        "lexical_coverage": 0.3381914485636553,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.33809757232666016
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6994240283966064
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.29056105422993916,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.20448940992355347
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6977941989898682
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.272437704163504,
+        "matched_facets": [
+          "dual_encoder"
+        ],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.12066447734832764
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6951375007629395
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6899540424346924
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3569659370524706,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.046774864196777344
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.272437704163504,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.16888034343719482
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6872290372848511
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6741251945495605
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6582349538803101
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3228184565609577,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.1602892279624939
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6573159694671631
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3629581352151461,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.2751833200454712
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6536298990249634
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "contribution": 0.5760285091400147,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+                "source_row": 132781,
+                "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "semantic search",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+              "confidence": 1.0,
+              "evidence": "semantic search",
+              "label": "semantic search",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.5760285091400147
+          }
+        ],
+        "graph_support": 0.28801425457000734,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6504136323928833
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1955217953816959,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.3836457133293152
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3014083515922907,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.16093194484710693
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6466525793075562
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1955217953816959,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.3065035343170166
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6402878761291504
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.29056105422993916,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.3823159337043762
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6391785144805908
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6330833435058594
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1955217953816959,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.20468521118164062
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1955217953816959,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.3858356475830078
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6167043447494507
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2751431474239475,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.030973494052886963
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6152935028076172
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1955217953816959,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3381914485636553,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.181546151638031
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6127945184707642
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.23500346876975917,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.09094780683517456
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6103839874267578
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.6003673076629639
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2751431474239475,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.059769392013549805
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16623628093360393,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.4267578721046448
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "contribution": 0.5760285091400147,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+                "source_row": 132781,
+                "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "semantic search",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+              "confidence": 1.0,
+              "evidence": "semantic search",
+              "label": "semantic search",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.5760285091400147
+          }
+        ],
+        "graph_support": 0.28801425457000734,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.5989234447479248
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "contribution": 0.5760285091400147,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+                "source_row": 132781,
+                "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "semantic search",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+              "confidence": 1.0,
+              "evidence": "semantic search",
+              "label": "semantic search",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.5760285091400147
+          }
+        ],
+        "graph_support": 0.28801425457000734,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.5902550220489502
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2751431474239475,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.2604948878288269
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07691590878180814,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.5802818536758423
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2751431474239475,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.23836005045258288,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.5618892908096313
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.5615264177322388
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2751431474239475,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.08770406246185303
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.559677243232727
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1719551676300514,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.39034247398376465
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.5565510988235474
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1719551676300514,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.0633503794670105
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.23500346876975917,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.047753214836120605
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "contribution": 0.5760285091400147,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+                "source_row": 132781,
+                "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "semantic search",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+              "confidence": 1.0,
+              "evidence": "semantic search",
+              "label": "semantic search",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.5760285091400147
+          }
+        ],
+        "graph_support": 0.28801425457000734,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.5523581504821777
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0630483011397078,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.5491259098052979
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.23836005045258288,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.09325110912322998
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "contribution": 0.5760285091400147,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+                "source_row": 132781,
+                "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "semantic search",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+              "confidence": 1.0,
+              "evidence": "semantic search",
+              "label": "semantic search",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.5760285091400147
+          }
+        ],
+        "graph_support": 0.28801425457000734,
+        "lexical_coverage": 0.3046951064945226,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.13538002967834473
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "contribution": 0.5760285091400147,
+            "edges": [
+              {
+                "relation": "relatedEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+                "source_row": 132781,
+                "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "semantic search",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+              "confidence": 1.0,
+              "evidence": "semantic search",
+              "label": "semantic search",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.5760285091400147
+          }
+        ],
+        "graph_support": 0.28801425457000734,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "dual_encoder"
+        ],
+        "semantic_gate": 0.542495846748352
+      }
+    ],
+    "eligible": 799,
+    "graph": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "p_adf19ba7d41b309db417",
+      "p_ad706276c6b4f462e9b4",
+      "p_918a8b83291218dcabfb",
+      "p_c06f4238b1f5cce7f5c5",
+      "p_2e6e4edc3cba204af483",
+      "p_9e8028cfd9efe4cc992b",
+      "p_cdeb2c17feae6188f06d",
+      "p_1c6efa026cc7685ce164",
+      "p_dbd09f3dd736351cfe93",
+      "p_dd448424c6b754fbc8d2",
+      "p_e2b7fc4ae5643897ce5c",
+      "p_e88b24031143db1b2a96",
+      "p_2048da92e7414b5553f3",
+      "p_4a557b054380bf368c1a",
+      "p_e6e733f8fa42c135e8f4",
+      "p_04fef7e676fb96fc3109",
+      "p_f74d0764bcfda86da616",
+      "p_50e56e9886bff0e29b18",
+      "p_ba565863f44647a02e17",
+      "p_a35bfe8b07c27c561ef6",
+      "p_bba50970969d2fd011c7",
+      "p_53fe2664365f411218c0",
+      "p_aa1294307750000b6e7e",
+      "p_2863ba159488c1dc2e78",
+      "p_56a6a9c3af162a4bb1bb",
+      "p_57fc97ac2a6a7d7c9844",
+      "p_6928a006c74180712199",
+      "p_2aa6386b786b8343064c",
+      "p_dd9be1ed102f23869929",
+      "p_1457827ef63897b228ab",
+      "p_1ce069ed3a8dc64b20db",
+      "p_e15498172fa1452a727b",
+      "p_ec5b9415729eb21c0239",
+      "p_4f11e04a9e1b4972d04c",
+      "p_7e355591033f2f44e9e5",
+      "p_ca010c07152ca30e7173",
+      "p_53deffc9047e2eca4fa0",
+      "p_addcfb5bf1fbe2091c6e",
+      "p_eaa6d63d6d21c217f78f",
+      "p_1acf9bffc4254b872a2d",
+      "p_86c9fc71ab947193d03d",
+      "p_38515d8112fb052b7f34",
+      "p_a78f89fc6faf2952a090",
+      "p_55258e928045ae31700c",
+      "p_e1346bd9737622de17a1",
+      "p_34fd62de040e3b182cde",
+      "p_885a1922153613b2d457",
+      "p_d727db6b37acede6013c",
+      "p_6e09808bad485b729009",
+      "p_c5aeffee47d8ad2c8287",
+      "p_22936e761bf575ac5d89",
+      "p_3d412490fab13c583237",
+      "p_1b76f362af3655d6b9ed",
+      "p_a4b7b3070154df2b8bec",
+      "p_7fda2324103d4cc598f3",
+      "p_8cb9cc5f8d40f7429d5d",
+      "p_79863766a35410d48b7c",
+      "p_d5da2fb2f60f1e397e36",
+      "p_321c015e538f8d225e92",
+      "p_ea460afee4ff2e93467c",
+      "p_6b00f17feed85920cd03",
+      "p_76e34b29c976dcc69e53",
+      "p_8a2364f24bfca7db976e",
+      "p_a78ba61bb2d53d207712",
+      "p_0d0991c600dfaa6c9152",
+      "p_55dbd4a8207e9972856c",
+      "p_4429c95f28f8ce0799af",
+      "p_943966a9de92268212bc",
+      "p_4265866e5376665e393c",
+      "p_862cee3cb5a70c92cd69",
+      "p_0df8ac08e3af375e7ecb",
+      "p_ff8ab2b21ea26c38c43f",
+      "p_1ae059dcf68780472145",
+      "p_f489ab6fc91e43046b7f",
+      "p_17426f8db21df0a327d8",
+      "p_7e605e9c6df301933fd7",
+      "p_34d7b419d1480d1eb99b",
+      "p_8d2c7803875b5282b14c",
+      "p_0dfa333c46e5bf625aa7",
+      "p_a9eeff8126c06f29a431"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "independently encoding questions and passages for open domain dense retrieval",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "independently encoding questions and passages for open domain dense retrieval",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "independently encoding questions and passages for open domain dense retrieval",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.01639344262295082,
+      0.012658227848101266,
+      0.015625,
+      0.012987012987012988,
+      0.015873015873015872,
+      0.013157894736842105,
+      0.011764705882352941,
+      0.007462686567164179,
+      0.016129032258064516,
+      0.0,
+      0.0,
+      0.0,
+      0.015384615384615385,
+      0.0,
+      0.015151515151515152,
+      0.014925373134328358,
+      0.0,
+      0.0,
+      0.014705882352941176,
+      0.0,
+      0.014492753623188406,
+      0.0,
+      0.014285714285714285,
+      0.014084507042253521,
+      0.0,
+      0.013888888888888888,
+      0.0,
+      0.0136986301369863,
+      0.0,
+      0.0,
+      0.013513513513513514,
+      0.013333333333333334,
+      0.0,
+      0.0,
+      0.0,
+      0.01282051282051282,
+      0.0,
+      0.0125,
+      0.0,
+      0.0,
+      0.012345679012345678,
+      0.012195121951219513,
+      0.0,
+      0.012048192771084338,
+      0.0,
+      0.011904761904761904,
+      0.0,
+      0.0,
+      0.011627906976744186,
+      0.011494252873563218,
+      0.0,
+      0.011363636363636364,
+      0.0,
+      0.011235955056179775,
+      0.011111111111111112,
+      0.0,
+      0.01098901098901099,
+      0.0,
+      0.0,
+      0.010869565217391304,
+      0.010752688172043012,
+      0.0,
+      0.0,
+      0.010638297872340425,
+      0.0,
+      0.010526315789473684,
+      0.010416666666666666,
+      0.0,
+      0.0,
+      0.010309278350515464,
+      0.0,
+      0.01020408163265306,
+      0.0,
+      0.010101010101010102,
+      0.01,
+      0.0,
+      0.0,
+      0.009900990099009901,
+      0.00980392156862745,
+      0.0
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "edges": [],
+        "hops": 0,
+        "label": "content-based retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.6554210782051086
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+        "edges": [],
+        "hops": 0,
+        "label": "semantic search engines",
+        "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.6545778512954712
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_retrieval",
+        "edges": [
+          {
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 124748,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_based_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content based retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.5767705488204956
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search",
+            "source_row": 132781,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "semantic search",
+        "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.5760285091400147
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/semantic_search_engine",
+            "source_row": 134206,
+            "target": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "semantic search engine",
+        "seed": "https://cso.kmi.open.ac.uk/topics/semantic_search_engines",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.5760285091400147
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/3d_model_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38569,
+            "target": "https://cso.kmi.open.ac.uk/topics/3d_model_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "3d model retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/3d_object_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38570,
+            "target": "https://cso.kmi.open.ac.uk/topics/3d_object_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "3d object retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_filtering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38560,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_filtering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based filtering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38565,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based image retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrieval_%28cbir%29",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38564,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrieval_%28cbir%29",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based image retrieval (cbir)",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrievals",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38552,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_image_retrievals",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based image retrievals",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_video_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38573,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_video_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based video retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_filtering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38559,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_based_filtering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content based filtering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_image_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38566,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_based_image_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content based image retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_image_retrieval_%28cbir%29",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 135275,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_based_image_retrieval_%28cbir%29",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content based image retrieval (cbir)",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_providers",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38553,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_providers",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content providers",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/fourier_descriptor",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38558,
+            "target": "https://cso.kmi.open.ac.uk/topics/fourier_descriptor",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "fourier descriptor",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/fourier_descriptors",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38557,
+            "target": "https://cso.kmi.open.ac.uk/topics/fourier_descriptors",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "fourier descriptors",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/image_collections",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38567,
+            "target": "https://cso.kmi.open.ac.uk/topics/image_collections",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "image collections",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/image_descriptors",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38568,
+            "target": "https://cso.kmi.open.ac.uk/topics/image_descriptors",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "image descriptors",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/image_indexing",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+            "source_row": 38555,
+            "target": "https://cso.kmi.open.ac.uk/topics/image_indexing",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "image indexing",
+        "seed": "https://cso.kmi.open.ac.uk/topics/content-based_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.380144225358963
+      }
+    ],
+    "query": "independently encoding questions and passages for open domain dense retrieval"
+  },
+  "features_sha256": "954f5112d7d3f53bf5fa4f5f6193046e87a77bcbca4a0bfce63014bd27e966b2"
+}

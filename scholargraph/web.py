@@ -52,13 +52,17 @@ def make_handler(retriever, port):
                 load_env(root / ".env")
                 return self.send({"stats": {k: manifest[k] for k in ("papers", "papers_with_abstract", "papers_with_fulltext", "chunks", "concepts", "alignment_edges")},
                                   "encoder": retriever.backend, "llm_configured": bool(os.getenv("LLM_API_KEY") or os.getenv("DEEPSEEK_API_KEY") or os.getenv("OPENAI_API_KEY")),
-                                  "llm_model": os.getenv("LLM_MODEL", "deepseek-flash"), "candidate_budget": retriever.cfg["candidate_budget"]})
+                                  "llm_model": os.getenv("LLM_MODEL", "deepseek-flash"), "candidate_budget": retriever.cfg["candidate_budget"],
+                                  "default_search_method": "optimized" if retriever.backend == "sbert" and (root / "search_profile.json").exists() else "graph"})
             if path == "/api/experiments":
                 summary = root / "results/research" / retriever.backend / "summary.json"
                 result = read_json(summary) if summary.exists() else {"pending": True}
                 external = root / "results/benchmarks/cisi/summary.json"
                 if external.exists():
                     result["external_benchmark"] = read_json(external)
+                result["optimization"] = {name: read_json(root / "results/optimization" / name / "summary.json")
+                                          for name in ("dev", "regression", "confirmation", "cisi")
+                                          if (root / "results/optimization" / name / "summary.json").exists()}
                 return self.send(result)
             if path == "/api/examples":
                 cases = read_json(root / "data/research/qa_queries.json")
@@ -87,7 +91,8 @@ def make_handler(retriever, port):
                 path = urlsplit(self.path).path
                 with lock:
                     if path == "/api/search":
-                        result = retriever.search(body["query"], method=body.get("method", "graph"), top_k=10)
+                        default = "optimized" if retriever.backend == "sbert" and (root / "search_profile.json").exists() else "graph"
+                        result = retriever.search(body["query"], method=body.get("method", default), top_k=10)
                         result["evidence"] = retriever.evidence(result)
                         if body.get("compare"):
                             baseline = retriever.search(body["query"], method="hybrid", top_k=10)

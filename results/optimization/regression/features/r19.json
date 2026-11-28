@@ -1,0 +1,2894 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "biomedical research question answering datasets"
+  },
+  "features": {
+    "bm25": [
+      10.07802564445864,
+      13.633665285531977,
+      9.447376569821845,
+      12.550186815766422,
+      12.79431161126502,
+      14.2983514888882,
+      7.573064167340569,
+      10.120629784768061,
+      7.647443134780885,
+      7.431803735703723,
+      7.925158549387699,
+      8.868985057482847,
+      7.647443134780885,
+      7.293187075093817,
+      7.896874269630294,
+      6.152652627310328,
+      6.260185856059904,
+      7.58481527352914,
+      7.077193065231768,
+      7.519003079398549,
+      6.595281503203051,
+      6.65097284166537,
+      7.052432602730563,
+      7.467538914497506,
+      7.098664953238683,
+      6.7086744140272785,
+      7.256303461462203,
+      7.086608229090865,
+      7.18235829878194,
+      7.023259922538257,
+      6.258232707007814,
+      6.565871823316364,
+      5.341909970877623,
+      5.258097524795048,
+      9.775182094844965,
+      9.594199359416967,
+      0.0,
+      9.388137334016953,
+      5.341909970877623,
+      8.85887321090006,
+      5.217169863130856,
+      8.652538733256641,
+      8.507973757119233,
+      8.47425201771355,
+      5.338929559209228,
+      8.46291574966458,
+      5.510624050045058,
+      0.0,
+      8.215298667918141,
+      4.939786716948904,
+      7.989542929653869,
+      7.949803525662624,
+      7.926989267847999,
+      7.8033509930336535,
+      7.652257753779539,
+      2.8243291292457453,
+      2.472599297800721,
+      0.0,
+      0.0,
+      4.869122072704835,
+      4.486156117656966,
+      0.0,
+      5.082603641282779,
+      7.418823197298449,
+      7.41359990792064,
+      5.262560601112829,
+      4.9967122326342235,
+      7.218034999551083,
+      5.159015353153853,
+      7.205559506751446,
+      1.9287658567896728,
+      2.550602083308735,
+      5.467470147747567,
+      7.029467935034525,
+      4.398367616890773,
+      6.996170228741692,
+      0.0,
+      6.9902698043629465,
+      5.428437584760768,
+      6.944872513597192
+    ],
+    "budget": 80,
+    "ce": [
+      -1.6767578125,
+      3.1953125,
+      0.2156982421875,
+      1.681640625,
+      2.95703125,
+      7.2109375,
+      0.1044921875,
+      -2.291015625,
+      -4.40234375,
+      -1.1552734375,
+      -0.00975799560546875,
+      -2.646484375,
+      -4.875,
+      -2.16015625,
+      -2.6796875,
+      -3.416015625,
+      -0.40625,
+      -2.04296875,
+      -3.861328125,
+      -0.444580078125,
+      -1.044921875,
+      -2.603515625,
+      -0.98974609375,
+      -2.455078125,
+      -3.90234375,
+      -3.794921875,
+      -0.61767578125,
+      1.5048828125,
+      -4.18359375,
+      -2.376953125,
+      -2.564453125,
+      -0.6318359375,
+      -3.408203125,
+      -3.1484375,
+      -3.767578125,
+      -0.99267578125,
+      -5.9375,
+      -1.81640625,
+      -1.736328125,
+      -1.4169921875,
+      -4.28125,
+      -3.107421875,
+      -3.103515625,
+      -2.396484375,
+      -2.685546875,
+      -2.205078125,
+      -3.19921875,
+      -8.1875,
+      -1.568359375,
+      0.4736328125,
+      -2.5625,
+      -1.5810546875,
+      -2.59765625,
+      -2.271484375,
+      -2.31640625,
+      -5.65234375,
+      -5.1484375,
+      -9.5390625,
+      -8.4609375,
+      -2.072265625,
+      -2.962890625,
+      -7.40234375,
+      -0.9814453125,
+      -3.0390625,
+      -3.494140625,
+      -3.5234375,
+      -2.20703125,
+      -2.716796875,
+      -2.818359375,
+      -5.3125,
+      -6.09375,
+      -4.3046875,
+      -4.765625,
+      -5.63671875,
+      -4.22265625,
+      -2.6953125,
+      -6.71875,
+      -3.783203125,
+      -3.19140625,
+      -1.3193359375
+    ],
+    "dense": [
+      0.015625,
+      0.014492753623188406,
+      0.016129032258064516,
+      0.014285714285714285,
+      0.013513513513513514,
+      0.0125,
+      0.01639344262295082,
+      0.012195121951219513,
+      0.015873015873015872,
+      0.015384615384615385,
+      0.012345679012345678,
+      0.010526315789473684,
+      0.012048192771084338,
+      0.011904761904761904,
+      0.009259259259259259,
+      0.0136986301369863,
+      0.012658227848101266,
+      0.008547008547008548,
+      0.01,
+      0.008620689655172414,
+      0.010638297872340425,
+      0.01020408163265306,
+      0.00909090909090909,
+      0.007407407407407408,
+      0.00819672131147541,
+      0.009345794392523364,
+      0.007518796992481203,
+      0.008,
+      0.007633587786259542,
+      0.0078125,
+      0.009708737864077669,
+      0.008333333333333333,
+      0.015151515151515152,
+      0.014925373134328358,
+      0.0,
+      0.0,
+      0.014705882352941176,
+      0.0,
+      0.014084507042253521,
+      0.0,
+      0.013888888888888888,
+      0.0,
+      0.0,
+      0.0,
+      0.013333333333333334,
+      0.0,
+      0.013157894736842105,
+      0.012987012987012988,
+      0.0,
+      0.01282051282051282,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.011764705882352941,
+      0.011627906976744186,
+      0.011494252873563218,
+      0.011363636363636364,
+      0.011235955056179775,
+      0.011111111111111112,
+      0.01098901098901099,
+      0.010869565217391304,
+      0.0,
+      0.0,
+      0.010752688172043012,
+      0.010416666666666666,
+      0.0,
+      0.010309278350515464,
+      0.0,
+      0.010101010101010102,
+      0.009900990099009901,
+      0.00980392156862745,
+      0.0,
+      0.009615384615384616,
+      0.0,
+      0.009523809523809525,
+      0.0,
+      0.009433962264150943,
+      0.0
+    ],
+    "dense_cosine": [
+      0.5728663802146912,
+      0.5477898120880127,
+      0.6074643731117249,
+      0.5402822494506836,
+      0.533165693283081,
+      0.5081634521484375,
+      0.6599217653274536,
+      0.49674367904663086,
+      0.5965166687965393,
+      0.5700290203094482,
+      0.502903163433075,
+      0.4673899710178375,
+      0.4964096248149872,
+      0.4917299747467041,
+      0.42337989807128906,
+      0.5370301604270935,
+      0.5147826075553894,
+      0.41398099064826965,
+      0.44357290863990784,
+      0.414191871881485,
+      0.4678958058357239,
+      0.44558393955230713,
+      0.42082148790359497,
+      0.4000203609466553,
+      0.4091666340827942,
+      0.4247383773326874,
+      0.4020463526248932,
+      0.4082038402557373,
+      0.4035065174102783,
+      0.4051769971847534,
+      0.43686893582344055,
+      0.41186386346817017,
+      0.5698152780532837,
+      0.5541967153549194,
+      0.32137399911880493,
+      0.3861599564552307,
+      0.5519552826881409,
+      0.3725290298461914,
+      0.5381633639335632,
+      0.34510883688926697,
+      0.537357747554779,
+      0.345531702041626,
+      0.3807273507118225,
+      0.3330844044685364,
+      0.532520055770874,
+      0.3755623698234558,
+      0.529569149017334,
+      0.52553391456604,
+      0.3086424171924591,
+      0.5203207731246948,
+      0.3004821538925171,
+      0.3578597903251648,
+      0.31010323762893677,
+      0.34837979078292847,
+      0.27450889348983765,
+      0.490780234336853,
+      0.48853781819343567,
+      0.48680588603019714,
+      0.48008468747138977,
+      0.4756377339363098,
+      0.4752105474472046,
+      0.4743114411830902,
+      0.4694526195526123,
+      0.3782285153865814,
+      0.3685966432094574,
+      0.46791017055511475,
+      0.4565795361995697,
+      0.3503304719924927,
+      0.4502033293247223,
+      0.3227537274360657,
+      0.4444786310195923,
+      0.4433162212371826,
+      0.4401066303253174,
+      0.32946860790252686,
+      0.43608102202415466,
+      0.2818318009376526,
+      0.42793476581573486,
+      0.3381354808807373,
+      0.4263845384120941,
+      0.3484525680541992
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.5095095192067562,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.6457327604293823
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.8420849670200455,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5955796241760254
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.7149287462234497
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6623326219973598,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5805644989013672
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.8202476549773142,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5663313865661621
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.8202476549773142,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.516326904296875
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.8198435306549072
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 0.85,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.6623326219973598,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4934873580932617
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3674938891742884,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.6930333375930786
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.6400580406188965
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5058063268661499
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.525408922154243,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.43477994203567505
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3674938891742884,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.49281924962997437
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4834599494934082
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3467597961425781
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.574060320854187
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5295652151107788
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3279619812965393
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.525408922154243,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3871458172798157
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.32838374376296997
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.43579161167144775
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.39116787910461426
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.34164297580718994
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.30004072189331055
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3183332681655884
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.34947675466537476
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3040927052497864
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3164076805114746
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.30701303482055664
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.31035399436950684
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3737378716468811
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.32372772693634033
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.6396305561065674
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 0.95,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.6083934307098389
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.14274799823760986
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2723199129104614
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.6039105653762817
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2450580596923828
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5763267278671265
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.19021767377853394
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5747154951095581
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.19106340408325195
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.261454701423645
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.16616880893707275
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5472462341969742,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.565040111541748
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2511247396469116
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.559138298034668
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5510678291320801
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.11728483438491821
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5406415462493896
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.10096430778503418
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2157195806503296
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.12020647525787354
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.19675958156585693
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.04901778697967529
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3376673780026403,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.48156046867370605
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3376673780026403,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.47707563638687134
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4736117720603943
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.46016937494277954
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.45127546787261963
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4504210948944092
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4486228823661804
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4389052391052246
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.25645703077316284
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6325061108257116,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2371932864189148
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4358203411102295
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 0.85,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4131590723991394
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.20066094398498535
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4004066586494446
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.14550745487213135
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1579150329799545,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.38895726203918457
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                "source_row": 1292,
+                "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "question classification",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+              "confidence": 0.95,
+              "evidence": "question classification",
+              "label": "question classification",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.1420156300324679,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.38663244247436523
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.38021326065063477
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1589372158050537
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.525408922154243,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3721620440483093
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.06366360187530518
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3558695316314697
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4527537658030259,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1762709617614746
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2948387328230714,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.35276907682418823
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.47459107784575716,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.19690513610839844
+      }
+    ],
+    "eligible": 799,
+    "graph": [
+      0.48736987436590423,
+      0.5485541361790525,
+      0.583562773507373,
+      0.4825456528486465,
+      0.5154316891685538,
+      0.46992141837404144,
+      0.5955153882640825,
+      0.3486445569082317,
+      0.0,
+      0.52244933129674,
+      0.41286595975164847,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.4169841464595067,
+      0.39044607066991177,
+      0.0,
+      0.0,
+      0.0,
+      0.3165489524805328,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2298312246960227,
+      0.0,
+      0.0,
+      0.2714745502291072,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3720819417107222,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.41225017278189163,
+      0.0,
+      0.0,
+      0.35002180732853283,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2916113398749286,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.25892728980359003,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.22838953220709832,
+      0.0
+    ],
+    "ids": [
+      "p_01d02f57c7f5ffff3fa1",
+      "p_6b704ba6d4811299d5d4",
+      "p_dbc358b0d6343c033571",
+      "p_0d0991c600dfaa6c9152",
+      "p_6b76682833575c078d62",
+      "p_cd2f25d29dfa587d1492",
+      "p_8eb013737b60435baed0",
+      "p_3b2286993471b837cbe8",
+      "p_943966a9de92268212bc",
+      "p_888da6178aaf9e64ee2e",
+      "p_55dbd4a8207e9972856c",
+      "p_c37f5199c37bc8474a2b",
+      "p_44c33f7140eb4bc11f2d",
+      "p_fafd1012d9509ff343a6",
+      "p_9fe462d2f1049386b1b1",
+      "p_ff8ab2b21ea26c38c43f",
+      "p_c929fe86bdbf62d1dfe7",
+      "p_86b8aeabf16e5bfe69ea",
+      "p_7b76d2bcc83303f0474e",
+      "p_2ef832167e1b8c639b5c",
+      "p_27c78f2db57518b21ba3",
+      "p_1193947294c31b68f63c",
+      "p_ea460afee4ff2e93467c",
+      "p_aa1294307750000b6e7e",
+      "p_79863766a35410d48b7c",
+      "p_d962598deb38ca73ae5f",
+      "p_d5ecfa2bbc6218727504",
+      "p_5e67d4f3a2f060a9b5db",
+      "p_6ea04540feae19b487c5",
+      "p_38515d8112fb052b7f34",
+      "p_603bd68db3fe7fa62b87",
+      "p_c8eab2b8c69adf311110",
+      "p_ede767e33af28b2a57a4",
+      "p_b2cc951157d55dcc1faa",
+      "p_b2eea8251a5155ffadf3",
+      "p_346df257c3ea0ad9f4cd",
+      "p_4265866e5376665e393c",
+      "p_3e2d0a56f9f91989a3c3",
+      "p_e635758352045c1e9b84",
+      "p_32f39326ae518540e51e",
+      "p_8549f541bf69154c2dcb",
+      "p_427139cada3cf523e0e2",
+      "p_45fdd696a25900819e74",
+      "p_477b138debf85fd26645",
+      "p_47cacc9981dddc39686e",
+      "p_8d2c7803875b5282b14c",
+      "p_d025d94a195e04b100f9",
+      "p_1e0f074bf25ef842cd26",
+      "p_946b08666a74ecdca6af",
+      "p_992fdefe54935cc38bb7",
+      "p_e15cfca98904f6211c6a",
+      "p_55ae0cd33b63edbcac7c",
+      "p_79d770d093f6f0d9118e",
+      "p_862cee3cb5a70c92cd69",
+      "p_bba50970969d2fd011c7",
+      "p_162f2976fa002ce2c7fb",
+      "p_e04298b75205d1c5e1fd",
+      "p_925832d52e158b6ed255",
+      "p_fdeabcf70bbc120971f6",
+      "p_0e9867a1816bc0452337",
+      "p_256814f093586a6fbd6a",
+      "p_5c99a93680b75ead94fe",
+      "p_f29b8ea4759e2ac4aced",
+      "p_fae74b17eec4dc7c5549",
+      "p_04fef7e676fb96fc3109",
+      "p_fb9c203bf1fedd347dcd",
+      "p_5b1e6c5138ac529e39f0",
+      "p_e425468f1519f6b5a6ba",
+      "p_7fda2324103d4cc598f3",
+      "p_a986df6f2976a25acc48",
+      "p_4840e3d38ac9d1d5fca9",
+      "p_e997c4fa21e1e041b2ca",
+      "p_5ad034f30ce190f46f97",
+      "p_58b573a316e779ef9e79",
+      "p_1a8e5d3fc9efad68c2a4",
+      "p_568e210dc183401eee2d",
+      "p_6e7f047d7676c5eb7801",
+      "p_addcfb5bf1fbe2091c6e",
+      "p_b99be5ceb1b3786741b4",
+      "p_0953f8070a4636fa62e1"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "biomedical research question answering datasets",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "biomedical research question answering datasets",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "biomedical research question answering datasets",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.015151515151515152,
+      0.016129032258064516,
+      0.014492753623188406,
+      0.015625,
+      0.015873015873015872,
+      0.01639344262295082,
+      0.011363636363636364,
+      0.015384615384615385,
+      0.011627906976744186,
+      0.01098901098901099,
+      0.012345679012345678,
+      0.014084507042253521,
+      0.011764705882352941,
+      0.010638297872340425,
+      0.012195121951219513,
+      0.0072992700729927005,
+      0.007518796992481203,
+      0.011494252873563218,
+      0.009900990099009901,
+      0.011235955056179775,
+      0.008547008547008548,
+      0.008771929824561403,
+      0.00980392156862745,
+      0.011111111111111112,
+      0.010101010101010102,
+      0.008928571428571428,
+      0.010526315789473684,
+      0.01,
+      0.01020408163265306,
+      0.009615384615384616,
+      0.007462686567164179,
+      0.00847457627118644,
+      0.0,
+      0.0,
+      0.014925373134328358,
+      0.014705882352941176,
+      0.0,
+      0.014285714285714285,
+      0.0,
+      0.013888888888888888,
+      0.0,
+      0.0136986301369863,
+      0.013513513513513514,
+      0.013333333333333334,
+      0.0,
+      0.013157894736842105,
+      0.0,
+      0.0,
+      0.012987012987012988,
+      0.0,
+      0.01282051282051282,
+      0.012658227848101266,
+      0.0125,
+      0.012048192771084338,
+      0.011904761904761904,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.010869565217391304,
+      0.010752688172043012,
+      0.0,
+      0.0,
+      0.010416666666666666,
+      0.0,
+      0.010309278350515464,
+      0.0,
+      0.0,
+      0.0,
+      0.009708737864077669,
+      0.0,
+      0.009523809523809525,
+      0.0,
+      0.009433962264150943,
+      0.0,
+      0.009345794392523364
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "edges": [],
+        "hops": 0,
+        "label": "question answering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/complex_questions",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1296,
+            "target": "https://cso.kmi.open.ac.uk/topics/complex_questions",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "complex questions",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/qa_system",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1291,
+            "target": "https://cso.kmi.open.ac.uk/topics/qa_system",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "qa system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question classification",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      }
+    ],
+    "query": "biomedical research question answering datasets"
+  },
+  "features_sha256": "c25643c5186f5880218e742d017fc75474eabb216cecf488a033bd40b9822b9e"
+}

@@ -1,0 +1,1670 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "context dependent follow up questions in conversational reading comprehension"
+  },
+  "features": {
+    "bm25": [
+      13.176613980686898,
+      7.271488445668846,
+      7.448162485856542,
+      10.012418676643257,
+      7.359845720547677,
+      12.584043537056647,
+      6.373218220578574,
+      7.474443030761312,
+      4.6784334101923,
+      3.9432471449618416,
+      3.9432471449618416,
+      7.392426813320586,
+      3.9746742140841733,
+      4.2775833374329055,
+      3.9746742140841733,
+      6.0271991524863004,
+      4.006606245425867,
+      4.072034671378446,
+      4.072034671378446,
+      21.007507326559963,
+      0.0,
+      16.387311458444863,
+      15.360360618704815,
+      0.0,
+      0.0,
+      13.60453013369958,
+      0.0,
+      9.400947471020674,
+      8.486266157953457,
+      8.444293683617794,
+      0.0,
+      8.4075482002886,
+      3.6189503677597203,
+      8.173691426707283,
+      0.0,
+      7.990328744276643,
+      0.0,
+      7.841968776619796,
+      3.366177014369395,
+      7.52013889589888,
+      0.0,
+      0.0,
+      0.0,
+      7.329597056674657,
+      7.087116853927122,
+      2.547104401917113,
+      3.281196094894639,
+      6.947727493411744,
+      6.724290966141633,
+      0.0,
+      6.705831399465051,
+      0.0,
+      6.589010559077434,
+      0.0,
+      6.523942985275907,
+      0.0,
+      2.3634228799477865,
+      5.816459276564164,
+      3.614791204790592,
+      5.674795879186101,
+      0.0,
+      0.0,
+      5.6666364937000075,
+      0.0,
+      5.241746892541612,
+      0.0,
+      5.170823604575558,
+      4.98837142879985,
+      0.0,
+      4.862480209813832,
+      4.731583767465902,
+      0.0,
+      4.673411773140064,
+      4.525057435754887,
+      3.4386940993391506,
+      0.0,
+      4.203594831225667,
+      0.0,
+      4.08933313578387,
+      3.625302004133939
+    ],
+    "budget": 80,
+    "ce": [
+      -0.27294921875,
+      -4.6328125,
+      -5.0078125,
+      -1.3369140625,
+      -3.673828125,
+      -3.32421875,
+      -8.5078125,
+      -5.29296875,
+      -4.23828125,
+      -8.078125,
+      -7.640625,
+      -4.94140625,
+      -9.265625,
+      -7.078125,
+      -6.7109375,
+      -6.95703125,
+      -6.33984375,
+      -6.53125,
+      -6.53125,
+      -2.005859375,
+      -6.9765625,
+      -0.712890625,
+      -3.779296875,
+      -6.83203125,
+      -8.25,
+      -6.13671875,
+      -10.296875,
+      -5.7265625,
+      -6.5,
+      -4.02734375,
+      -8.09375,
+      -2.3828125,
+      -6.92578125,
+      -6.65625,
+      -5.0234375,
+      -6.78125,
+      -8.0546875,
+      -7.9140625,
+      -8.453125,
+      -5.5625,
+      -8.5234375,
+      -7.91796875,
+      -6.671875,
+      -4.328125,
+      -9.34375,
+      -7.4296875,
+      -7.76171875,
+      -6.78515625,
+      -6.296875,
+      -8.140625,
+      -4.05859375,
+      -7.47265625,
+      -6.6875,
+      -7.98828125,
+      -5.5859375,
+      -8.859375,
+      -7.97265625,
+      -5.7734375,
+      -7.66796875,
+      -5.65625,
+      -7.70703125,
+      -7.890625,
+      -8.7890625,
+      -6.91015625,
+      -8.828125,
+      -7.78515625,
+      -6.046875,
+      -7.3203125,
+      -9.796875,
+      -7.375,
+      -9.953125,
+      -8.5078125,
+      -10.03125,
+      -10.265625,
+      -8.25,
+      -7.38671875,
+      -9.5625,
+      -10.6171875,
+      -6.41796875,
+      -7.1953125
+    ],
+    "dense": [
+      0.015151515151515152,
+      0.016129032258064516,
+      0.015384615384615385,
+      0.011235955056179775,
+      0.012345679012345678,
+      0.00909090909090909,
+      0.0125,
+      0.010416666666666666,
+      0.01282051282051282,
+      0.014705882352941176,
+      0.014492753623188406,
+      0.01,
+      0.014084507042253521,
+      0.010309278350515464,
+      0.01020408163265306,
+      0.007142857142857143,
+      0.008771929824561403,
+      0.007936507936507936,
+      0.007874015748031496,
+      0.0,
+      0.01639344262295082,
+      0.0,
+      0.0,
+      0.015873015873015872,
+      0.015625,
+      0.0,
+      0.014925373134328358,
+      0.0,
+      0.0,
+      0.0,
+      0.014285714285714285,
+      0.0,
+      0.013888888888888888,
+      0.0,
+      0.0136986301369863,
+      0.0,
+      0.013513513513513514,
+      0.0,
+      0.013333333333333334,
+      0.0,
+      0.013157894736842105,
+      0.012987012987012988,
+      0.012658227848101266,
+      0.0,
+      0.0,
+      0.012195121951219513,
+      0.012048192771084338,
+      0.0,
+      0.0,
+      0.011904761904761904,
+      0.0,
+      0.011764705882352941,
+      0.0,
+      0.011627906976744186,
+      0.0,
+      0.011494252873563218,
+      0.011363636363636364,
+      0.0,
+      0.011111111111111112,
+      0.0,
+      0.01098901098901099,
+      0.010869565217391304,
+      0.0,
+      0.010752688172043012,
+      0.0,
+      0.010638297872340425,
+      0.0,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.0,
+      0.010101010101010102,
+      0.0,
+      0.0,
+      0.009900990099009901,
+      0.00980392156862745,
+      0.0,
+      0.009708737864077669,
+      0.0,
+      0.009615384615384616
+    ],
+    "dense_cosine": [
+      0.5570589303970337,
+      0.6307175755500793,
+      0.5598866939544678,
+      0.5062038898468018,
+      0.5158851146697998,
+      0.4778183698654175,
+      0.5184323191642761,
+      0.49114835262298584,
+      0.5231108665466309,
+      0.5483192801475525,
+      0.5437861680984497,
+      0.4881063401699066,
+      0.5369601249694824,
+      0.4904043674468994,
+      0.48857808113098145,
+      0.45925503969192505,
+      0.47474873065948486,
+      0.46660512685775757,
+      0.46660512685775757,
+      0.4237939417362213,
+      0.6314038038253784,
+      0.4583865702152252,
+      0.44576162099838257,
+      0.5968226194381714,
+      0.5907784104347229,
+      0.40553712844848633,
+      0.5533872246742249,
+      0.39250749349594116,
+      0.3787437081336975,
+      0.3931962549686432,
+      0.5432219505310059,
+      0.4200887382030487,
+      0.5345492362976074,
+      0.38965192437171936,
+      0.5324568152427673,
+      0.3365616202354431,
+      0.5280907154083252,
+      0.4154997766017914,
+      0.5277413129806519,
+      0.3066983222961426,
+      0.525840163230896,
+      0.5255319476127625,
+      0.5214883089065552,
+      0.38254514336586,
+      0.38260364532470703,
+      0.5158689022064209,
+      0.5155096054077148,
+      0.3625727593898773,
+      0.4217185378074646,
+      0.5150489807128906,
+      0.4047340154647827,
+      0.513644814491272,
+      0.2980457544326782,
+      0.5132368803024292,
+      0.3323166072368622,
+      0.5106618404388428,
+      0.506473958492279,
+      0.39699599146842957,
+      0.5049095749855042,
+      0.44962215423583984,
+      0.5011706352233887,
+      0.4985656142234802,
+      0.3763802647590637,
+      0.49655818939208984,
+      0.3678111135959625,
+      0.4963901937007904,
+      0.43776020407676697,
+      0.3599950671195984,
+      0.4957686960697174,
+      0.3220605254173279,
+      0.3149375319480896,
+      0.48833420872688293,
+      0.22445446252822876,
+      0.3975936770439148,
+      0.48803773522377014,
+      0.4842953681945801,
+      0.23492896556854248,
+      0.4831782877445221,
+      0.3709431290626526,
+      0.48284581303596497
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.31283399644912996,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6141178607940674
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1496475467568125,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.7614351511001587
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1496475467568125,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6197733879089355
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2352367202311961,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5124077796936035
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16318644969231746,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5317702293395996
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.30731310653927346,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.45563673973083496
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.22508261619105369,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5368646383285522
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.30731310653927346,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4822967052459717
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16318644969231746,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5462217330932617
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.596638560295105
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5875723361968994
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1496475467568125,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.47621268033981323
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5739202499389648
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.48080873489379883
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4771561622619629
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.23307451344750343,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4185100793838501
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4494974613189697
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.43321025371551514
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.43321025371551514
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5345579295140198,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3475878834724426
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.7628076076507568
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.47049955623159095,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.41677314043045044
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3849103827572073,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.39152324199676514
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "contribution": 0.49754706025123596,
+            "edges": [],
+            "hops": 0,
+            "label": "cross-language information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+              "confidence": 1.0,
+              "evidence": "cross-language information retrieval",
+              "label": "cross-language information retrieval",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.49754706025123596
+          }
+        ],
+        "graph_support": 0.49754706025123596,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6936452388763428
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6815568208694458
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3849103827572073,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.31107425689697266
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6067744493484497
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.22724482297474635,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.2850149869918823
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3849103827572073,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.257487416267395
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.392902280013657,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.2863925099372864
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5864439010620117
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2352367202311961,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3401774764060974
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5690984725952148
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.22724482297474635,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.2793038487434387
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5649136304855347
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.22724482297474635,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.17312324047088623
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5561814308166504
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19638186754537348,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.33099955320358276
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07759727621793384,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5554826259613037
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.22724482297474635,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.11339664459228516
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.551680326461792
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5510638952255249
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5429766178131104
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.30731310653927346,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.26509028673171997
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.26106830568415695,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.26520729064941406
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07759727621793384,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5317378044128418
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07759727621793384,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5310192108154297
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1496475467568125,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.22514551877975464
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1496475467568125,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3434370756149292
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5300979614257812
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.30731310653927346,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.30946803092956543
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "contribution": 0.47266970723867413,
+            "edges": [],
+            "hops": 0,
+            "label": "cross-language information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+              "confidence": 0.95,
+              "evidence": "cross-language information retrieval",
+              "label": "cross-language information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.49754706025123596
+          }
+        ],
+        "graph_support": 0.47266970723867413,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.527289628982544
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.30731310653927346,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.09609150886535645
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5264737606048584
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1496475467568125,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.16463321447372437
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5213236808776855
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5129479169845581
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16318644969231746,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.29399198293685913
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5098191499710083
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16318644969231746,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3992443084716797
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5023412704467773
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.49713122844696045
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16318644969231746,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.25276052951812744
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "contribution": 0.47266970723867413,
+            "edges": [],
+            "hops": 0,
+            "label": "cross-language information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+              "confidence": 0.95,
+              "evidence": "cross-language information retrieval",
+              "label": "cross-language information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.49754706025123596
+          }
+        ],
+        "graph_support": 0.47266970723867413,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4931163787841797
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.26106830568415695,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.23562222719192505
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "contribution": 0.47266970723867413,
+            "edges": [],
+            "hops": 0,
+            "label": "cross-language information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+              "confidence": 0.95,
+              "evidence": "cross-language information retrieval",
+              "label": "cross-language information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.49754706025123596
+          }
+        ],
+        "graph_support": 0.47266970723867413,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4927803874015808
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16318644969231746,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.37552040815353394
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1496475467568125,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.21999013423919678
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "contribution": 0.47266970723867413,
+            "edges": [],
+            "hops": 0,
+            "label": "cross-language information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+              "confidence": 0.95,
+              "evidence": "cross-language information retrieval",
+              "label": "cross-language information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "seed_alignment": "embedding_alignment",
+            "weight": 0.49754706025123596
+          }
+        ],
+        "graph_support": 0.47266970723867413,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4915373921394348
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16318644969231746,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.14412105083465576
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.18347102946622312,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.1298750638961792
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.47666841745376587
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.18347102946622312,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.18347102946622312,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.2951873540878296
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07759727621793384,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4760754704475403
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.46859073638916016
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19638186754537348,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4663565754890442
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16318644969231746,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.24188625812530518
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0855891734743836,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.46569162607192993
+      }
+    ],
+    "eligible": 799,
+    "graph": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "p_568e210dc183401eee2d",
+      "p_9e8028cfd9efe4cc992b",
+      "p_2dac1efe26a918a539dd",
+      "p_a502f62494171d998492",
+      "p_eb1f8d1facdec5797c6d",
+      "p_addcfb5bf1fbe2091c6e",
+      "p_2c3b5431b5d4ec63121a",
+      "p_427139cada3cf523e0e2",
+      "p_09ea33c76ef0ff150fb3",
+      "p_fd3fb3e5dcc3041f2331",
+      "p_a5cbe3e7e556c4735c50",
+      "p_e01c48fc8a70f6f9fd84",
+      "p_b440184258b528db322a",
+      "p_8794fbf8609ddb7eb932",
+      "p_205467e1e27d212bd154",
+      "p_45fdd696a25900819e74",
+      "p_e608fe995e0460a0f8c0",
+      "p_5e5bb9bde5a10857923c",
+      "p_ff40961f0de701f4056a",
+      "p_4429c95f28f8ce0799af",
+      "p_7dd74cb074b6696d820a",
+      "p_c8eab2b8c69adf311110",
+      "p_3af0545d72777938b37b",
+      "p_6928a006c74180712199",
+      "p_a9eeff8126c06f29a431",
+      "p_aa1294307750000b6e7e",
+      "p_1acf9bffc4254b872a2d",
+      "p_7c10ddd86c3a9e1cb4b8",
+      "p_04fef7e676fb96fc3109",
+      "p_6ea04540feae19b487c5",
+      "p_d58501ce43b9583640a3",
+      "p_32f39326ae518540e51e",
+      "p_ca8d12b87dae32c1cd12",
+      "p_f11c937c38925f7d5511",
+      "p_23f5044758384b885cfe",
+      "p_98818dcf7e7bbe840904",
+      "p_22936e761bf575ac5d89",
+      "p_868dc5bd51391192785a",
+      "p_2863ba159488c1dc2e78",
+      "p_8a55086927dffb1776a1",
+      "p_885a1922153613b2d457",
+      "p_e2b7fc4ae5643897ce5c",
+      "p_dd448424c6b754fbc8d2",
+      "p_e15cfca98904f6211c6a",
+      "p_79863766a35410d48b7c",
+      "p_b31bfd7750eb1619dcd9",
+      "p_0953f8070a4636fa62e1",
+      "p_d27b51e79a0a320ad860",
+      "p_adf5818afd610aff509a",
+      "p_ce3033875be40139a23a",
+      "p_10bf5367d0db60e486ac",
+      "p_9d87b0a0bdd4f902bdc8",
+      "p_35510fe1f05eaf8f5e75",
+      "p_9e0d730b4d8c8facbded",
+      "p_888da6178aaf9e64ee2e",
+      "p_d727db6b37acede6013c",
+      "p_217a540dcfe50fb26d50",
+      "p_9246fde3467a833d375f",
+      "p_f284a82200211692e42d",
+      "p_94bc2d47634999f732bc",
+      "p_a7baa74b77abeda24aeb",
+      "p_a8dfc259bbacc66cb373",
+      "p_ef26da31ae00b7f495e4",
+      "p_56a6a9c3af162a4bb1bb",
+      "p_ed79b3b5749cc3f0b3c4",
+      "p_1457827ef63897b228ab",
+      "p_3ef0ee77d02cf43b55a1",
+      "p_603bd68db3fe7fa62b87",
+      "p_e1346bd9737622de17a1",
+      "p_d7b662a9289bda93efc9",
+      "p_ba2dfeafda5175be9da2",
+      "p_508ba0ea686d89018e65",
+      "p_7945482ed30fadc2fff2",
+      "p_5908cef607caa9a1f41a",
+      "p_5b75dbe4ccde36a20ea5",
+      "p_1b76f362af3655d6b9ed",
+      "p_2a0499f5264e1090c5dc",
+      "p_0b70244ce81e5d515144",
+      "p_cd2f25d29dfa587d1492",
+      "p_9d187a89f5702e885c9b"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "context dependent follow up questions in conversational reading comprehension",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "context dependent follow up questions in conversational reading comprehension",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "context dependent follow up questions in conversational reading comprehension",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.015384615384615385,
+      0.012345679012345678,
+      0.012987012987012988,
+      0.014925373134328358,
+      0.012658227848101266,
+      0.015151515151515152,
+      0.011363636363636364,
+      0.013157894736842105,
+      0.01020408163265306,
+      0.00819672131147541,
+      0.008333333333333333,
+      0.01282051282051282,
+      0.008620689655172414,
+      0.009900990099009901,
+      0.008928571428571428,
+      0.011235955056179775,
+      0.00909090909090909,
+      0.009615384615384616,
+      0.009523809523809525,
+      0.01639344262295082,
+      0.0,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.0,
+      0.0,
+      0.015625,
+      0.0,
+      0.014705882352941176,
+      0.014492753623188406,
+      0.014285714285714285,
+      0.0,
+      0.014084507042253521,
+      0.0,
+      0.013888888888888888,
+      0.0,
+      0.0136986301369863,
+      0.0,
+      0.013513513513513514,
+      0.0,
+      0.013333333333333334,
+      0.0,
+      0.0,
+      0.0,
+      0.0125,
+      0.012195121951219513,
+      0.0,
+      0.0,
+      0.012048192771084338,
+      0.011904761904761904,
+      0.0,
+      0.011764705882352941,
+      0.0,
+      0.011627906976744186,
+      0.0,
+      0.011494252873563218,
+      0.0,
+      0.0,
+      0.011111111111111112,
+      0.0,
+      0.01098901098901099,
+      0.0,
+      0.0,
+      0.010869565217391304,
+      0.0,
+      0.010752688172043012,
+      0.0,
+      0.010638297872340425,
+      0.010526315789473684,
+      0.0,
+      0.010416666666666666,
+      0.010309278350515464,
+      0.0,
+      0.010101010101010102,
+      0.01,
+      0.0,
+      0.0,
+      0.00980392156862745,
+      0.0,
+      0.009708737864077669,
+      0.0
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+        "edges": [],
+        "hops": 0,
+        "label": "cross-language information retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.49754706025123596
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/cross_language_information_retrieval",
+        "edges": [],
+        "hops": 0,
+        "label": "cross language information retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/cross_language_information_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.4804895222187042
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/query_translation",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "source_row": 1337,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_translation",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "query translation",
+        "seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.2885772949457168
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/query_translations",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "source_row": 1339,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_translations",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "query translations",
+        "seed": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.2885772949457168
+      }
+    ],
+    "query": "context dependent follow up questions in conversational reading comprehension"
+  },
+  "features_sha256": "8bc706dcc3e3cda910efb798198b112915815e508c5efeb7f85dd41e24bc276a"
+}

@@ -1,6 +1,6 @@
 "use strict";
 const $ = (id) => document.getElementById(id);
-const names = {bm25:"BM25", dense:"向量检索", hybrid:"混合检索", expansion:"一跳概念扩展", graph:"图谱增强", graph_no_rerank:"移除图重排", graph_no_gate:"移除语义门控", graph_onehop:"仅一跳图检索"};
+const names = {bm25:"BM25", dense:"向量检索", hybrid:"原混合检索", expansion:"一跳概念扩展", graph:"原图谱增强", graph_no_rerank:"移除图重排", graph_no_gate:"移除语义门控", graph_onehop:"仅一跳图检索", pool_hybrid:"共同候选池 · 等权融合", weighted:"开发集选择的融合", graph_guarded:"去重与限定保护的图重排", cross_encoder:"Cross-Encoder", graph_cross_encoder:"Cross-Encoder + 受限图加分", optimized:"优化检索（开发集选择）"};
 let currentTab = "search", currentResult = null, currentExperiment = null;
 const savedExamples = new Map();
 const number = (n) => Number(n || 0).toLocaleString();
@@ -52,7 +52,7 @@ function drawGraph(paper) {
 function renderSearch(result) {
   $("empty").classList.add("hidden"); $("answer-view").classList.add("hidden"); $("search-view").classList.remove("hidden");
   $("result-count").textContent = result.results.length;
-  $("search-meta").textContent = names[result.method] + " · " + result.candidate_count + " 个候选 · " + result.latency_ms + " ms · " + (result.encoder === "sbert" ? "多语言语义索引" : "LSA 备用索引");
+  $("search-meta").textContent = names[result.resolved_method || result.method] + " · " + result.candidate_count + " 个候选 · " + result.latency_ms + " ms · " + (result.encoder === "sbert" ? "多语言语义索引" : "LSA 备用索引");
   const chips = $("intent-chips"); chips.replaceChildren(); const intent = result.intent;
   if (intent.year_from || intent.year_to) chips.append(element("span","chip", "年份 " + (intent.year_from || "不限") + " — " + (intent.year_to || "不限")));
   intent.authors.forEach(a => chips.append(element("span","chip","作者 " + a))); intent.institutions.forEach(a => chips.append(element("span","chip","机构 " + a)));
@@ -74,9 +74,38 @@ function renderAnswer(result) {
 }
 $("query-form").addEventListener("submit",async event => { event.preventDefault(); const query = $("query").value.trim(); if (!query) return; const mode = currentTab; $("submit").disabled = true; message(mode === "ask" ? "正在检索论文、选择证据并生成带引用的回答…" : "正在检索文献与概念关联路径…"); try { currentResult = await api(mode === "ask" ? "/api/ask" : "/api/search",{query,method:$("method").value,compare:$("compare").checked,saved:$("saved-answer").checked}); if (currentTab === mode) { message(""); (mode === "ask" ? renderAnswer : renderSearch)(currentResult); } } catch(error) { message(error.message,true); } finally { $("submit").disabled = false; } });
 document.querySelectorAll(".export-button").forEach(n => n.addEventListener("click",() => { if (!currentResult) return; const url = URL.createObjectURL(new Blob([JSON.stringify(currentResult,null,2)],{type:"application/json"})); const a = element("a"); a.href = url; a.download = "scholargraph-result.json"; a.click(); URL.revokeObjectURL(url); }));
-async function loadExperiments() { try { currentExperiment = await api("/api/experiments"); renderExperiments(); } catch(error) { message(error.message,true); } }
+async function loadExperiments() { try { currentExperiment = await api("/api/experiments"); renderExperiments(); renderOptimization(); } catch(error) { message(error.message,true); } }
+function renderOptimization() {
+  const panel = $("optimization-summary");
+  if (!panel) return;
+  panel.replaceChildren();
+  const split = $("optimization-split").value;
+  const data = ((currentExperiment || {}).optimization || {})[split];
+  if (!data) { panel.append(element("p","small-note","该阶段尚未运行。")); return; }
+  const descriptions = {dev:"开发集用于参数选择，数值包含选择偏差。", regression:"原测试问题已用于错误分析，这里作为回归检查。", confirmation:"新增问题在参数选择前冻结；为自建确认集，尚待独立人工复核。", cisi:"使用 CISI 原始相关性判断，全部 76 个有判断的查询；未用于调参。"};
+  panel.append(element("p","",data.queries + " 个查询 · 默认方法：" + names[data.selected_default]), element("p","small-note",descriptions[split]));
+  if (data.supported_queries < data.queries) panel.append(element("p","small-note",data.supported_queries + " 个查询可解析；其余包含当前规则不支持的否定表达，保留原问题并对所有方法记零分。"));
+  if (split !== "cisi") panel.append(element("p","small-note","所有方法用同一扩展标注池重算；所有展示的 Top-10 均已评阅。模型建议不是人工金标准，与下方初始实验的绝对数值不直接比较。"));
+  const table = element("table");
+  const head = element("tr"); ["方法","nDCG@10","P@10","MRR@10"].forEach(t => head.append(element("th","",t))); table.append(head);
+  ["bm25","dense","hybrid","graph","pool_hybrid","weighted","graph_guarded","cross_encoder","graph_cross_encoder"].forEach(method => {
+    const m = data.aggregates[method]; if (!m) return;
+    const tr = element("tr",method === data.selected_default ? "graph-row" : "");
+    [names[method] + (method === data.selected_default ? " · 默认" : ""),m.pooled_ndcg10.toFixed(4),m.precision10_grade2.toFixed(4),m.mrr10_grade2.toFixed(4)].forEach(t => tr.append(element("td","",t))); table.append(tr);
+  });
+  const wrapper = element("div","table-panel"); wrapper.append(table); panel.append(wrapper);
+  [["optimized_vs_hybrid","默认方法 − 原混合检索"],["graph_cross_encoder_vs_cross_encoder","仅增加图加分的变化"]].forEach(([key,title]) => {
+    const pair = data.paired[key];
+    panel.append(element("p","",title + "：" + (pair.mean_delta>=0 ? "+" : "") + pair.mean_delta.toFixed(4) + "；95% 配对区间 [" + pair.ci95.map(v=>v.toFixed(4)).join(", ") + "]；胜 / 平 / 负 " + [pair.wins,pair.ties,pair.losses].join(" / ") + "。"));
+  });
+}
 function renderExperiments() { const data = currentExperiment; if (!data || data.pending) { message("评估结果尚未生成。完成评估命令后即可在这里查看。 "); return; } const split = $("split").value; const results = data.aggregates[split] || {}; $("metric-bars").replaceChildren(); $("metric-table").replaceChildren(); $("paired").replaceChildren(); $("qa-summary").replaceChildren(); $("external-summary").replaceChildren(); Object.entries(results).forEach(([method,m]) => { const row = element("div","bar-row"); const track = element("div","bar-track"); const bar = element("div","bar-fill" + (method === "graph" ? " graph" : "")); bar.style.width = Math.max(0,Math.min(100,m.pooled_ndcg10*100)) + "%"; track.append(bar); row.append(element("span","",names[method]),track,element("span","bar-value",m.pooled_ndcg10.toFixed(3))); $("metric-bars").append(row); const tr = element("tr",method === "graph" ? "graph-row" : ""); [names[method],m.pooled_ndcg10.toFixed(4),m.precision10_grade2.toFixed(4),m.mrr10_grade2.toFixed(4),m.latency_ms.toFixed(1)+" ms"].forEach(v => tr.append(element("td","",v))); $("metric-table").append(tr); }); const pair = data.graph_vs_hybrid[split]; if (pair && pair.queries) { $("paired").append(element("div","paired-value" + (pair.mean_delta<0 ? " negative" : ""),(pair.mean_delta>=0 ? "+" : "")+pair.mean_delta.toFixed(4)),element("div","paired-detail","Δ pooled nDCG@10 · " + pair.queries + " 个问题"),element("p","paired-detail","95% 配对 bootstrap 区间 ["+pair.ci95.map(v => v.toFixed(4)).join(", ")+"]"),element("p","paired-detail","胜 / 平 / 负："+pair.wins+" / "+pair.ties+" / "+pair.losses),element("p","small-note","区间反映查询抽样变化，未包含模型标注误差。")); } if (data.qa) { $("qa-summary").append(element("h3","","带引用问答对照")); Object.entries(data.qa).forEach(([method,m]) => $("qa-summary").append(element("p","",names[method]+"："+m.questions+" 个问题；已展示陈述的模型评阅支持率 "+(m.citation_precision_llm_judged*100).toFixed(1)+"%；答案完整度 "+m.mean_completeness_answerable.toFixed(2)+" / 2；无答案问题正确拒答 "+m.appropriate_abstentions+" / "+m.reference_unanswerable+"。"))); $("qa-summary").append(element("p","small-note","同一供应商模型承担生成和盲化评阅，可能存在偏好相关性；引用支持率需结合完整度、被拦截陈述和人工复核一起解读。")); } if (data.external_benchmark) { const external = data.external_benchmark; const panel = $("external-summary"); panel.append(element("h3","","CISI · 独立上游相关性判断"), element("p","",external.papers + " 篇信息科学文档，全部 " + external.evaluated_queries + " 个有相关性判断的查询；未使用模型生成标签。")); const table = element("table"); const head = element("tr"); ["方法","nDCG@10","P@10","Recall@10"].forEach(v => head.append(element("th","",v))); table.append(head); Object.entries(external.aggregates).forEach(([method,m]) => { const tr = element("tr",method === "graph" ? "graph-row" : ""); [names[method],m.ndcg10.toFixed(4),m.precision10.toFixed(4),m.recall10.toFixed(4)].forEach(v => tr.append(element("td","",v))); table.append(tr); }); panel.append(table); const p = external.graph_vs_hybrid; panel.append(element("p","","图谱增强 − 混合检索：" + p.mean_delta.toFixed(4) + "，95% 区间 [" + p.ci95.map(v => v.toFixed(4)).join(", ") + "]。"), element("p","small-note","历史信息科学文献的外部迁移实验，不代表 Acemap 全库相关性；与本地模型评阅结果分开解释。")); } }
 $("split").addEventListener("change",renderExperiments);
+$("optimization-split").addEventListener("change",renderOptimization);
+api("/api/status").then(data => {
+  $("method").value = data.default_search_method;
+  if (data.encoder !== "sbert") ["optimized","weighted","graph_guarded","cross_encoder","graph_cross_encoder"].forEach(value => { const option = $("method").querySelector('option[value="' + value + '"]'); if (option) option.disabled = true; });
+}).catch(() => {});
 api("/api/status").then(data => { $("stat-papers").textContent=number(data.stats.papers); $("stat-fulltext").textContent=number(data.stats.papers_with_fulltext); $("stat-chunks").textContent=number(data.stats.chunks); $("stat-concepts").textContent=number(data.stats.concepts); $("model-status").textContent=(data.encoder === "sbert" ? "Multilingual MiniLM" : "LSA offline index")+" · "+(data.llm_configured ? data.llm_model+" 已配置" : "问答 API 尚未配置"); }).catch(error => message(error.message,true));
 
 api("/api/examples").then(data => data.examples.forEach(item => savedExamples.set(item.id,item))).catch(() => {});

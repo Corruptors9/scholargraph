@@ -1,0 +1,32 @@
+{
+  "inputs": {
+    "documents": [
+      {
+        "paper_id": "p_9246fde3467a833d375f",
+        "text_sha256": "8e9f38920a899f9968f1baf05b162b747c13a2ff89198b63fe667f2ce0db2a7a"
+      },
+      {
+        "paper_id": "p_77ff65f5a58c43d85b9b",
+        "text_sha256": "97f0b85c89c4df14523ec481ede9bf438c28242bff009feccb13ea4ad82014e6"
+      },
+      {
+        "paper_id": "p_5c863a0be261e16c1f78",
+        "text_sha256": "d91144fde3ff22735bd54d075c821d1c992c0d7dc4474a66874ca07ae1f81f3d"
+      }
+    ],
+    "query": "papers on question answering from Stanford University after 2019",
+    "spec": {
+      "dtype": "float16_on_cuda_float32_on_cpu",
+      "max_length": 1024,
+      "model": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "score": "raw_single_logit"
+    }
+  },
+  "scores": [
+    -4.3046875,
+    -10.1640625,
+    -9.3125
+  ],
+  "scores_sha256": "9557bede942ca1139c1e8eb00aa61e4771810a0725fa33e35fd27225b184b903"
+}

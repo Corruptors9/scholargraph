@@ -1,0 +1,1585 @@
+{
+  "context": {
+    "corpus": "87b47f1deab9b22498fccf055e2b0d8e3a11028a80f7c8d0f408ff53ab65a0f6",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "What future is there for automatic medical diagnosis?"
+  },
+  "features": {
+    "bm25": [
+      6.1251489999100075,
+      8.349554461186358,
+      6.024767156098872,
+      5.722116871895429,
+      6.300115338330765,
+      9.246506838777046,
+      6.299506820995405,
+      5.788088493394998,
+      5.821648063317736,
+      6.004138459278407,
+      5.471519379705142,
+      5.098828386089292,
+      5.295182036430296,
+      4.854291094751254,
+      5.766853888672181,
+      5.618939632291344,
+      5.262281228725589,
+      4.824068615177854,
+      5.04877280178317,
+      5.145648593282423,
+      5.496560219840394,
+      5.490906477156477,
+      5.097389720598955,
+      5.113469213227309,
+      5.241192346358445,
+      4.880508132778176,
+      4.983608854399088,
+      0.0,
+      3.539300090774082,
+      8.527711370184457,
+      0.0,
+      7.533321805903806,
+      0.0,
+      7.1459778034022765,
+      2.616468934288484,
+      4.702719131806897,
+      4.592889390392829,
+      2.825514981615451,
+      3.070316255878632,
+      6.294366586075869,
+      0.0,
+      6.039022735762429,
+      6.026449289975537,
+      0.0,
+      0.0,
+      5.927610819232511,
+      5.812548907212989,
+      3.581380688175462,
+      3.714431328453247,
+      5.6976561330913595,
+      5.677786998728284,
+      0.0,
+      5.592857556330448,
+      5.54973341785689,
+      2.771861921659739,
+      3.3429072121700982,
+      5.521668380990207,
+      4.143840747226038,
+      5.484415565071139,
+      0.0,
+      5.416849479733482,
+      5.29931241211357,
+      3.8258348478609685,
+      5.2237477024995895,
+      2.864661876945807,
+      5.172672305322256,
+      2.5612309056530354,
+      0.0,
+      5.1588833464797235,
+      3.2526633913340164,
+      5.128637005842007,
+      0.0,
+      0.0,
+      0.0,
+      5.104609594334042,
+      3.126330119737859,
+      5.06664048667298,
+      0.0,
+      5.049840400245788,
+      0.0
+    ],
+    "budget": 80,
+    "ce": [
+      -9.421875,
+      -7.46875,
+      -10.703125,
+      -8.703125,
+      -10.609375,
+      -4.28515625,
+      -10.9140625,
+      -9.8359375,
+      -10.109375,
+      -10.859375,
+      -10.546875,
+      -8.6875,
+      -10.4140625,
+      -7.78125,
+      -10.5625,
+      -10.0625,
+      -9.9921875,
+      -10.59375,
+      -8.6328125,
+      -9.8359375,
+      -7.24609375,
+      -10.8515625,
+      -9.3671875,
+      -7.796875,
+      -7.31640625,
+      -10.609375,
+      -9.2734375,
+      -8.6796875,
+      -8.78125,
+      -3.51953125,
+      -10.0234375,
+      -6.10546875,
+      -9.0625,
+      -5.56640625,
+      -7.7421875,
+      -10.8671875,
+      -8.3515625,
+      -8.8125,
+      -10.890625,
+      -7.3984375,
+      -10.671875,
+      -9.703125,
+      -10.421875,
+      -10.6015625,
+      -10.734375,
+      -10.015625,
+      -10.734375,
+      -10.0546875,
+      -10.640625,
+      -8.140625,
+      -10.8515625,
+      -10.8359375,
+      -10.9921875,
+      -9.34375,
+      -9.484375,
+      -10.96875,
+      -9.765625,
+      -6.86328125,
+      -9.25,
+      -10.2265625,
+      -10.71875,
+      -10.125,
+      -7.37890625,
+      -9.625,
+      -10.359375,
+      -9.3515625,
+      -8.765625,
+      -10.9921875,
+      -9.9296875,
+      -9.140625,
+      -10.8828125,
+      -10.9453125,
+      -10.96875,
+      -10.9609375,
+      -8.875,
+      -9.4140625,
+      -9.390625,
+      -10.3671875,
+      -10.28125,
+      -10.359375
+    ],
+    "dense": [
+      0.014705882352941176,
+      0.01282051282051282,
+      0.014285714285714285,
+      0.013888888888888888,
+      0.011363636363636364,
+      0.009708737864077669,
+      0.011111111111111112,
+      0.0125,
+      0.011627906976744186,
+      0.01098901098901099,
+      0.013157894736842105,
+      0.013333333333333334,
+      0.012048192771084338,
+      0.013513513513513514,
+      0.009009009009009009,
+      0.009345794392523364,
+      0.010752688172043012,
+      0.012345679012345678,
+      0.010869565217391304,
+      0.009259259259259259,
+      0.007518796992481203,
+      0.007633587786259542,
+      0.009174311926605505,
+      0.008695652173913044,
+      0.007194244604316547,
+      0.008620689655172414,
+      0.007874015748031496,
+      0.01639344262295082,
+      0.016129032258064516,
+      0.0,
+      0.015873015873015872,
+      0.0,
+      0.015625,
+      0.0,
+      0.015384615384615385,
+      0.007352941176470588,
+      0.007575757575757576,
+      0.015151515151515152,
+      0.014925373134328358,
+      0.0,
+      0.014492753623188406,
+      0.0,
+      0.0,
+      0.014084507042253521,
+      0.0136986301369863,
+      0.0,
+      0.0,
+      0.012987012987012988,
+      0.012658227848101266,
+      0.0,
+      0.0,
+      0.012195121951219513,
+      0.0,
+      0.0,
+      0.011904761904761904,
+      0.011764705882352941,
+      0.0,
+      0.011494252873563218,
+      0.0,
+      0.011235955056179775,
+      0.0,
+      0.0,
+      0.010638297872340425,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.010416666666666666,
+      0.010309278350515464,
+      0.0,
+      0.01020408163265306,
+      0.0,
+      0.010101010101010102,
+      0.01,
+      0.009900990099009901,
+      0.0,
+      0.00980392156862745,
+      0.0,
+      0.009615384615384616,
+      0.0,
+      0.009523809523809525
+    ],
+    "dense_cosine": [
+      0.39133456349372864,
+      0.3630485534667969,
+      0.38641154766082764,
+      0.37393778562545776,
+      0.34006059169769287,
+      0.3209906220436096,
+      0.3369460701942444,
+      0.35869264602661133,
+      0.3455618619918823,
+      0.3320622146129608,
+      0.3658353388309479,
+      0.3676714301109314,
+      0.35671287775039673,
+      0.3681110143661499,
+      0.3139116168022156,
+      0.3180568218231201,
+      0.33005616068840027,
+      0.35843855142593384,
+      0.33167997002601624,
+      0.3150661289691925,
+      0.2948805093765259,
+      0.29596835374832153,
+      0.3150307536125183,
+      0.3071959614753723,
+      0.2904435992240906,
+      0.30671608448028564,
+      0.29864731431007385,
+      0.4546728730201721,
+      0.44201892614364624,
+      0.2879738509654999,
+      0.4230402708053589,
+      0.23164355754852295,
+      0.4165327250957489,
+      0.2692990005016327,
+      0.4006271958351135,
+      0.2919694781303406,
+      0.29545044898986816,
+      0.39661121368408203,
+      0.3916517198085785,
+      0.28209275007247925,
+      0.3870289623737335,
+      0.2894138693809509,
+      0.23024210333824158,
+      0.3833274841308594,
+      0.36991575360298157,
+      0.2767884433269501,
+      0.2675214409828186,
+      0.36332112550735474,
+      0.3629802465438843,
+      0.2759413719177246,
+      0.16384093463420868,
+      0.3578373193740845,
+      0.2840222120285034,
+      0.07512285560369492,
+      0.3515893816947937,
+      0.34953615069389343,
+      0.24880461394786835,
+      0.3448982834815979,
+      0.24854737520217896,
+      0.3372972011566162,
+      0.2737395167350769,
+      0.20149824023246765,
+      0.32794904708862305,
+      0.2625778019428253,
+      0.32788965106010437,
+      0.26544642448425293,
+      0.3277352452278137,
+      0.3257858157157898,
+      0.17751741409301758,
+      0.32572996616363525,
+      0.22999173402786255,
+      0.3255200982093811,
+      0.32475656270980835,
+      0.3229242265224457,
+      0.21164050698280334,
+      0.32142797112464905,
+      0.13675498962402344,
+      0.3208056688308716,
+      0.14208318293094635,
+      0.3200976848602295
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2826691269874573
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.37634980161080295,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.22609710693359375
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2728230953216553
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.24787557125091553
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.18012118339538574
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.34869806589140057,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.14198124408721924
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.17389214038848877
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.21738529205322266
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.19112372398376465
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.16412442922592163
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.23167067766189575
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2353428602218628
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.21342575550079346
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2362220287322998
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.12782323360443115
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.13611364364624023
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.16011232137680054
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.21687710285186768
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.16335994005203247
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17247063331079904,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.130132257938385
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.08976101875305176
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.09193670749664307
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17247063331079904,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.13006150722503662
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.11439192295074463
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.08088719844818115
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.11343216896057129
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0972946286201477
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.40934574604034424
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3840378522872925
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.34869806589140057,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.07594770193099976
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3460805416107178
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.34869806589140057,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3330654501914978
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.34869806589140057,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.03859800100326538
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17247063331079904,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.30125439167022705
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.08393895626068115
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.09090089797973633
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.29322242736816406
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.283303439617157
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.37634980161080295,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0641855001449585
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.27405792474746704
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.07882773876190186
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.26665496826171875
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.23983150720596313
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.053576886653900146
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.03504288196563721
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.22664225101470947
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17247063331079904,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.22596049308776855
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.05188274383544922
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.21567463874816895
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.06804442405700684
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.34869806589140057,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17247063331079904,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.2031787633895874
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.19907230138778687
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1897965669631958
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.17459440231323242
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.04747903347015381
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1558980941772461
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.025155603885650635
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17247063331079904,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.15577930212020874
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.03089284896850586
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.15547049045562744
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1515716314315796
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1514599323272705
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20012236903020145,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1510401964187622
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1495131254196167
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.14584845304489136
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17247063331079904,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1428559422492981
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17247063331079904,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.14161133766174316
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17622743258060153,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.14019536972045898
+      }
+    ],
+    "eligible": 1460,
+    "graph": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "cisi:181",
+      "cisi:790",
+      "cisi:182",
+      "cisi:1050",
+      "cisi:891",
+      "cisi:1294",
+      "cisi:193",
+      "cisi:410",
+      "cisi:209",
+      "cisi:220",
+      "cisi:211",
+      "cisi:663",
+      "cisi:543",
+      "cisi:547",
+      "cisi:215",
+      "cisi:219",
+      "cisi:195",
+      "cisi:415",
+      "cisi:853",
+      "cisi:1290",
+      "cisi:315",
+      "cisi:225",
+      "cisi:907",
+      "cisi:564",
+      "cisi:814",
+      "cisi:905",
+      "cisi:662",
+      "cisi:1303",
+      "cisi:382",
+      "cisi:72",
+      "cisi:452",
+      "cisi:1144",
+      "cisi:466",
+      "cisi:661",
+      "cisi:883",
+      "cisi:201",
+      "cisi:77",
+      "cisi:190",
+      "cisi:206",
+      "cisi:659",
+      "cisi:75",
+      "cisi:1249",
+      "cisi:36",
+      "cisi:609",
+      "cisi:568",
+      "cisi:216",
+      "cisi:204",
+      "cisi:526",
+      "cisi:1088",
+      "cisi:1147",
+      "cisi:1083",
+      "cisi:395",
+      "cisi:183",
+      "cisi:1045",
+      "cisi:621",
+      "cisi:1435",
+      "cisi:221",
+      "cisi:986",
+      "cisi:217",
+      "cisi:696",
+      "cisi:189",
+      "cisi:210",
+      "cisi:488",
+      "cisi:202",
+      "cisi:453",
+      "cisi:200",
+      "cisi:328",
+      "cisi:1174",
+      "cisi:179",
+      "cisi:191",
+      "cisi:203",
+      "cisi:207",
+      "cisi:1095",
+      "cisi:576",
+      "cisi:824",
+      "cisi:1",
+      "cisi:401",
+      "cisi:690",
+      "cisi:175",
+      "cisi:710"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Benchmark queries are used verbatim without intent filtering"
+      ],
+      "original_query": "What future is there for automatic medical diagnosis?",
+      "retrieval_query": "What future is there for automatic medical diagnosis?",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "What future is there for automatic medical diagnosis?",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.014492753623188406,
+      0.015873015873015872,
+      0.013888888888888888,
+      0.012658227848101266,
+      0.015151515151515152,
+      0.01639344262295082,
+      0.014925373134328358,
+      0.012987012987012988,
+      0.013333333333333334,
+      0.0136986301369863,
+      0.011235955056179775,
+      0.00980392156862745,
+      0.010869565217391304,
+      0.008771929824561403,
+      0.01282051282051282,
+      0.012195121951219513,
+      0.010752688172043012,
+      0.00847457627118644,
+      0.009433962264150943,
+      0.01020408163265306,
+      0.011627906976744186,
+      0.011494252873563218,
+      0.009708737864077669,
+      0.01,
+      0.010638297872340425,
+      0.008928571428571428,
+      0.009174311926605505,
+      0.0,
+      0.0,
+      0.016129032258064516,
+      0.0,
+      0.015625,
+      0.0,
+      0.015384615384615385,
+      0.0,
+      0.007936507936507936,
+      0.007633587786259542,
+      0.0,
+      0.0,
+      0.014705882352941176,
+      0.0,
+      0.014285714285714285,
+      0.014084507042253521,
+      0.0,
+      0.0,
+      0.013513513513513514,
+      0.013157894736842105,
+      0.0,
+      0.0,
+      0.0125,
+      0.012345679012345678,
+      0.0,
+      0.012048192771084338,
+      0.011904761904761904,
+      0.0,
+      0.0,
+      0.011764705882352941,
+      0.0,
+      0.011363636363636364,
+      0.0,
+      0.011111111111111112,
+      0.01098901098901099,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.010416666666666666,
+      0.0,
+      0.0,
+      0.010309278350515464,
+      0.0,
+      0.010101010101010102,
+      0.0,
+      0.0,
+      0.0,
+      0.009900990099009901,
+      0.0,
+      0.009615384615384616,
+      0.0,
+      0.009523809523809525,
+      0.0
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/national_library_of_medicine_%28u.s.%29",
+        "edges": [],
+        "hops": 0,
+        "label": "national library of medicine (u.s.)",
+        "seed": "https://cso.kmi.open.ac.uk/topics/national_library_of_medicine_%28u.s.%29",
+        "seed_alignment": "embedding_alignment",
+        "weight": 0.4609660506248474
+      }
+    ],
+    "query": "What future is there for automatic medical diagnosis?"
+  },
+  "features_sha256": "b3b1b3bb1f4b22927af22e02e140e67fbcaa2f5cba14bb0e5bc870b5343caf6e"
+}

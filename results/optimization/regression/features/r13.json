@@ -1,0 +1,1881 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "document clustering using semantic representations"
+  },
+  "features": {
+    "bm25": [
+      12.950815332679232,
+      12.956159672827615,
+      12.308335375277,
+      14.527350668337139,
+      10.275092663301521,
+      10.275092663301521,
+      10.195114018153015,
+      9.426710197577567,
+      9.06459528789463,
+      6.982311692528636,
+      9.566779376835987,
+      11.375148603541001,
+      5.049339547283741,
+      10.701237631857838,
+      6.386832901626034,
+      9.183776209531946,
+      5.167223824213886,
+      7.9530109895608305,
+      4.208244020128728,
+      8.622547096990635,
+      6.481085675916861,
+      7.5464864051496825,
+      5.6516830544098084,
+      5.129188075453575,
+      4.366813622370744,
+      5.390441589460351,
+      5.170066910145605,
+      6.3492666222525855,
+      4.509878975171318,
+      6.02325594656017,
+      5.250101061483404,
+      4.259559604896165,
+      10.837125682822702,
+      4.041874692001672,
+      2.411109912580168,
+      9.664226918513815,
+      9.628976350076886,
+      4.041874692001672,
+      2.7179981170732064,
+      8.802722725661553,
+      8.645551638217245,
+      0.0,
+      8.190947842117362,
+      3.0039892001223607,
+      8.05659896598177,
+      4.010166987590448,
+      7.6925634910091185,
+      2.955330945109758,
+      7.673595676889902,
+      2.8852290563344063,
+      2.5083936982621897,
+      2.818375810037467,
+      7.42387568099428,
+      2.931588189029292,
+      7.370214844079484,
+      2.75455049865715,
+      7.3226499563869005,
+      7.289334862914024,
+      7.2122326399407015,
+      3.019060968015962,
+      4.074087807401155,
+      6.791503642667893,
+      0.0,
+      6.647322874654794,
+      2.9082238851274815,
+      6.575327094479276,
+      2.955330945109758,
+      6.535014045737936,
+      2.931588189029292,
+      2.8852290563344063,
+      6.274765074744037,
+      3.11793300510211,
+      5.7886240755597544,
+      5.698956155761353,
+      0.0,
+      5.482208297509252,
+      0.0,
+      3.064154189943702,
+      5.205294239358338,
+      2.30542424035026
+    ],
+    "budget": 80,
+    "ce": [
+      -1.5390625,
+      4.1640625,
+      -1.6669921875,
+      3.857421875,
+      0.0909423828125,
+      -2.7265625,
+      -2.48828125,
+      -1.271484375,
+      -2.17578125,
+      -2.55859375,
+      1.833984375,
+      0.281982421875,
+      -2.5390625,
+      0.219970703125,
+      -1.111328125,
+      -1.38671875,
+      -4.16015625,
+      -2.310546875,
+      -2.333984375,
+      3.0546875,
+      -3.818359375,
+      -2.263671875,
+      -3.89453125,
+      -5.6875,
+      -3.92578125,
+      -1.1484375,
+      -5.12109375,
+      -2.48046875,
+      -6.4296875,
+      -5.296875,
+      -3.791015625,
+      -6.515625,
+      -0.65625,
+      -3.904296875,
+      -6.671875,
+      -3.1015625,
+      -1.310546875,
+      -4.9375,
+      -3.923828125,
+      -2.48828125,
+      0.335693359375,
+      -7.078125,
+      -3.48828125,
+      -3.568359375,
+      -2.5390625,
+      -6.09375,
+      -2.3359375,
+      -8.109375,
+      -1.263671875,
+      -6.0,
+      -6.1171875,
+      -5.640625,
+      -4.078125,
+      -7.0234375,
+      -1.103515625,
+      -6.5546875,
+      -1.7578125,
+      -7.0703125,
+      -3.607421875,
+      -5.51171875,
+      -6.921875,
+      -3.55078125,
+      -9.6796875,
+      -5.1328125,
+      -4.25390625,
+      -3.447265625,
+      -5.71484375,
+      -2.1484375,
+      -5.2109375,
+      -4.734375,
+      -6.375,
+      -6.5390625,
+      -6.953125,
+      -6.44921875,
+      -9.0234375,
+      -4.5,
+      -9.0234375,
+      -6.078125,
+      -5.859375,
+      -6.0
+    ],
+    "dense": [
+      0.016129032258064516,
+      0.015384615384615385,
+      0.015873015873015872,
+      0.014925373134328358,
+      0.01639344262295082,
+      0.014285714285714285,
+      0.013888888888888888,
+      0.0136986301369863,
+      0.013513513513513514,
+      0.015625,
+      0.012345679012345678,
+      0.010526315789473684,
+      0.015151515151515152,
+      0.008547008547008548,
+      0.012658227848101266,
+      0.008849557522123894,
+      0.012987012987012988,
+      0.009615384615384616,
+      0.014492753623188406,
+      0.007751937984496124,
+      0.00980392156862745,
+      0.00819672131147541,
+      0.009174311926605505,
+      0.010101010101010102,
+      0.011235955056179775,
+      0.009009009009009009,
+      0.00909090909090909,
+      0.0078125,
+      0.01020408163265306,
+      0.007575757575757576,
+      0.008064516129032258,
+      0.009900990099009901,
+      0.0,
+      0.014705882352941176,
+      0.014084507042253521,
+      0.0,
+      0.0,
+      0.013333333333333334,
+      0.013157894736842105,
+      0.0,
+      0.0,
+      0.01282051282051282,
+      0.0,
+      0.0125,
+      0.0,
+      0.012195121951219513,
+      0.0,
+      0.012048192771084338,
+      0.0,
+      0.011904761904761904,
+      0.011764705882352941,
+      0.011627906976744186,
+      0.0,
+      0.011494252873563218,
+      0.0,
+      0.011363636363636364,
+      0.0,
+      0.0,
+      0.0,
+      0.011111111111111112,
+      0.01098901098901099,
+      0.0,
+      0.010869565217391304,
+      0.0,
+      0.010752688172043012,
+      0.0,
+      0.010638297872340425,
+      0.0,
+      0.010416666666666666,
+      0.010309278350515464,
+      0.0,
+      0.01,
+      0.0,
+      0.0,
+      0.009708737864077669,
+      0.0,
+      0.009523809523809525,
+      0.009433962264150943,
+      0.0,
+      0.009345794392523364
+    ],
+    "dense_cosine": [
+      0.6849615573883057,
+      0.621620774269104,
+      0.6323357224464417,
+      0.5886025428771973,
+      0.8471379280090332,
+      0.5683155655860901,
+      0.5467648506164551,
+      0.546053946018219,
+      0.531079888343811,
+      0.6286149024963379,
+      0.5073776245117188,
+      0.4724883735179901,
+      0.612972617149353,
+      0.44536060094833374,
+      0.510472297668457,
+      0.45075416564941406,
+      0.5170688629150391,
+      0.45997360348701477,
+      0.5837677717208862,
+      0.4367281198501587,
+      0.46660470962524414,
+      0.4424530863761902,
+      0.45256587862968445,
+      0.46836113929748535,
+      0.4832838475704193,
+      0.4522166848182678,
+      0.45226985216140747,
+      0.4376486837863922,
+      0.46847641468048096,
+      0.43513745069503784,
+      0.4407552480697632,
+      0.46674853563308716,
+      0.37636497616767883,
+      0.5879870653152466,
+      0.5468518733978271,
+      0.36747896671295166,
+      0.40677040815353394,
+      0.5259066820144653,
+      0.5173797011375427,
+      0.417188823223114,
+      0.4103143513202667,
+      0.5125201344490051,
+      0.40062540769577026,
+      0.5090794563293457,
+      0.2864166796207428,
+      0.5052891373634338,
+      0.4171203374862671,
+      0.5015817880630493,
+      0.4045475125312805,
+      0.493663489818573,
+      0.49163803458213806,
+      0.49090391397476196,
+      0.4141595959663391,
+      0.4886550009250641,
+      0.2363649308681488,
+      0.48484110832214355,
+      0.3204902410507202,
+      0.38771912455558777,
+      0.36631178855895996,
+      0.4825998544692993,
+      0.48241356015205383,
+      0.3135881721973419,
+      0.4819287657737732,
+      0.4199255108833313,
+      0.48175105452537537,
+      0.38619256019592285,
+      0.4807131588459015,
+      0.3441309928894043,
+      0.471638023853302,
+      0.46913471817970276,
+      0.24545040726661682,
+      0.4677286744117737,
+      0.38634902238845825,
+      0.3639417588710785,
+      0.4626839756965637,
+      0.36037570238113403,
+      0.45896458625793457,
+      0.45791423320770264,
+      0.34718048572540283,
+      0.4570750892162323
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6118232580168875,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8699231147766113
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6352296796443911,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.743241548538208
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6118232580168875,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7646714448928833
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.7608582746163218,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6772050857543945
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4861946630449568,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 1.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4861946630449568,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6366311311721802
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4861946630449568,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5935297012329102
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4861946630449568,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.592107892036438
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.582850921103392,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5621597766876221
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "source_row": 998,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document similarity",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+              "confidence": 0.95,
+              "evidence": "document similarity",
+              "label": "document similarity",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.3437091957197138,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7572298049926758
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.7608582746163218,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5147552490234375
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4449767470359802
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.274663611571365,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.725945234298706
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.7084795160753228,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3907212018966675
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3203027740922103,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5209445953369141
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.8509649834005657,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4015083312988281
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3437091957197138,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5341377258300781
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.46933779069164455,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.41994720697402954
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "source_row": 997,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_representation",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.19467417912027954,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6675355434417725
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "source_row": 997,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_representation",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.7084795160753228,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3734562397003174
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3647703203556089,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4332094192504883
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.46933779069164455,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.38490617275238037
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3881767419831124,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4051317572593689
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.274663611571365,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4367222785949707
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3437091957197138,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4665676951408386
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "source_row": 997,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_representation",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.3437091957197138,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.40443336963653564
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.274663611571365,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.40453970432281494
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3881767419831124,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3752973675727844
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3203027740922103,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4369528293609619
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "source_row": 998,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document similarity",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+              "confidence": 0.95,
+              "evidence": "document similarity",
+              "label": "document similarity",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.4338159045039577,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3702749013900757
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3881767419831124,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.38151049613952637
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.274663611571365,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4334970712661743
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 0.95,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.6118232580168875,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.25272995233535767
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "source_row": 997,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_representation",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.19467417912027954,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6759741306304932
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19467417912027954,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5937037467956543
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 0.95,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.4861946630449568,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.23495793342590332
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.7084795160753228,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.31354081630706787
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19467417912027954,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5518133640289307
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5347594022750854
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 0.95,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.4861946630449568,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.334377646446228
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "source_row": 997,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_representation",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.582850921103392,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.32062870264053345
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5250402688980103
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5594444994758885,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3012508153915405
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5181589126586914
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4405555005241116,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0728333592414856
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19467417912027954,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5105782747268677
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.582850921103392,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3342406749725342
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5031635761260986
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5594444994758885,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.30909502506256104
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.487326979637146
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4832760691642761
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4818078279495239
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4861946630449568,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3283191919326782
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4773100018501282
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 1.0,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4861946630449568,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4696822166442871
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4405555005241116,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.14098048210144043
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3647703203556089,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.27543824911117554
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5138053369550432,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.23262357711791992
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.46519970893859863
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "source_row": 998,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document similarity",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+              "confidence": 0.95,
+              "evidence": "document similarity",
+              "label": "document similarity",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.19467417912027954,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.46482712030410767
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 0.85,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.4861946630449568,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.12717634439468384
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4638575315475464
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3881767419831124,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3398510217666626
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.46350210905075073
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3437091957197138,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2723851203918457
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.461426317691803
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5661840954960423,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.1882619857788086
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.443276047706604
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4382694363594055
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5594444994758885,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.43545734882354736
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3203027740922103,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2726980447769165
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "source_row": 998,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document similarity",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+              "confidence": 0.95,
+              "evidence": "document similarity",
+              "label": "document similarity",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.3203027740922103,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.22788351774215698
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.42536795139312744
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5138053369550432,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.22075140476226807
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.41792917251586914
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4158284664154053
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3203027740922103,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.19436097145080566
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14903501659943427,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4141501784324646
+      }
+    ],
+    "eligible": 799,
+    "graph": [
+      0.7010811545417183,
+      0.6076853196572676,
+      0.6162576098098641,
+      0.5962310894314408,
+      0.7430973315224784,
+      0.473078894738184,
+      0.4410503371655094,
+      0.4399937945456768,
+      0.0,
+      0.28032032769258947,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.21970780002229748,
+      0.17578066347942894,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.14971795082396208,
+      0.0,
+      0.0,
+      0.0,
+      0.14626461475055025,
+      0.0,
+      0.0,
+      0.19349410720652374,
+      0.2224852153146292,
+      0.0,
+      0.16586678268138363,
+      0.0,
+      0.0,
+      0.0,
+      0.23605137995521083,
+      0.13981829897801068,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.2439731154127896,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1529898220342832,
+      0.08032874182960227,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.08289112879765928,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "p_470d06453d8fe65520fb",
+      "p_a3fc0efa557ad7fb673d",
+      "p_3a05b9071e37c2ca2a4a",
+      "p_f584f3fb6028fcde9bfc",
+      "p_3c56f9b572d5bbacbf53",
+      "p_0653bca4aa1f85c32abf",
+      "p_e4869e666e755458a9ff",
+      "p_0abfbe961f7d99c174f9",
+      "p_254397fdaf82225d87ed",
+      "p_b440184258b528db322a",
+      "p_3bff8ad208e99ab54270",
+      "p_c5aeffee47d8ad2c8287",
+      "p_508ba0ea686d89018e65",
+      "p_962e37105ed35b1e167a",
+      "p_cfc5e5409c0b42ceb87d",
+      "p_ba565863f44647a02e17",
+      "p_4d1dbbb575a63562af5a",
+      "p_67dcf66631d3b2738b9a",
+      "p_d370da1abfea4a67e7c0",
+      "p_a352867ab48a97b2fde7",
+      "p_f7aea60a2f0689c4e63e",
+      "p_002316fb8b00174f4f6e",
+      "p_c16e1d0a52e27858b018",
+      "p_8cb9cc5f8d40f7429d5d",
+      "p_144f8baecc3171ba8436",
+      "p_2048da92e7414b5553f3",
+      "p_50e56e9886bff0e29b18",
+      "p_2a1477cd34f52eae2f37",
+      "p_094c302a836fe0c438bf",
+      "p_d82c5b63a4f9d3dfcfb1",
+      "p_4de137d2b3a6b7849fbe",
+      "p_21818bce47aef1f9bbe8",
+      "p_8484b22930c38e91e0bf",
+      "p_bcbd5052d29552638e3f",
+      "p_472a3c05a11c8a713937",
+      "p_e9d8801adcfc0d455a78",
+      "p_ecccf42472ceb0c2819c",
+      "p_7e355591033f2f44e9e5",
+      "p_1402b0fb823cc1d74636",
+      "p_0267ed8e2cb31075811a",
+      "p_aa848ef7aa4cfa4a506b",
+      "p_dd448424c6b754fbc8d2",
+      "p_59a6d9e4b71f4d80c592",
+      "p_a35bfe8b07c27c561ef6",
+      "p_214997748712025e6265",
+      "p_3f8f4ad66dffebd60fc2",
+      "p_3385a09ae3b0eaa603bd",
+      "p_f74d0764bcfda86da616",
+      "p_86c9fc71ab947193d03d",
+      "p_fd3fb3e5dcc3041f2331",
+      "p_63c20d03fa2ee740e1e7",
+      "p_d5da2fb2f60f1e397e36",
+      "p_e459ed8f81a3f0e10978",
+      "p_be900fe159afc0f904c9",
+      "p_e32cb42c270e7fe2282c",
+      "p_a9eeff8126c06f29a431",
+      "p_c216294ba82ec85674eb",
+      "p_63374f7b6f6ff0448e38",
+      "p_95ab418d6f8cbc740478",
+      "p_9f0851dfb396cef75f46",
+      "p_6e35cdbea18ea9be3f6d",
+      "p_4b4263cfa75b72ed515d",
+      "p_e1346bd9737622de17a1",
+      "p_6d527b8bac1566f3a05e",
+      "p_817bbd6729c291bc5762",
+      "p_0dfa333c46e5bf625aa7",
+      "p_ce3033875be40139a23a",
+      "p_cca4f0111b2f55444f8e",
+      "p_885a1922153613b2d457",
+      "p_34e24a52916e7646b687",
+      "p_ac9664bae683a93e18d3",
+      "p_bcd0beb1f59c54c4e72a",
+      "p_95d180e2126652bef0db",
+      "p_5a0028c6f75eb7081dd8",
+      "p_2aad5c0ac69d3712e6b0",
+      "p_3f7646db8a6b36e3cf2d",
+      "p_1137c9dd209b2403e6d2",
+      "p_be6f8ce2446b6c2bbaa1",
+      "p_137208fa53bfb03782a5",
+      "p_35d1a31887ce5201a2ef"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "document clustering using semantic representations",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "document clustering using semantic representations",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "document clustering using semantic representations",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.015873015873015872,
+      0.016129032258064516,
+      0.015625,
+      0.01639344262295082,
+      0.014492753623188406,
+      0.014705882352941176,
+      0.014285714285714285,
+      0.013513513513513514,
+      0.013157894736842105,
+      0.01098901098901099,
+      0.0136986301369863,
+      0.015384615384615385,
+      0.008403361344537815,
+      0.014925373134328358,
+      0.010309278350515464,
+      0.013333333333333334,
+      0.00909090909090909,
+      0.012195121951219513,
+      0.007142857142857143,
+      0.012658227848101266,
+      0.010416666666666666,
+      0.011764705882352941,
+      0.009708737864077669,
+      0.008771929824561403,
+      0.007518796992481203,
+      0.009523809523809525,
+      0.009174311926605505,
+      0.01020408163265306,
+      0.007692307692307693,
+      0.01,
+      0.009433962264150943,
+      0.0072992700729927005,
+      0.015151515151515152,
+      0.0,
+      0.0,
+      0.014084507042253521,
+      0.013888888888888888,
+      0.0,
+      0.0,
+      0.012987012987012988,
+      0.01282051282051282,
+      0.0,
+      0.0125,
+      0.0,
+      0.012345679012345678,
+      0.0,
+      0.012048192771084338,
+      0.0,
+      0.011904761904761904,
+      0.0,
+      0.0,
+      0.0,
+      0.011627906976744186,
+      0.0,
+      0.011494252873563218,
+      0.0,
+      0.011363636363636364,
+      0.011235955056179775,
+      0.011111111111111112,
+      0.0,
+      0.0,
+      0.010869565217391304,
+      0.0,
+      0.010752688172043012,
+      0.0,
+      0.010638297872340425,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.0,
+      0.010101010101010102,
+      0.0,
+      0.009900990099009901,
+      0.00980392156862745,
+      0.0,
+      0.009615384615384616,
+      0.0,
+      0.0,
+      0.009345794392523364,
+      0.0
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+        "edges": [],
+        "hops": 0,
+        "label": "document clustering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "source_row": 997,
+            "target": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "document representation",
+        "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "source_row": 998,
+            "target": "https://cso.kmi.open.ac.uk/topics/document_similarity",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "document similarity",
+        "seed": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      }
+    ],
+    "query": "document clustering using semantic representations"
+  },
+  "features_sha256": "284129090acef07ece6e7ecb9655731d1fc4eaed8ab008c35a922618b5614c08"
+}

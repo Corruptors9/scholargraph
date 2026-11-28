@@ -1,0 +1,2012 @@
+{
+  "context": {
+    "corpus": "87b47f1deab9b22498fccf055e2b0d8e3a11028a80f7c8d0f408ff53ab65a0f6",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "What are the aims and objectives of the medical literature analysis and retrieval system (MEDLARS)?  How does MEDLARS operate?  What are the possible applications of MEDLARS to future information retrieval systems?"
+  },
+  "features": {
+    "bm25": [
+      18.420355136372336,
+      15.487099322018118,
+      12.710545508854509,
+      20.566901689612145,
+      16.764851885821297,
+      11.531871464238426,
+      10.716727910095797,
+      8.761670458728833,
+      12.817615173011427,
+      12.299950729281177,
+      9.883699053740791,
+      11.207724646129018,
+      9.249186127553944,
+      10.707791807609933,
+      11.403376828869565,
+      9.709898217667268,
+      10.97943837737946,
+      9.459718445975788,
+      10.97943837737946,
+      9.019927741761286,
+      16.947195675142456,
+      5.788088493394998,
+      15.507776700494142,
+      7.953044038529196,
+      14.901548357746377,
+      6.449301013373626,
+      14.128923066549739,
+      13.917605670678466,
+      3.855330353729671,
+      6.819902046678147,
+      13.814066564590156,
+      13.142218095335565,
+      13.132141522412933,
+      6.026449289975537,
+      8.271727483717335,
+      13.11383555693605,
+      12.942065071478364,
+      6.300115338330765,
+      3.324460054170008,
+      4.824068615177854,
+      12.535879545665132,
+      5.673680177750168,
+      12.33134111750579,
+      6.024767156098872,
+      7.84483720135584,
+      12.206433254087926,
+      6.63770773472759,
+      12.08492464015649,
+      6.299506820995405,
+      12.013276664750002,
+      11.451441790184079,
+      5.985807471251096,
+      5.353582825539018,
+      1.4798902419985964,
+      8.684768533472498,
+      11.046198002629405,
+      5.821648063317736,
+      5.412529420360361,
+      7.917532397501471,
+      10.944797497032388,
+      4.670914969894197,
+      10.713456266754234,
+      10.556170330106186,
+      8.58037040287594,
+      10.439676283652858,
+      10.37020569509133,
+      4.53192712564284,
+      10.32190841828983,
+      7.6881951726102695,
+      10.30219060264741,
+      10.231185935902058,
+      5.521668380990207,
+      10.206209021904087,
+      10.089467345805138,
+      5.471519379705142,
+      10.067502646190993,
+      5.145648593282423,
+      9.941785301762206,
+      1.4366425015263964,
+      6.27821426846659
+    ],
+    "budget": 80,
+    "ce": [
+      1.021484375,
+      1.923828125,
+      -0.9306640625,
+      3.720703125,
+      -3.7421875,
+      -4.40625,
+      0.8828125,
+      0.3828125,
+      -3.517578125,
+      -5.6171875,
+      -4.45703125,
+      -5.1796875,
+      -6.1171875,
+      -5.49609375,
+      -1.025390625,
+      -3.7890625,
+      -3.904296875,
+      -4.83203125,
+      -3.904296875,
+      -5.27734375,
+      -4.04296875,
+      -6.61328125,
+      -5.8515625,
+      -0.8837890625,
+      -5.08984375,
+      -6.80078125,
+      -3.76953125,
+      -3.962890625,
+      -5.87890625,
+      -5.37890625,
+      -7.3515625,
+      -0.66845703125,
+      -6.53125,
+      -7.953125,
+      -5.41015625,
+      -5.640625,
+      -7.5078125,
+      -7.0703125,
+      -7.234375,
+      -8.03125,
+      -7.1484375,
+      -2.423828125,
+      -4.05859375,
+      -6.6328125,
+      -5.2421875,
+      -5.56640625,
+      -5.58203125,
+      -5.46484375,
+      -7.203125,
+      -0.88037109375,
+      -7.421875,
+      -5.18359375,
+      -6.984375,
+      -9.703125,
+      -6.46875,
+      -3.66796875,
+      -7.26171875,
+      -6.41015625,
+      -6.30859375,
+      -6.984375,
+      -7.13671875,
+      -4.37890625,
+      -4.6875,
+      -3.5078125,
+      -5.44140625,
+      -5.2890625,
+      -6.58203125,
+      -8.984375,
+      -4.39453125,
+      -1.625,
+      -6.9296875,
+      -7.5,
+      -3.658203125,
+      -5.8125,
+      -6.99609375,
+      -7.078125,
+      -5.8046875,
+      -6.2890625,
+      -7.2421875,
+      -7.21875
+    ],
+    "dense": [
+      0.016129032258064516,
+      0.015873015873015872,
+      0.01639344262295082,
+      0.010752688172043012,
+      0.010638297872340425,
+      0.014084507042253521,
+      0.014925373134328358,
+      0.015625,
+      0.008695652173913044,
+      0.009009009009009009,
+      0.012048192771084338,
+      0.009345794392523364,
+      0.012345679012345678,
+      0.01,
+      0.008771929824561403,
+      0.010869565217391304,
+      0.008547008547008548,
+      0.010416666666666666,
+      0.008064516129032258,
+      0.008333333333333333,
+      0.0,
+      0.015384615384615385,
+      0.0,
+      0.015151515151515152,
+      0.0,
+      0.014705882352941176,
+      0.0,
+      0.0,
+      0.014492753623188406,
+      0.014285714285714285,
+      0.0,
+      0.0,
+      0.0,
+      0.013888888888888888,
+      0.0136986301369863,
+      0.0,
+      0.0,
+      0.013513513513513514,
+      0.013333333333333334,
+      0.013157894736842105,
+      0.0,
+      0.012987012987012988,
+      0.0,
+      0.01282051282051282,
+      0.012658227848101266,
+      0.0,
+      0.0125,
+      0.0,
+      0.012195121951219513,
+      0.0,
+      0.0,
+      0.011904761904761904,
+      0.011764705882352941,
+      0.011627906976744186,
+      0.011494252873563218,
+      0.0,
+      0.011363636363636364,
+      0.011235955056179775,
+      0.011111111111111112,
+      0.0,
+      0.01098901098901099,
+      0.0,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.0,
+      0.010309278350515464,
+      0.0,
+      0.01020408163265306,
+      0.0,
+      0.0,
+      0.010101010101010102,
+      0.0,
+      0.0,
+      0.009900990099009901,
+      0.0,
+      0.00980392156862745,
+      0.0,
+      0.009708737864077669,
+      0.009615384615384616
+    ],
+    "dense_cosine": [
+      0.657563328742981,
+      0.6494327783584595,
+      0.6743390560150146,
+      0.4821634590625763,
+      0.4817897081375122,
+      0.5372252464294434,
+      0.5860915184020996,
+      0.6182879209518433,
+      0.4588228166103363,
+      0.4624374210834503,
+      0.4929531216621399,
+      0.464199423789978,
+      0.5008372068405151,
+      0.46981972455978394,
+      0.45956364274024963,
+      0.4843038022518158,
+      0.45520058274269104,
+      0.4782608151435852,
+      0.4485642910003662,
+      0.45298880338668823,
+      0.31450265645980835,
+      0.6065173745155334,
+      0.20219936966896057,
+      0.5955073833465576,
+      0.1779942512512207,
+      0.5614736080169678,
+      0.40346071124076843,
+      0.2776240110397339,
+      0.5450929403305054,
+      0.5398682951927185,
+      0.4226830303668976,
+      0.4254912734031677,
+      0.32430189847946167,
+      0.5289129018783569,
+      0.5266537666320801,
+      0.3061552941799164,
+      0.27219313383102417,
+      0.5254855155944824,
+      0.5239772796630859,
+      0.513288676738739,
+      0.43085774779319763,
+      0.5097177028656006,
+      0.3652213215827942,
+      0.5048108100891113,
+      0.5034120082855225,
+      0.42791658639907837,
+      0.5031582713127136,
+      0.4017869830131531,
+      0.49585413932800293,
+      0.2643851041793823,
+      0.4016150236129761,
+      0.49213510751724243,
+      0.4884446859359741,
+      0.4879431128501892,
+      0.4877181053161621,
+      0.28672879934310913,
+      0.48542213439941406,
+      0.48522648215293884,
+      0.4850732684135437,
+      0.28787708282470703,
+      0.48435235023498535,
+      0.4332502484321594,
+      0.2924294173717499,
+      0.48088759183883667,
+      0.28661277890205383,
+      0.29091858863830566,
+      0.4782426059246063,
+      0.24013525247573853,
+      0.4762653708457947,
+      0.37474584579467773,
+      0.2641374170780182,
+      0.47042685747146606,
+      0.2556358575820923,
+      0.2504670023918152,
+      0.46948060393333435,
+      0.336141437292099,
+      0.46929991245269775,
+      0.3665759563446045,
+      0.46853798627853394,
+      0.4677561819553375
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3209170048692618,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.8151266574859619
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+              "confidence": 0.85,
+              "evidence": "information retrieval systems",
+              "label": "information retrieval systems",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.2865314231640269,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.798865556716919
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2521483168929557,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.8486781120300293
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+              "confidence": 0.85,
+              "evidence": "information retrieval systems",
+              "label": "information retrieval systems",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.3944818969059529,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4643269181251526
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.30478626970018624,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4635794162750244
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2768615318144349,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5744504928588867
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1744270491958752,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.6721830368041992
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.13078351800408894,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.7365758419036865
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2144198278470899,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4176456332206726
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.24535989167171046,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.42487484216690063
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1987874401712916,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4859062433242798
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17493267231569298,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.42839884757995605
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15128615973377166,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5016744136810303
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.302773961147436,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.43963944911956787
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.24288789197224062,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.41912728548049927
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1661883478685958,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4686076045036316
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+              "confidence": 0.95,
+              "evidence": "information retrieval systems",
+              "label": "information retrieval systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.1938038706690223,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4104011654853821
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16543990320697155,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4565216302871704
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+              "confidence": 0.95,
+              "evidence": "information retrieval systems",
+              "label": "information retrieval systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.1938038706690223,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.3971285820007324
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.16543990320697155,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.40597760677337646
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.37152105432653443,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.1290053129196167
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.7130347490310669
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2959318776524319,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.10234080136178252,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.6910147666931152
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.34416335763092604,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1344415461712011,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.6229472160339355
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+              "confidence": 0.85,
+              "evidence": "information retrieval systems",
+              "label": "information retrieval systems",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.24203535064751644,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.30692142248153687
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2895837623907915,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.05524802207946777
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.10616398433938695,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5901858806610107
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.11720842322847741,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.579736590385437
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.26791785486593184,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.34536606073379517
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19496425719368715,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.35098254680633545
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3000208159085137,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.14860379695892334
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5578258037567139
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.13661731677452874,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5533075332641602
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.22433595228441977,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.11231058835983276
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2678873572964529,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.04438626766204834
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5509710311889648
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5479545593261719
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.526577353477478
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2101505053155313,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.36171549558639526
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.13078351800408894,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5194354057312012
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.380420728820157,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.23044264316558838
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5096216201782227
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+              "confidence": 0.95,
+              "evidence": "information retrieval systems",
+              "label": "information retrieval systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.11720842322847741,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5068240165710449
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2144198278470899,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.35583317279815674
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.12595274767557466,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.5063165426254272
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2537940365073176,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.30357396602630615
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.49170827865600586
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19421581253206294,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.02877020835876465
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19935248490177354,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.30323004722595215
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.11720842322847741,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.48427021503448486
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.12106617247421107,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.47688937187194824
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.02844271664230643,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4758862257003784
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.12595274767557466,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4754362106323242
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.24694442012542625,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.07345759868621826
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4708442687988281
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.10616398433938695,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4704529643058777
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1543167151376254,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4701465368270874
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.29060370200180985,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.07575416564941406
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07742264128242479,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4687047004699707
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.24278379530914068,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.36650049686431885
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+              "confidence": 0.95,
+              "evidence": "information retrieval systems",
+              "label": "information retrieval systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.17610447230592566,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.08485883474349976
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.12670119233719887,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.46177518367767334
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.22433595228441977,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.07322555780410767
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20817285058230683,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.08183717727661133
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0720862478340927,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.45648521184921265
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.23454207336814123,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+              "confidence": 0.95,
+              "evidence": "information retrieval systems",
+              "label": "information retrieval systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.11720842322847741,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.45253074169158936
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1459843325535688,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.24949169158935547
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.22433595228441977,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.028274834156036377
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.44085371494293213
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.23317054644236274,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.01127171516418457
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20224956870146382,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.0009340047836303711
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.07772126769708051,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4389612078666687
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19129190985590797,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.172282874584198
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.06698219857376696,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.4385998249053955
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20817285058230683,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.23315191268920898
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.02844271664230643,
+        "matched_facets": [
+          "biomedical"
+        ],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.43707597255706787
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.11720842322847741,
+        "matched_facets": [],
+        "requested_facets": [
+          "biomedical"
+        ],
+        "semantic_gate": 0.43551236391067505
+      }
+    ],
+    "eligible": 1460,
+    "graph": [
+      0.0,
+      0.0,
+      0.0,
+      0.2751855796679546,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "cisi:382",
+      "cisi:883",
+      "cisi:526",
+      "cisi:986",
+      "cisi:148",
+      "cisi:202",
+      "cisi:452",
+      "cisi:1051",
+      "cisi:114",
+      "cisi:220",
+      "cisi:547",
+      "cisi:204",
+      "cisi:213",
+      "cisi:376",
+      "cisi:72",
+      "cisi:459",
+      "cisi:458",
+      "cisi:1136",
+      "cisi:538",
+      "cisi:175",
+      "cisi:67",
+      "cisi:410",
+      "cisi:853",
+      "cisi:75",
+      "cisi:160",
+      "cisi:214",
+      "cisi:454",
+      "cisi:1016",
+      "cisi:206",
+      "cisi:1405",
+      "cisi:325",
+      "cisi:806",
+      "cisi:244",
+      "cisi:36",
+      "cisi:1249",
+      "cisi:591",
+      "cisi:1038",
+      "cisi:891",
+      "cisi:1397",
+      "cisi:415",
+      "cisi:1121",
+      "cisi:828",
+      "cisi:123",
+      "cisi:182",
+      "cisi:827",
+      "cisi:135",
+      "cisi:217",
+      "cisi:483",
+      "cisi:193",
+      "cisi:608",
+      "cisi:1007",
+      "cisi:690",
+      "cisi:334",
+      "cisi:274",
+      "cisi:219",
+      "cisi:481",
+      "cisi:209",
+      "cisi:624",
+      "cisi:1147",
+      "cisi:136",
+      "cisi:1370",
+      "cisi:472",
+      "cisi:826",
+      "cisi:210",
+      "cisi:478",
+      "cisi:1171",
+      "cisi:471",
+      "cisi:950",
+      "cisi:1307",
+      "cisi:603",
+      "cisi:1255",
+      "cisi:221",
+      "cisi:716",
+      "cisi:155",
+      "cisi:211",
+      "cisi:1143",
+      "cisi:1290",
+      "cisi:434",
+      "cisi:466",
+      "cisi:1053"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Benchmark queries are used verbatim without intent filtering"
+      ],
+      "original_query": "What are the aims and objectives of the medical literature analysis and retrieval system (MEDLARS)?  How does MEDLARS operate?  What are the possible applications of MEDLARS to future information retrieval systems?",
+      "retrieval_query": "What are the aims and objectives of the medical literature analysis and retrieval system (MEDLARS)? How does MEDLARS operate? What are the possible applications of MEDLARS to future information retrieval systems?",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "What are the aims and objectives of the medical literature analysis and retrieval system (MEDLARS)?  How does MEDLARS operate?  What are the possible applications of MEDLARS to future information retrieval systems?",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.016129032258064516,
+      0.015151515151515152,
+      0.013157894736842105,
+      0.01639344262295082,
+      0.015625,
+      0.012048192771084338,
+      0.01098901098901099,
+      0.007194244604316547,
+      0.013333333333333334,
+      0.012658227848101266,
+      0.009615384615384616,
+      0.011627906976744186,
+      0.008620689655172414,
+      0.010752688172043012,
+      0.011764705882352941,
+      0.009523809523809525,
+      0.011363636363636364,
+      0.009259259259259259,
+      0.011235955056179775,
+      0.007936507936507936,
+      0.015873015873015872,
+      0.0,
+      0.015384615384615385,
+      0.0,
+      0.014925373134328358,
+      0.0,
+      0.014705882352941176,
+      0.014492753623188406,
+      0.0,
+      0.0,
+      0.014285714285714285,
+      0.014084507042253521,
+      0.013888888888888888,
+      0.0,
+      0.0,
+      0.0136986301369863,
+      0.013513513513513514,
+      0.0,
+      0.0,
+      0.0,
+      0.012987012987012988,
+      0.0,
+      0.01282051282051282,
+      0.0,
+      0.0,
+      0.0125,
+      0.0,
+      0.012345679012345678,
+      0.0,
+      0.012195121951219513,
+      0.011904761904761904,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.011494252873563218,
+      0.0,
+      0.0,
+      0.0,
+      0.011111111111111112,
+      0.0,
+      0.010869565217391304,
+      0.010638297872340425,
+      0.0,
+      0.010526315789473684,
+      0.010416666666666666,
+      0.0,
+      0.010309278350515464,
+      0.0,
+      0.01020408163265306,
+      0.010101010101010102,
+      0.0,
+      0.01,
+      0.009900990099009901,
+      0.0,
+      0.00980392156862745,
+      0.0,
+      0.009708737864077669,
+      0.0,
+      0.0
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "edges": [],
+        "hops": 0,
+        "label": "information retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+        "edges": [],
+        "hops": 0,
+        "label": "information retrieval systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+        "edges": [],
+        "hops": 0,
+        "label": "retrieval systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_accuracy",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/retrieval_accuracy",
+            "source_row": 38699,
+            "target": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "retrieval accuracy",
+        "seed": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_methods",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/retrieval_methods",
+            "source_row": 38771,
+            "target": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "retrieval methods",
+        "seed": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_models",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/retrieval_models",
+            "source_row": 38681,
+            "target": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "retrieval models",
+        "seed": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_performance",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/retrieval_performance",
+            "source_row": 38753,
+            "target": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "retrieval performance",
+        "seed": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/retrieval_process",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/retrieval_process",
+            "source_row": 38717,
+            "target": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "retrieval process",
+        "seed": "https://cso.kmi.open.ac.uk/topics/retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76752,
+            "target": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "cross-language information retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/cross_language_information_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76753,
+            "target": "https://cso.kmi.open.ac.uk/topics/cross_language_information_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "cross language information retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/document_categorization",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "source_row": 76429,
+            "target": "https://cso.kmi.open.ac.uk/topics/document_categorization",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "document categorization",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/document_classification",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "source_row": 76413,
+            "target": "https://cso.kmi.open.ac.uk/topics/document_classification",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "document classification",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76750,
+            "target": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "document clustering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "source_row": 76426,
+            "target": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "document representation",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76746,
+            "target": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "image retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_dissemination",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76744,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_dissemination",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information dissemination",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_extraction",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76747,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_extraction",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information extraction",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_extraction_systems",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "source_row": 76424,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_extraction_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information extraction systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_filtering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "source_row": 76416,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_filtering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information filtering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_integration",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76751,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_integration",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information integration",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      }
+    ],
+    "query": "What are the aims and objectives of the medical literature analysis and retrieval system (MEDLARS)?  How does MEDLARS operate?  What are the possible applications of MEDLARS to future information retrieval systems?"
+  },
+  "features_sha256": "784fc2d5b4622392852015174ee7594d117244ceb0bfc36e5ed178c199fda258"
+}

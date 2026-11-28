@@ -1,0 +1,417 @@
+{
+  "inputs": {
+    "documents": [
+      {
+        "paper_id": "cisi:566",
+        "text_sha256": "7ac0fe9daa3f08da06b93d56d902678405933f7eec854a24bff363a1ba1c7d77"
+      },
+      {
+        "paper_id": "cisi:635",
+        "text_sha256": "ad64f996f2eae307041a7fbae3ac60c07527773934e5cec264814580a26f6cbc"
+      },
+      {
+        "paper_id": "cisi:509",
+        "text_sha256": "426b631b69c7aeb3aadde4ee92518f28b81cf15edc417c020519b6df7e7cff21"
+      },
+      {
+        "paper_id": "cisi:570",
+        "text_sha256": "e69ac1df3aa1e0b44ac1568af231fe2489247e447806945c9c4f89d4100d87e1"
+      },
+      {
+        "paper_id": "cisi:485",
+        "text_sha256": "28fa7fd15fb5373f49cffdd874224617a6b6a2470c0dfa8b933a71207600ce34"
+      },
+      {
+        "paper_id": "cisi:530",
+        "text_sha256": "97a58f9426d4e5279ded8f9a7dfd35778e651e30ba035da18bb80ef36955884b"
+      },
+      {
+        "paper_id": "cisi:562",
+        "text_sha256": "0a83ddc771f83100292a1110ff975725ee88f28d1151e4b68a16bfa3b1336103"
+      },
+      {
+        "paper_id": "cisi:448",
+        "text_sha256": "4fed4303502630331c6a0ba220450ad7829f1ff643b5444905ac4b828740ec22"
+      },
+      {
+        "paper_id": "cisi:576",
+        "text_sha256": "046ae9487f346e817ace7c28af3b4e39ba33f2c4b27d6019c1b023986393f599"
+      },
+      {
+        "paper_id": "cisi:51",
+        "text_sha256": "20430fcd20b43f3c77ca4f1d66d86a74cba034743197b3abfc67ceb98fe63ad7"
+      },
+      {
+        "paper_id": "cisi:309",
+        "text_sha256": "60ddaa5a3bf242890ffb23cee4c9bbcb8c5cde757c1eb17017cb4372acebb872"
+      },
+      {
+        "paper_id": "cisi:790",
+        "text_sha256": "5a63d954c204338f153f9db3baeaaa6fe175ec6096d04a562ac2cd6ca7b4450f"
+      },
+      {
+        "paper_id": "cisi:483",
+        "text_sha256": "5e8e3cf48caa54d1adecd9cf040472ad8e21af203b52d9364f30ea98514af36e"
+      },
+      {
+        "paper_id": "cisi:176",
+        "text_sha256": "3145b532d0414d04f96a58574eeaa05b5cee3acbff34a935b5604170a807a502"
+      },
+      {
+        "paper_id": "cisi:488",
+        "text_sha256": "6dd9e2234fc4afa0225c0393f251a598bccab7de72bd6e2b870790f8fe61db68"
+      },
+      {
+        "paper_id": "cisi:564",
+        "text_sha256": "4ec35e1e21c456dfd541f9a847aa31f9ad2c2b3e67dbfd8a7911bf6e4352d8b1"
+      },
+      {
+        "paper_id": "cisi:565",
+        "text_sha256": "e511643c9a9d3e518722b6e6d8e413503342c1ca6816466aca94fe8448518926"
+      },
+      {
+        "paper_id": "cisi:503",
+        "text_sha256": "381aaf2e081621c6c017ab8d57780910ebf3df9cf4ae7fa27387fba4d96e7fa4"
+      },
+      {
+        "paper_id": "cisi:1419",
+        "text_sha256": "143a1e1797a3552536b33f1f96127c2c10c9483746c45548b7be7b1433ca7fae"
+      },
+      {
+        "paper_id": "cisi:1126",
+        "text_sha256": "c0dbdb172c55149a3b2b8e2da6be865f9ee2e48fa35191ea36c4368cd22c9401"
+      },
+      {
+        "paper_id": "cisi:328",
+        "text_sha256": "76f67f490c71d1591bc076f3f9916ca4ca029990d69619621dd724d670808c58"
+      },
+      {
+        "paper_id": "cisi:511",
+        "text_sha256": "2a711a957d8386f02987745d008830428c2c1be7163d2fa28f1d52f1549c7f94"
+      },
+      {
+        "paper_id": "cisi:71",
+        "text_sha256": "6d4f399b0b1c89dfd40312d6e2936cbc70f6ca5e8a938d625f617355799826cf"
+      },
+      {
+        "paper_id": "cisi:422",
+        "text_sha256": "cde135e7c2d20a5ab13154ff1b6361a70b9b0d45a778208a95d7929ca2eed0a9"
+      },
+      {
+        "paper_id": "cisi:299",
+        "text_sha256": "c6fe9517d8388ec7a7831cd05fe6b062abb888394abac59e381eb6d716e8e45e"
+      },
+      {
+        "paper_id": "cisi:321",
+        "text_sha256": "ee379d9a18f699683546dbac64346aeb12c4562b4523e301ca18816b51ba409b"
+      },
+      {
+        "paper_id": "cisi:446",
+        "text_sha256": "af7ab8b8769ef6341c80e7768381830264f3a5c4a8202688980af3d56e40b18a"
+      },
+      {
+        "paper_id": "cisi:175",
+        "text_sha256": "ce104c0e2e249d941f04fb5b0ef484e57091901e7ee9de9515b4990220df483f"
+      },
+      {
+        "paper_id": "cisi:52",
+        "text_sha256": "e2ff0b2592efa15266a74eaf19174dbb1535a91dbaad28201aceed03f32f788f"
+      },
+      {
+        "paper_id": "cisi:450",
+        "text_sha256": "9bbdc1e06da19702d09dea0d28959e341c0bca93025b3eea3c0dde31a8dad348"
+      },
+      {
+        "paper_id": "cisi:72",
+        "text_sha256": "976de4f332d7236294d14f4c2b790250b56f42034b57d707860f28b71b6fadee"
+      },
+      {
+        "paper_id": "cisi:1124",
+        "text_sha256": "3afbde4d6caf968e3b68e7969bec9dc1d8ec942975f368f63789ff7e53ecf938"
+      },
+      {
+        "paper_id": "cisi:179",
+        "text_sha256": "b1d95c02f968dddfd9e2a98e278e9ae4caafa2b964dee5dd5fac82c768d1befa"
+      },
+      {
+        "paper_id": "cisi:1366",
+        "text_sha256": "102b4e28acab666762e10ab3ef95b19a29a23746c03054217435511f65aa21c7"
+      },
+      {
+        "paper_id": "cisi:479",
+        "text_sha256": "d6e44a15c9d3072b8682331a2b6ba8f40c49c04d199787687967d73f412868ad"
+      },
+      {
+        "paper_id": "cisi:659",
+        "text_sha256": "ca415efa4ac8e26f3236c2520f2cbcabe755e1ea3aca7318ebb44cd48dd0b4f2"
+      },
+      {
+        "paper_id": "cisi:1313",
+        "text_sha256": "02725ca8cee2ae9460aaa423f16a0a2564b9a83a32fd976e449811bd43772343"
+      },
+      {
+        "paper_id": "cisi:805",
+        "text_sha256": "38e879b0304b99bc0f7f8ad9ecb9b742d1ce605a88dcc743456a61a0379f4f48"
+      },
+      {
+        "paper_id": "cisi:390",
+        "text_sha256": "28770c276eb50fad59332e203ecb53c4b3c0886f4b05556fcd3db93d06ba98b5"
+      },
+      {
+        "paper_id": "cisi:662",
+        "text_sha256": "4d1a80ecb12f137931a94fe4f9df74992b920a97db9d04cf5df79a59731548dc"
+      },
+      {
+        "paper_id": "cisi:820",
+        "text_sha256": "a3c6f2402e949ddf6552c2fd0da0e8f1b4b21a8572d61f12de8865289a16dae4"
+      },
+      {
+        "paper_id": "cisi:318",
+        "text_sha256": "23b615a3b666c891e932c36ae87db453d922b525575b8232d8e0324166a2a239"
+      },
+      {
+        "paper_id": "cisi:61",
+        "text_sha256": "62433a1eae2c57f4ce5fe0d99dc2a28b6420bdfcf2c2797c5c9c92910cffab75"
+      },
+      {
+        "paper_id": "cisi:1132",
+        "text_sha256": "d92fe0b87f0af979bde5eac9fccb61c0c5fea492eec704eb75d25e6cc01de6df"
+      },
+      {
+        "paper_id": "cisi:129",
+        "text_sha256": "2fedd2709fb4dc4642b924ee858ac8eaf59538ce69395c5be3a2910fd9b61da3"
+      },
+      {
+        "paper_id": "cisi:44",
+        "text_sha256": "e5db5d61e8754cdab9d83df1c7c15043212dcccb9b8a04179614f0a74e2d6e25"
+      },
+      {
+        "paper_id": "cisi:577",
+        "text_sha256": "7b749733eb8b2876a87dfb63bfe8f24ae6f56d41c888840d9e476c9b45cd19ad"
+      },
+      {
+        "paper_id": "cisi:1139",
+        "text_sha256": "dae4c71242ac86013f7a103c174ffddb08082c7e6c859964da500ff5c54143c7"
+      },
+      {
+        "paper_id": "cisi:917",
+        "text_sha256": "a0e5d1b0aa942096cff2179e6d30edc5bc4de603d82944bb8405017bcbeec607"
+      },
+      {
+        "paper_id": "cisi:608",
+        "text_sha256": "e7cec159ef68b989ea98bc856f10f189afd202063f9ebd737c954ec7f83f7304"
+      },
+      {
+        "paper_id": "cisi:644",
+        "text_sha256": "9d7251f2ad53804e84476c23782096cfaefe5f512d4f2a22553bc6eb5d1f5e20"
+      },
+      {
+        "paper_id": "cisi:1091",
+        "text_sha256": "91841b5df00544e5e51d8ced8cebd5699738c812c30067431ce323d5acf80cf6"
+      },
+      {
+        "paper_id": "cisi:660",
+        "text_sha256": "de57cb8a9460a2e2809d04221e5bb55a5ec2150223bfa02d8d5d8f2dd990373d"
+      },
+      {
+        "paper_id": "cisi:737",
+        "text_sha256": "040a87892fde9d329d7de45ffdf9d843354eac972749693064b5eeef745c7153"
+      },
+      {
+        "paper_id": "cisi:865",
+        "text_sha256": "ecd322cca06e5f658b607e7d604cb3365561baf30898f561c8aced35d259ea86"
+      },
+      {
+        "paper_id": "cisi:501",
+        "text_sha256": "7944072d15c7ffc201e62d6e903aeafa1c817876f2b08ffe0a4724e69160d360"
+      },
+      {
+        "paper_id": "cisi:1120",
+        "text_sha256": "c60c9a5fb5869c2f5348cae97021deb8ed285f3123b37c557e0311746e497da5"
+      },
+      {
+        "paper_id": "cisi:817",
+        "text_sha256": "d0b9f3060ca2242dd01763916f410216504b39aa629b290e2b64d01196dc58c1"
+      },
+      {
+        "paper_id": "cisi:377",
+        "text_sha256": "b197edf010ab800ae1290d97d9a897631ba7931e10ca07df901b076e08378643"
+      },
+      {
+        "paper_id": "cisi:856",
+        "text_sha256": "64d1065de2b1e2eb46d4dd9ed9cc4df8267a5e898d0c8d97100d0fde834e5a08"
+      },
+      {
+        "paper_id": "cisi:1144",
+        "text_sha256": "161ae4a39a900b32fe35b10c62eaab60e0f0da6ca17f7daabc386404662ea8fb"
+      },
+      {
+        "paper_id": "cisi:812",
+        "text_sha256": "b30a4b4412e129eb40a75d6332b936b798138213a285248737d9dbf50c474cb0"
+      },
+      {
+        "paper_id": "cisi:894",
+        "text_sha256": "9d5daef2762fb7ed04f0573034cbe7e8a605d865db397ea340a359e9ed20e1da"
+      },
+      {
+        "paper_id": "cisi:82",
+        "text_sha256": "85ce55b1f691f02d39873192a3630c31fa1112e7221252c1b61cb1c280ecf086"
+      },
+      {
+        "paper_id": "cisi:522",
+        "text_sha256": "cbc1c9d28daf2ac3b0346d65f74870f895318263f508c00a2858f9ecc77f6032"
+      },
+      {
+        "paper_id": "cisi:610",
+        "text_sha256": "0ab382244986eb624c31979faa6dd96d4a28d0df92cfb3d056df25bcf23c93b0"
+      },
+      {
+        "paper_id": "cisi:1327",
+        "text_sha256": "38f69e53f2bd83eada252852e8ba49597de46b3ee726eaf3286b1b5bb11c552b"
+      },
+      {
+        "paper_id": "cisi:603",
+        "text_sha256": "77836fb7ec617da0c2bfbefdb46e1fba342fb67114aa3889f87eb2f84c92459f"
+      },
+      {
+        "paper_id": "cisi:519",
+        "text_sha256": "569b63bad8d350ef7f050bb4bd4c1d90f9616984a202425c4aca8f62c2b8dac3"
+      },
+      {
+        "paper_id": "cisi:867",
+        "text_sha256": "f99d4ed24a19ef1268e73e8c8b5de8e6c1572e59ab88e1393b4754eb38b574cb"
+      },
+      {
+        "paper_id": "cisi:700",
+        "text_sha256": "6af170905cccc250d9a54aa27861288f4a844ad914899af9049b04f3df5f87ff"
+      },
+      {
+        "paper_id": "cisi:636",
+        "text_sha256": "1c0506631206e6830515fe1ff474217df8aa5365d29f1fb3d66745b45c54e771"
+      },
+      {
+        "paper_id": "cisi:1072",
+        "text_sha256": "85ff27c84e48dbbf03739cfeee8b0d6cd901e774c672b525cdbf00dea49c8970"
+      },
+      {
+        "paper_id": "cisi:68",
+        "text_sha256": "223fb4f282b124d9cfc2775977277470eadb93847975d9c953b2023b81c2e9b0"
+      },
+      {
+        "paper_id": "cisi:419",
+        "text_sha256": "c14521611ae707ccedba6cd4db31119a4fa070a0a52000bbb292886bd11f69ae"
+      },
+      {
+        "paper_id": "cisi:487",
+        "text_sha256": "fa83f31814ae49f8b2b5549fdba5c88fcaec9f5aef8b733cdb99b113bbdaa204"
+      },
+      {
+        "paper_id": "cisi:1073",
+        "text_sha256": "acd5cf85955ee444697867fc7a91f5e3aad8e51b5bcbc520c0b14fd097f677c0"
+      },
+      {
+        "paper_id": "cisi:484",
+        "text_sha256": "ea9939986c60944cbc9857ffde40f51aaed8f0efc32c7d53fdebe83f1c16eca3"
+      },
+      {
+        "paper_id": "cisi:680",
+        "text_sha256": "eb989b683c5460aca0c073b1518d076924e36c9f7e01b03daf71d7189b722434"
+      },
+      {
+        "paper_id": "cisi:702",
+        "text_sha256": "a0fbfbf23243bfef5873dc081db5983cc32f23044469c637beb0aa2734a17480"
+      }
+    ],
+    "query": "An automated document clustering procedure is described which does not require the use of an inter-document similarity matrix and which is independent of the order in which the documents are processed.  The procedure makes use of an initial set of clusters which is derived from certain of the terms in the indexing vocabulary used to characterise the documents in the file.  The retrieval effectiveness obtained using the clustered file is compared with that obtained from serial searching and from use of the single-linkage clustering method.",
+    "spec": {
+      "dtype": "float16_on_cuda_float32_on_cpu",
+      "max_length": 1024,
+      "model": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "score": "raw_single_logit"
+    }
+  },
+  "scores": [
+    -2.833984375,
+    -2.154296875,
+    -1.5947265625,
+    -2.611328125,
+    -1.7412109375,
+    -4.02734375,
+    -3.591796875,
+    -0.1822509765625,
+    -4.140625,
+    -2.517578125,
+    -1.4501953125,
+    -3.529296875,
+    -2.453125,
+    -5.02734375,
+    -4.48046875,
+    -2.146484375,
+    -1.642578125,
+    -2.44140625,
+    -2.494140625,
+    -4.5390625,
+    -6.375,
+    -6.30859375,
+    -5.19140625,
+    -1.8017578125,
+    -7.96484375,
+    -7.84375,
+    -5.0546875,
+    -4.23046875,
+    -6.84375,
+    -6.58984375,
+    -1.5927734375,
+    -2.431640625,
+    -3.455078125,
+    -7.2265625,
+    -2.640625,
+    -3.173828125,
+    -6.1953125,
+    -4.18359375,
+    -6.234375,
+    -2.083984375,
+    -3.34765625,
+    -5.34375,
+    -4.54296875,
+    -2.708984375,
+    -7.77734375,
+    -6.87890625,
+    -4.8125,
+    -4.38671875,
+    -5.29296875,
+    -3.927734375,
+    -2.75390625,
+    -5.09765625,
+    -6.02734375,
+    -7.80078125,
+    -6.7578125,
+    -9.3359375,
+    -5.8671875,
+    -4.703125,
+    -5.1328125,
+    -8.1953125,
+    -5.6796875,
+    -4.23828125,
+    -6.49609375,
+    -7.37890625,
+    -3.65234375,
+    -7.078125,
+    -2.4921875,
+    -9.09375,
+    -7.22265625,
+    -8.2265625,
+    -9.1640625,
+    -4.57421875,
+    -7.875,
+    -1.876953125,
+    -5.6171875,
+    -6.40234375,
+    -7.19140625,
+    -7.51171875,
+    -7.82421875,
+    -5.9609375
+  ],
+  "scores_sha256": "8aa5a512c08742a6eed48437014e49be2deedd5c317a070a18e99dd03b1ad280"
+}

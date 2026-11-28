@@ -90,7 +90,7 @@ def make_run(retriever, queries):
     return rows, records
 
 
-def label_pool(retriever, queries, records, client, out):
+def label_pool(retriever, queries, records, client, out, *, assessment_attempts=2, repair_hint=""):
     def label_one(case):
         ids = sorted({paper["paper_id"] for run in records[case["id"]].values() for paper in run["results"]})
         random.Random(case["id"] + "|2026").shuffle(ids)
@@ -105,7 +105,7 @@ def label_pool(retriever, queries, records, client, out):
                          "abstract": paper["abstract"][:2400]})
         messages = [{"role": "system", "content": LABEL_PROMPT},
             {"role": "user", "content": json.dumps({"query": case["query"], "documents": docs}, ensure_ascii=False)}]
-        for assessment_attempt in range(2):
+        for assessment_attempt in range(assessment_attempts):
             payload, meta = client.complete(messages, purpose="blinded_relevance", max_tokens=5500)
             labels = payload.get("labels", [])
             errors = []
@@ -119,12 +119,16 @@ def label_pool(retriever, queries, records, client, out):
                         errors.append(row["doc"] + ": grade must be integer 0, 1, or 2")
                     elif grade and (not isinstance(quote, str) or len(normalize_quote(quote)) < 8 or normalize_quote(quote) not in normalize_quote(paper["title"] + " " + paper["abstract"])):
                         errors.append(row["doc"] + ": positive grade needs an EXACT contiguous quote copied from its supplied title or abstract; no paraphrase or ellipsis")
+                        if repair_hint:
+                            errors.append("The ONLY allowed source for " + row["doc"] + " is " + json.dumps(
+                                {"title": paper["title"], "abstract": paper["abstract"][:2400]}, ensure_ascii=False) +
+                                ". Do not quote another document. Reconsider the grade if this source does not support it.")
             if not errors:
                 break
-            if assessment_attempt:
+            if assessment_attempt == assessment_attempts - 1:
                 raise ModelError("Relevance assessment still fails evidence/schema validation: " + case["id"])
             messages += [{"role": "assistant", "content": json.dumps(payload, ensure_ascii=False)},
-                         {"role": "user", "content": "Correct these validation issues and return the complete labels JSON. Keep all valid assessments unchanged. Issues: " + "; ".join(errors)}]
+                         {"role": "user", "content": "Correct these validation issues and return the complete labels JSON. Keep all valid assessments unchanged. Issues: " + "; ".join(errors) + repair_hint}]
         rows = []
         for row in labels:
             paper = by_blind[row["doc"]]

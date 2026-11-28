@@ -16,6 +16,7 @@ def main(argv=None):
     commands = parser.add_subparsers(dest="command", required=True)
     commands.add_parser("build", help="Rebuild papers, chunks and evidence graph from preserved sources")
     commands.add_parser("download-model", help="Pin and download the multilingual embedding model")
+    commands.add_parser("download-reranker", help="Download the pinned multilingual BGE cross-encoder")
     index = commands.add_parser("index", help="Build dense or LSA indexes")
     index.add_argument("--encoder", choices=("sbert", "lsa"), default="sbert")
     commands.add_parser("health", help="Check the configured LLM without printing secrets")
@@ -23,7 +24,9 @@ def main(argv=None):
         command = commands.add_parser(name)
         command.add_argument("query")
         command.add_argument("--encoder", choices=("sbert", "lsa"), default="sbert")
-        command.add_argument("--method", default="graph", choices=("bm25", "dense", "hybrid", "expansion", "graph", "graph_no_rerank", "graph_no_gate", "graph_onehop"))
+        from .retrieval import METHODS
+        from .optimization import OPT_METHODS
+        command.add_argument("--method", default="optimized" if name == "search" else "graph", choices=METHODS + OPT_METHODS)
         command.add_argument("--output", type=Path)
         if name == "search":
             command.add_argument("--top-k", type=int, default=10)
@@ -49,6 +52,9 @@ def main(argv=None):
         elif args.command == "download-model":
             from .embeddings import download_model
             result = download_model()
+        elif args.command == "download-reranker":
+            from .reranking import download_reranker
+            result = download_reranker()
         elif args.command == "index":
             from .embeddings import build_index
             result = build_index(backend=args.encoder)

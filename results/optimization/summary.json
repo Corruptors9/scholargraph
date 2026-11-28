@@ -1,0 +1,684 @@
+{
+  "default_method": "graph_cross_encoder",
+  "findings": {
+    "confirmation_graph_extra_gain": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "losses": 0,
+      "mean_delta": 0.0,
+      "queries": 20,
+      "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+      "ties": 20,
+      "wins": 0
+    },
+    "local_labels": "All reported Top10s are judged; expanded pools change old baseline absolute nDCG values.",
+    "tuning": "Only dev selects parameters; old test/CISI are regression; confirmation queries were frozen before selection and unsupported cases remain scored zero."
+  },
+  "sets": {
+    "cisi": {
+      "aggregates": {
+        "bm25": {
+          "mrr10_grade2": 0.5338450292397662,
+          "pooled_ndcg10": 0.30485742872156657,
+          "pooled_recall10_grade2": 0.11176041345416297,
+          "precision10_grade2": 0.2697368421052632
+        },
+        "cross_encoder": {
+          "mrr10_grade2": 0.662844611528822,
+          "pooled_ndcg10": 0.4092823859089554,
+          "pooled_recall10_grade2": 0.13086552074394328,
+          "precision10_grade2": 0.35789473684210527
+        },
+        "dense": {
+          "mrr10_grade2": 0.536466165413534,
+          "pooled_ndcg10": 0.31836565483428503,
+          "pooled_recall10_grade2": 0.09306515981039162,
+          "precision10_grade2": 0.28815789473684217
+        },
+        "graph": {
+          "mrr10_grade2": 0.5926691729323309,
+          "pooled_ndcg10": 0.36110554318490334,
+          "pooled_recall10_grade2": 0.13006627279680955,
+          "precision10_grade2": 0.32236842105263164
+        },
+        "graph_cross_encoder": {
+          "mrr10_grade2": 0.662844611528822,
+          "pooled_ndcg10": 0.4092823859089554,
+          "pooled_recall10_grade2": 0.13086552074394328,
+          "precision10_grade2": 0.35789473684210527
+        },
+        "graph_guarded": {
+          "mrr10_grade2": 0.528560985797828,
+          "pooled_ndcg10": 0.3056343221765409,
+          "pooled_recall10_grade2": 0.11147337106185744,
+          "precision10_grade2": 0.2697368421052633
+        },
+        "hybrid": {
+          "mrr10_grade2": 0.5903665413533834,
+          "pooled_ndcg10": 0.36753775489552326,
+          "pooled_recall10_grade2": 0.1320675439579937,
+          "precision10_grade2": 0.32894736842105265
+        },
+        "optimized": {
+          "mrr10_grade2": 0.662844611528822,
+          "pooled_ndcg10": 0.4092823859089554,
+          "pooled_recall10_grade2": 0.13086552074394328,
+          "precision10_grade2": 0.35789473684210527
+        },
+        "pool_hybrid": {
+          "mrr10_grade2": 0.5903665413533834,
+          "pooled_ndcg10": 0.36753775489552326,
+          "pooled_recall10_grade2": 0.1320675439579937,
+          "precision10_grade2": 0.32894736842105265
+        },
+        "weighted": {
+          "mrr10_grade2": 0.5338450292397662,
+          "pooled_ndcg10": 0.30485742872156657,
+          "pooled_recall10_grade2": 0.11176041345416297,
+          "precision10_grade2": 0.2697368421052632
+        }
+      },
+      "candidate_budget": 80,
+      "dataset": "cisi",
+      "labels": "Original upstream CISI judgments; unlisted documents treated nonrelevant under standard collection protocol",
+      "paired": {
+        "cross_encoder_vs_pool_hybrid": {
+          "ci95": [
+            -0.00135808991875077,
+            0.0852677455653305
+          ],
+          "losses": 23,
+          "mean_delta": 0.04174463101343216,
+          "queries": 76,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 6,
+          "wins": 47
+        },
+        "graph_cross_encoder_vs_cross_encoder": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "queries": 76,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 76,
+          "wins": 0
+        },
+        "graph_guarded_vs_weighted": {
+          "ci95": [
+            -0.006696379884932311,
+            0.00877180471945334
+          ],
+          "losses": 7,
+          "mean_delta": 0.0007768934549742743,
+          "queries": 76,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 61,
+          "wins": 8
+        },
+        "optimized_vs_bm25": {
+          "ci95": [
+            0.05640037709035401,
+            0.1522332839007774
+          ],
+          "losses": 17,
+          "mean_delta": 0.10442495718738871,
+          "queries": 76,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 7,
+          "wins": 52
+        },
+        "optimized_vs_graph": {
+          "ci95": [
+            0.005873524866969678,
+            0.09109099149002821
+          ],
+          "losses": 24,
+          "mean_delta": 0.04817684272405203,
+          "queries": 76,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 6,
+          "wins": 46
+        },
+        "optimized_vs_hybrid": {
+          "ci95": [
+            -0.00135808991875077,
+            0.0852677455653305
+          ],
+          "losses": 23,
+          "mean_delta": 0.04174463101343216,
+          "queries": 76,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 6,
+          "wins": 47
+        },
+        "weighted_vs_pool_hybrid": {
+          "ci95": [
+            -0.09661783196161106,
+            -0.027648021265550472
+          ],
+          "losses": 47,
+          "mean_delta": -0.06268032617395652,
+          "queries": 76,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 9,
+          "wins": 20
+        }
+      },
+      "pool_policy": "All new methods share identical 80-candidate equal-RRF pools; original baselines retain original behavior. Chinese terminology preprocessing is shared by every new method. Expanded local qrels also re-score original baselines, so old absolute published numbers may differ.",
+      "profile_sha256": "168eacbba86cce766276a2d6a6fb77fef29ad835c76a151c7e98bb147b0af1de",
+      "protocol_sha256": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+      "qrels_sha256": "a248c6ab1301e0566269827e04dff184033eb4b2c23cc0bc7f25cee327ea2db7",
+      "queries": 76,
+      "query_sha256": "c7d3d7c0d1bb748e48c1c11af83114787b419aec074d63bdf2ddbdace2798343",
+      "run_sha256": "5d8eb5bdb3d35edacece9a0d8d59aea81491ca833c136c88838e9b28c196fd01",
+      "scope": "External regression; no tuning",
+      "selected_default": "graph_cross_encoder",
+      "supported_queries": 76,
+      "unsupported_policy": "Keep frozen queries; unsupported inputs score zero for every method and are never silently removed or rewritten.",
+      "unsupported_queries": {}
+    },
+    "confirmation": {
+      "aggregates": {
+        "bm25": {
+          "mrr10_grade2": 0.70625,
+          "pooled_ndcg10": 0.670338468127007,
+          "pooled_recall10_grade2": 0.614423076923077,
+          "precision10_grade2": 0.21999999999999997
+        },
+        "cross_encoder": {
+          "mrr10_grade2": 0.9,
+          "pooled_ndcg10": 0.8254477329853958,
+          "pooled_recall10_grade2": 0.8512820512820513,
+          "precision10_grade2": 0.3
+        },
+        "dense": {
+          "mrr10_grade2": 0.40214285714285714,
+          "pooled_ndcg10": 0.42929222697568176,
+          "pooled_recall10_grade2": 0.43589743589743585,
+          "precision10_grade2": 0.17
+        },
+        "graph": {
+          "mrr10_grade2": 0.6029761904761906,
+          "pooled_ndcg10": 0.6111485160318899,
+          "pooled_recall10_grade2": 0.5810897435897436,
+          "precision10_grade2": 0.205
+        },
+        "graph_cross_encoder": {
+          "mrr10_grade2": 0.9,
+          "pooled_ndcg10": 0.8254477329853958,
+          "pooled_recall10_grade2": 0.8512820512820513,
+          "precision10_grade2": 0.3
+        },
+        "graph_guarded": {
+          "mrr10_grade2": 0.8375,
+          "pooled_ndcg10": 0.7906255828516516,
+          "pooled_recall10_grade2": 0.785576923076923,
+          "precision10_grade2": 0.255
+        },
+        "hybrid": {
+          "mrr10_grade2": 0.5925,
+          "pooled_ndcg10": 0.60886454457649,
+          "pooled_recall10_grade2": 0.5394230769230769,
+          "precision10_grade2": 0.205
+        },
+        "optimized": {
+          "mrr10_grade2": 0.9,
+          "pooled_ndcg10": 0.8254477329853958,
+          "pooled_recall10_grade2": 0.8512820512820513,
+          "precision10_grade2": 0.3
+        },
+        "pool_hybrid": {
+          "mrr10_grade2": 0.6788095238095238,
+          "pooled_ndcg10": 0.6828503177822425,
+          "pooled_recall10_grade2": 0.6852564102564103,
+          "precision10_grade2": 0.23500000000000001
+        },
+        "weighted": {
+          "mrr10_grade2": 0.8666666666666666,
+          "pooled_ndcg10": 0.7914169523003695,
+          "pooled_recall10_grade2": 0.7810897435897435,
+          "precision10_grade2": 0.26
+        }
+      },
+      "candidate_budget": 80,
+      "dataset": "confirmation",
+      "labels": "Expanded blinded LLM-assisted judgments; human review pending; all reported Top10 results judged",
+      "paired": {
+        "cross_encoder_vs_pool_hybrid": {
+          "ci95": [
+            0.09417459181595161,
+            0.19512310270202352
+          ],
+          "losses": 0,
+          "mean_delta": 0.142597415203153,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 3,
+          "wins": 17
+        },
+        "graph_cross_encoder_vs_cross_encoder": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "losses": 0,
+          "mean_delta": 0.0,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 20,
+          "wins": 0
+        },
+        "graph_guarded_vs_weighted": {
+          "ci95": [
+            -0.018175834938706486,
+            0.014691204678889385
+          ],
+          "losses": 3,
+          "mean_delta": -0.0007913694487178269,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 13,
+          "wins": 4
+        },
+        "optimized_vs_bm25": {
+          "ci95": [
+            0.043861563177828335,
+            0.2864367139469013
+          ],
+          "losses": 6,
+          "mean_delta": 0.15510926485838858,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 3,
+          "wins": 11
+        },
+        "optimized_vs_graph": {
+          "ci95": [
+            0.12772999095105983,
+            0.314119015035055
+          ],
+          "losses": 0,
+          "mean_delta": 0.21429921695350562,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 3,
+          "wins": 17
+        },
+        "optimized_vs_hybrid": {
+          "ci95": [
+            0.13001381834587236,
+            0.31625766129211635
+          ],
+          "losses": 0,
+          "mean_delta": 0.2165831884089056,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 3,
+          "wins": 17
+        },
+        "weighted_vs_pool_hybrid": {
+          "ci95": [
+            0.055734712734657035,
+            0.16197907754176555
+          ],
+          "losses": 2,
+          "mean_delta": 0.10856663451812695,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 3,
+          "wins": 15
+        }
+      },
+      "pool_policy": "All new methods share identical 80-candidate equal-RRF pools; original baselines retain original behavior. Chinese terminology preprocessing is shared by every new method. Expanded local qrels also re-score original baselines, so old absolute published numbers may differ.",
+      "profile_sha256": "168eacbba86cce766276a2d6a6fb77fef29ad835c76a151c7e98bb147b0af1de",
+      "protocol_sha256": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+      "qrels_sha256": "484054be801776f4101086d81419675cf1587432081fd40e29882b669c4a0cfa",
+      "queries": 20,
+      "query_sha256": "b28a9affecc5f0b1fc8a58f8073f64b914cced3574879bc0c4302cf3e0e4725a",
+      "run_sha256": "e4898344460e45366ea8567428f160b90824da907865b6ebb31d43febefbe9d6",
+      "scope": "Frozen additional author-designed confirmation queries; exploratory, not independent user samples",
+      "selected_default": "graph_cross_encoder",
+      "supported_queries": 18,
+      "unsupported_policy": "Keep frozen queries; unsupported inputs score zero for every method and are never silently removed or rewritten.",
+      "unsupported_queries": {
+        "c01": "Negation/exclusion is not supported by the rule parser; use explicit positive constraints or --no-intent",
+        "c08": "Negation/exclusion is not supported by the rule parser; use explicit positive constraints or --no-intent"
+      }
+    },
+    "dev": {
+      "aggregates": {
+        "bm25": {
+          "mrr10_grade2": 0.9,
+          "pooled_ndcg10": 0.8091081187314311,
+          "pooled_recall10_grade2": 0.4021306471306471,
+          "precision10_grade2": 0.73
+        },
+        "cross_encoder": {
+          "mrr10_grade2": 1.0,
+          "pooled_ndcg10": 0.9211275182577181,
+          "pooled_recall10_grade2": 0.5110195360195361,
+          "precision10_grade2": 0.79
+        },
+        "dense": {
+          "mrr10_grade2": 0.775,
+          "pooled_ndcg10": 0.6428948174228604,
+          "pooled_recall10_grade2": 0.24270451770451767,
+          "precision10_grade2": 0.51
+        },
+        "graph": {
+          "mrr10_grade2": 0.9,
+          "pooled_ndcg10": 0.7435770896269265,
+          "pooled_recall10_grade2": 0.3043894993894994,
+          "precision10_grade2": 0.6
+        },
+        "graph_cross_encoder": {
+          "mrr10_grade2": 1.0,
+          "pooled_ndcg10": 0.9251210621875418,
+          "pooled_recall10_grade2": 0.5137973137973139,
+          "precision10_grade2": 0.8
+        },
+        "graph_guarded": {
+          "mrr10_grade2": 0.9,
+          "pooled_ndcg10": 0.8230853106174818,
+          "pooled_recall10_grade2": 0.412045177045177,
+          "precision10_grade2": 0.75
+        },
+        "hybrid": {
+          "mrr10_grade2": 0.9,
+          "pooled_ndcg10": 0.7298268106214745,
+          "pooled_recall10_grade2": 0.30493894993894993,
+          "precision10_grade2": 0.6
+        },
+        "optimized": {
+          "mrr10_grade2": 1.0,
+          "pooled_ndcg10": 0.9251210621875418,
+          "pooled_recall10_grade2": 0.5137973137973139,
+          "precision10_grade2": 0.8
+        },
+        "pool_hybrid": {
+          "mrr10_grade2": 0.9,
+          "pooled_ndcg10": 0.7298268106214745,
+          "pooled_recall10_grade2": 0.30493894993894993,
+          "precision10_grade2": 0.6
+        },
+        "weighted": {
+          "mrr10_grade2": 0.9,
+          "pooled_ndcg10": 0.8091081187314311,
+          "pooled_recall10_grade2": 0.4021306471306471,
+          "precision10_grade2": 0.73
+        }
+      },
+      "candidate_budget": 80,
+      "dataset": "dev",
+      "labels": "Expanded blinded LLM-assisted judgments; human review pending; all reported Top10 results judged",
+      "paired": {
+        "cross_encoder_vs_pool_hybrid": {
+          "ci95": [
+            0.07339200208791394,
+            0.32945020725708907
+          ],
+          "losses": 0,
+          "mean_delta": 0.19130070763624363,
+          "queries": 10,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 3,
+          "wins": 7
+        },
+        "graph_cross_encoder_vs_cross_encoder": {
+          "ci95": [
+            0.0,
+            0.011892850614289806
+          ],
+          "losses": 0,
+          "mean_delta": 0.003993543929823684,
+          "queries": 10,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 8,
+          "wins": 2
+        },
+        "graph_guarded_vs_weighted": {
+          "ci95": [
+            -0.00530732185447017,
+            0.03931074947900449
+          ],
+          "losses": 1,
+          "mean_delta": 0.013977191886050755,
+          "queries": 10,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 6,
+          "wins": 3
+        },
+        "optimized_vs_bm25": {
+          "ci95": [
+            0.006405788769519816,
+            0.2981888249218697
+          ],
+          "losses": 0,
+          "mean_delta": 0.11601294345611077,
+          "queries": 10,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 5,
+          "wins": 5
+        },
+        "optimized_vs_graph": {
+          "ci95": [
+            0.07114463877058072,
+            0.3069396691528789
+          ],
+          "losses": 0,
+          "mean_delta": 0.18154397256061533,
+          "queries": 10,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 3,
+          "wins": 7
+        },
+        "optimized_vs_hybrid": {
+          "ci95": [
+            0.077337090080194,
+            0.33124659964146075
+          ],
+          "losses": 0,
+          "mean_delta": 0.19529425156606733,
+          "queries": 10,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 3,
+          "wins": 7
+        },
+        "weighted_vs_pool_hybrid": {
+          "ci95": [
+            -0.03168363115280602,
+            0.2030593760537976
+          ],
+          "losses": 2,
+          "mean_delta": 0.07928130810995657,
+          "queries": 10,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 3,
+          "wins": 5
+        }
+      },
+      "pool_policy": "All new methods share identical 80-candidate equal-RRF pools; original baselines retain original behavior. Chinese terminology preprocessing is shared by every new method. Expanded local qrels also re-score original baselines, so old absolute published numbers may differ.",
+      "profile_sha256": "168eacbba86cce766276a2d6a6fb77fef29ad835c76a151c7e98bb147b0af1de",
+      "protocol_sha256": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+      "qrels_sha256": "0dd67cb3c95ecec526b40e0663f3665823cd2a42f41f13269e653f2ae9973b3c",
+      "queries": 10,
+      "query_sha256": "2e955ba440f79ed262dfb1070f74d8aa162da5ba98eea4b7f2cfd83a29830240",
+      "run_sha256": "9121320a351e503b13334a78b897028e5d4f920b56364f0b3951193d948ef288",
+      "scope": "Development selection, optimistic in-sample result",
+      "selected_default": "graph_cross_encoder",
+      "supported_queries": 10,
+      "unsupported_policy": "Keep frozen queries; unsupported inputs score zero for every method and are never silently removed or rewritten.",
+      "unsupported_queries": {}
+    },
+    "regression": {
+      "aggregates": {
+        "bm25": {
+          "mrr10_grade2": 0.9550000000000001,
+          "pooled_ndcg10": 0.7850072462957076,
+          "pooled_recall10_grade2": 0.7352840434419383,
+          "precision10_grade2": 0.3399999999999999
+        },
+        "cross_encoder": {
+          "mrr10_grade2": 0.95,
+          "pooled_ndcg10": 0.9030250071217127,
+          "pooled_recall10_grade2": 0.8800730994152047,
+          "precision10_grade2": 0.39999999999999997
+        },
+        "dense": {
+          "mrr10_grade2": 0.5416666666666666,
+          "pooled_ndcg10": 0.5119307717663217,
+          "pooled_recall10_grade2": 0.3968086883876357,
+          "precision10_grade2": 0.17500000000000002
+        },
+        "graph": {
+          "mrr10_grade2": 0.7571428571428571,
+          "pooled_ndcg10": 0.6945927068099375,
+          "pooled_recall10_grade2": 0.6519653299916458,
+          "precision10_grade2": 0.29
+        },
+        "graph_cross_encoder": {
+          "mrr10_grade2": 0.975,
+          "pooled_ndcg10": 0.909306014642798,
+          "pooled_recall10_grade2": 0.8800730994152047,
+          "precision10_grade2": 0.39999999999999997
+        },
+        "graph_guarded": {
+          "mrr10_grade2": 0.975,
+          "pooled_ndcg10": 0.8239177430907676,
+          "pooled_recall10_grade2": 0.7686173767752715,
+          "precision10_grade2": 0.35
+        },
+        "hybrid": {
+          "mrr10_grade2": 0.7833333333333334,
+          "pooled_ndcg10": 0.6988246216889751,
+          "pooled_recall10_grade2": 0.6451670843776107,
+          "precision10_grade2": 0.285
+        },
+        "optimized": {
+          "mrr10_grade2": 0.975,
+          "pooled_ndcg10": 0.909306014642798,
+          "pooled_recall10_grade2": 0.8800730994152047,
+          "precision10_grade2": 0.39999999999999997
+        },
+        "pool_hybrid": {
+          "mrr10_grade2": 0.8083333333333333,
+          "pooled_ndcg10": 0.7232215235206592,
+          "pooled_recall10_grade2": 0.6826670843776107,
+          "precision10_grade2": 0.29999999999999993
+        },
+        "weighted": {
+          "mrr10_grade2": 1.0,
+          "pooled_ndcg10": 0.8285147978462465,
+          "pooled_recall10_grade2": 0.7727840434419383,
+          "precision10_grade2": 0.3549999999999999
+        }
+      },
+      "candidate_budget": 80,
+      "dataset": "regression",
+      "labels": "Expanded blinded LLM-assisted judgments; human review pending; all reported Top10 results judged",
+      "paired": {
+        "cross_encoder_vs_pool_hybrid": {
+          "ci95": [
+            0.1099716687372138,
+            0.2548618939182942
+          ],
+          "losses": 1,
+          "mean_delta": 0.17980348360105342,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 1,
+          "wins": 18
+        },
+        "graph_cross_encoder_vs_cross_encoder": {
+          "ci95": [
+            -0.00010146284272032347,
+            0.015479410278114607
+          ],
+          "losses": 1,
+          "mean_delta": 0.006281007521085425,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 16,
+          "wins": 3
+        },
+        "graph_guarded_vs_weighted": {
+          "ci95": [
+            -0.01857842555608833,
+            0.006390047916957174
+          ],
+          "losses": 5,
+          "mean_delta": -0.004597054755479035,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 10,
+          "wins": 5
+        },
+        "optimized_vs_bm25": {
+          "ci95": [
+            0.047591037817727534,
+            0.20968210973963428
+          ],
+          "losses": 4,
+          "mean_delta": 0.12429876834709044,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 1,
+          "wins": 15
+        },
+        "optimized_vs_graph": {
+          "ci95": [
+            0.132663212100347,
+            0.3072912529198861
+          ],
+          "losses": 1,
+          "mean_delta": 0.21471330783286052,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 1,
+          "wins": 18
+        },
+        "optimized_vs_hybrid": {
+          "ci95": [
+            0.12833187321610828,
+            0.3024522525337434
+          ],
+          "losses": 1,
+          "mean_delta": 0.21048139295382295,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 1,
+          "wins": 18
+        },
+        "weighted_vs_pool_hybrid": {
+          "ci95": [
+            0.03197894357133076,
+            0.17830308795028751
+          ],
+          "losses": 3,
+          "mean_delta": 0.1052932743255874,
+          "queries": 20,
+          "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+          "ties": 1,
+          "wins": 16
+        }
+      },
+      "pool_policy": "All new methods share identical 80-candidate equal-RRF pools; original baselines retain original behavior. Chinese terminology preprocessing is shared by every new method. Expanded local qrels also re-score original baselines, so old absolute published numbers may differ.",
+      "profile_sha256": "168eacbba86cce766276a2d6a6fb77fef29ad835c76a151c7e98bb147b0af1de",
+      "protocol_sha256": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+      "qrels_sha256": "00d1c7192a881a9cba7328b059bbada2cd8f9b6f82c0563064e645f7fcdeeb14",
+      "queries": 20,
+      "query_sha256": "03b4c94c45f6fc48d25146712ad5a0aff5994a55fafa39462d4f6ed75c51672a",
+      "run_sha256": "6b49e8a6afb0b4696ee1d757fbc587cedb14991cc9d5992599f4ba08a768eeed",
+      "scope": "Previously inspected test set; regression, not a new holdout",
+      "selected_default": "graph_cross_encoder",
+      "supported_queries": 20,
+      "unsupported_policy": "Keep frozen queries; unsupported inputs score zero for every method and are never silently removed or rewritten.",
+      "unsupported_queries": {}
+    }
+  }
+}

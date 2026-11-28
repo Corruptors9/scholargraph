@@ -1,0 +1,22 @@
+{
+  "inputs": {
+    "documents": [
+      {
+        "paper_id": "p_adf19ba7d41b309db417",
+        "text_sha256": "ae5d2b24ca018e720403d54ba3e40dc44383b23f136f0e704200e0ecf6b961d7"
+      }
+    ],
+    "query": "papers on question answering by Danqi Chen since 2020",
+    "spec": {
+      "dtype": "float16_on_cuda_float32_on_cpu",
+      "max_length": 1024,
+      "model": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "score": "raw_single_logit"
+    }
+  },
+  "scores": [
+    -4.84765625
+  ],
+  "scores_sha256": "80a17b215b2c940bae1e7bdfdb0eceb5933b1425f32439f15a3bf93ce6ca95c7"
+}

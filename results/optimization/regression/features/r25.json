@@ -1,0 +1,2286 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "semantic pseudo relevance feedback for ColBERT passage retrieval"
+  },
+  "features": {
+    "bm25": [
+      18.96045040894665,
+      26.30659346856013,
+      18.866132904711286,
+      16.003537897437816,
+      15.878970526557428,
+      16.130075134105528,
+      13.880701056597054,
+      21.579179474821935,
+      13.548819942731708,
+      13.232438485778731,
+      30.78889310937558,
+      24.986280878208618,
+      13.130236147370892,
+      13.441691741039747,
+      13.336244338289958,
+      7.40852138079336,
+      14.484336229421267,
+      12.536922943592826,
+      13.029600453031499,
+      7.294573946710029,
+      7.853192409324155,
+      13.130236147370892,
+      8.891208177028824,
+      18.256957301387576,
+      17.13305086412109,
+      3.0039892001223607,
+      2.688383393065783,
+      15.85122872000105,
+      2.8852290563344063,
+      15.450643399434014,
+      2.688383393065783,
+      15.246035474511235,
+      15.080312418156735,
+      2.955330945109758,
+      14.963820166900508,
+      3.0901022872080115,
+      14.928113927404674,
+      2.818375810037467,
+      2.9082238851274815,
+      14.45628604282352,
+      2.955330945109758,
+      14.404276744981466,
+      14.400515367045319,
+      14.282113367160708,
+      2.605963754492613,
+      14.193380092373207,
+      3.11793300510211,
+      14.121345599640055,
+      2.9082238851274815,
+      13.762942710955633,
+      2.9082238851274815,
+      2.979461423632352,
+      13.722882050288543,
+      13.57209993401494,
+      2.8852290563344063,
+      13.512394867175244,
+      2.979461423632352,
+      13.441691741039747,
+      2.731579659296445,
+      2.7761867273545775,
+      2.931588189029292,
+      2.7537025583474586,
+      13.336244338289958,
+      13.27611494330413,
+      2.731579659296445,
+      13.232438485778731,
+      0.0,
+      13.222797054604877,
+      2.5861424626689016,
+      2.840313313298259,
+      3.099394966212589,
+      2.7761867273545775,
+      12.62914168585304,
+      12.602373068107342,
+      2.731579659296445,
+      4.576260230387167,
+      12.390383924660007,
+      2.7990410885498522,
+      12.266679788693924,
+      11.952619314370498
+    ],
+    "budget": 80,
+    "ce": [
+      1.669921875,
+      0.9033203125,
+      0.515625,
+      -0.67529296875,
+      -0.99609375,
+      -0.13720703125,
+      1.6181640625,
+      2.03125,
+      -2.158203125,
+      0.475341796875,
+      5.84375,
+      3.927734375,
+      -2.93359375,
+      -2.294921875,
+      -2.662109375,
+      -1.734375,
+      1.47265625,
+      -2.357421875,
+      -2.662109375,
+      -6.37890625,
+      -6.41796875,
+      -3.0234375,
+      -5.5625,
+      1.6298828125,
+      2.140625,
+      -5.03125,
+      -7.703125,
+      -0.1524658203125,
+      -8.25,
+      0.043853759765625,
+      -6.0078125,
+      -0.170166015625,
+      0.0193634033203125,
+      -7.55078125,
+      -0.5693359375,
+      -8.984375,
+      -0.459716796875,
+      -8.3359375,
+      -6.5703125,
+      0.67626953125,
+      -6.5546875,
+      -0.06591796875,
+      -1.4111328125,
+      -0.1373291015625,
+      -8.109375,
+      -0.3515625,
+      -7.99609375,
+      2.99609375,
+      -7.78125,
+      -1.7353515625,
+      -7.3125,
+      -5.0390625,
+      -1.818359375,
+      -1.99609375,
+      -6.1015625,
+      1.052734375,
+      -6.26171875,
+      -2.548828125,
+      -7.80859375,
+      -7.3203125,
+      -6.37109375,
+      -7.1796875,
+      -2.2109375,
+      -2.296875,
+      -7.83203125,
+      -2.5,
+      -6.74609375,
+      0.62158203125,
+      -8.5078125,
+      -6.78515625,
+      -7.98828125,
+      -7.58984375,
+      -0.7529296875,
+      -1.4853515625,
+      -9.2890625,
+      -7.6171875,
+      -2.146484375,
+      -5.0546875,
+      -2.236328125,
+      -2.509765625
+    ],
+    "dense": [
+      0.01639344262295082,
+      0.015151515151515152,
+      0.015873015873015872,
+      0.016129032258064516,
+      0.015625,
+      0.014925373134328358,
+      0.015384615384615385,
+      0.010526315789473684,
+      0.014705882352941176,
+      0.014492753623188406,
+      0.008264462809917356,
+      0.008695652173913044,
+      0.013513513513513514,
+      0.012345679012345678,
+      0.011904761904761904,
+      0.012658227848101266,
+      0.007352941176470588,
+      0.009708737864077669,
+      0.009345794392523364,
+      0.011363636363636364,
+      0.010101010101010102,
+      0.007936507936507936,
+      0.007633587786259542,
+      0.0,
+      0.0,
+      0.014285714285714285,
+      0.014084507042253521,
+      0.0,
+      0.013888888888888888,
+      0.0,
+      0.0136986301369863,
+      0.0,
+      0.0,
+      0.013333333333333334,
+      0.0,
+      0.013157894736842105,
+      0.0,
+      0.012987012987012988,
+      0.01282051282051282,
+      0.0,
+      0.0125,
+      0.0,
+      0.0,
+      0.0,
+      0.012195121951219513,
+      0.0,
+      0.012048192771084338,
+      0.0,
+      0.011764705882352941,
+      0.0,
+      0.011627906976744186,
+      0.011494252873563218,
+      0.0,
+      0.0,
+      0.011235955056179775,
+      0.0,
+      0.011111111111111112,
+      0.0,
+      0.01098901098901099,
+      0.010869565217391304,
+      0.010752688172043012,
+      0.010638297872340425,
+      0.0,
+      0.0,
+      0.010416666666666666,
+      0.0,
+      0.010309278350515464,
+      0.0,
+      0.01020408163265306,
+      0.01,
+      0.009900990099009901,
+      0.00980392156862745,
+      0.0,
+      0.0,
+      0.009615384615384616,
+      0.009523809523809525,
+      0.0,
+      0.009433962264150943,
+      0.0,
+      0.0
+    ],
+    "dense_cosine": [
+      0.8187187314033508,
+      0.6704835891723633,
+      0.7221519947052002,
+      0.7837648391723633,
+      0.7160422801971436,
+      0.6704347133636475,
+      0.6835149526596069,
+      0.5565633177757263,
+      0.6576164364814758,
+      0.6495953798294067,
+      0.5106518268585205,
+      0.5213141441345215,
+      0.6247671842575073,
+      0.5905280709266663,
+      0.5886059999465942,
+      0.6049812436103821,
+      0.4896259903907776,
+      0.5327191948890686,
+      0.5275653004646301,
+      0.5766052007675171,
+      0.5429079532623291,
+      0.5018024444580078,
+      0.49647659063339233,
+      0.3850746750831604,
+      0.33915746212005615,
+      0.6465314626693726,
+      0.6453242897987366,
+      0.41848140954971313,
+      0.6378714442253113,
+      0.40120330452919006,
+      0.6252821683883667,
+      0.35995787382125854,
+      0.48039621114730835,
+      0.6235021352767944,
+      0.42721736431121826,
+      0.6177874803543091,
+      0.35163408517837524,
+      0.6118356585502625,
+      0.6087590456008911,
+      0.37217628955841064,
+      0.5977405309677124,
+      0.3013508915901184,
+      0.3833804428577423,
+      0.3549717664718628,
+      0.5900243520736694,
+      0.36050671339035034,
+      0.5890635251998901,
+      0.4687069356441498,
+      0.5870857238769531,
+      0.2713063955307007,
+      0.586077094078064,
+      0.5837547183036804,
+      0.43703150749206543,
+      0.42388665676116943,
+      0.5755113363265991,
+      0.41880106925964355,
+      0.5729073286056519,
+      0.19332918524742126,
+      0.5728434324264526,
+      0.570395827293396,
+      0.5675234198570251,
+      0.5600247383117676,
+      0.46865618228912354,
+      0.43140098452568054,
+      0.5493964552879333,
+      0.4634149670600891,
+      0.5490803718566895,
+      0.3523159623146057,
+      0.5454988479614258,
+      0.5375345945358276,
+      0.5367631912231445,
+      0.536756157875061,
+      0.30553269386291504,
+      0.31654882431030273,
+      0.5323718190193176,
+      0.531008243560791,
+      0.19192789494991302,
+      0.5298978090286255,
+      0.34781622886657715,
+      0.33453574776649475
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.5509405066040278,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 1.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.7332332512073508,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8409671783447266
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.5509405066040278,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.9443039894104004
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 1.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.9320845603942871
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8408694267272949
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8670299053192139
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          },
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.6410072058627106,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6131266355514526
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8152328729629517
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7991907596588135
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.521303653717041
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.9116499752330169,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.542628288269043
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7495343685150146
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6810561418533325
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6772119998931885
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2190583795549826,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7099624872207642
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4792519807815552
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.85,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.425,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5654383897781372
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5551306009292603
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20575682310829874,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6532104015350342
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.2624074959929338,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5858159065246582
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5036048889160156
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "passage retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+              "confidence": 0.95,
+              "evidence": "passage retrieval",
+              "label": "passage retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.2624074959929338,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.49295318126678467
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.6410072058627106,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2701493501663208
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.645366458662426,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.1783149242401123
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7930629253387451
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7906485795974731
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.33696281909942627
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7757428884506226
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.5509405066040278,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3024066090583801
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7505643367767334
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2199157476425171
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4607924222946167
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7470042705535889
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3544347286224365
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7355749607086182
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2032681703567505
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7236713171005249
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7175180912017822
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.6410072058627106,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2443525791168213
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6954810619354248
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.10270178318023682
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2667608857154846
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.20994353294372559
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6800487041473389
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.22101342678070068
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6781270503997803
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.46694973463676004,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.43741387128829956
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6741714477539062
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.04261279106140137
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6721541881561279
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6675094366073608
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.37406301498413086
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.34777331352233887
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6510226726531982
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3376021385192871
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6458146572113037
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6456868648529053
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.640791654586792
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6350468397140503
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6200494766235352
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.43731236457824707
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3628019690513611
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5987929105758667
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4268299341201782
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5981607437133789
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.20463192462921143
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5909976959228516
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5750691890716553
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08835002476698317,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5735263824462891
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5735123157501221
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.11106538772583008
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4625904818370446,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.13309764862060547
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5647436380386353
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.20575682310829874,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.562016487121582
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.46694973463676004,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.08399077196726774,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.559795618057251
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.1956324577331543
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "pseudo relevance feedback",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+              "confidence": 0.95,
+              "evidence": "pseudo relevance feedback",
+              "label": "pseudo relevance feedback",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3785997098697768,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.1690714955329895
+      }
+    ],
+    "eligible": 799,
+    "graph": [
+      0.3683483703184566,
+      0.3461781657117618,
+      0.34783283558453804,
+      0.34736523943629805,
+      0.3237737764962382,
+      0.2920888097497895,
+      0.2838807042813535,
+      0.4779189828469895,
+      0.2669214530089696,
+      0.2616689854816086,
+      0.24761923551559448,
+      0.24636239653468447,
+      0.2454106174559036,
+      0.22298965239645802,
+      0.22173101331110676,
+      0.0,
+      0.16647547905450502,
+      0.17573852147788827,
+      0.18175943527796684,
+      0.0,
+      0.1756403680212983,
+      0.16488901901529732,
+      0.1477981004111287,
+      0.1052877946919895,
+      0.06968093141310794,
+      0.0,
+      0.0,
+      0.11704917033760219,
+      0.0,
+      0.11139098162018495,
+      0.0,
+      0.07639108633565544,
+      0.1600632701008013,
+      0.0,
+      0.12311830437247198,
+      0.0,
+      0.07060829666575086,
+      0.0,
+      0.0,
+      0.09523378148668743,
+      0.0,
+      0.035675029504937734,
+      0.09266345893879827,
+      0.07292708558909956,
+      0.0,
+      0.07677238191231482,
+      0.0,
+      0.1523952385730421,
+      0.0,
+      0.014802202370092627,
+      0.0,
+      0.0,
+      0.12993648876422617,
+      0.12080436032124199,
+      0.0,
+      0.11727124768095844,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1431836909958839,
+      0.12602479284748644,
+      0.0,
+      0.13975156054368074,
+      0.0,
+      0.07108201749513653,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.04623349658150489,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.064053476749609,
+      0.05535695473864429
+    ],
+    "ids": [
+      "p_d5da2fb2f60f1e397e36",
+      "p_c06f4238b1f5cce7f5c5",
+      "p_53deffc9047e2eca4fa0",
+      "p_321c015e538f8d225e92",
+      "p_ad706276c6b4f462e9b4",
+      "p_44c33f7140eb4bc11f2d",
+      "p_cdb4814653a79a6cf2a4",
+      "p_10515788bc242b513118",
+      "p_ef4973ecc4df0c2a3b74",
+      "p_d8fdcdf58a5f84c28a26",
+      "p_c5aeffee47d8ad2c8287",
+      "p_ba565863f44647a02e17",
+      "p_6e828ba2d2b4fd21ce8a",
+      "p_84cf3a1ef8379b533bac",
+      "p_4f11e04a9e1b4972d04c",
+      "p_e88b24031143db1b2a96",
+      "p_86c9fc71ab947193d03d",
+      "p_53b28f08a5def8f42263",
+      "p_b7bb8befdb08f210371b",
+      "p_cf12d5fa170bf37f0829",
+      "p_918a8b83291218dcabfb",
+      "p_a90ec4b057296f5e517f",
+      "p_adf19ba7d41b309db417",
+      "p_1bb4ab8e96bc2b475357",
+      "p_c0c1f89143cf08643c28",
+      "p_a35bfe8b07c27c561ef6",
+      "p_dd448424c6b754fbc8d2",
+      "p_61440929b5a4d44a1c45",
+      "p_fd3fb3e5dcc3041f2331",
+      "p_3aefbef01a732cd764ba",
+      "p_6928a006c74180712199",
+      "p_06b65034c7fab4939bd5",
+      "p_ccc8f07865b9e8359553",
+      "p_f74d0764bcfda86da616",
+      "p_1771498ecdc959020e05",
+      "p_1acf9bffc4254b872a2d",
+      "p_3acedf821a6b2b9e58c3",
+      "p_8a2364f24bfca7db976e",
+      "p_b440184258b528db322a",
+      "p_1ce069ed3a8dc64b20db",
+      "p_ce3033875be40139a23a",
+      "p_f479d767c11e780d1b57",
+      "p_e32cb42c270e7fe2282c",
+      "p_d6f9cb0767b86b3d61c2",
+      "p_e2b7fc4ae5643897ce5c",
+      "p_65760d208d52eeb3ed97",
+      "p_bcd0beb1f59c54c4e72a",
+      "p_ecccf42472ceb0c2819c",
+      "p_50e56e9886bff0e29b18",
+      "p_0e5188d0e1cd11fdb355",
+      "p_817bbd6729c291bc5762",
+      "p_7dd74cb074b6696d820a",
+      "p_868dc5bd51391192785a",
+      "p_10cdbbf22c26d08764bf",
+      "p_8cb9cc5f8d40f7429d5d",
+      "p_ae215dcc2315c6d80810",
+      "p_d727db6b37acede6013c",
+      "p_7923c4ef24b9e36f61a3",
+      "p_e1346bd9737622de17a1",
+      "p_1457827ef63897b228ab",
+      "p_885a1922153613b2d457",
+      "p_56a6a9c3af162a4bb1bb",
+      "p_e12128fbfa09a2d7322e",
+      "p_1966c2f9b7da1529e83b",
+      "p_4a557b054380bf368c1a",
+      "p_5a7e7e88cb1debf7eae0",
+      "p_1b76f362af3655d6b9ed",
+      "p_38f09b9a1df64498c66d",
+      "p_eaa6d63d6d21c217f78f",
+      "p_22936e761bf575ac5d89",
+      "p_675afeae0b200963f6b2",
+      "p_34d7b419d1480d1eb99b",
+      "p_e11044730172f0c05eb0",
+      "p_64b908e54f469756a2f8",
+      "p_ec5b9415729eb21c0239",
+      "p_07cca1751588786a1da4",
+      "p_886ea45cf3350c60bd41",
+      "p_a78f89fc6faf2952a090",
+      "p_c7dac38d0ab15802ed02",
+      "p_9dd815ae70b0a691b55b"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "semantic pseudo relevance feedback for ColBERT passage retrieval",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "semantic pseudo relevance feedback for colbert passage retrieval",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "semantic pseudo relevance feedback for colbert passage retrieval",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.015384615384615385,
+      0.016129032258064516,
+      0.015151515151515152,
+      0.014285714285714285,
+      0.014084507042253521,
+      0.014492753623188406,
+      0.011764705882352941,
+      0.015625,
+      0.011235955056179775,
+      0.010309278350515464,
+      0.01639344262295082,
+      0.015873015873015872,
+      0.010101010101010102,
+      0.010869565217391304,
+      0.010752688172043012,
+      0.007692307692307693,
+      0.01282051282051282,
+      0.009615384615384616,
+      0.009900990099009901,
+      0.007633587786259542,
+      0.007874015748031496,
+      0.01,
+      0.008333333333333333,
+      0.014925373134328358,
+      0.014705882352941176,
+      0.0,
+      0.0,
+      0.013888888888888888,
+      0.0,
+      0.0136986301369863,
+      0.0,
+      0.013513513513513514,
+      0.013333333333333334,
+      0.0,
+      0.013157894736842105,
+      0.0,
+      0.012987012987012988,
+      0.0,
+      0.0,
+      0.012658227848101266,
+      0.0,
+      0.0125,
+      0.012345679012345678,
+      0.012195121951219513,
+      0.0,
+      0.012048192771084338,
+      0.0,
+      0.011904761904761904,
+      0.0,
+      0.011627906976744186,
+      0.0,
+      0.0,
+      0.011494252873563218,
+      0.011363636363636364,
+      0.0,
+      0.011111111111111112,
+      0.0,
+      0.01098901098901099,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.010638297872340425,
+      0.010526315789473684,
+      0.0,
+      0.010416666666666666,
+      0.0,
+      0.01020408163265306,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.00980392156862745,
+      0.009708737864077669,
+      0.0,
+      0.0,
+      0.009523809523809525,
+      0.0,
+      0.009433962264150943,
+      0.009345794392523364
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+        "edges": [],
+        "hops": 0,
+        "label": "passage retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/passage_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+        "edges": [],
+        "hops": 0,
+        "label": "pseudo relevance feedback",
+        "seed": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+        "edges": [],
+        "hops": 0,
+        "label": "relevance feedback",
+        "seed": "https://cso.kmi.open.ac.uk/topics/relevance_feedback",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      }
+    ],
+    "query": "semantic pseudo relevance feedback for ColBERT passage retrieval"
+  },
+  "features_sha256": "552c63ac8e9a3c9eab824500cebce013bab63f8c0cdd120b144fa5d12d6a4033"
+}

@@ -1,0 +1,2801 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "conversational question answering using dialogue context"
+  },
+  "features": {
+    "bm25": [
+      15.921641055002844,
+      12.772370503762646,
+      16.42215155503449,
+      10.9566744399844,
+      8.59122040532694,
+      13.069781274242573,
+      10.908258502032908,
+      12.25771167784477,
+      7.426196097116338,
+      7.664840588463477,
+      6.812050449508325,
+      6.980850202374317,
+      7.312361068995621,
+      7.495082227741904,
+      8.536210113573615,
+      7.588408047407675,
+      6.505866930866957,
+      5.892417432725233,
+      6.724290966141633,
+      7.189045567597547,
+      6.0648619423408805,
+      6.4419034681018745,
+      6.73322019252036,
+      5.534515696032015,
+      6.62822295454594,
+      5.764281759777912,
+      15.175667643940471,
+      5.299672402499022,
+      5.965227828745029,
+      5.299672402499022,
+      5.428437584760768,
+      11.568698013870268,
+      11.269868526143352,
+      3.614791204790592,
+      5.879118468148247,
+      11.037100966686765,
+      5.341909970877623,
+      5.262560601112829,
+      0.0,
+      10.702304427014289,
+      9.832558658878856,
+      3.625302004133939,
+      9.512367211038853,
+      9.092342295233252,
+      5.000845248306676,
+      5.217169863130856,
+      9.034797043755889,
+      5.126135567283125,
+      5.500882058093801,
+      8.073714345562134,
+      7.764151580839341,
+      7.743747395788457,
+      0.0,
+      7.4844531309657825,
+      0.0,
+      5.233299653198044,
+      7.448162485856542,
+      5.101412283803851,
+      7.418896233492447,
+      7.312361068995621,
+      5.159632155299548,
+      3.8550976371478454,
+      7.291409566647713,
+      7.262082129092297,
+      4.792117204690863,
+      3.83730006594106,
+      7.188794265353309,
+      0.0,
+      4.589902396269684,
+      6.997918709927159,
+      5.149356688878814,
+      6.982535035923262,
+      6.8878148271871025,
+      4.2775833374329055,
+      6.8841500642589715,
+      6.835934628123468,
+      6.812778281736842,
+      3.83730006594106,
+      6.804280493847308,
+      1.9011213134548308
+    ],
+    "budget": 80,
+    "ce": [
+      3.125,
+      -2.19140625,
+      2.517578125,
+      -1.5751953125,
+      2.611328125,
+      1.8642578125,
+      -0.55126953125,
+      -0.349853515625,
+      -5.5,
+      -4.77734375,
+      -3.39453125,
+      -3.4296875,
+      -5.55078125,
+      -4.96875,
+      -3.578125,
+      -4.22265625,
+      -6.15234375,
+      -6.76953125,
+      -3.73046875,
+      -5.37109375,
+      -6.1171875,
+      -5.43359375,
+      -6.49609375,
+      -5.75390625,
+      -3.75,
+      -5.93359375,
+      1.66015625,
+      -5.70703125,
+      -5.83203125,
+      -5.4453125,
+      -5.9375,
+      -2.66796875,
+      -3.40234375,
+      -8.515625,
+      -6.55859375,
+      -3.26953125,
+      -7.203125,
+      -5.73046875,
+      -6.40234375,
+      -2.349609375,
+      -3.564453125,
+      -8.4921875,
+      -3.30078125,
+      -3.63671875,
+      -4.79296875,
+      -5.81640625,
+      -4.52734375,
+      -6.4765625,
+      -7.69921875,
+      -7.38671875,
+      -5.3515625,
+      -3.525390625,
+      -11.03125,
+      -7.265625,
+      -11.015625,
+      -5.765625,
+      -6.01953125,
+      -5.36328125,
+      -4.71484375,
+      -7.921875,
+      -4.8984375,
+      -8.7109375,
+      -5.26953125,
+      -5.1953125,
+      -7.7109375,
+      -8.5,
+      -4.49609375,
+      -9.9609375,
+      -6.88671875,
+      -3.935546875,
+      -5.50390625,
+      -5.30078125,
+      -5.16796875,
+      -8.2109375,
+      -5.8671875,
+      -5.984375,
+      -5.27734375,
+      -8.8125,
+      -5.1015625,
+      -8.0
+    ],
+    "dense": [
+      0.016129032258064516,
+      0.01639344262295082,
+      0.013888888888888888,
+      0.015873015873015872,
+      0.015151515151515152,
+      0.012345679012345678,
+      0.011235955056179775,
+      0.009708737864077669,
+      0.012987012987012988,
+      0.012195121951219513,
+      0.0136986301369863,
+      0.0125,
+      0.011363636363636364,
+      0.009174311926605505,
+      0.007407407407407408,
+      0.008064516129032258,
+      0.010309278350515464,
+      0.012048192771084338,
+      0.009900990099009901,
+      0.0078125,
+      0.01020408163265306,
+      0.008928571428571428,
+      0.00819672131147541,
+      0.01,
+      0.007633587786259542,
+      0.008849557522123894,
+      0.0,
+      0.015625,
+      0.007692307692307693,
+      0.015384615384615385,
+      0.014925373134328358,
+      0.0,
+      0.0,
+      0.014705882352941176,
+      0.007246376811594203,
+      0.0,
+      0.014492753623188406,
+      0.014285714285714285,
+      0.014084507042253521,
+      0.0,
+      0.0,
+      0.013513513513513514,
+      0.0,
+      0.0,
+      0.013333333333333334,
+      0.013157894736842105,
+      0.0,
+      0.01282051282051282,
+      0.012658227848101266,
+      0.0,
+      0.0,
+      0.0,
+      0.011904761904761904,
+      0.0,
+      0.011764705882352941,
+      0.011627906976744186,
+      0.0,
+      0.011494252873563218,
+      0.0,
+      0.0,
+      0.011111111111111112,
+      0.01098901098901099,
+      0.0,
+      0.0,
+      0.010869565217391304,
+      0.010752688172043012,
+      0.0,
+      0.010638297872340425,
+      0.010526315789473684,
+      0.0,
+      0.010416666666666666,
+      0.0,
+      0.0,
+      0.010101010101010102,
+      0.0,
+      0.0,
+      0.0,
+      0.00980392156862745,
+      0.0,
+      0.009615384615384616
+    ],
+    "dense_cosine": [
+      0.6045389771461487,
+      0.7237822413444519,
+      0.5437217950820923,
+      0.60276198387146,
+      0.5876843333244324,
+      0.5323066115379333,
+      0.5130530595779419,
+      0.49322688579559326,
+      0.5346056818962097,
+      0.5288534760475159,
+      0.5402207374572754,
+      0.5327546000480652,
+      0.5131083726882935,
+      0.4842069149017334,
+      0.4592459201812744,
+      0.46513551473617554,
+      0.5017291903495789,
+      0.5184954404830933,
+      0.49515312910079956,
+      0.46310359239578247,
+      0.5013791918754578,
+      0.4768465459346771,
+      0.4674034118652344,
+      0.49811872839927673,
+      0.46089041233062744,
+      0.4766983985900879,
+      0.3881351947784424,
+      0.6022648811340332,
+      0.4628792405128479,
+      0.5899397134780884,
+      0.567452073097229,
+      0.44234293699264526,
+      0.4411761462688446,
+      0.5653927326202393,
+      0.4575578570365906,
+      0.31387859582901,
+      0.5580311417579651,
+      0.5524466633796692,
+      0.5478196144104004,
+      0.35932451486587524,
+      0.37794166803359985,
+      0.538030207157135,
+      0.4123697280883789,
+      0.41084617376327515,
+      0.537880003452301,
+      0.535016655921936,
+      0.4320905804634094,
+      0.5339465737342834,
+      0.5335865616798401,
+      0.40965545177459717,
+      0.4325498938560486,
+      0.4264169931411743,
+      0.5159586668014526,
+      0.3734029531478882,
+      0.5154329538345337,
+      0.5153203010559082,
+      0.44400882720947266,
+      0.5133339166641235,
+      0.3312273621559143,
+      0.40605267882347107,
+      0.5122057199478149,
+      0.5119035243988037,
+      0.42530015110969543,
+      0.4551911950111389,
+      0.5114282965660095,
+      0.5083853006362915,
+      0.446100652217865,
+      0.508179783821106,
+      0.506992757320404,
+      0.37394070625305176,
+      0.5057435631752014,
+      0.41471225023269653,
+      0.36988088488578796,
+      0.5009195804595947,
+      0.41852712631225586,
+      0.40181976556777954,
+      0.34900563955307007,
+      0.49331384897232056,
+      0.4155893325805664,
+      0.49286261200904846
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6009310625421851,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.7090779542922974
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4585379483256336,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.9475644826889038
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.7637752837700666,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5874435901641846
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.44579682749269184,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.7055239677429199
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.35196522547931003,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6753686666488647
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6009310625421851,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5646132230758667
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.5148094467071915,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5261061191558838
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4585379483256336,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4864537715911865
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5692113637924194
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5577069520950317
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.35196522547931003,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5804414749145508
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.35196522547931003,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5655092000961304
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5262167453765869
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.44579682749269184,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4684138298034668
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.44579682749269184,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.41849184036254883
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4302710294723511
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 0.85,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5034583806991577
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5369908809661865
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2489658370628751,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4903062582015991
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.42620718479156494
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5027583837509155
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.45369309186935425
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.43480682373046875
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.49623745679855347
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2489658370628751,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4217808246612549
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4533967971801758
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.7637752837700666,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.27627038955688477
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.7045297622680664
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4257584810256958
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6798794269561768
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.634904146194458
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.48519055329280847,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3846858739852905
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4585379483256336,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3823522925376892
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14239311421655154,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6307854652404785
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.41511571407318115
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.6086410487205733,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.12775719165802002
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6160622835159302
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.6048933267593384
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5956392288208008
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.6551482387584074,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.2186490297317505
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.4585379483256336,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.2558833360671997
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14239311421655154,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.57606041431427
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.5148094467071915,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3247394561767578
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.44579682749269184,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3216923475265503
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.575760006904602
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5700333118438721
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4514244840879161,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.36418116092681885
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5678931474685669
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5671731233596802
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.44374250532735626,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.31931090354919434
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.44579682749269184,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.36509978771209717
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.35196522547931003,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.35283398628234863
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5319173336029053
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 0.95,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.24680590629577637
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5308659076690674
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5306406021118164
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2489658370628751,
+        "matched_facets": [
+          "conversation"
+        ],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3880176544189453
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5266678333282471
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.44579682749269184,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.1624547243118286
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.31210535764694214
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5244114398956299
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14239311421655154,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5238070487976074
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.35196522547931003,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.35060030221939087
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.41038239002227783
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.19477666826448112,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.522856593132019
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14239311421655154,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.516770601272583
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.35196522547931003,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.39220130443573
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5163595676422119
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5139855146408081
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.44579682749269184,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.24788141250610352
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.2095721112627585,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5114871263504028
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.32942450046539307
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.23976176977157593
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14239311421655154,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.5018391609191895
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3370542526245117
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.30340371327614035,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3036395311355591
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.35196522547931003,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.19801127910614014
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.14239311421655154,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4866276979446411
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "question answering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+              "confidence": 1.0,
+              "evidence": "question answering",
+              "label": "question answering",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.35196522547931003,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.3311786651611328
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.09383160201338184,
+        "matched_facets": [],
+        "requested_facets": [
+          "conversation"
+        ],
+        "semantic_gate": 0.4857252240180969
+      }
+    ],
+    "eligible": 799,
+    "graph": [
+      0.5675924613952033,
+      0.6910293782436571,
+      0.5180592424703707,
+      0.0,
+      0.45653747584379667,
+      0.45195342357210755,
+      0.3984752596338961,
+      0.35475564298593776,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.24363944236898064,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.27883766414776184,
+      0.0,
+      0.0,
+      0.1027577313851763,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.18660777799908604,
+      0.0,
+      0.2459591979675544,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "p_568e210dc183401eee2d",
+      "p_9e8028cfd9efe4cc992b",
+      "p_4429c95f28f8ce0799af",
+      "p_eb1f8d1facdec5797c6d",
+      "p_c8eab2b8c69adf311110",
+      "p_32f39326ae518540e51e",
+      "p_b31bfd7750eb1619dcd9",
+      "p_e01c48fc8a70f6f9fd84",
+      "p_22936e761bf575ac5d89",
+      "p_9e0d730b4d8c8facbded",
+      "p_09ea33c76ef0ff150fb3",
+      "p_35338baaf51c5bcbee4d",
+      "p_e2b7fc4ae5643897ce5c",
+      "p_cd2f25d29dfa587d1492",
+      "p_3ef0ee77d02cf43b55a1",
+      "p_688e79e6042460f178db",
+      "p_3026b8503b94460839d3",
+      "p_99c97d36b66b9e3ff158",
+      "p_adf5818afd610aff509a",
+      "p_38515d8112fb052b7f34",
+      "p_f4900acb1a15902b6564",
+      "p_28d5339e47e4ed4acce4",
+      "p_27c78f2db57518b21ba3",
+      "p_5b75dbe4ccde36a20ea5",
+      "p_98818dcf7e7bbe840904",
+      "p_2c3b5431b5d4ec63121a",
+      "p_888da6178aaf9e64ee2e",
+      "p_a7baa74b77abeda24aeb",
+      "p_9bb42cdd970feab8a22c",
+      "p_6b9fd0b6afd6b6e5e201",
+      "p_405b8ac21c4ea23ec716",
+      "p_a502f62494171d998492",
+      "p_7c10ddd86c3a9e1cb4b8",
+      "p_f284a82200211692e42d",
+      "p_427e1d8429b25c6af3ce",
+      "p_8eb013737b60435baed0",
+      "p_e635758352045c1e9b84",
+      "p_fb9c203bf1fedd347dcd",
+      "p_c13a260bf8e138c89f31",
+      "p_8a55086927dffb1776a1",
+      "p_603bd68db3fe7fa62b87",
+      "p_9d187a89f5702e885c9b",
+      "p_dbb094f3137c4a4b9f59",
+      "p_9246fde3467a833d375f",
+      "p_ea460afee4ff2e93467c",
+      "p_a8dfc259bbacc66cb373",
+      "p_d27b51e79a0a320ad860",
+      "p_3d412490fab13c583237",
+      "p_6546b3e6211a49b5b260",
+      "p_f11c937c38925f7d5511",
+      "p_89eb78a63e1809070114",
+      "p_94bc2d47634999f732bc",
+      "p_885a1922153613b2d457",
+      "p_b2cc951157d55dcc1faa",
+      "p_d727db6b37acede6013c",
+      "p_2b67422705bd9d1e6c46",
+      "p_2dac1efe26a918a539dd",
+      "p_1d7708b1f1a89b24b2a9",
+      "p_1fea118e29b7ec92e1dd",
+      "p_36273814701ecf9788be",
+      "p_55ae0cd33b63edbcac7c",
+      "p_b871375ba1b460019fe1",
+      "p_ef26da31ae00b7f495e4",
+      "p_4c6f79cfd48e9cb69bd1",
+      "p_eb864d172892d1f3b5c2",
+      "p_fb081cb671f5a5efe5fa",
+      "p_45fdd696a25900819e74",
+      "p_a9eeff8126c06f29a431",
+      "p_7d07edcfe4ca963ddc40",
+      "p_946b08666a74ecdca6af",
+      "p_3e2d0a56f9f91989a3c3",
+      "p_e0f9aa7834c46f581189",
+      "p_5e67d4f3a2f060a9b5db",
+      "p_8794fbf8609ddb7eb932",
+      "p_aa1294307750000b6e7e",
+      "p_95467a2632f35d5e04af",
+      "p_8bbe8aa7115f2a59ade2",
+      "p_5d9c7d5f5ee84294cdcd",
+      "p_d7b662a9289bda93efc9",
+      "p_47cbee49d2f527a8d178"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "conversational question answering using dialogue context",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "conversational question answering using dialogue context",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "conversational question answering using dialogue context",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.016129032258064516,
+      0.015384615384615385,
+      0.01639344262295082,
+      0.014285714285714285,
+      0.012987012987012988,
+      0.015625,
+      0.014084507042253521,
+      0.015151515151515152,
+      0.011494252873563218,
+      0.012195121951219513,
+      0.00980392156862745,
+      0.010309278350515464,
+      0.011111111111111112,
+      0.011904761904761904,
+      0.01282051282051282,
+      0.012048192771084338,
+      0.009259259259259259,
+      0.007462686567164179,
+      0.009523809523809525,
+      0.010752688172043012,
+      0.008130081300813009,
+      0.00909090909090909,
+      0.009615384615384616,
+      0.007142857142857143,
+      0.009345794392523364,
+      0.0072992700729927005,
+      0.015873015873015872,
+      0.0,
+      0.0078125,
+      0.0,
+      0.0,
+      0.014925373134328358,
+      0.014705882352941176,
+      0.0,
+      0.007407407407407408,
+      0.014492753623188406,
+      0.0,
+      0.0,
+      0.0,
+      0.013888888888888888,
+      0.0136986301369863,
+      0.0,
+      0.013513513513513514,
+      0.013333333333333334,
+      0.0,
+      0.0,
+      0.013157894736842105,
+      0.0,
+      0.0,
+      0.012658227848101266,
+      0.0125,
+      0.012345679012345678,
+      0.0,
+      0.011764705882352941,
+      0.0,
+      0.0,
+      0.011627906976744186,
+      0.0,
+      0.011363636363636364,
+      0.011235955056179775,
+      0.0,
+      0.0,
+      0.01098901098901099,
+      0.010869565217391304,
+      0.0,
+      0.0,
+      0.010638297872340425,
+      0.0,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.010416666666666666,
+      0.01020408163265306,
+      0.0,
+      0.010101010101010102,
+      0.01,
+      0.009900990099009901,
+      0.0,
+      0.009708737864077669,
+      0.0
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "edges": [],
+        "hops": 0,
+        "label": "question answering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1290,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1289,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/complex_questions",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1296,
+            "target": "https://cso.kmi.open.ac.uk/topics/complex_questions",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "complex questions",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/natural_language_questions",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1294,
+            "target": "https://cso.kmi.open.ac.uk/topics/natural_language_questions",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "natural language questions",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_classification",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "source_row": 1292,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_classification",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question classification",
+        "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      }
+    ],
+    "query": "conversational question answering using dialogue context"
+  },
+  "features_sha256": "cb1d68c9257786e520d4fc3e1d21b545091645509ec54bff11406aadc50c381c"
+}

@@ -146,6 +146,9 @@ class Retriever:
 
     def search(self, query, method="graph", top_k=10, candidate_budget=None, reference_year=None):
         if method not in METHODS:
+            from .optimization import OPT_METHODS, search
+            if method in OPT_METHODS:
+                return search(self, query, method, top_k, candidate_budget, reference_year)
             raise ValueError("Unknown retrieval method")
         if not 1 <= top_k <= 100:
             raise ValueError("top_k must be between 1 and 100")

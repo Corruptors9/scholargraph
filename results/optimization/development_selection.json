@@ -1,0 +1,490 @@
+{
+  "grid": [
+    {
+      "mean_ndcg10": 0.7298268106214745,
+      "mean_precision10": 0.6,
+      "params": {
+        "cross_encoder": false,
+        "family": "weighted",
+        "graph_weight": 0.0,
+        "lexical_weight": 0.5
+      }
+    },
+    {
+      "mean_ndcg10": 0.7321679925583915,
+      "mean_precision10": 0.6,
+      "params": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.05,
+        "lexical_weight": 0.5
+      }
+    },
+    {
+      "mean_ndcg10": 0.7374166676109667,
+      "mean_precision10": 0.6,
+      "params": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.1,
+        "lexical_weight": 0.5
+      }
+    },
+    {
+      "mean_ndcg10": 0.7363350428934403,
+      "mean_precision10": 0.6,
+      "params": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.2,
+        "lexical_weight": 0.5
+      }
+    },
+    {
+      "mean_ndcg10": 0.9211275182577181,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "cross_encoder",
+        "graph_weight": 0.0,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.0
+      }
+    },
+    {
+      "mean_ndcg10": 0.9251210621875418,
+      "mean_precision10": 0.8,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.02,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.0
+      }
+    },
+    {
+      "mean_ndcg10": 0.9218199150463372,
+      "mean_precision10": 0.8,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.05,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.0
+      }
+    },
+    {
+      "mean_ndcg10": 0.92110894518184,
+      "mean_precision10": 0.8,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.1,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.0
+      }
+    },
+    {
+      "mean_ndcg10": 0.9116521753723882,
+      "mean_precision10": 0.8,
+      "params": {
+        "cross_encoder": true,
+        "family": "cross_encoder",
+        "graph_weight": 0.0,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9118277377227507,
+      "mean_precision10": 0.8,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.02,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9116687058537497,
+      "mean_precision10": 0.8,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.05,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9115380813352886,
+      "mean_precision10": 0.8099999999999999,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.1,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9035831083680577,
+      "mean_precision10": 0.8100000000000002,
+      "params": {
+        "cross_encoder": true,
+        "family": "cross_encoder",
+        "graph_weight": 0.0,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.906701588438375,
+      "mean_precision10": 0.82,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.02,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.906701588438375,
+      "mean_precision10": 0.82,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.05,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.9017857176921504,
+      "mean_precision10": 0.8100000000000002,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.1,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.7690971197812985,
+      "mean_precision10": 0.6599999999999999,
+      "params": {
+        "cross_encoder": false,
+        "family": "weighted",
+        "graph_weight": 0.0,
+        "lexical_weight": 0.75
+      }
+    },
+    {
+      "mean_ndcg10": 0.7713104840457484,
+      "mean_precision10": 0.6599999999999999,
+      "params": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.05,
+        "lexical_weight": 0.75
+      }
+    },
+    {
+      "mean_ndcg10": 0.7831142993733944,
+      "mean_precision10": 0.6599999999999999,
+      "params": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.1,
+        "lexical_weight": 0.75
+      }
+    },
+    {
+      "mean_ndcg10": 0.7872074715077899,
+      "mean_precision10": 0.67,
+      "params": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.2,
+        "lexical_weight": 0.75
+      }
+    },
+    {
+      "mean_ndcg10": 0.9077097525220367,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "cross_encoder",
+        "graph_weight": 0.0,
+        "lexical_weight": 0.75,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9069356460680886,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.02,
+        "lexical_weight": 0.75,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9070234272432698,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.05,
+        "lexical_weight": 0.75,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9176863818547144,
+      "mean_precision10": 0.8099999999999999,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.1,
+        "lexical_weight": 0.75,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9023425128659927,
+      "mean_precision10": 0.8,
+      "params": {
+        "cross_encoder": true,
+        "family": "cross_encoder",
+        "graph_weight": 0.0,
+        "lexical_weight": 0.75,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.9026643631797253,
+      "mean_precision10": 0.8,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.02,
+        "lexical_weight": 0.75,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.9056238113810418,
+      "mean_precision10": 0.8100000000000002,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.05,
+        "lexical_weight": 0.75,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.9047822058127716,
+      "mean_precision10": 0.8100000000000002,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.1,
+        "lexical_weight": 0.75,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.8091081187314311,
+      "mean_precision10": 0.73,
+      "params": {
+        "cross_encoder": false,
+        "family": "weighted",
+        "graph_weight": 0.0,
+        "lexical_weight": 1.0
+      }
+    },
+    {
+      "mean_ndcg10": 0.8115976282827198,
+      "mean_precision10": 0.74,
+      "params": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.05,
+        "lexical_weight": 1.0
+      }
+    },
+    {
+      "mean_ndcg10": 0.8101460675420794,
+      "mean_precision10": 0.74,
+      "params": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.1,
+        "lexical_weight": 1.0
+      }
+    },
+    {
+      "mean_ndcg10": 0.8230853106174818,
+      "mean_precision10": 0.75,
+      "params": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.2,
+        "lexical_weight": 1.0
+      }
+    },
+    {
+      "mean_ndcg10": 0.9082907958958192,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "cross_encoder",
+        "graph_weight": 0.0,
+        "lexical_weight": 1.0,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9077097525220367,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.02,
+        "lexical_weight": 1.0,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9070234272432698,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.05,
+        "lexical_weight": 1.0,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9072352271420957,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.1,
+        "lexical_weight": 1.0,
+        "prior_weight": 0.1
+      }
+    },
+    {
+      "mean_ndcg10": 0.9036886661925649,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "cross_encoder",
+        "graph_weight": 0.0,
+        "lexical_weight": 1.0,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.9040063660408038,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.02,
+        "lexical_weight": 1.0,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.9040063660408038,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.05,
+        "lexical_weight": 1.0,
+        "prior_weight": 0.25
+      }
+    },
+    {
+      "mean_ndcg10": 0.9034440594856816,
+      "mean_precision10": 0.79,
+      "params": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.1,
+        "lexical_weight": 1.0,
+        "prior_weight": 0.25
+      }
+    }
+  ],
+  "profile": {
+    "default_method": "graph_cross_encoder",
+    "development_labels_sha256": "f6dd4f77ce8810016783dfd5a2220b6dfa0039b48e1da8a751e1faf71785cdd4",
+    "inputs_sha256": {
+      "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+      "development_queries": "3d2b0409e681e12a7273047e39349bd5b09efa1e820855d4ea63687b9871d1ee",
+      "optimization_config": "f50a9eb3a8d2e8a1315aaa97e80923f2517451f9d1eb878cea24b19b79e2f4f0",
+      "research_config": "685919d7764ff18b13e7818264650c9ce381a9c7f72b8be58c74d803ccc74e62"
+    },
+    "methods": {
+      "cross_encoder": {
+        "cross_encoder": true,
+        "family": "cross_encoder",
+        "graph_weight": 0.0,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.0
+      },
+      "graph_cross_encoder": {
+        "cross_encoder": true,
+        "family": "graph_cross_encoder",
+        "graph_weight": 0.02,
+        "lexical_weight": 0.5,
+        "prior_weight": 0.0
+      },
+      "graph_guarded": {
+        "cross_encoder": false,
+        "family": "graph_guarded",
+        "graph_weight": 0.2,
+        "lexical_weight": 1.0
+      },
+      "weighted": {
+        "cross_encoder": false,
+        "family": "weighted",
+        "graph_weight": 0.0,
+        "lexical_weight": 1.0
+      }
+    },
+    "protocol_sha256": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "schema_version": 1,
+    "selection": {
+      "label_source": "blinded LLM-assisted; human review pending",
+      "metric": "pooled_ndcg10",
+      "queries": [
+        "r01",
+        "r02",
+        "r03",
+        "r04",
+        "r05",
+        "r06",
+        "r07",
+        "r08",
+        "r09",
+        "r10"
+      ],
+      "test_or_confirmation_tuning": false,
+      "value": 0.9251210621875418
+    }
+  }
+}

@@ -109,6 +109,8 @@ def verify(root=ROOT):
         if any(pid not in external_ids for grades in qrels.values() for pid in grades):
             raise ValueError("External judgments reference nonexistent papers")
         external_queries = len(qrels)
+    from .optimization_verification import verify_optimization
+    optimization = verify_optimization(root)
     return {"verified": True, "papers": len(papers), "chunks": len(chunks), "source_inputs": len(manifest["input_sha256"]),
             "evidence_spans": len(chunks), "graph_edges": len(graph["edges"]), "indexes": indexes,
-            "checksummed_llm_responses": cached, "validated_qa_answers": qa_count, "external_judged_queries": external_queries}
+            "checksummed_llm_responses": cached, "validated_qa_answers": qa_count, "external_judged_queries": external_queries, **optimization}

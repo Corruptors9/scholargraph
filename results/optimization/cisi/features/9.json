@@ -1,0 +1,2280 @@
+{
+  "context": {
+    "corpus": "87b47f1deab9b22498fccf055e2b0d8e3a11028a80f7c8d0f408ff53ab65a0f6",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "What possibilities are there for automatic grammatical and contextual analysis of articles for inclusion in an information retrieval system?"
+  },
+  "features": {
+    "bm25": [
+      10.498932131195929,
+      15.870422057744378,
+      9.201082529691735,
+      12.26088141246296,
+      11.546935449562884,
+      8.11128232382796,
+      11.010505834545794,
+      8.212497787913744,
+      8.885326616677096,
+      8.992350410044512,
+      9.34909593100505,
+      10.819900759927897,
+      6.550971402765208,
+      8.122695358477142,
+      9.453541897477873,
+      10.109330641904897,
+      6.092135535264588,
+      7.681709822448581,
+      8.782114782946735,
+      7.478096251807354,
+      7.125837546411784,
+      6.18276669808928,
+      6.945859678273608,
+      14.874507158868438,
+      3.0351873067837523,
+      1.8678781281167243,
+      6.9114513316288075,
+      5.0462126481839435,
+      11.084232720092253,
+      4.812494288510768,
+      11.080709708330524,
+      4.436319821110236,
+      10.49639762313942,
+      0.0,
+      4.2689308582906165,
+      10.139170399627169,
+      4.630107287646732,
+      9.798116900082228,
+      9.784008416940623,
+      5.892074142084971,
+      4.4614480066401825,
+      4.4614480066401825,
+      4.540760396906284,
+      9.192549390654566,
+      0.0,
+      9.034426696310298,
+      1.0985375898079655,
+      8.96057953017377,
+      3.5876822169981986,
+      2.970658956047905,
+      8.704692810915716,
+      8.625871197174238,
+      8.527080283216744,
+      3.0495065532900254,
+      8.423940317439428,
+      4.591517814886601,
+      8.324861327645918,
+      5.271123698321236,
+      8.137404833904073,
+      1.4039071663371365,
+      1.3292035053878324,
+      8.051981805853096,
+      7.993116618660059,
+      3.2497162806135256,
+      7.92648907680452,
+      7.8903012839078634,
+      1.389140842568786,
+      7.859302145615661,
+      3.135532653165857,
+      7.85659309421232,
+      3.4264665834623993,
+      7.654589677992288,
+      5.231001685576482,
+      3.703960901141961,
+      7.637386563751594,
+      1.4995816743395498,
+      7.606093529643941,
+      7.470770429037563,
+      7.464316782813812,
+      6.011133758861528
+    ],
+    "budget": 80,
+    "ce": [
+      -2.40625,
+      -1.8837890625,
+      -3.8828125,
+      -0.6689453125,
+      -1.33984375,
+      -2.001953125,
+      -3.44921875,
+      -6.80078125,
+      -3.515625,
+      -3.5390625,
+      -6.171875,
+      -1.369140625,
+      -0.76806640625,
+      -4.03515625,
+      -1.6171875,
+      -2.1328125,
+      -2.5859375,
+      -3.94140625,
+      -0.47412109375,
+      -6.671875,
+      -3.845703125,
+      -4.2734375,
+      -3.712890625,
+      -0.304931640625,
+      -3.357421875,
+      -5.1171875,
+      -3.521484375,
+      -6.58984375,
+      -2.201171875,
+      -2.2421875,
+      -3.0546875,
+      -5.9296875,
+      -2.498046875,
+      -6.7109375,
+      -4.18359375,
+      -2.7421875,
+      -4.84765625,
+      -2.83984375,
+      -0.7783203125,
+      -3.353515625,
+      -3.994140625,
+      -4.08984375,
+      -7.5859375,
+      -2.693359375,
+      -7.49609375,
+      -5.59765625,
+      -8.9296875,
+      -7.0625,
+      -4.9765625,
+      -5.0,
+      -3.228515625,
+      -2.1171875,
+      -2.818359375,
+      -7.1328125,
+      -5.89453125,
+      -3.751953125,
+      -3.966796875,
+      -6.3984375,
+      -2.095703125,
+      -8.0078125,
+      -9.4140625,
+      -4.23046875,
+      -5.3515625,
+      -6.484375,
+      -3.513671875,
+      -5.08203125,
+      -8.984375,
+      -5.3828125,
+      -4.47265625,
+      -7.6953125,
+      -4.31640625,
+      -4.21875,
+      -6.96875,
+      -4.921875,
+      -4.00390625,
+      -9.8984375,
+      -7.7109375,
+      -5.5078125,
+      -5.80859375,
+      -7.03515625
+    ],
+    "dense": [
+      0.01639344262295082,
+      0.011363636363636364,
+      0.014705882352941176,
+      0.011764705882352941,
+      0.010638297872340425,
+      0.014925373134328358,
+      0.010752688172043012,
+      0.013888888888888888,
+      0.012048192771084338,
+      0.011235955056179775,
+      0.010416666666666666,
+      0.008771929824561403,
+      0.015151515151515152,
+      0.011904761904761904,
+      0.008333333333333333,
+      0.007518796992481203,
+      0.01282051282051282,
+      0.009615384615384616,
+      0.007575757575757576,
+      0.009174311926605505,
+      0.009708737864077669,
+      0.008928571428571428,
+      0.007462686567164179,
+      0.0,
+      0.016129032258064516,
+      0.015873015873015872,
+      0.007194244604316547,
+      0.015625,
+      0.0,
+      0.015384615384615385,
+      0.0,
+      0.014492753623188406,
+      0.0,
+      0.014285714285714285,
+      0.014084507042253521,
+      0.0,
+      0.0136986301369863,
+      0.0,
+      0.0,
+      0.013513513513513514,
+      0.013333333333333334,
+      0.013157894736842105,
+      0.012987012987012988,
+      0.0,
+      0.012658227848101266,
+      0.0,
+      0.0125,
+      0.0,
+      0.012345679012345678,
+      0.012195121951219513,
+      0.0,
+      0.0,
+      0.0,
+      0.011627906976744186,
+      0.0,
+      0.011494252873563218,
+      0.0,
+      0.011111111111111112,
+      0.0,
+      0.01098901098901099,
+      0.010869565217391304,
+      0.0,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.0,
+      0.010309278350515464,
+      0.0,
+      0.01020408163265306,
+      0.0,
+      0.010101010101010102,
+      0.0,
+      0.01,
+      0.009900990099009901,
+      0.0,
+      0.00980392156862745,
+      0.0,
+      0.0,
+      0.0,
+      0.009523809523809525
+    ],
+    "dense_cosine": [
+      0.6839137077331543,
+      0.5196728110313416,
+      0.551015317440033,
+      0.5228699445724487,
+      0.5158670544624329,
+      0.5564836263656616,
+      0.5173823833465576,
+      0.5425423383712769,
+      0.5274683237075806,
+      0.5191299915313721,
+      0.5154857635498047,
+      0.4941604435443878,
+      0.5733242630958557,
+      0.5249438285827637,
+      0.4909575581550598,
+      0.48033973574638367,
+      0.535258412361145,
+      0.5011741518974304,
+      0.48157477378845215,
+      0.49570661783218384,
+      0.5037974119186401,
+      0.4943680465221405,
+      0.47973328828811646,
+      0.44588300585746765,
+      0.6483012437820435,
+      0.6153354644775391,
+      0.4755428433418274,
+      0.5831487774848938,
+      0.43926191329956055,
+      0.5756282806396484,
+      0.45556268095970154,
+      0.5505903959274292,
+      0.35828208923339844,
+      0.5490198731422424,
+      0.5438381433486938,
+      0.47001540660858154,
+      0.5422749519348145,
+      0.373963862657547,
+      0.3916507959365845,
+      0.5411086082458496,
+      0.5398119688034058,
+      0.5395698547363281,
+      0.5379320383071899,
+      0.4566504955291748,
+      0.5338548421859741,
+      0.3909478187561035,
+      0.5307930707931519,
+      0.37781983613967896,
+      0.5295635461807251,
+      0.5292929410934448,
+      0.3523847460746765,
+      0.4511387348175049,
+      0.4603712558746338,
+      0.521619439125061,
+      0.3817247748374939,
+      0.5204396843910217,
+      0.31195637583732605,
+      0.5184987783432007,
+      0.45775359869003296,
+      0.5176128149032593,
+      0.5176058411598206,
+      0.2930909991264343,
+      0.420107901096344,
+      0.5156859159469604,
+      0.4604538679122925,
+      0.2737862467765808,
+      0.5098229646682739,
+      0.4030250310897827,
+      0.5071022510528564,
+      0.37774407863616943,
+      0.5050845146179199,
+      0.3879343271255493,
+      0.5050253868103027,
+      0.5048186779022217,
+      0.36887258291244507,
+      0.5046323537826538,
+      0.2753954231739044,
+      0.47299081087112427,
+      0.4321540892124176,
+      0.5001674890518188
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.27302048077973545,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8678274154663086
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3452173536485247,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5393456220626831
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2044796636434813,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6020306348800659
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.24075769376710973,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5457398891448975
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_dissemination",
+            "contribution": 0.49299999999999994,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "source_row": 76744,
+                "target": "https://cso.kmi.open.ac.uk/topics/information_dissemination",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "information dissemination",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_dissemination",
+              "confidence": 0.85,
+              "evidence": "information dissemination",
+              "label": "information dissemination",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.49299999999999994,
+        "lexical_coverage": 0.24075769376710973,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5317341089248657
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.17923955168625172,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6129672527313232
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.24724342034859478,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5347647666931152
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15529907117434177,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5850846767425537
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.21735416172911087,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5549366474151611
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1488133445928567,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5382599830627441
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.27481932221698246,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5309715270996094
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "contribution": 0.49299999999999994,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "source_row": 76750,
+                "target": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "document clustering",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+              "confidence": 0.85,
+              "evidence": "document clustering",
+              "label": "document clustering",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.49299999999999994,
+        "lexical_coverage": 0.24075769376710973,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.48832088708877563
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.24075769376710973,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6466485261917114
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/text_processing",
+            "contribution": 0.49299999999999994,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "source_row": 76745,
+                "target": "https://cso.kmi.open.ac.uk/topics/text_processing",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "text processing",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/text_processing",
+              "confidence": 0.85,
+              "evidence": "text processing",
+              "label": "text processing",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.49299999999999994,
+        "lexical_coverage": 0.18509137471648512,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5498876571655273
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.24075769376710973,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.48191511631011963
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2555822842504957,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.46067947149276733
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.17923955168625172,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.57051682472229
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.17923955168625172,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5023483037948608
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.18509137471648512,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4631495475769043
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15529907117434177,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4914132356643677
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1429615215626233,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5075948238372803
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.15346249125511105,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.488736093044281
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.229805223819355,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4594665765762329
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.2729827422977517,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3917660117149353
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7966024875640869
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.055666319050624594,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7306709289550781
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.17923955168625172,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4510856866836548
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1300589592171122,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6662975549697876
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.24075769376710973,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3785238265991211
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0872952025119987,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6512565612792969
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.27302048077973545,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4111253619194031
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6011807918548584
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2044796636434813,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.21656417846679688
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5980397462844849
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5876762866973877
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.24075769376710973,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4400308132171631
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5845499038696289
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.24075769376710973,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.247927725315094
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.28547154286997956,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.28330159187316895
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1429615215626233,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5822172164916992
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5796239376068115
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5791397094726562
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1300589592171122,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5758640766143799
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.24724342034859478,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4133009910583496
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5677096843719482
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1915771012979702,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.28189563751220703
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.03627803012362844,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5615861415863037
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15529907117434177,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2556396722793579
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1300589592171122,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5591270923614502
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.055666319050624594,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5585858821868896
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/text_processing",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "source_row": 76745,
+                "target": "https://cso.kmi.open.ac.uk/topics/text_processing",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "text processing",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/text_processing",
+              "confidence": 0.95,
+              "evidence": "text processing",
+              "label": "text processing",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.2044796636434813,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.20476949214935303
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_storage_and_retrieval",
+            "contribution": 0.5509999999999999,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "source_row": 76742,
+                "target": "https://cso.kmi.open.ac.uk/topics/information_storage_and_retrieval",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "information storage and retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_storage_and_retrieval",
+              "confidence": 0.95,
+              "evidence": "information storage and retrieval",
+              "label": "information storage and retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.5509999999999999,
+        "lexical_coverage": 0.17923955168625172,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.40227746963500977
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1488133445928567,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4207425117492676
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.09378092909348375,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5432388782501221
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.18572527826773677,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2634495496749878
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5408793687820435
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.17923955168625172,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.1239127516746521
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1300589592171122,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5369975566864014
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2044796636434813,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4155071973800659
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.03627803012362844,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5352256298065186
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.03627803012362844,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5352116823196411
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.18509137471648512,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.08618199825286865
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.15346249125511105,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.340215802192688
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5313718318939209
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1488133445928567,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.42090773582458496
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.18107613160548244,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.04757249355316162
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.03627803012362844,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5196459293365479
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1915771012979702,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.30605006217956543
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_storage_and_retrieval",
+            "contribution": 0.49299999999999994,
+            "edges": [
+              {
+                "relation": "superTopicOf",
+                "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+                "source_row": 76742,
+                "target": "https://cso.kmi.open.ac.uk/topics/information_storage_and_retrieval",
+                "traversal": "forward"
+              }
+            ],
+            "hops": 1,
+            "label": "information storage and retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_storage_and_retrieval",
+              "confidence": 0.85,
+              "evidence": "information storage and retrieval",
+              "label": "information storage and retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.58
+          }
+        ],
+        "graph_support": 0.49299999999999994,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5142045021057129
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19352719369572655,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.25548815727233887
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.09194434917425302,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5101690292358398
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.17923955168625172,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.27586865425109863
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1300589592171122,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5100507736206055
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.18572527826773677,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5096373558044434
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.95,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.15346249125511105,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.23774516582489014
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.03627803012362844,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5092647075653076
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.19352719369572655,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.05079084634780884
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "contribution": 0.85,
+            "edges": [],
+            "hops": 0,
+            "label": "information retrieval",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+              "confidence": 0.85,
+              "evidence": "information retrieval",
+              "label": "information retrieval",
+              "method": "abstract_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.85,
+        "lexical_coverage": 0.15346249125511105,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.44598162174224854
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.18509137471648512,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3643081784248352
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1300589592171122,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5003349781036377
+      }
+    ],
+    "eligible": 1460,
+    "graph": [
+      0.469523881310071,
+      0.0,
+      0.0,
+      0.28778066065715996,
+      0.16262916051832713,
+      0.3433467334468885,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.14935136677875555,
+      0.34099200696509946,
+      0.16063594497398576,
+      0.25412445252939225,
+      0.0,
+      0.28592980196136525,
+      0.28138476956476527,
+      0.0,
+      0.0,
+      0.0,
+      0.26777590693834435,
+      0.0,
+      0.23688790166766743,
+      0.0,
+      0.0,
+      0.25267058939503606,
+      0.0,
+      0.19960394880398638,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.3048121551913874,
+      0.0,
+      0.30319058306187724,
+      0.0,
+      0.0,
+      0.0,
+      0.3006356145750466,
+      0.3003844582420157,
+      0.0,
+      0.21908195023145896,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.06794950982735153,
+      0.1306921040615868,
+      0.0,
+      0.0,
+      0.0,
+      0.2805398309050824,
+      0.06210219753653629,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.1667811208736519,
+      0.24659709938744867,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.13840548564719335,
+      0.0,
+      0.2367573801540606,
+      0.15452473337759368,
+      0.0,
+      0.2568232055989143,
+      0.1302593123467127,
+      0.0,
+      0.0,
+      0.21862980579924365,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "cisi:1323",
+      "cisi:571",
+      "cisi:746",
+      "cisi:175",
+      "cisi:179",
+      "cisi:488",
+      "cisi:135",
+      "cisi:573",
+      "cisi:420",
+      "cisi:1294",
+      "cisi:212",
+      "cisi:483",
+      "cisi:1124",
+      "cisi:1224",
+      "cisi:1136",
+      "cisi:1144",
+      "cisi:769",
+      "cisi:509",
+      "cisi:1129",
+      "cisi:76",
+      "cisi:503",
+      "cisi:478",
+      "cisi:572",
+      "cisi:1120",
+      "cisi:429",
+      "cisi:26",
+      "cisi:516",
+      "cisi:784",
+      "cisi:565",
+      "cisi:830",
+      "cisi:790",
+      "cisi:1170",
+      "cisi:1327",
+      "cisi:1388",
+      "cisi:1448",
+      "cisi:309",
+      "cisi:1405",
+      "cisi:661",
+      "cisi:1027",
+      "cisi:659",
+      "cisi:458",
+      "cisi:538",
+      "cisi:554",
+      "cisi:986",
+      "cisi:11",
+      "cisi:616",
+      "cisi:578",
+      "cisi:1172",
+      "cisi:1427",
+      "cisi:68",
+      "cisi:608",
+      "cisi:1419",
+      "cisi:315",
+      "cisi:447",
+      "cisi:1364",
+      "cisi:461",
+      "cisi:853",
+      "cisi:691",
+      "cisi:71",
+      "cisi:121",
+      "cisi:1076",
+      "cisi:633",
+      "cisi:454",
+      "cisi:1179",
+      "cisi:643",
+      "cisi:77",
+      "cisi:1138",
+      "cisi:722",
+      "cisi:120",
+      "cisi:543",
+      "cisi:1012",
+      "cisi:1134",
+      "cisi:958",
+      "cisi:1248",
+      "cisi:591",
+      "cisi:1169",
+      "cisi:989",
+      "cisi:114",
+      "cisi:577",
+      "cisi:901"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [
+        "Benchmark queries are used verbatim without intent filtering"
+      ],
+      "original_query": "What possibilities are there for automatic grammatical and contextual analysis of articles for inclusion in an information retrieval system?",
+      "retrieval_query": "What possibilities are there for automatic grammatical and contextual analysis of articles for inclusion in an information retrieval system?",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "What possibilities are there for automatic grammatical and contextual analysis of articles for inclusion in an information retrieval system?",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.014492753623188406,
+      0.01639344262295082,
+      0.012987012987012988,
+      0.015873015873015872,
+      0.015625,
+      0.010869565217391304,
+      0.014925373134328358,
+      0.011235955056179775,
+      0.012195121951219513,
+      0.0125,
+      0.013157894736842105,
+      0.014705882352941176,
+      0.008064516129032258,
+      0.01098901098901099,
+      0.013333333333333334,
+      0.013888888888888888,
+      0.007194244604316547,
+      0.010101010101010102,
+      0.012048192771084338,
+      0.009708737864077669,
+      0.00909090909090909,
+      0.007407407407407408,
+      0.008695652173913044,
+      0.016129032258064516,
+      0.0,
+      0.0,
+      0.008547008547008548,
+      0.0,
+      0.015384615384615385,
+      0.0,
+      0.015151515151515152,
+      0.0,
+      0.014285714285714285,
+      0.0,
+      0.0,
+      0.014084507042253521,
+      0.0,
+      0.0136986301369863,
+      0.013513513513513514,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.01282051282051282,
+      0.0,
+      0.012658227848101266,
+      0.0,
+      0.012345679012345678,
+      0.0,
+      0.0,
+      0.011904761904761904,
+      0.011764705882352941,
+      0.011627906976744186,
+      0.0,
+      0.011494252873563218,
+      0.0,
+      0.011363636363636364,
+      0.0,
+      0.011111111111111112,
+      0.0,
+      0.0,
+      0.010752688172043012,
+      0.010638297872340425,
+      0.0,
+      0.010526315789473684,
+      0.010416666666666666,
+      0.0,
+      0.010309278350515464,
+      0.0,
+      0.01020408163265306,
+      0.0,
+      0.01,
+      0.0,
+      0.0,
+      0.009900990099009901,
+      0.0,
+      0.00980392156862745,
+      0.009615384615384616,
+      0.009523809523809525,
+      0.0
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "edges": [],
+        "hops": 0,
+        "label": "information retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76752,
+            "target": "https://cso.kmi.open.ac.uk/topics/cross-language_information_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "cross-language information retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/cross_language_information_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76753,
+            "target": "https://cso.kmi.open.ac.uk/topics/cross_language_information_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "cross language information retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76750,
+            "target": "https://cso.kmi.open.ac.uk/topics/document_clustering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "document clustering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76746,
+            "target": "https://cso.kmi.open.ac.uk/topics/image_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "image retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_dissemination",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76744,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_dissemination",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information dissemination",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_extraction",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76747,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_extraction",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information extraction",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_integration",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76751,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_integration",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information integration",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76743,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_retrieval_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information retrieval systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/information_storage_and_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76742,
+            "target": "https://cso.kmi.open.ac.uk/topics/information_storage_and_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "information storage and retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/music_information_retrieval",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76764,
+            "target": "https://cso.kmi.open.ac.uk/topics/music_information_retrieval",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "music information retrieval",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/named_entities",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76759,
+            "target": "https://cso.kmi.open.ac.uk/topics/named_entities",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "named entities",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76761,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76763,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_system",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76762,
+            "target": "https://cso.kmi.open.ac.uk/topics/question_answering_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "question answering systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76749,
+            "target": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "recommender system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76748,
+            "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "recommender systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/relevance_models",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76765,
+            "target": "https://cso.kmi.open.ac.uk/topics/relevance_models",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "relevance models",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/text_processing",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+            "source_row": 76745,
+            "target": "https://cso.kmi.open.ac.uk/topics/text_processing",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "text processing",
+        "seed": "https://cso.kmi.open.ac.uk/topics/information_retrieval",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      }
+    ],
+    "query": "What possibilities are there for automatic grammatical and contextual analysis of articles for inclusion in an information retrieval system?"
+  },
+  "features_sha256": "afba828392d315d631e70c9a62cd8f0d9a54090bd594950b40e4b2b6589f9524"
+}

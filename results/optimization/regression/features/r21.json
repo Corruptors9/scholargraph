@@ -1,0 +1,2153 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "vector space models for document representation and indexing"
+  },
+  "features": {
+    "bm25": [
+      19.052141606233835,
+      12.61369146263076,
+      13.956317295526402,
+      15.119745098840191,
+      12.412633127248288,
+      12.61369146263076,
+      9.303853423983659,
+      15.212054001446397,
+      11.555440119694815,
+      11.057733185654497,
+      9.386794216764754,
+      9.303853423983659,
+      9.412907714138466,
+      12.059997279243511,
+      13.07986119157354,
+      14.241438658816035,
+      14.482313485946566,
+      10.048019305069644,
+      12.19154032936973,
+      9.040776458290974,
+      11.54271111146412,
+      10.378832443711394,
+      10.873694350813704,
+      8.564972678646663,
+      15.13619408562475,
+      7.352718341799985,
+      10.073986866298444,
+      9.231993987254983,
+      8.49048335412457,
+      5.806218302154882,
+      7.758951837275591,
+      8.597354566830669,
+      7.5598043990670325,
+      9.040776458290974,
+      5.636832342029715,
+      7.344518949329091,
+      4.489615886274915,
+      7.595683251724472,
+      5.183638206447062,
+      4.910022611325387,
+      13.353518592117865,
+      4.074087807401155,
+      3.978952892204987,
+      4.106818515013306,
+      11.008704517169203,
+      10.985072521671047,
+      3.9482209684983296,
+      0.0,
+      10.018388245901285,
+      4.074087807401155,
+      9.782869934776937,
+      4.010166987590448,
+      9.756021872058028,
+      2.6041006453976947,
+      4.010166987590448,
+      8.473582942653689,
+      8.1667587508856,
+      7.869179406275236,
+      7.640909007501012,
+      4.006341459115016,
+      0.0,
+      0.0,
+      6.74181291529533,
+      6.682273691256235,
+      0.0,
+      0.0,
+      6.557293672324183,
+      6.553193858749811,
+      3.7717580774356283,
+      3.2257102408088296,
+      6.536653952453154,
+      6.3938355239776286,
+      6.269543042379965,
+      0.0,
+      3.470847964058581,
+      6.205850227246236,
+      6.003533577050316,
+      5.838663200234346,
+      0.0,
+      3.557465100735111
+    ],
+    "budget": 80,
+    "ce": [
+      3.400390625,
+      -1.2138671875,
+      -0.63037109375,
+      -2.958984375,
+      -0.8056640625,
+      -2.36328125,
+      0.56201171875,
+      0.0645751953125,
+      0.34765625,
+      -1.7392578125,
+      -4.87890625,
+      -2.384765625,
+      -3.212890625,
+      -1.8447265625,
+      0.291259765625,
+      1.8544921875,
+      -1.2060546875,
+      -0.481689453125,
+      0.54638671875,
+      -4.76171875,
+      0.338623046875,
+      0.2919921875,
+      -2.43359375,
+      -0.87841796875,
+      0.93994140625,
+      -4.73046875,
+      -1.173828125,
+      -3.4375,
+      -3.228515625,
+      -5.80859375,
+      -4.1015625,
+      -2.3828125,
+      -3.400390625,
+      -4.01171875,
+      -6.44921875,
+      -3.36328125,
+      -7.34375,
+      0.95458984375,
+      -5.69140625,
+      -4.9140625,
+      -1.365234375,
+      -6.51171875,
+      -7.33984375,
+      -6.890625,
+      -2.5,
+      -3.642578125,
+      -7.015625,
+      -9.1484375,
+      -0.8154296875,
+      -7.62890625,
+      -3.837890625,
+      -6.69140625,
+      -2.265625,
+      -7.1640625,
+      -6.546875,
+      -6.52734375,
+      -5.14453125,
+      -3.25,
+      -4.81640625,
+      -7.9765625,
+      -7.53515625,
+      -8.6484375,
+      -2.0859375,
+      -3.99609375,
+      -6.97265625,
+      -7.828125,
+      -6.21875,
+      -6.34765625,
+      -5.65234375,
+      -5.69921875,
+      -6.31640625,
+      -3.609375,
+      -5.21875,
+      -9.3515625,
+      -7.1640625,
+      -5.4765625,
+      -5.7109375,
+      -6.7734375,
+      -8.5625,
+      -5.5234375
+    ],
+    "dense": [
+      0.015873015873015872,
+      0.016129032258064516,
+      0.014705882352941176,
+      0.0136986301369863,
+      0.015384615384615385,
+      0.015151515151515152,
+      0.01639344262295082,
+      0.011494252873563218,
+      0.014285714285714285,
+      0.014084507042253521,
+      0.015625,
+      0.014925373134328358,
+      0.014492753623188406,
+      0.012048192771084338,
+      0.010869565217391304,
+      0.01,
+      0.009433962264150943,
+      0.012658227848101266,
+      0.01098901098901099,
+      0.013888888888888888,
+      0.011363636363636364,
+      0.011904761904761904,
+      0.011235955056179775,
+      0.012987012987012988,
+      0.007462686567164179,
+      0.01282051282051282,
+      0.00980392156862745,
+      0.010416666666666666,
+      0.010638297872340425,
+      0.012195121951219513,
+      0.010526315789473684,
+      0.009708737864077669,
+      0.010101010101010102,
+      0.00847457627118644,
+      0.010309278350515464,
+      0.008064516129032258,
+      0.01020408163265306,
+      0.007518796992481203,
+      0.008771929824561403,
+      0.009009009009009009,
+      0.0,
+      0.013513513513513514,
+      0.013333333333333334,
+      0.013157894736842105,
+      0.0,
+      0.0,
+      0.0125,
+      0.012345679012345678,
+      0.0,
+      0.011764705882352941,
+      0.0,
+      0.011627906976744186,
+      0.0,
+      0.011111111111111112,
+      0.010752688172043012,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.009900990099009901,
+      0.009615384615384616,
+      0.009523809523809525,
+      0.0,
+      0.0,
+      0.009345794392523364,
+      0.009259259259259259,
+      0.0,
+      0.0,
+      0.009174311926605505,
+      0.00909090909090909,
+      0.0,
+      0.0,
+      0.0,
+      0.008928571428571428,
+      0.008849557522123894,
+      0.0,
+      0.0,
+      0.0,
+      0.008695652173913044,
+      0.008620689655172414
+    ],
+    "dense_cosine": [
+      0.6220341920852661,
+      0.6321550607681274,
+      0.5336563587188721,
+      0.44986364245414734,
+      0.6064043641090393,
+      0.5850565433502197,
+      0.6811299324035645,
+      0.404654324054718,
+      0.5179013013839722,
+      0.5056438446044922,
+      0.6189483404159546,
+      0.5433992147445679,
+      0.5255259871482849,
+      0.414246141910553,
+      0.3958173990249634,
+      0.3791855573654175,
+      0.376114159822464,
+      0.4336532950401306,
+      0.39808231592178345,
+      0.4666029214859009,
+      0.40255141258239746,
+      0.4140258729457855,
+      0.4023204743862152,
+      0.44051337242126465,
+      0.3306315541267395,
+      0.43897199630737305,
+      0.37834587693214417,
+      0.39083167910575867,
+      0.39311134815216064,
+      0.41659533977508545,
+      0.39232397079467773,
+      0.37786027789115906,
+      0.38041064143180847,
+      0.3493250906467438,
+      0.38382118940353394,
+      0.34419453144073486,
+      0.38076329231262207,
+      0.33151811361312866,
+      0.3576672673225403,
+      0.36657801270484924,
+      0.2844262421131134,
+      0.4430273175239563,
+      0.44088906049728394,
+      0.440672904253006,
+      0.29993170499801636,
+      0.2797352969646454,
+      0.4262409210205078,
+      0.42309996485710144,
+      0.2881767153739929,
+      0.41111573576927185,
+      0.24195179343223572,
+      0.41034841537475586,
+      0.30619052052497864,
+      0.3998633027076721,
+      0.39557456970214844,
+      0.1253531128168106,
+      0.3219473958015442,
+      0.20821139216423035,
+      0.29587608575820923,
+      0.37856268882751465,
+      0.37747815251350403,
+      0.37619200348854065,
+      0.280179500579834,
+      0.3043598234653473,
+      0.3755398690700531,
+      0.3720688223838806,
+      0.23278601467609406,
+      0.2807101309299469,
+      0.3703952133655548,
+      0.3679046034812927,
+      0.25012075901031494,
+      0.30553072690963745,
+      0.21200886368751526,
+      0.363822340965271,
+      0.3605739176273346,
+      0.2717408239841461,
+      0.2688377797603607,
+      0.22378800809383392,
+      0.3534185290336609,
+      0.3517396152019501
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.7200407522319725,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7440683841705322
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "vector space models",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "confidence": 0.95,
+              "evidence": "vector space models",
+              "label": "vector space models",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4346442429516476,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7643101215362549
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "vector space models",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "confidence": 0.95,
+              "evidence": "vector space models",
+              "label": "vector space models",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.6062397852862752,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5673127174377441
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5515099838157804,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3997272849082947
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "vector space models",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "confidence": 0.95,
+              "evidence": "vector space models",
+              "label": "vector space models",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4346442429516476,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7128087282180786
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "vector space models",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "confidence": 0.95,
+              "evidence": "vector space models",
+              "label": "vector space models",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4346442429516476,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6701130867004395
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8622598648071289
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "vector space models",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "confidence": 0.95,
+              "evidence": "vector space models",
+              "label": "vector space models",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.6062397852862752,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.30930864810943604
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.39376021471372485,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5358026027679443
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.4346442429516476,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5112876892089844
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3139250548383997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7378966808319092
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.836,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 0.95,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.418,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5867984294891357
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3139250548383997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5510519742965698
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4824558232545917,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.32849228382110596
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "vector space models",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "confidence": 0.95,
+              "evidence": "vector space models",
+              "label": "vector space models",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.5769737554554198,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.29163479804992676
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "vector space models",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "confidence": 0.95,
+              "evidence": "vector space models",
+              "label": "vector space models",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.5769737554554198,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.25837111473083496
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "vector space models",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "confidence": 0.95,
+              "evidence": "vector space models",
+              "label": "vector space models",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.6062397852862752,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.252228319644928
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.41922398635336416,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.36730659008026123
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.5769737554554198,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2961646318435669
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3139250548383997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.43320584297180176
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.5908195286879917,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3051028251647949
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.46861005002201983,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.32805174589157104
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5515099838157804,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3046409487724304
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3810267448425293
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "vector space models",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+              "confidence": 0.95,
+              "evidence": "vector space models",
+              "label": "vector space models",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.6860749451616004,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.161263108253479
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3779439926147461
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5908195286879917,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.25669175386428833
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.836,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 0.95,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.418,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.28166335821151733
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2862226963043213
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2506932179371722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3331906795501709
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.39376021471372485,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.28464794158935547
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.836,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 0.95,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.418,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2557205557823181
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4222887602717997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.26082128286361694
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.3139250548383997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.19865018129348755
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2506932179371722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.26764237880706787
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4222887602717997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.18838906288146973
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.32934531143668316,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.26152658462524414
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.836,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 0.95,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.418,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.16303622722625732
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2506932179371722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.21533453464508057
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2506932179371722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2331560254096985
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.836,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 0.95,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.418,
+        "lexical_coverage": 0.6062397852862752,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0688524842262268
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3860546350479126
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.38177812099456787
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.38134580850601196
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4222887602717997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.09986340999603271
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5800385293738554,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.05947059392929077
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3524818420410156
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3461999297142029
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.46861005002201983,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.07635343074798584
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3222314715385437
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4222887602717997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3206968307495117
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "document representation",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+              "confidence": 0.95,
+              "evidence": "document representation",
+              "label": "document representation",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.475,
+        "lexical_coverage": 0.4222887602717997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.11238104104995728
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15774976910205563,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.29972660541534424
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2911491394042969
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4084429870392278,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.14389479160308838
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.836,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 0.95,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.418,
+        "lexical_coverage": 0.32628053751824765,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4084429870392278,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.09175217151641846
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1715955423346275,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2571253776550293
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.25495630502700806
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2523840069770813
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+                "source_row": 122542,
+                "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "vector space model",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+              "confidence": 1.0,
+              "evidence": "vector space model",
+              "label": "vector space model",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.44,
+        "lexical_coverage": 0.4346442429516476,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.06035900115966797
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3401263107508195,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.10871964693069458
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2510797381401062
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.24413764476776123
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4346442429516476,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.39376021471372485,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0614202618598938
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.24079042673110962
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.23580920696258545
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4346442429516476,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0002415180206298828
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3139250548383997,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.1110614538192749
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3401263107508195,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.227644681930542
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1423295125037722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2211478352546692
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2506932179371722,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.043481647968292236
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.276894473849592,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.037675559520721436
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4377090168700831,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.20683705806732178
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.276894473849592,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.20347923040390015
+      }
+    ],
+    "eligible": 799,
+    "graph": [
+      0.28156214750855635,
+      0.2604218649767698,
+      0.21641956114375166,
+      0.0,
+      0.24287389783764113,
+      0.22832629696581916,
+      0.25159166493489826,
+      0.11799566592504103,
+      0.0,
+      0.16137350675945855,
+      0.23026597249644565,
+      0.16265620132384231,
+      0.17195973644227688,
+      0.11565663352313968,
+      0.10922635039179053,
+      0.09676806093584338,
+      0.09622055097252692,
+      0.11468387105726527,
+      0.10274964737651272,
+      0.13518500260847197,
+      0.11527383897588304,
+      0.10599162000759883,
+      0.0,
+      0.11117663831088714,
+      0.06457665052120502,
+      0.0,
+      0.0,
+      0.07807500769674487,
+      0.08351455013097181,
+      0.0,
+      0.0,
+      0.07088385400108452,
+      0.0,
+      0.06199021945805463,
+      0.0,
+      0.0,
+      0.0,
+      0.04519244099184283,
+      0.0,
+      0.0,
+      0.023114062291311886,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.024669351465033507,
+      0.0,
+      0.0,
+      0.0,
+      0.037961594243837014,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.019050612575286487,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "p_472a3c05a11c8a713937",
+      "p_1137c9dd209b2403e6d2",
+      "p_f7aea60a2f0689c4e63e",
+      "p_f584f3fb6028fcde9bfc",
+      "p_4c685c1dd42942bf525a",
+      "p_23f7ced405acf6a8e0a2",
+      "p_508ba0ea686d89018e65",
+      "p_983a052c7b4fc5f1adfa",
+      "p_7e355591033f2f44e9e5",
+      "p_21818bce47aef1f9bbe8",
+      "p_3c56f9b572d5bbacbf53",
+      "p_65532836387da09956bd",
+      "p_d370da1abfea4a67e7c0",
+      "p_2048da92e7414b5553f3",
+      "p_d0b8f3210f38bdf07cfd",
+      "p_4b4263cfa75b72ed515d",
+      "p_0dd48bbc44ec03516e6c",
+      "p_d82c5b63a4f9d3dfcfb1",
+      "p_34815b11fb017f0e2b13",
+      "p_bcbd5052d29552638e3f",
+      "p_a352867ab48a97b2fde7",
+      "p_7cb65612fa6f7e8b9562",
+      "p_a3fc0efa557ad7fb673d",
+      "p_6d527b8bac1566f3a05e",
+      "p_1ba597e9d180da4ef665",
+      "p_220629d4115bfa482da4",
+      "p_962e37105ed35b1e167a",
+      "p_fdeabcf70bbc120971f6",
+      "p_53dd9d624516f12acda8",
+      "p_40bedd66fc7a2d87dcff",
+      "p_254397fdaf82225d87ed",
+      "p_b49215e4f3a084ee5135",
+      "p_ba565863f44647a02e17",
+      "p_910428db27cbb72fdaf5",
+      "p_53b28f08a5def8f42263",
+      "p_c5aeffee47d8ad2c8287",
+      "p_94673a28c7207b4cf855",
+      "p_925832d52e158b6ed255",
+      "p_65760d208d52eeb3ed97",
+      "p_144f8baecc3171ba8436",
+      "p_3f1a8b7b57b53d603954",
+      "p_6e35cdbea18ea9be3f6d",
+      "p_470d06453d8fe65520fb",
+      "p_cfc5e5409c0b42ceb87d",
+      "p_59a6d9e4b71f4d80c592",
+      "p_3aefbef01a732cd764ba",
+      "p_3a05b9071e37c2ca2a4a",
+      "p_34e24a52916e7646b687",
+      "p_fa1f83b217cf9e9cfb4c",
+      "p_b440184258b528db322a",
+      "p_fdfc158ae484fa8d0dc2",
+      "p_0653bca4aa1f85c32abf",
+      "p_aa848ef7aa4cfa4a506b",
+      "p_63c20d03fa2ee740e1e7",
+      "p_3f8f4ad66dffebd60fc2",
+      "p_5dc90c2422567803f3b7",
+      "p_094c302a836fe0c438bf",
+      "p_84bc2067085ff6b7c36f",
+      "p_002316fb8b00174f4f6e",
+      "p_4de137d2b3a6b7849fbe",
+      "p_9b918b1f2603112e5fe0",
+      "p_80859990c6a5571a0fa3",
+      "p_adf19ba7d41b309db417",
+      "p_745893e43b8040a3dd7c",
+      "p_98aae8b6f4b64c2c05a2",
+      "p_0316e7d657836b04a519",
+      "p_6e09808bad485b729009",
+      "p_4d1dbbb575a63562af5a",
+      "p_e9d8801adcfc0d455a78",
+      "p_3385a09ae3b0eaa603bd",
+      "p_55258e928045ae31700c",
+      "p_8484b22930c38e91e0bf",
+      "p_a4b7b3070154df2b8bec",
+      "p_cc3de9424a198e90804d",
+      "p_0abfbe961f7d99c174f9",
+      "p_de3a72d5370b58932e22",
+      "p_1ce069ed3a8dc64b20db",
+      "p_09ea33c76ef0ff150fb3",
+      "p_2aad5c0ac69d3712e6b0",
+      "p_2e6e4edc3cba204af483"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "vector space models for document representation and indexing",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "vector space models for document representation and indexing",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "vector space models for document representation and indexing",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.01639344262295082,
+      0.014285714285714285,
+      0.014925373134328358,
+      0.015625,
+      0.013888888888888888,
+      0.014084507042253521,
+      0.011235955056179775,
+      0.016129032258064516,
+      0.013333333333333334,
+      0.012987012987012988,
+      0.011363636363636364,
+      0.011111111111111112,
+      0.011494252873563218,
+      0.013513513513513514,
+      0.014492753623188406,
+      0.015151515151515152,
+      0.015384615384615385,
+      0.012048192771084338,
+      0.0136986301369863,
+      0.010752688172043012,
+      0.013157894736842105,
+      0.012345679012345678,
+      0.0125,
+      0.010526315789473684,
+      0.015873015873015872,
+      0.009615384615384616,
+      0.012195121951219513,
+      0.01098901098901099,
+      0.010416666666666666,
+      0.008620689655172414,
+      0.01,
+      0.010638297872340425,
+      0.009708737864077669,
+      0.010869565217391304,
+      0.008333333333333333,
+      0.009523809523809525,
+      0.007352941176470588,
+      0.00980392156862745,
+      0.008,
+      0.007633587786259542,
+      0.014705882352941176,
+      0.0,
+      0.0,
+      0.0,
+      0.01282051282051282,
+      0.012658227848101266,
+      0.0,
+      0.0,
+      0.011904761904761904,
+      0.0,
+      0.011764705882352941,
+      0.0,
+      0.011627906976744186,
+      0.0,
+      0.0,
+      0.010309278350515464,
+      0.01020408163265306,
+      0.010101010101010102,
+      0.009900990099009901,
+      0.0,
+      0.0,
+      0.0,
+      0.009433962264150943,
+      0.009345794392523364,
+      0.0,
+      0.0,
+      0.009259259259259259,
+      0.009174311926605505,
+      0.0,
+      0.0,
+      0.00909090909090909,
+      0.009009009009009009,
+      0.008928571428571428,
+      0.0,
+      0.0,
+      0.008849557522123894,
+      0.008771929824561403,
+      0.008695652173913044,
+      0.0,
+      0.0
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/document_representation",
+        "edges": [],
+        "hops": 0,
+        "label": "document representation",
+        "seed": "https://cso.kmi.open.ac.uk/topics/document_representation",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+        "edges": [],
+        "hops": 0,
+        "label": "vector space models",
+        "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+        "edges": [
+          {
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model",
+            "source_row": 122542,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "vector space model",
+        "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+        "edges": [
+          {
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_model_%28vsm%29",
+            "source_row": 135121,
+            "target": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "vector space model (vsm)",
+        "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/vsm",
+        "edges": [
+          {
+            "relation": "relatedEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+            "source_row": 135123,
+            "target": "https://cso.kmi.open.ac.uk/topics/vsm",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "vsm",
+        "seed": "https://cso.kmi.open.ac.uk/topics/vector_space_models",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      }
+    ],
+    "query": "vector space models for document representation and indexing"
+  },
+  "features_sha256": "858a9b904f942d7851888d453cdfe11d2812bf235c03efba83440e50766f5bbc"
+}

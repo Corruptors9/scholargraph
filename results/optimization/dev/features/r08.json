@@ -1,0 +1,3319 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "top 5 most cited papers on recommender systems between 2020 and 2024"
+  },
+  "features": {
+    "bm25": [
+      5.080680268529855,
+      4.998384021881048,
+      4.998384021881048,
+      4.918711328600175,
+      4.958227635055946,
+      4.918711328600175,
+      4.80385342488226,
+      4.918711328600175,
+      4.718161890485986,
+      4.812725186122676,
+      4.775261428531209,
+      4.902118529561884,
+      4.730215887903993,
+      4.9332037628214795,
+      4.863266492837202,
+      4.820368195111547,
+      4.484239289414847,
+      4.772442990154454,
+      4.812973639230266,
+      4.920883354479968,
+      4.989819524891491,
+      4.514121412377727,
+      4.730635821143664,
+      4.80385342488226,
+      2.919267321090894,
+      2.9427203465644127,
+      4.678288698853683,
+      4.589512027181165,
+      4.694237264125492,
+      4.579043389625011,
+      4.394769599527591,
+      4.639190576220986,
+      4.639280198828953,
+      2.919267321090894,
+      4.623897361048768,
+      4.553703813285312,
+      2.9427203465644127,
+      4.677122417292281,
+      4.270141749420342,
+      4.484521616369966,
+      2.9427203465644127,
+      2.8961851737386923,
+      4.79383156369463,
+      2.919267321090894,
+      4.6731857188979635,
+      3.3673073352878924,
+      4.553703813285312,
+      4.031020393424321,
+      2.919267321090894,
+      4.661000802840186,
+      4.579571416935871,
+      4.2262795585811235,
+      4.374612250122361,
+      4.4131390016762895,
+      4.183309296359429,
+      4.523132041087759,
+      4.09219287219074,
+      4.132481829830601,
+      3.7684476730648315,
+      4.126405721510965,
+      4.115399393399808,
+      4.146737567156101,
+      3.850534992998555,
+      2.3703369978119766,
+      3.5346900487095363,
+      4.006775878031794,
+      3.9108389554366254,
+      4.917063726019036,
+      4.723349534609692,
+      4.678057724502626,
+      4.510503817420748,
+      2.114847646499846,
+      4.347310294721449,
+      4.221390905328496,
+      2.0438460375670218,
+      0.0,
+      4.020359227300749,
+      3.64885078778874,
+      0.0,
+      3.537311794046915
+    ],
+    "budget": 80,
+    "ce": [
+      -4.2421875,
+      -2.330078125,
+      -5.3046875,
+      -3.62890625,
+      -4.93359375,
+      -2.9296875,
+      -4.36328125,
+      -4.79296875,
+      -4.72265625,
+      0.485595703125,
+      -2.10546875,
+      0.417724609375,
+      -3.828125,
+      0.041961669921875,
+      -3.119140625,
+      -1.9794921875,
+      -2.642578125,
+      -1.3212890625,
+      -2.37109375,
+      -0.59765625,
+      -1.7578125,
+      -4.3046875,
+      -1.5029296875,
+      -5.37890625,
+      -5.6171875,
+      -5.41796875,
+      -1.36328125,
+      -3.912109375,
+      -3.65234375,
+      -2.99609375,
+      -2.31640625,
+      -1.6669921875,
+      -3.640625,
+      -3.791015625,
+      -5.26953125,
+      -2.75390625,
+      -5.7734375,
+      -1.2939453125,
+      -1.7060546875,
+      -0.439697265625,
+      -4.3359375,
+      -4.59765625,
+      -1.400390625,
+      -3.953125,
+      -1.9765625,
+      -1.5205078125,
+      -1.3828125,
+      -1.658203125,
+      -2.498046875,
+      -0.81787109375,
+      -2.76953125,
+      -2.86328125,
+      -1.5146484375,
+      -1.416015625,
+      -1.8369140625,
+      -2.25,
+      -1.87109375,
+      -3.1796875,
+      -3.380859375,
+      -0.6259765625,
+      -1.9677734375,
+      -1.978515625,
+      -0.1824951171875,
+      -3.58203125,
+      -3.01171875,
+      -1.3251953125,
+      -0.8857421875,
+      -1.7802734375,
+      -2.826171875,
+      -1.1474609375,
+      -0.3671875,
+      -7.48046875,
+      -1.146484375,
+      -2.44140625,
+      -7.76953125,
+      -9.484375,
+      -0.662109375,
+      -4.52734375,
+      -9.609375,
+      -3.072265625
+    ],
+    "dense": [
+      0.016129032258064516,
+      0.01639344262295082,
+      0.015625,
+      0.015873015873015872,
+      0.013888888888888888,
+      0.014492753623188406,
+      0.015151515151515152,
+      0.01282051282051282,
+      0.015384615384615385,
+      0.013513513513513514,
+      0.014084507042253521,
+      0.012195121951219513,
+      0.0136986301369863,
+      0.01,
+      0.011363636363636364,
+      0.011494252873563218,
+      0.014925373134328358,
+      0.011904761904761904,
+      0.010526315789473684,
+      0.008547008547008548,
+      0.007518796992481203,
+      0.013157894736842105,
+      0.010752688172043012,
+      0.009433962264150943,
+      0.014705882352941176,
+      0.014285714285714285,
+      0.010309278350515464,
+      0.01098901098901099,
+      0.00980392156862745,
+      0.011111111111111112,
+      0.011627906976744186,
+      0.01020408163265306,
+      0.009900990099009901,
+      0.013333333333333334,
+      0.010101010101010102,
+      0.010416666666666666,
+      0.012987012987012988,
+      0.009259259259259259,
+      0.011235955056179775,
+      0.010638297872340425,
+      0.012345679012345678,
+      0.012658227848101266,
+      0.007246376811594203,
+      0.0125,
+      0.008695652173913044,
+      0.012048192771084338,
+      0.009615384615384616,
+      0.010869565217391304,
+      0.011764705882352941,
+      0.008130081300813009,
+      0.008403361344537815,
+      0.009523809523809525,
+      0.009174311926605505,
+      0.008333333333333333,
+      0.008928571428571428,
+      0.0078125,
+      0.00909090909090909,
+      0.008771929824561403,
+      0.009345794392523364,
+      0.00847457627118644,
+      0.008264462809917356,
+      0.007575757575757576,
+      0.00819672131147541,
+      0.009009009009009009,
+      0.007633587786259542,
+      0.007142857142857143,
+      0.007194244604316547,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.009708737864077669,
+      0.0,
+      0.0,
+      0.008849557522123894,
+      0.008620689655172414,
+      0.0,
+      0.0,
+      0.008064516129032258,
+      0.0
+    ],
+    "dense_cosine": [
+      0.8241404891014099,
+      0.8407595157623291,
+      0.7174147367477417,
+      0.7545567750930786,
+      0.630678653717041,
+      0.6621614098548889,
+      0.6772668957710266,
+      0.5928195118904114,
+      0.6973006129264832,
+      0.6129243969917297,
+      0.6596364974975586,
+      0.5718163251876831,
+      0.6260408163070679,
+      0.48629671335220337,
+      0.5417414307594299,
+      0.5448707342147827,
+      0.6754798889160156,
+      0.5693821310997009,
+      0.5087403059005737,
+      0.4429284334182739,
+      0.4110885560512543,
+      0.6019663214683533,
+      0.5226494073867798,
+      0.4711616337299347,
+      0.6733717918395996,
+      0.6603813767433167,
+      0.4944462478160858,
+      0.5293833613395691,
+      0.48387473821640015,
+      0.5300769805908203,
+      0.5544036626815796,
+      0.49158042669296265,
+      0.48428407311439514,
+      0.6036174893379211,
+      0.4885637164115906,
+      0.49729031324386597,
+      0.5960662961006165,
+      0.4632970690727234,
+      0.5329118967056274,
+      0.5113146901130676,
+      0.5788808465003967,
+      0.589820146560669,
+      0.3933173418045044,
+      0.5817627906799316,
+      0.4480344355106354,
+      0.5701004266738892,
+      0.4813225269317627,
+      0.5292493104934692,
+      0.5682358741760254,
+      0.4253755807876587,
+      0.43545156717300415,
+      0.4794953763484955,
+      0.46106088161468506,
+      0.4346587061882019,
+      0.45566195249557495,
+      0.4185492992401123,
+      0.45824652910232544,
+      0.4511500298976898,
+      0.4655792713165283,
+      0.43897807598114014,
+      0.4296569526195526,
+      0.41173720359802246,
+      0.42712563276290894,
+      0.457089900970459,
+      0.41344523429870605,
+      0.3894626200199127,
+      0.39070022106170654,
+      0.38444530963897705,
+      0.3867017328739166,
+      0.3696737587451935,
+      0.37940239906311035,
+      0.48383158445358276,
+      0.38568365573883057,
+      0.3576146066188812,
+      0.45419371128082275,
+      0.4433523416519165,
+      0.3390944302082062,
+      0.3806363642215729,
+      0.4248131513595581,
+      0.35365229845046997
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 1.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 1.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.9348294734954834
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 1.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.761357307434082
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8243228197097778
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8545337915420532
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6856390237808228
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8946012258529663
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7258487939834595
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8192729949951172
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6436326503753662
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7520816326141357
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.47259342670440674
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5834828615188599
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5897414684295654
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8509597778320312
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6387642621994019
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5174806118011475
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.38585686683654785
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.32217711210250854
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7039326429367065
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5452988147735596
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4423232674598694
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 0.5617031724577859,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8467435836791992
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 0.5617031724577859,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.8207627534866333
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.48889249563217163
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5587667226791382
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4677494764328003
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5601539611816406
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6088073253631592
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4831608533859253
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4685681462287903
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 0.5617031724577859,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.7072349786758423
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.47712743282318115
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.49458062648773193
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 0.5617031724577859,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6921325922012329
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4265941381454468
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5658237934112549
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5226293802261353
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 0.5617031724577859,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6577616930007935
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 0.5617031724577859,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6796402931213379
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2866346836090088
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 0.5617031724577859,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6635255813598633
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.39606887102127075
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6402008533477783
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4626450538635254
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.5584986209869385
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 0.5617031724577859,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.6364717483520508
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3507511615753174
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3709031343460083
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.45899075269699097
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4221217632293701
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3693174123764038
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4113239049911499
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3370985984802246
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4164930582046509
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.40230005979537964
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.43115854263305664
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3779561519622803
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3593139052391052
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3234744071960449
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.35425126552581787
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 0.5617031724577859,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.41417980194091797
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3268904685974121
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.27892524003982544
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2814004421234131
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2688906192779541
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.27340346574783325
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.23934751749038696
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.2588047981262207
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.43829682754221416,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4676631689071655
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.27136731147766113
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "contribution": 0.88,
+            "edges": [
+              {
+                "relation": "preferentialEquivalent",
+                "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+                "source_row": 125767,
+                "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+                "traversal": "reverse"
+              }
+            ],
+            "hops": 1,
+            "label": "recommender system",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+              "confidence": 1.0,
+              "evidence": "recommender system",
+              "label": "recommender system",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 0.88
+          }
+        ],
+        "graph_support": 0.88,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.21522921323776245
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.43829682754221416,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.4083874225616455
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.386704683303833
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.17818886041641235
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.26127272844314575
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.3496263027191162
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "recommender systems",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+              "confidence": 0.95,
+              "evidence": "recommender systems",
+              "label": "recommender systems",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 1.0,
+        "matched_facets": [],
+        "requested_facets": [],
+        "semantic_gate": 0.20730459690093994
+      }
+    ],
+    "eligible": 392,
+    "graph": [
+      0.95,
+      0.95,
+      0.8880879998207092,
+      0.95,
+      0.7232894420623779,
+      0.7831066787242889,
+      0.8118071019649505,
+      0.6513570725917815,
+      0.849871164560318,
+      0.6387469387054443,
+      0.7783093452453613,
+      0.6114510178565978,
+      0.7144775509834289,
+      0.44896375536918637,
+      0.5543087184429168,
+      0.5602543950080872,
+      0.7488446044921875,
+      0.6068260490894317,
+      0.4916065812110901,
+      0.36656402349472045,
+      0.3060682564973831,
+      0.6194607257843018,
+      0.5180338740348815,
+      0.4202071040868759,
+      0.5818393419916352,
+      0.5639866302203157,
+      0.46444787085056305,
+      0.5308283865451813,
+      0.44436200261116027,
+      0.5321462631225585,
+      0.5357504463195801,
+      0.459002810716629,
+      0.44513973891735076,
+      0.48597608834331807,
+      0.4532710611820221,
+      0.4698515951633453,
+      0.47559849260092246,
+      0.37540284156799314,
+      0.5375326037406921,
+      0.49649791121482845,
+      0.4519805499794391,
+      0.46701441683500244,
+      0.2723029494285583,
+      0.45594120238330194,
+      0.3762654274702072,
+      0.5633767509460449,
+      0.4395128011703491,
+      0.49147878646850585,
+      0.4373511773757065,
+      0.3332136034965515,
+      0.35235797762870785,
+      0.4360412150621414,
+      0.3714671516418457,
+      0.3508515417575836,
+      0.3907577097415924,
+      0.3202436685562134,
+      0.36651389122009276,
+      0.3540240526199341,
+      0.37941951751708985,
+      0.3590583443641662,
+      0.34134820997714993,
+      0.3073006868362427,
+      0.336538702249527,
+      0.28460340068999035,
+      0.28766361236572263,
+      0.26497897803783416,
+      0.26733042001724244,
+      0.2554460883140564,
+      0.2597332924604416,
+      0.22738014161586761,
+      0.24586455821990966,
+      0.0,
+      0.25779894590377805,
+      0.18940170764923095,
+      0.0,
+      0.0,
+      0.16927941739559174,
+      0.24820909202098845,
+      0.0,
+      0.19693936705589293
+    ],
+    "ids": [
+      "p_b42f754ade8b14125311",
+      "p_fcaaa35d9b0ef77c0cdb",
+      "p_581ee58f0263f0b551a5",
+      "p_b03eb86c8c5feec8936c",
+      "p_c60ee94587a28bc32802",
+      "p_7a4e332e82b549ac22de",
+      "p_9a795dd2814e986cafaf",
+      "p_8794fbf8609ddb7eb932",
+      "p_ab53e75e303e28ae6ca5",
+      "p_b6e340c542153d14f32f",
+      "p_3672f7792866ff8523e6",
+      "p_36f3965bf4e6d656aa3d",
+      "p_78916232db5b17608074",
+      "p_d1b4231534e5cb110af6",
+      "p_d110e34689f2676ec9b4",
+      "p_c579753e117ba87785b6",
+      "p_7ad7e5a0accb4d4ed450",
+      "p_fc8068547c0622d7268d",
+      "p_860b3e37dcbb0242ab3e",
+      "p_370d1e7e0dc4f60bdbd4",
+      "p_c73af419e26c3b07d11a",
+      "p_9dbd1f3f9294009426e1",
+      "p_a3b92d788fa40027ee36",
+      "p_a0cf25f04389c0d89a47",
+      "p_f854fd5c4f0759bf46d9",
+      "p_d604f596e7a61c200b21",
+      "p_7fd317a69b0b3aa73a6b",
+      "p_981fffdaa3f457562d5e",
+      "p_e7a40cc2f9f45349fb3c",
+      "p_b871375ba1b460019fe1",
+      "p_ba0fab9e2d28063f9dfc",
+      "p_7e8490024d85c2f61eea",
+      "p_f8d73faab5ceb2d48b71",
+      "p_b0a2ff1f5cba5ea2b99b",
+      "p_b2da01148aa7508e925f",
+      "p_5d9c7d5f5ee84294cdcd",
+      "p_3fce623f8bb199093ca3",
+      "p_1a15733945563fa4dae1",
+      "p_4f8ae216067724570fd3",
+      "p_27da559c76d8f6a234dc",
+      "p_9cc6d7caae629ce9d56b",
+      "p_d3557efdf646efd681c0",
+      "p_e565e0c040124fd6b149",
+      "p_bccde495ee93f9be39ac",
+      "p_8de3283e9697fbaf689c",
+      "p_661cc23b9417e678dca3",
+      "p_fb081cb671f5a5efe5fa",
+      "p_910682262c0b69ecde43",
+      "p_4826d26b8924ab5e3d36",
+      "p_ac48c28a4dc7daa178df",
+      "p_a2307d57d124469042be",
+      "p_8442422b11ea7714dec8",
+      "p_a4e574b3d642eed20b7b",
+      "p_8506863a8cbb558568d2",
+      "p_de4af4e3ff96006ca515",
+      "p_cf828f391f54e2ecd165",
+      "p_91069c020fbac3f50a60",
+      "p_e72cfb08d4c94bfdb1ec",
+      "p_c3871d774f27231edc02",
+      "p_323135e91477850d712a",
+      "p_8a55086927dffb1776a1",
+      "p_df16eff0a3142f470b97",
+      "p_5605630d2a63603deb2a",
+      "p_a86f34dec9cf15d66818",
+      "p_adf5818afd610aff509a",
+      "p_7d86766bc9f5adc9fce8",
+      "p_8beb789c1285152a8031",
+      "p_3cd7215cd2c16678755a",
+      "p_9b0c8b155d74a0bba9b1",
+      "p_63fff7fbaa352226a020",
+      "p_ae430df312f73cc8c9eb",
+      "p_fb9c203bf1fedd347dcd",
+      "p_9eac8fa9a393c8f89439",
+      "p_1acb0c8645210a524806",
+      "p_ea460afee4ff2e93467c",
+      "p_688e79e6042460f178db",
+      "p_d6b53209d04c7de3458d",
+      "p_2a0499f5264e1090c5dc",
+      "p_3e2d0a56f9f91989a3c3",
+      "p_459c757b4faa0f071582"
+    ],
+    "intent": {
+      "active": true,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": 5,
+      "notes": [
+        "Filters apply only to this fixed local corpus"
+      ],
+      "original_query": "top 5 most cited papers on recommender systems between 2020 and 2024",
+      "parser": "rules+cso_lexicon",
+      "recognized": [
+        {
+          "field": "year_range",
+          "text": "between 2020 and 2024",
+          "value": [
+            2020,
+            2024
+          ]
+        },
+        {
+          "field": "sort_by",
+          "text": "most cited",
+          "value": "cited_by_count_desc"
+        },
+        {
+          "field": "limit",
+          "text": "top 5",
+          "value": 5
+        }
+      ],
+      "reference_year": 2026,
+      "retrieval_query": "recommender systems",
+      "sort_by": "cited_by_count_desc",
+      "task": "search",
+      "topic": "recommender systems",
+      "year_from": 2020,
+      "year_to": 2024
+    },
+    "lexical": [
+      0.01639344262295082,
+      0.015873015873015872,
+      0.016129032258064516,
+      0.014285714285714285,
+      0.015384615384615385,
+      0.014705882352941176,
+      0.012987012987012988,
+      0.014492753623188406,
+      0.011764705882352941,
+      0.013157894736842105,
+      0.0125,
+      0.013888888888888888,
+      0.012048192771084338,
+      0.015151515151515152,
+      0.0136986301369863,
+      0.013513513513513514,
+      0.009615384615384616,
+      0.012345679012345678,
+      0.013333333333333334,
+      0.014925373134328358,
+      0.015625,
+      0.009900990099009901,
+      0.012195121951219513,
+      0.01282051282051282,
+      0.0072992700729927005,
+      0.007518796992481203,
+      0.011494252873563218,
+      0.010526315789473684,
+      0.011627906976744186,
+      0.010309278350515464,
+      0.009433962264150943,
+      0.010752688172043012,
+      0.010869565217391304,
+      0.007407407407407408,
+      0.010638297872340425,
+      0.01020408163265306,
+      0.007633587786259542,
+      0.011235955056179775,
+      0.009174311926605505,
+      0.009708737864077669,
+      0.007575757575757576,
+      0.007246376811594203,
+      0.012658227848101266,
+      0.007352941176470588,
+      0.011111111111111112,
+      0.007751937984496124,
+      0.010101010101010102,
+      0.00847457627118644,
+      0.007462686567164179,
+      0.01098901098901099,
+      0.010416666666666666,
+      0.00909090909090909,
+      0.009345794392523364,
+      0.009523809523809525,
+      0.008928571428571428,
+      0.01,
+      0.008547008547008548,
+      0.008771929824561403,
+      0.008130081300813009,
+      0.008695652173913044,
+      0.008620689655172414,
+      0.008849557522123894,
+      0.00819672131147541,
+      0.007142857142857143,
+      0.007936507936507936,
+      0.008333333333333333,
+      0.008264462809917356,
+      0.014084507042253521,
+      0.011904761904761904,
+      0.011363636363636364,
+      0.00980392156862745,
+      0.0,
+      0.009259259259259259,
+      0.009009009009009009,
+      0.0,
+      0.0,
+      0.008403361344537815,
+      0.008064516129032258,
+      0.0,
+      0.008
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "edges": [],
+        "hops": 0,
+        "label": "recommender systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+        "edges": [
+          {
+            "relation": "preferentialEquivalent",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_system",
+            "source_row": 125767,
+            "target": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "traversal": "reverse"
+          }
+        ],
+        "hops": 1,
+        "label": "recommender system",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.88
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 122055,
+            "target": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "collaborative filtering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering_algorithms",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20848,
+            "target": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering_algorithms",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "collaborative filtering algorithms",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering_methods",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20854,
+            "target": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering_methods",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "collaborative filtering methods",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering_systems",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20856,
+            "target": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "collaborative filtering systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering_techniques",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20853,
+            "target": "https://cso.kmi.open.ac.uk/topics/collaborative_filtering_techniques",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "collaborative filtering techniques",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/collaborative_recommendation",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20895,
+            "target": "https://cso.kmi.open.ac.uk/topics/collaborative_recommendation",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "collaborative recommendation",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/collaborative_tagging",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20901,
+            "target": "https://cso.kmi.open.ac.uk/topics/collaborative_tagging",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "collaborative tagging",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_approach",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20894,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_approach",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based approach",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content-based_filtering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20870,
+            "target": "https://cso.kmi.open.ac.uk/topics/content-based_filtering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content-based filtering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/content_based_filtering",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20868,
+            "target": "https://cso.kmi.open.ac.uk/topics/content_based_filtering",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "content based filtering",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/context-aware_recommender_systems",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20858,
+            "target": "https://cso.kmi.open.ac.uk/topics/context-aware_recommender_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "context-aware recommender systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/e-commerce_sites",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20892,
+            "target": "https://cso.kmi.open.ac.uk/topics/e-commerce_sites",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "e-commerce sites",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/hybrid_recommendation",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20857,
+            "target": "https://cso.kmi.open.ac.uk/topics/hybrid_recommendation",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "hybrid recommendation",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/hybrid_recommender_systems",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20855,
+            "target": "https://cso.kmi.open.ac.uk/topics/hybrid_recommender_systems",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "hybrid recommender systems",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/implicit_feedback",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20896,
+            "target": "https://cso.kmi.open.ac.uk/topics/implicit_feedback",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "implicit feedback",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/music_recommendation",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20852,
+            "target": "https://cso.kmi.open.ac.uk/topics/music_recommendation",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "music recommendation",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/personalized_recommendation",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20845,
+            "target": "https://cso.kmi.open.ac.uk/topics/personalized_recommendation",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "personalized recommendation",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/recommendation",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20849,
+            "target": "https://cso.kmi.open.ac.uk/topics/recommendation",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "recommendation",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/recommendation_accuracy",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+            "source_row": 20850,
+            "target": "https://cso.kmi.open.ac.uk/topics/recommendation_accuracy",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "recommendation accuracy",
+        "seed": "https://cso.kmi.open.ac.uk/topics/recommender_systems",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      }
+    ],
+    "query": "top 5 most cited papers on recommender systems between 2020 and 2024"
+  },
+  "features_sha256": "e1954a4318a16827091f0f68aefcaa770fbd32e6e07dc2088305bc61d539152b"
+}

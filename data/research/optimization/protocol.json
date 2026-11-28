@@ -1,0 +1,291 @@
+{
+  "algorithm_sha256": {
+    "scholargraph/optimization.py": "de5f143ea8b3fdeda064046affb0e7bbbdd88b05ee98bba83b4c8c3b880693c0",
+    "scholargraph/reranking.py": "19768f2155c0a751fe5fccadf8c3b75e7da8046b35c865a93adce806788a4651"
+  },
+  "candidate_budget": 80,
+  "confirmation": "Additional author-designed questions frozen before development results, not independent user samples or human gold.",
+  "confirmation_queries_sha256": "9be8f1876773007c6e6e7b1e5aea836e87300a9baffc7caf200ae7771c929d86",
+  "grid": [
+    {
+      "cross_encoder": false,
+      "family": "weighted",
+      "graph_weight": 0.0,
+      "lexical_weight": 0.5
+    },
+    {
+      "cross_encoder": false,
+      "family": "graph_guarded",
+      "graph_weight": 0.05,
+      "lexical_weight": 0.5
+    },
+    {
+      "cross_encoder": false,
+      "family": "graph_guarded",
+      "graph_weight": 0.1,
+      "lexical_weight": 0.5
+    },
+    {
+      "cross_encoder": false,
+      "family": "graph_guarded",
+      "graph_weight": 0.2,
+      "lexical_weight": 0.5
+    },
+    {
+      "cross_encoder": true,
+      "family": "cross_encoder",
+      "graph_weight": 0.0,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.0
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.02,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.0
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.05,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.0
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.1,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.0
+    },
+    {
+      "cross_encoder": true,
+      "family": "cross_encoder",
+      "graph_weight": 0.0,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.02,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.05,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.1,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "cross_encoder",
+      "graph_weight": 0.0,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.02,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.05,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.1,
+      "lexical_weight": 0.5,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": false,
+      "family": "weighted",
+      "graph_weight": 0.0,
+      "lexical_weight": 0.75
+    },
+    {
+      "cross_encoder": false,
+      "family": "graph_guarded",
+      "graph_weight": 0.05,
+      "lexical_weight": 0.75
+    },
+    {
+      "cross_encoder": false,
+      "family": "graph_guarded",
+      "graph_weight": 0.1,
+      "lexical_weight": 0.75
+    },
+    {
+      "cross_encoder": false,
+      "family": "graph_guarded",
+      "graph_weight": 0.2,
+      "lexical_weight": 0.75
+    },
+    {
+      "cross_encoder": true,
+      "family": "cross_encoder",
+      "graph_weight": 0.0,
+      "lexical_weight": 0.75,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.02,
+      "lexical_weight": 0.75,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.05,
+      "lexical_weight": 0.75,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.1,
+      "lexical_weight": 0.75,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "cross_encoder",
+      "graph_weight": 0.0,
+      "lexical_weight": 0.75,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.02,
+      "lexical_weight": 0.75,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.05,
+      "lexical_weight": 0.75,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.1,
+      "lexical_weight": 0.75,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": false,
+      "family": "weighted",
+      "graph_weight": 0.0,
+      "lexical_weight": 1.0
+    },
+    {
+      "cross_encoder": false,
+      "family": "graph_guarded",
+      "graph_weight": 0.05,
+      "lexical_weight": 1.0
+    },
+    {
+      "cross_encoder": false,
+      "family": "graph_guarded",
+      "graph_weight": 0.1,
+      "lexical_weight": 1.0
+    },
+    {
+      "cross_encoder": false,
+      "family": "graph_guarded",
+      "graph_weight": 0.2,
+      "lexical_weight": 1.0
+    },
+    {
+      "cross_encoder": true,
+      "family": "cross_encoder",
+      "graph_weight": 0.0,
+      "lexical_weight": 1.0,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.02,
+      "lexical_weight": 1.0,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.05,
+      "lexical_weight": 1.0,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.1,
+      "lexical_weight": 1.0,
+      "prior_weight": 0.1
+    },
+    {
+      "cross_encoder": true,
+      "family": "cross_encoder",
+      "graph_weight": 0.0,
+      "lexical_weight": 1.0,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.02,
+      "lexical_weight": 1.0,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.05,
+      "lexical_weight": 1.0,
+      "prior_weight": 0.25
+    },
+    {
+      "cross_encoder": true,
+      "family": "graph_cross_encoder",
+      "graph_weight": 0.1,
+      "lexical_weight": 1.0,
+      "prior_weight": 0.25
+    }
+  ],
+  "inputs_sha256": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "development_queries": "3d2b0409e681e12a7273047e39349bd5b09efa1e820855d4ea63687b9871d1ee",
+    "optimization_config": "f50a9eb3a8d2e8a1315aaa97e80923f2517451f9d1eb878cea24b19b79e2f4f0",
+    "research_config": "685919d7764ff18b13e7818264650c9ce381a9c7f72b8be58c74d803ccc74e62"
+  },
+  "labels": "Re-use the unchanged original blinded labels; label all missing dev pool documents. Only after freezing selection, extend pools for evaluated methods on regression and confirmation. All local reported Top10 results must be judged.",
+  "new_queries": 20,
+  "original_labels_sha256": "4ebff0d4a65ebbb2437fda9ade9f32ff85e6f1fdef8127f0f6332571e55ff11c",
+  "original_results": "Preserve results/research and results/benchmarks; re-score baselines against the same expanded pool for local comparisons.",
+  "regression": "The original 20 test questions and CISI have already been inspected; they are regression checks.",
+  "selection": "Only the original 10 development queries may select ranking parameters or the default method."
+}

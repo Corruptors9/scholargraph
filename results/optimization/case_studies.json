@@ -1,0 +1,3843 @@
+{
+  "cases": [
+    {
+      "ndcg10": {
+        "cross_encoder": 0.9156133277243271,
+        "graph": 0.5786331160719281,
+        "graph_cross_encoder": 0.9156133277243271,
+        "hybrid": 0.7483843543825031
+      },
+      "query": "query expansion using large language models and generated pseudo documents",
+      "query_id": "r11",
+      "top5": {
+        "cross_encoder": [
+          {
+            "cross_encoder_logit": 7.83984375,
+            "guarded_graph_feature": 0.7051319668362558,
+            "paper_id": "p_34fd62de040e3b182cde",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.7336714267730713
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Query2doc: Query Expansion with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 6.296875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_9790e8cdfcbcc46b3a4e",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.5824675559997559
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "Query Expansion by Prompting Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 4.62890625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_53b28f08a5def8f42263",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 0.85,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 0.85,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "abstract_exact_phrase"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 0.85,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.5460476875305176
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "Generative Relevance Feedback with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 3.59765625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_3acedf821a6b2b9e58c3",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6234586582056012,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.3081378936767578
+            },
+            "rank": 4,
+            "suggested_relevance": 1,
+            "title": "GQE-PRF: Generative Query Expansion with Pseudo-Relevance Feedback"
+          },
+          {
+            "cross_encoder_logit": 2.951171875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_868dc5bd51391192785a",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6693855753366896,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.2920485734939575
+            },
+            "rank": 5,
+            "suggested_relevance": 0,
+            "title": "Query dependent pseudo-relevance feedback based on wikipedia"
+          }
+        ],
+        "graph": [
+          {
+            "cross_encoder_logit": 2.341796875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_d6f9cb0767b86b3d61c2",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6467708069870503,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.5990293025970459
+            },
+            "rank": 1,
+            "suggested_relevance": 0,
+            "title": "Word-embedding-based pseudo-relevance feedback for Arabic information retrieval"
+          },
+          {
+            "cross_encoder_logit": 7.83984375,
+            "guarded_graph_feature": 0.7051319668362558,
+            "paper_id": "p_34fd62de040e3b182cde",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.7336714267730713
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "Query2doc: Query Expansion with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 6.296875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_9790e8cdfcbcc46b3a4e",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.5824675559997559
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "Query Expansion by Prompting Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 0.8095703125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_93d9bfec314965f86ccb",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6667016191227934,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.6295435428619385
+            },
+            "rank": 4,
+            "suggested_relevance": 0,
+            "title": "A query expansion method based on topic modeling and DBpedia features"
+          },
+          {
+            "cross_encoder_logit": -1.5,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_ef4973ecc4df0c2a3b74",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4406313187782313,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.7059109210968018
+            },
+            "rank": 5,
+            "suggested_relevance": 1,
+            "title": "Query expansion using pseudo relevance feedback on wikipedia"
+          }
+        ],
+        "graph_cross_encoder": [
+          {
+            "cross_encoder_logit": 7.83984375,
+            "guarded_graph_feature": 0.7051319668362558,
+            "paper_id": "p_34fd62de040e3b182cde",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.7336714267730713
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Query2doc: Query Expansion with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 6.296875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_9790e8cdfcbcc46b3a4e",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.5824675559997559
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "Query Expansion by Prompting Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 4.62890625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_53b28f08a5def8f42263",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 0.85,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 0.85,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "abstract_exact_phrase"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 0.85,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.5460476875305176
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "Generative Relevance Feedback with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 3.59765625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_3acedf821a6b2b9e58c3",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6234586582056012,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.3081378936767578
+            },
+            "rank": 4,
+            "suggested_relevance": 1,
+            "title": "GQE-PRF: Generative Query Expansion with Pseudo-Relevance Feedback"
+          },
+          {
+            "cross_encoder_logit": 2.951171875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_868dc5bd51391192785a",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6693855753366896,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.2920485734939575
+            },
+            "rank": 5,
+            "suggested_relevance": 0,
+            "title": "Query dependent pseudo-relevance feedback based on wikipedia"
+          }
+        ],
+        "hybrid": [
+          {
+            "cross_encoder_logit": 7.83984375,
+            "guarded_graph_feature": 0.7051319668362558,
+            "paper_id": "p_34fd62de040e3b182cde",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.7336714267730713
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Query2doc: Query Expansion with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 1.384765625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_e88b24031143db1b2a96",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4406313187782313,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.8078188896179199
+            },
+            "rank": 2,
+            "suggested_relevance": 0,
+            "title": "Improving query expansion using pseudo-relevant web knowledge for information retrieval"
+          },
+          {
+            "cross_encoder_logit": 6.296875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_9790e8cdfcbcc46b3a4e",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.9222009774529684,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.5824675559997559
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "Query Expansion by Prompting Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 2.341796875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_d6f9cb0767b86b3d61c2",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6467708069870503,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.5990293025970459
+            },
+            "rank": 4,
+            "suggested_relevance": 0,
+            "title": "Word-embedding-based pseudo-relevance feedback for Arabic information retrieval"
+          },
+          {
+            "cross_encoder_logit": 0.1058349609375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_57d428ce30b78e779835",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4406313187782313,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model",
+                "pseudo_document"
+              ],
+              "semantic_gate": 0.8165240287780762
+            },
+            "rank": 5,
+            "suggested_relevance": 1,
+            "title": "Query Expansion Using Word Embeddings"
+          }
+        ]
+      }
+    },
+    {
+      "ndcg10": {
+        "cross_encoder": 0.9945339181069539,
+        "graph": 0.8335901147070327,
+        "graph_cross_encoder": 0.9945339181069539,
+        "hybrid": 0.8741759401134618
+      },
+      "query": "conversational question answering using dialogue context",
+      "query_id": "r15",
+      "top5": {
+        "cross_encoder": [
+          {
+            "cross_encoder_logit": 3.125,
+            "guarded_graph_feature": 0.5675924613952033,
+            "paper_id": "p_568e210dc183401eee2d",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6009310625421851,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.7090779542922974
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Question Rewriting for Conversational Question Answering"
+          },
+          {
+            "cross_encoder_logit": 2.611328125,
+            "guarded_graph_feature": 0.45653747584379667,
+            "paper_id": "p_c8eab2b8c69adf311110",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.35196522547931003,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.6753686666488647
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "QuAC: Question Answering in Context"
+          },
+          {
+            "cross_encoder_logit": 2.517578125,
+            "guarded_graph_feature": 0.5180592424703707,
+            "paper_id": "p_4429c95f28f8ce0799af",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7637752837700666,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.5874435901641846
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "CoQA: A Conversational Question Answering Challenge"
+          },
+          {
+            "cross_encoder_logit": 1.8642578125,
+            "guarded_graph_feature": 0.45195342357210755,
+            "paper_id": "p_32f39326ae518540e51e",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6009310625421851,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.5646132230758667
+            },
+            "rank": 4,
+            "suggested_relevance": 2,
+            "title": "Conversational question answering: a survey"
+          },
+          {
+            "cross_encoder_logit": 1.66015625,
+            "guarded_graph_feature": 0.24363944236898064,
+            "paper_id": "p_888da6178aaf9e64ee2e",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7637752837700666,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.27627038955688477
+            },
+            "rank": 5,
+            "suggested_relevance": 2,
+            "title": "MedConQA: Medical Conversational Question Answering System based on Knowledge Graphs"
+          }
+        ],
+        "graph": [
+          {
+            "cross_encoder_logit": 3.125,
+            "guarded_graph_feature": 0.5675924613952033,
+            "paper_id": "p_568e210dc183401eee2d",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6009310625421851,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.7090779542922974
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Question Rewriting for Conversational Question Answering"
+          },
+          {
+            "cross_encoder_logit": -1.5751953125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_eb1f8d1facdec5797c6d",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.44579682749269184,
+              "matched_facets": [],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.7055239677429199
+            },
+            "rank": 2,
+            "suggested_relevance": 1,
+            "title": "Context-Based Question Answering System with Suggested Questions"
+          },
+          {
+            "cross_encoder_logit": -2.19140625,
+            "guarded_graph_feature": 0.6910293782436571,
+            "paper_id": "p_9e8028cfd9efe4cc992b",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4585379483256336,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.9475644826889038
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "Open-Domain Question Answering Goes Conversational via Question Rewriting"
+          },
+          {
+            "cross_encoder_logit": 2.517578125,
+            "guarded_graph_feature": 0.5180592424703707,
+            "paper_id": "p_4429c95f28f8ce0799af",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7637752837700666,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.5874435901641846
+            },
+            "rank": 4,
+            "suggested_relevance": 2,
+            "title": "CoQA: A Conversational Question Answering Challenge"
+          },
+          {
+            "cross_encoder_logit": 2.611328125,
+            "guarded_graph_feature": 0.45653747584379667,
+            "paper_id": "p_c8eab2b8c69adf311110",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.35196522547931003,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.6753686666488647
+            },
+            "rank": 5,
+            "suggested_relevance": 2,
+            "title": "QuAC: Question Answering in Context"
+          }
+        ],
+        "graph_cross_encoder": [
+          {
+            "cross_encoder_logit": 3.125,
+            "guarded_graph_feature": 0.5675924613952033,
+            "paper_id": "p_568e210dc183401eee2d",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6009310625421851,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.7090779542922974
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Question Rewriting for Conversational Question Answering"
+          },
+          {
+            "cross_encoder_logit": 2.611328125,
+            "guarded_graph_feature": 0.45653747584379667,
+            "paper_id": "p_c8eab2b8c69adf311110",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.35196522547931003,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.6753686666488647
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "QuAC: Question Answering in Context"
+          },
+          {
+            "cross_encoder_logit": 2.517578125,
+            "guarded_graph_feature": 0.5180592424703707,
+            "paper_id": "p_4429c95f28f8ce0799af",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7637752837700666,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.5874435901641846
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "CoQA: A Conversational Question Answering Challenge"
+          },
+          {
+            "cross_encoder_logit": 1.8642578125,
+            "guarded_graph_feature": 0.45195342357210755,
+            "paper_id": "p_32f39326ae518540e51e",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6009310625421851,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.5646132230758667
+            },
+            "rank": 4,
+            "suggested_relevance": 2,
+            "title": "Conversational question answering: a survey"
+          },
+          {
+            "cross_encoder_logit": 1.66015625,
+            "guarded_graph_feature": 0.24363944236898064,
+            "paper_id": "p_888da6178aaf9e64ee2e",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7637752837700666,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.27627038955688477
+            },
+            "rank": 5,
+            "suggested_relevance": 2,
+            "title": "MedConQA: Medical Conversational Question Answering System based on Knowledge Graphs"
+          }
+        ],
+        "hybrid": [
+          {
+            "cross_encoder_logit": 3.125,
+            "guarded_graph_feature": 0.5675924613952033,
+            "paper_id": "p_568e210dc183401eee2d",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6009310625421851,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.7090779542922974
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Question Rewriting for Conversational Question Answering"
+          },
+          {
+            "cross_encoder_logit": -2.19140625,
+            "guarded_graph_feature": 0.6910293782436571,
+            "paper_id": "p_9e8028cfd9efe4cc992b",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4585379483256336,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.9475644826889038
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "Open-Domain Question Answering Goes Conversational via Question Rewriting"
+          },
+          {
+            "cross_encoder_logit": 2.517578125,
+            "guarded_graph_feature": 0.5180592424703707,
+            "paper_id": "p_4429c95f28f8ce0799af",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7637752837700666,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.5874435901641846
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "CoQA: A Conversational Question Answering Challenge"
+          },
+          {
+            "cross_encoder_logit": -1.5751953125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_eb1f8d1facdec5797c6d",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.44579682749269184,
+              "matched_facets": [],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.7055239677429199
+            },
+            "rank": 4,
+            "suggested_relevance": 1,
+            "title": "Context-Based Question Answering System with Suggested Questions"
+          },
+          {
+            "cross_encoder_logit": 2.611328125,
+            "guarded_graph_feature": 0.45653747584379667,
+            "paper_id": "p_c8eab2b8c69adf311110",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.35196522547931003,
+              "matched_facets": [
+                "conversation"
+              ],
+              "requested_facets": [
+                "conversation"
+              ],
+              "semantic_gate": 0.6753686666488647
+            },
+            "rank": 5,
+            "suggested_relevance": 2,
+            "title": "QuAC: Question Answering in Context"
+          }
+        ]
+      }
+    },
+    {
+      "ndcg10": {
+        "cross_encoder": 1.0,
+        "graph": 0.788584097001992,
+        "graph_cross_encoder": 1.0,
+        "hybrid": 0.9455636957344249
+      },
+      "query": "cross lingual extractive question answering benchmarks",
+      "query_id": "r20",
+      "top5": {
+        "cross_encoder": [
+          {
+            "cross_encoder_logit": 5.46875,
+            "guarded_graph_feature": 0.7112729549407959,
+            "paper_id": "p_477b138debf85fd26645",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.7112729549407959
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "MLQA: Evaluating Cross-lingual Extractive Question Answering"
+          },
+          {
+            "cross_encoder_logit": 2.9296875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_e6e733f8fa42c135e8f4",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7410052755790789,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.704562783241272
+            },
+            "rank": 2,
+            "suggested_relevance": 1,
+            "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval"
+          },
+          {
+            "cross_encoder_logit": 0.6025390625,
+            "guarded_graph_feature": 0.2646875239737834,
+            "paper_id": "p_35338baaf51c5bcbee4d",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.5459109926615392,
+              "matched_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.34243565797805786
+            },
+            "rank": 3,
+            "suggested_relevance": 1,
+            "title": "A Review of Question Answering Systems"
+          },
+          {
+            "cross_encoder_logit": 0.6015625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_1457827ef63897b228ab",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8291420936584473
+            },
+            "rank": 4,
+            "suggested_relevance": 1,
+            "title": "Cross-Language Information Retrieval"
+          },
+          {
+            "cross_encoder_logit": 0.156982421875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_9d87b0a0bdd4f902bdc8",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8909049034118652
+            },
+            "rank": 5,
+            "suggested_relevance": 1,
+            "title": "Cross-Language Information Retrieval and Evaluation"
+          }
+        ],
+        "graph": [
+          {
+            "cross_encoder_logit": 2.9296875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_e6e733f8fa42c135e8f4",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7410052755790789,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.704562783241272
+            },
+            "rank": 1,
+            "suggested_relevance": 1,
+            "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval"
+          },
+          {
+            "cross_encoder_logit": 5.46875,
+            "guarded_graph_feature": 0.7112729549407959,
+            "paper_id": "p_477b138debf85fd26645",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.7112729549407959
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "MLQA: Evaluating Cross-lingual Extractive Question Answering"
+          },
+          {
+            "cross_encoder_logit": 0.156982421875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_9d87b0a0bdd4f902bdc8",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8909049034118652
+            },
+            "rank": 3,
+            "suggested_relevance": 1,
+            "title": "Cross-Language Information Retrieval and Evaluation"
+          },
+          {
+            "cross_encoder_logit": -0.79833984375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_56a6a9c3af162a4bb1bb",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8322741985321045
+            },
+            "rank": 4,
+            "suggested_relevance": 1,
+            "title": "Advances in Cross-Language Information Retrieval"
+          },
+          {
+            "cross_encoder_logit": 0.6015625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_1457827ef63897b228ab",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8291420936584473
+            },
+            "rank": 5,
+            "suggested_relevance": 1,
+            "title": "Cross-Language Information Retrieval"
+          }
+        ],
+        "graph_cross_encoder": [
+          {
+            "cross_encoder_logit": 5.46875,
+            "guarded_graph_feature": 0.7112729549407959,
+            "paper_id": "p_477b138debf85fd26645",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.7112729549407959
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "MLQA: Evaluating Cross-lingual Extractive Question Answering"
+          },
+          {
+            "cross_encoder_logit": 2.9296875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_e6e733f8fa42c135e8f4",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7410052755790789,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.704562783241272
+            },
+            "rank": 2,
+            "suggested_relevance": 1,
+            "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval"
+          },
+          {
+            "cross_encoder_logit": 0.6025390625,
+            "guarded_graph_feature": 0.2646875239737834,
+            "paper_id": "p_35338baaf51c5bcbee4d",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.5459109926615392,
+              "matched_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.34243565797805786
+            },
+            "rank": 3,
+            "suggested_relevance": 1,
+            "title": "A Review of Question Answering Systems"
+          },
+          {
+            "cross_encoder_logit": 0.6015625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_1457827ef63897b228ab",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8291420936584473
+            },
+            "rank": 4,
+            "suggested_relevance": 1,
+            "title": "Cross-Language Information Retrieval"
+          },
+          {
+            "cross_encoder_logit": 0.156982421875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_9d87b0a0bdd4f902bdc8",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8909049034118652
+            },
+            "rank": 5,
+            "suggested_relevance": 1,
+            "title": "Cross-Language Information Retrieval and Evaluation"
+          }
+        ],
+        "hybrid": [
+          {
+            "cross_encoder_logit": 5.46875,
+            "guarded_graph_feature": 0.7112729549407959,
+            "paper_id": "p_477b138debf85fd26645",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.7112729549407959
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "MLQA: Evaluating Cross-lingual Extractive Question Answering"
+          },
+          {
+            "cross_encoder_logit": 2.9296875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_e6e733f8fa42c135e8f4",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.7410052755790789,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.704562783241272
+            },
+            "rank": 2,
+            "suggested_relevance": 1,
+            "title": "One Question Answering Model for Many Languages with Cross-lingual Dense Passage Retrieval"
+          },
+          {
+            "cross_encoder_logit": 0.156982421875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_9d87b0a0bdd4f902bdc8",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8909049034118652
+            },
+            "rank": 3,
+            "suggested_relevance": 1,
+            "title": "Cross-Language Information Retrieval and Evaluation"
+          },
+          {
+            "cross_encoder_logit": -0.79833984375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_56a6a9c3af162a4bb1bb",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8322741985321045
+            },
+            "rank": 4,
+            "suggested_relevance": 1,
+            "title": "Advances in Cross-Language Information Retrieval"
+          },
+          {
+            "cross_encoder_logit": 0.6015625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_1457827ef63897b228ab",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.15489121593852354,
+              "matched_facets": [
+                "cross_language"
+              ],
+              "requested_facets": [
+                "cross_language",
+                "extractive"
+              ],
+              "semantic_gate": 0.8291420936584473
+            },
+            "rank": 5,
+            "suggested_relevance": 1,
+            "title": "Cross-Language Information Retrieval"
+          }
+        ]
+      }
+    },
+    {
+      "ndcg10": {
+        "cross_encoder": 0.5601238010374417,
+        "graph": 0.7526172415204311,
+        "graph_cross_encoder": 0.5601238010374417,
+        "hybrid": 0.7154540142826981
+      },
+      "query": "temporal reasoning and video question answering",
+      "query_id": "r18",
+      "top5": {
+        "cross_encoder": [
+          {
+            "cross_encoder_logit": 1.4326171875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_8a97b87866dae596be72",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.20900368691708607,
+              "matched_facets": [],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.5049324035644531
+            },
+            "rank": 1,
+            "suggested_relevance": 0,
+            "title": "VQA: Visual Question Answering"
+          },
+          {
+            "cross_encoder_logit": 1.3115234375,
+            "guarded_graph_feature": 0.32873936620780103,
+            "paper_id": "p_3923bfa2ceb053710452",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6955905625598832,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.38775795698165894
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "Hierarchical Conditional Relation Networks for Video Question Answering"
+          },
+          {
+            "cross_encoder_logit": 0.96240234375,
+            "guarded_graph_feature": 0.5220734654941911,
+            "paper_id": "p_2e4672da8d2966df07bd",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6955905625598832,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.6158013343811035
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "Invariant Grounding for Video Question Answering"
+          },
+          {
+            "cross_encoder_logit": -0.2110595703125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_2ef832167e1b8c639b5c",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4198529707823297,
+              "matched_facets": [],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.1515287160873413
+            },
+            "rank": 4,
+            "suggested_relevance": 0,
+            "title": "GQA: A New Dataset for Real-World Visual Reasoning and Compositional Question Answering"
+          },
+          {
+            "cross_encoder_logit": -1.193359375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_35338baaf51c5bcbee4d",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4198529707823297,
+              "matched_facets": [],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.07802653312683105
+            },
+            "rank": 5,
+            "suggested_relevance": 1,
+            "title": "A Review of Question Answering Systems"
+          }
+        ],
+        "graph": [
+          {
+            "cross_encoder_logit": 0.96240234375,
+            "guarded_graph_feature": 0.5220734654941911,
+            "paper_id": "p_2e4672da8d2966df07bd",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6955905625598832,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.6158013343811035
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Invariant Grounding for Video Question Answering"
+          },
+          {
+            "cross_encoder_logit": -2.990234375,
+            "guarded_graph_feature": 0.40887781087461395,
+            "paper_id": "p_dbb094f3137c4a4b9f59",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.48474127869463957,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.5507731437683105
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "TVQA: Localized, Compositional Video Question Answering"
+          },
+          {
+            "cross_encoder_logit": -4.2109375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_e50fdfcd0364a91c7ce8",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.5801470292176701,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.5168228149414062
+            },
+            "rank": 3,
+            "suggested_relevance": 0,
+            "title": "Make-A-Video: Text-to-Video Generation without Text-Video Data"
+          },
+          {
+            "cross_encoder_logit": -4.01171875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_5b75dbe4ccde36a20ea5",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4198529707823297,
+              "matched_facets": [],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.3911631107330322
+            },
+            "rank": 4,
+            "suggested_relevance": 0,
+            "title": "Automatic question-answer pairs generation and question similarity mechanism in question answering system"
+          },
+          {
+            "cross_encoder_logit": 1.3115234375,
+            "guarded_graph_feature": 0.32873936620780103,
+            "paper_id": "p_3923bfa2ceb053710452",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6955905625598832,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.38775795698165894
+            },
+            "rank": 5,
+            "suggested_relevance": 2,
+            "title": "Hierarchical Conditional Relation Networks for Video Question Answering"
+          }
+        ],
+        "graph_cross_encoder": [
+          {
+            "cross_encoder_logit": 1.4326171875,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_8a97b87866dae596be72",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.20900368691708607,
+              "matched_facets": [],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.5049324035644531
+            },
+            "rank": 1,
+            "suggested_relevance": 0,
+            "title": "VQA: Visual Question Answering"
+          },
+          {
+            "cross_encoder_logit": 1.3115234375,
+            "guarded_graph_feature": 0.32873936620780103,
+            "paper_id": "p_3923bfa2ceb053710452",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6955905625598832,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.38775795698165894
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "Hierarchical Conditional Relation Networks for Video Question Answering"
+          },
+          {
+            "cross_encoder_logit": 0.96240234375,
+            "guarded_graph_feature": 0.5220734654941911,
+            "paper_id": "p_2e4672da8d2966df07bd",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6955905625598832,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.6158013343811035
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "Invariant Grounding for Video Question Answering"
+          },
+          {
+            "cross_encoder_logit": -0.2110595703125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_2ef832167e1b8c639b5c",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4198529707823297,
+              "matched_facets": [],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.1515287160873413
+            },
+            "rank": 4,
+            "suggested_relevance": 0,
+            "title": "GQA: A New Dataset for Real-World Visual Reasoning and Compositional Question Answering"
+          },
+          {
+            "cross_encoder_logit": -1.193359375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_35338baaf51c5bcbee4d",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.4198529707823297,
+              "matched_facets": [],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.07802653312683105
+            },
+            "rank": 5,
+            "suggested_relevance": 1,
+            "title": "A Review of Question Answering Systems"
+          }
+        ],
+        "hybrid": [
+          {
+            "cross_encoder_logit": 0.96240234375,
+            "guarded_graph_feature": 0.5220734654941911,
+            "paper_id": "p_2e4672da8d2966df07bd",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6955905625598832,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.6158013343811035
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Invariant Grounding for Video Question Answering"
+          },
+          {
+            "cross_encoder_logit": -4.2109375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_e50fdfcd0364a91c7ce8",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.5801470292176701,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.5168228149414062
+            },
+            "rank": 2,
+            "suggested_relevance": 0,
+            "title": "Make-A-Video: Text-to-Video Generation without Text-Video Data"
+          },
+          {
+            "cross_encoder_logit": -2.990234375,
+            "guarded_graph_feature": 0.40887781087461395,
+            "paper_id": "p_dbb094f3137c4a4b9f59",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.48474127869463957,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.5507731437683105
+            },
+            "rank": 3,
+            "suggested_relevance": 2,
+            "title": "TVQA: Localized, Compositional Video Question Answering"
+          },
+          {
+            "cross_encoder_logit": 1.3115234375,
+            "guarded_graph_feature": 0.32873936620780103,
+            "paper_id": "p_3923bfa2ceb053710452",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "question answering",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                    "confidence": 1.0,
+                    "evidence": "question answering",
+                    "label": "question answering",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/question_answering",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.6955905625598832,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.38775795698165894
+            },
+            "rank": 4,
+            "suggested_relevance": 2,
+            "title": "Hierarchical Conditional Relation Networks for Video Question Answering"
+          },
+          {
+            "cross_encoder_logit": -9.28125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_270935540870eedf7f53",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [],
+              "graph_support": 0.0,
+              "lexical_coverage": 0.2757375917775535,
+              "matched_facets": [
+                "video"
+              ],
+              "requested_facets": [
+                "video"
+              ],
+              "semantic_gate": 0.566373348236084
+            },
+            "rank": 5,
+            "suggested_relevance": 0,
+            "title": "Video Search with Context-Aware Ranker and Relevance Feedback"
+          }
+        ]
+      }
+    },
+    {
+      "ndcg10": {
+        "cross_encoder": 0.7954904039202568,
+        "graph": 0.06438531519496972,
+        "graph_cross_encoder": 0.7954904039202568,
+        "hybrid": 0.06438531519496972
+      },
+      "query": "查找利用大语言模型的查询扩展方法",
+      "query_id": "r29",
+      "top5": {
+        "cross_encoder": [
+          {
+            "cross_encoder_logit": 6.02734375,
+            "guarded_graph_feature": 0.7247588634490967,
+            "paper_id": "p_9790e8cdfcbcc46b3a4e",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.7247588634490967
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Query Expansion by Prompting Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 5.34765625,
+            "guarded_graph_feature": 0.7532479763031006,
+            "paper_id": "p_34fd62de040e3b182cde",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.7532479763031006
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "Query2doc: Query Expansion with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 2.751953125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_de3a72d5370b58932e22",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.775331974029541
+            },
+            "rank": 3,
+            "suggested_relevance": 1,
+            "title": "BERT-QE: Contextualized Query Expansion for Document Re-ranking"
+          },
+          {
+            "cross_encoder_logit": 2.443359375,
+            "guarded_graph_feature": 0.3612286806106567,
+            "paper_id": "p_53b28f08a5def8f42263",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 0.85,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 0.85,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "abstract_exact_phrase"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 0.85,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.4249749183654785
+            },
+            "rank": 4,
+            "suggested_relevance": 2,
+            "title": "Generative Relevance Feedback with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 2.15234375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_08d4aefa239f1d014946",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 1.0
+            },
+            "rank": 5,
+            "suggested_relevance": 0,
+            "title": "Enhancing Query Expansion Method Using Word Embedding"
+          }
+        ],
+        "graph": [
+          {
+            "cross_encoder_logit": 0.2054443359375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_d727db6b37acede6013c",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 1.0
+            },
+            "rank": 1,
+            "suggested_relevance": 0,
+            "title": "Semantic approaches for query expansion"
+          },
+          {
+            "cross_encoder_logit": -0.5556640625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_ca8d12b87dae32c1cd12",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.9080872535705566
+            },
+            "rank": 2,
+            "suggested_relevance": 0,
+            "title": "Refining Query Expansion Terms using Query Context"
+          },
+          {
+            "cross_encoder_logit": -1.6845703125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_c535f05045d7d98a6ff7",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.9561619758605957
+            },
+            "rank": 3,
+            "suggested_relevance": 0,
+            "title": "A survey of statistical approaches for query expansion"
+          },
+          {
+            "cross_encoder_logit": 2.15234375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_08d4aefa239f1d014946",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 1.0
+            },
+            "rank": 4,
+            "suggested_relevance": 0,
+            "title": "Enhancing Query Expansion Method Using Word Embedding"
+          },
+          {
+            "cross_encoder_logit": -2.740234375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_885a1922153613b2d457",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 1.0
+            },
+            "rank": 5,
+            "suggested_relevance": 0,
+            "title": "A knowledge-based semantic framework for query expansion"
+          }
+        ],
+        "graph_cross_encoder": [
+          {
+            "cross_encoder_logit": 6.02734375,
+            "guarded_graph_feature": 0.7247588634490967,
+            "paper_id": "p_9790e8cdfcbcc46b3a4e",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.7247588634490967
+            },
+            "rank": 1,
+            "suggested_relevance": 2,
+            "title": "Query Expansion by Prompting Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 5.34765625,
+            "guarded_graph_feature": 0.7532479763031006,
+            "paper_id": "p_34fd62de040e3b182cde",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.7532479763031006
+            },
+            "rank": 2,
+            "suggested_relevance": 2,
+            "title": "Query2doc: Query Expansion with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 2.751953125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_de3a72d5370b58932e22",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 1.0,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.775331974029541
+            },
+            "rank": 3,
+            "suggested_relevance": 1,
+            "title": "BERT-QE: Contextualized Query Expansion for Document Re-ranking"
+          },
+          {
+            "cross_encoder_logit": 2.443359375,
+            "guarded_graph_feature": 0.3612286806106567,
+            "paper_id": "p_53b28f08a5def8f42263",
+            "qualifier_checks": {
+              "facet_gate": 1.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 0.85,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 0.85,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "abstract_exact_phrase"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 0.85,
+              "lexical_coverage": 1.0,
+              "matched_facets": [
+                "large_language_model"
+              ],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.4249749183654785
+            },
+            "rank": 4,
+            "suggested_relevance": 2,
+            "title": "Generative Relevance Feedback with Large Language Models"
+          },
+          {
+            "cross_encoder_logit": 2.15234375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_08d4aefa239f1d014946",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 1.0
+            },
+            "rank": 5,
+            "suggested_relevance": 0,
+            "title": "Enhancing Query Expansion Method Using Word Embedding"
+          }
+        ],
+        "hybrid": [
+          {
+            "cross_encoder_logit": 0.2054443359375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_d727db6b37acede6013c",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 1.0
+            },
+            "rank": 1,
+            "suggested_relevance": 0,
+            "title": "Semantic approaches for query expansion"
+          },
+          {
+            "cross_encoder_logit": -0.5556640625,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_ca8d12b87dae32c1cd12",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.9080872535705566
+            },
+            "rank": 2,
+            "suggested_relevance": 0,
+            "title": "Refining Query Expansion Terms using Query Context"
+          },
+          {
+            "cross_encoder_logit": -1.6845703125,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_c535f05045d7d98a6ff7",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 0.9561619758605957
+            },
+            "rank": 3,
+            "suggested_relevance": 0,
+            "title": "A survey of statistical approaches for query expansion"
+          },
+          {
+            "cross_encoder_logit": 2.15234375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_08d4aefa239f1d014946",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 1.0
+            },
+            "rank": 4,
+            "suggested_relevance": 0,
+            "title": "Enhancing Query Expansion Method Using Word Embedding"
+          },
+          {
+            "cross_encoder_logit": -2.740234375,
+            "guarded_graph_feature": 0.0,
+            "paper_id": "p_885a1922153613b2d457",
+            "qualifier_checks": {
+              "facet_gate": 0.0,
+              "graph_paths": [
+                {
+                  "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "contribution": 1.0,
+                  "edges": [],
+                  "hops": 0,
+                  "label": "query expansion",
+                  "paper_alignment": {
+                    "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                    "confidence": 1.0,
+                    "evidence": "query expansion",
+                    "label": "query expansion",
+                    "method": "metadata_label"
+                  },
+                  "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+                  "seed_alignment": "exact_phrase",
+                  "weight": 1.0
+                }
+              ],
+              "graph_support": 1.0,
+              "lexical_coverage": 0.43845111540328024,
+              "matched_facets": [],
+              "requested_facets": [
+                "large_language_model"
+              ],
+              "semantic_gate": 1.0
+            },
+            "rank": 5,
+            "suggested_relevance": 0,
+            "title": "A knowledge-based semantic framework for query expansion"
+          }
+        ]
+      }
+    }
+  ],
+  "label_source": "Blinded model suggestions, not human gold",
+  "policy": "Include the worst and best regression changes as well as previously discussed failures"
+}

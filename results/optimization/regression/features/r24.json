@@ -1,0 +1,1494 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "dense retriever pretraining with a representation bottleneck"
+  },
+  "features": {
+    "bm25": [
+      19.078609770241417,
+      9.672890288693171,
+      6.342162845694836,
+      6.1974788993481855,
+      5.663653836528503,
+      6.190766074120979,
+      8.352874042821611,
+      6.286089329928105,
+      11.361741815862562,
+      6.098290627627416,
+      9.927015626152961,
+      3.9315992042964494,
+      5.706284350223392,
+      2.4987832345922523,
+      6.455924071569867,
+      3.023922174913841,
+      6.355421608507919,
+      5.610510657431931,
+      2.3766684419867787,
+      4.481080458504857,
+      3.0351629576166532,
+      2.555913467803176,
+      2.822266941308411,
+      2.7490326438875266,
+      3.9978967242550745,
+      3.0861650397040017,
+      3.3565103383961516,
+      2.143040532186048,
+      2.350164175043699,
+      10.613068409211069,
+      10.472809584825454,
+      10.274153718359592,
+      0.0,
+      9.448500794590906,
+      0.0,
+      0.0,
+      7.741756682097387,
+      0.0,
+      7.147644402404611,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      5.78909400547458,
+      0.0,
+      0.0,
+      0.0,
+      5.614969810914387,
+      0.0,
+      5.496295972446099,
+      5.376627229174305,
+      0.0,
+      0.0,
+      5.204663694009738,
+      0.0,
+      4.998901766289303,
+      4.998901766289303,
+      4.963645897515833,
+      0.0,
+      4.921081467514533,
+      0.0,
+      0.0,
+      4.767606603787957,
+      4.723526643804463,
+      0.0,
+      0.0,
+      0.0,
+      4.440884720463594,
+      0.0,
+      4.416069216505663,
+      0.0,
+      4.416069216505663,
+      4.144917511375193,
+      4.006341459115016,
+      0.0,
+      0.0,
+      0.0,
+      3.9336765274744865,
+      3.881475586522265,
+      0.0
+    ],
+    "budget": 80,
+    "ce": [
+      5.58203125,
+      -4.03515625,
+      0.9375,
+      -0.421142578125,
+      -1.5625,
+      -0.37158203125,
+      -2.361328125,
+      -1.5517578125,
+      -3.572265625,
+      -7.0234375,
+      -1.951171875,
+      -5.48046875,
+      -3.88671875,
+      -5.53125,
+      -4.52734375,
+      -6.109375,
+      -0.6416015625,
+      -4.6796875,
+      -7.16015625,
+      -4.140625,
+      -7.65625,
+      -5.4765625,
+      -10.671875,
+      -4.83984375,
+      -8.96875,
+      -9.109375,
+      -7.6484375,
+      -7.0078125,
+      -9.0703125,
+      -2.263671875,
+      -2.552734375,
+      -2.0546875,
+      -10.75,
+      -5.1171875,
+      -7.73828125,
+      -5.13671875,
+      -5.2890625,
+      -7.93359375,
+      -6.69921875,
+      -11.0,
+      -8.078125,
+      -10.90625,
+      -9.140625,
+      -4.265625,
+      -10.84375,
+      -9.828125,
+      -8.4296875,
+      -8.40625,
+      -8.8359375,
+      -6.71484375,
+      -10.6640625,
+      -6.82421875,
+      -10.875,
+      -7.66015625,
+      -10.7109375,
+      -10.203125,
+      -10.7890625,
+      -5.8671875,
+      -8.296875,
+      -10.9453125,
+      -9.9765625,
+      -8.8203125,
+      -2.279296875,
+      -4.62890625,
+      -8.3203125,
+      -9.4296875,
+      -6.1328125,
+      -8.828125,
+      -8.3828125,
+      -4.00390625,
+      -9.296875,
+      -9.8671875,
+      -10.4453125,
+      -8.828125,
+      -10.65625,
+      -9.5078125,
+      -9.9921875,
+      -6.47265625,
+      -6.31640625,
+      -10.9296875
+    ],
+    "dense": [
+      0.015151515151515152,
+      0.014925373134328358,
+      0.015873015873015872,
+      0.016129032258064516,
+      0.01639344262295082,
+      0.015625,
+      0.012658227848101266,
+      0.013157894736842105,
+      0.009174311926605505,
+      0.011904761904761904,
+      0.007874015748031496,
+      0.012987012987012988,
+      0.010309278350515464,
+      0.014492753623188406,
+      0.00847457627118644,
+      0.013513513513513514,
+      0.008547008547008548,
+      0.007462686567164179,
+      0.011363636363636364,
+      0.008264462809917356,
+      0.009708737864077669,
+      0.009900990099009901,
+      0.009433962264150943,
+      0.009345794392523364,
+      0.007246376811594203,
+      0.008130081300813009,
+      0.007633587786259542,
+      0.008849557522123894,
+      0.008403361344537815,
+      0.0,
+      0.0,
+      0.0,
+      0.015384615384615385,
+      0.0,
+      0.014705882352941176,
+      0.014285714285714285,
+      0.0,
+      0.014084507042253521,
+      0.0,
+      0.013888888888888888,
+      0.0136986301369863,
+      0.013333333333333334,
+      0.01282051282051282,
+      0.0,
+      0.0125,
+      0.012345679012345678,
+      0.012195121951219513,
+      0.0,
+      0.012048192771084338,
+      0.0,
+      0.0,
+      0.011764705882352941,
+      0.011627906976744186,
+      0.0,
+      0.011494252873563218,
+      0.0,
+      0.0,
+      0.0,
+      0.011235955056179775,
+      0.0,
+      0.011111111111111112,
+      0.01098901098901099,
+      0.0,
+      0.0,
+      0.010869565217391304,
+      0.010752688172043012,
+      0.010638297872340425,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.010416666666666666,
+      0.0,
+      0.0,
+      0.0,
+      0.01020408163265306,
+      0.010101010101010102,
+      0.01,
+      0.0,
+      0.0,
+      0.00980392156862745
+    ],
+    "dense_cosine": [
+      0.4065079092979431,
+      0.3963471055030823,
+      0.43028682470321655,
+      0.4343957006931305,
+      0.4665496349334717,
+      0.42716336250305176,
+      0.35381290316581726,
+      0.3613048791885376,
+      0.31547850370407104,
+      0.3465234637260437,
+      0.3063834309577942,
+      0.36067283153533936,
+      0.3265978693962097,
+      0.3823778033256531,
+      0.31068912148475647,
+      0.36462604999542236,
+      0.310889333486557,
+      0.304190456867218,
+      0.3372659981250763,
+      0.308998703956604,
+      0.32137519121170044,
+      0.32420122623443604,
+      0.31955915689468384,
+      0.31878146529197693,
+      0.3031975328922272,
+      0.30745720863342285,
+      0.3049667477607727,
+      0.31327489018440247,
+      0.31018367409706116,
+      0.29775604605674744,
+      0.2857550382614136,
+      0.28850069642066956,
+      0.41258928179740906,
+      0.27207261323928833,
+      0.3948284089565277,
+      0.3778334856033325,
+      0.20886921882629395,
+      0.3698924779891968,
+      0.2830359637737274,
+      0.3697803020477295,
+      0.3690429925918579,
+      0.3615400493144989,
+      0.3546111583709717,
+      0.2526620030403137,
+      0.3533628582954407,
+      0.3523179292678833,
+      0.34935498237609863,
+      0.2976650297641754,
+      0.3481500744819641,
+      0.24385105073451996,
+      0.26160553097724915,
+      0.3462302088737488,
+      0.33867400884628296,
+      0.1429685652256012,
+      0.33738836646080017,
+      0.06822377443313599,
+      0.14295309782028198,
+      0.10880772769451141,
+      0.3367246985435486,
+      0.1314663589000702,
+      0.3352494239807129,
+      0.3332824409008026,
+      0.21038800477981567,
+      0.29380810260772705,
+      0.3304109573364258,
+      0.3296695351600647,
+      0.3292818069458008,
+      0.182913675904274,
+      0.3274468779563904,
+      0.23926573991775513,
+      0.3268338739871979,
+      0.23732347786426544,
+      0.21379783749580383,
+      0.2516701817512512,
+      0.32511651515960693,
+      0.3245962858200073,
+      0.32455575466156006,
+      0.1890859603881836,
+      0.29978927969932556,
+      0.32163330912590027
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.5434896121307808,
+        "matched_facets": [
+          "bottleneck"
+        ],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.31301581859588623
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.35811282027606584,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.29269421100616455
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.3605736494064331
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.368791401386261
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.43309926986694336
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.3543267250061035
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2854697169376477,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.20762580633163452
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.2226097583770752
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.35811282027606584,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.1309570074081421
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.1930469274520874
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.35811282027606584,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.11276686191558838
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.2213456630706787
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.15319573879241943
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.26475560665130615
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.12137824296951294
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.22925209999084473
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.12177866697311401
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.10838091373443604
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.1745319962501526
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.11799740791320801
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.14275038242340088
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.14840245246887207
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.13911831378936768
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.13756293058395386
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.10639506578445435
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.1149144172668457
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.10993349552154541
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.12654978036880493
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.12036734819412231
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.35811282027606584,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.09551209211349487
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2854697169376477,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.07151007652282715
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2854697169376477,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.07700139284133911
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.3251785635948181
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.383867284530801,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.04414522647857666
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.2896568179130554
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.25566697120666504
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.41764222279311297,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.23978495597839355
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2854697169376477,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.06607192754745483
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.23956060409545898
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.23808598518371582
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.2230800986289978
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.20922231674194336
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.198490492676086,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.005324006080627441
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.20672571659088135
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.2046358585357666
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.19870996475219727
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.198490492676086,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.09533005952835083
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.19630014896392822
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.198490492676086,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.02321106195449829
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [
+          "bottleneck"
+        ],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.19246041774749756
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.17734801769256592
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.17477673292160034
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2580198951931331,
+        "matched_facets": [
+          "bottleneck"
+        ],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.17344939708709717
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.17049884796142578
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.16656488180160522
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.198490492676086,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0876162052154541
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.16082191467285156
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.1593390703201294
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.15856361389160156
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.15489375591278076
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.15366774797439575
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.1258473893376679,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0033403635025024414
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.15023303031921387
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.14919257164001465
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.14911150932312012
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.198490492676086,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15962232759997982,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.09957855939865112
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "bottleneck"
+        ],
+        "semantic_gate": 0.14326661825180054
+      }
+    ],
+    "eligible": 799,
+    "graph": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "p_a4b7b3070154df2b8bec",
+      "p_2aa6386b786b8343064c",
+      "p_2e6e4edc3cba204af483",
+      "p_6e09808bad485b729009",
+      "p_57fc97ac2a6a7d7c9844",
+      "p_55258e928045ae31700c",
+      "p_c5aeffee47d8ad2c8287",
+      "p_86c9fc71ab947193d03d",
+      "p_e15498172fa1452a727b",
+      "p_34028d716087479383c1",
+      "p_dbd09f3dd736351cfe93",
+      "p_fdfc158ae484fa8d0dc2",
+      "p_1ce069ed3a8dc64b20db",
+      "p_427139cada3cf523e0e2",
+      "p_c06f4238b1f5cce7f5c5",
+      "p_76891b58d866560f3d5b",
+      "p_ad706276c6b4f462e9b4",
+      "p_e6e733f8fa42c135e8f4",
+      "p_962e37105ed35b1e167a",
+      "p_459c757b4faa0f071582",
+      "p_296e662880b180926518",
+      "p_c0c1f89143cf08643c28",
+      "p_f7aea60a2f0689c4e63e",
+      "p_3f7646db8a6b36e3cf2d",
+      "p_69184cf2a9f2523281d2",
+      "p_b8502146c30144317abb",
+      "p_8b39e6e9697f81610ddf",
+      "p_a86f34dec9cf15d66818",
+      "p_94673a28c7207b4cf855",
+      "p_adf19ba7d41b309db417",
+      "p_ba565863f44647a02e17",
+      "p_2048da92e7414b5553f3",
+      "p_b0a2ff1f5cba5ea2b99b",
+      "p_59a6d9e4b71f4d80c592",
+      "p_671c6b70fe7d0b89b905",
+      "p_3043a79dcc25d7c0a7c4",
+      "p_c8d79dba82dbd371d1a7",
+      "p_56f7d7931cce4a79b3fb",
+      "p_a352867ab48a97b2fde7",
+      "p_49230df5b6d47e576175",
+      "p_b0a786e9e82b5a51144e",
+      "p_6c3863064a8dbd234f4b",
+      "p_481cd1ccf40148f33a8a",
+      "p_bba50970969d2fd011c7",
+      "p_68a6b2af25ea07a46680",
+      "p_04efce389621fc10c2ac",
+      "p_2b28ab948ebb05733da0",
+      "p_e01c48fc8a70f6f9fd84",
+      "p_95ab418d6f8cbc740478",
+      "p_f29b8ea4759e2ac4aced",
+      "p_3c56f9b572d5bbacbf53",
+      "p_423612b180d92f348749",
+      "p_28345812d624355899eb",
+      "p_d370da1abfea4a67e7c0",
+      "p_1d6405193d5d6992c834",
+      "p_910428db27cbb72fdaf5",
+      "p_bcbd5052d29552638e3f",
+      "p_162f2976fa002ce2c7fb",
+      "p_35d1a31887ce5201a2ef",
+      "p_07552d8af42edbe8d712",
+      "p_220629d4115bfa482da4",
+      "p_9dbd1f3f9294009426e1",
+      "p_b1103a5e494b225ae13f",
+      "p_34fd62de040e3b182cde",
+      "p_a55224366fa5c65e91a6",
+      "p_6dc065f4711ec1ff4fba",
+      "p_094c302a836fe0c438bf",
+      "p_aa848ef7aa4cfa4a506b",
+      "p_2a1477cd34f52eae2f37",
+      "p_3aefbef01a732cd764ba",
+      "p_a502f62494171d998492",
+      "p_a78ba61bb2d53d207712",
+      "p_0dd48bbc44ec03516e6c",
+      "p_4de137d2b3a6b7849fbe",
+      "p_6d527b8bac1566f3a05e",
+      "p_a6fa060682a7c63c51dd",
+      "p_53482bf59d04c2f81099",
+      "p_aa1294307750000b6e7e",
+      "p_697b1445fa87c9157fe3",
+      "p_b2da01148aa7508e925f"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "dense retriever pretraining with a representation bottleneck",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "dense retriever pretraining with a representation bottleneck",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "dense retriever pretraining with a representation bottleneck",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.01639344262295082,
+      0.014925373134328358,
+      0.013513513513513514,
+      0.013157894736842105,
+      0.012345679012345678,
+      0.012987012987012988,
+      0.014492753623188406,
+      0.013333333333333334,
+      0.016129032258064516,
+      0.01282051282051282,
+      0.015151515151515152,
+      0.009900990099009901,
+      0.0125,
+      0.008264462809917356,
+      0.013888888888888888,
+      0.008849557522123894,
+      0.0136986301369863,
+      0.012048192771084338,
+      0.007874015748031496,
+      0.010752688172043012,
+      0.009009009009009009,
+      0.008333333333333333,
+      0.008547008547008548,
+      0.00847457627118644,
+      0.010101010101010102,
+      0.00909090909090909,
+      0.009345794392523364,
+      0.007246376811594203,
+      0.007633587786259542,
+      0.015873015873015872,
+      0.015625,
+      0.015384615384615385,
+      0.0,
+      0.014705882352941176,
+      0.0,
+      0.0,
+      0.014285714285714285,
+      0.0,
+      0.014084507042253521,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.012658227848101266,
+      0.0,
+      0.0,
+      0.0,
+      0.012195121951219513,
+      0.0,
+      0.011904761904761904,
+      0.011764705882352941,
+      0.0,
+      0.0,
+      0.011627906976744186,
+      0.0,
+      0.011494252873563218,
+      0.011363636363636364,
+      0.011235955056179775,
+      0.0,
+      0.011111111111111112,
+      0.0,
+      0.0,
+      0.01098901098901099,
+      0.010869565217391304,
+      0.0,
+      0.0,
+      0.0,
+      0.010638297872340425,
+      0.0,
+      0.010526315789473684,
+      0.0,
+      0.010416666666666666,
+      0.010309278350515464,
+      0.01020408163265306,
+      0.0,
+      0.0,
+      0.0,
+      0.01,
+      0.00980392156862745,
+      0.0
+    ],
+    "paths": [],
+    "query": "dense retriever pretraining with a representation bottleneck"
+  },
+  "features_sha256": "14db0babdd2b42910fa9a8142955e6a37eb3221d6a71e89d41fc421cd4c1b494"
+}

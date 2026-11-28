@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "candidate_budget": 80,
+  "rrf_k": 60,
+  "lexical_weights": [0.5, 0.75, 1.0],
+  "graph_weights": [0.05, 0.1, 0.2],
+  "cross_encoder_graph_weights": [0.02, 0.05, 0.1],
+  "cross_encoder_prior_weights": [0.0, 0.1, 0.25],
+  "reranker_model": "BAAI/bge-reranker-v2-m3",
+  "reranker_revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "reranker_max_length": 1024,
+  "reranker_batch_size": 4,
+  "selection_metric": "mean pooled nDCG@10 on the original 10 development queries only",
+  "selection_tie_break": "within 1e-9 prefer fewer ranking components, then smaller graph weight",
+  "label_policy": "Blinded LLM-assisted pooled labels, not human gold. Grade the entire dev candidate pool before parameter selection; extend regression/confirmation pools only after freezing the profile.",
+  "confirmation_policy": "20 additional author-designed queries frozen before optimization runs; all existing test queries are regression cases because their errors have been inspected. CISI is external regression, not a tuning set."
+}

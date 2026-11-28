@@ -54,3 +54,11 @@ query text, or retrieval features. The .X reference fields are excluded.
 Saved model responses and LLM-assisted relevance suggestions are project artifacts,
 not independent human annotations or authoritative factual judgments. Raw public
 evidence remains attributable to its respective original sources.
+
+The multilingual BGE reranker is provided by BAAI under Apache-2.0:
+https://huggingface.co/BAAI/bge-reranker-v2-m3 . Its revision, inference settings,
+weight-file checksums and source are recorded in
+data/research/optimization/reranker_manifest.json. The 2.27 GB weight file is
+downloaded to an ignored local cache and is not distributed in this repository.
+Recorded logits and expanded blinded judgments are experimental artifacts;
+they are neither calibrated relevance probabilities nor independent human gold.

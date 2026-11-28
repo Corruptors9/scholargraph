@@ -1,0 +1,2579 @@
+{
+  "context": {
+    "corpus": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "protocol": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
+    "query": "locally trained word embeddings for query expansion"
+  },
+  "features": {
+    "bm25": [
+      18.388608345788626,
+      17.878006059682694,
+      31.727219471123494,
+      17.82485599646499,
+      12.408484451250846,
+      13.533860674112344,
+      7.505499410458978,
+      9.746366492159673,
+      7.444712823027809,
+      7.612133207426001,
+      8.807922720369852,
+      7.38490293915042,
+      13.204512950961538,
+      16.070169281521018,
+      7.326046406298575,
+      9.350974414856609,
+      7.444712823027809,
+      7.38490293915042,
+      9.440486690282583,
+      7.268120610521825,
+      7.326046406298575,
+      7.442835346432497,
+      10.026339635982438,
+      7.813148288934725,
+      7.09971198583246,
+      9.36950843896684,
+      7.154974294813821,
+      10.505393570272481,
+      7.444712823027809,
+      7.350512531446531,
+      7.211103647477525,
+      7.211103647477525,
+      7.394207912068311,
+      6.875377188087949,
+      9.369143986185332,
+      7.09971198583246,
+      7.444712823027809,
+      7.154974294813821,
+      6.925029410004425,
+      7.326046406298575,
+      7.290542476846413,
+      6.758248294077281,
+      6.626517360287311,
+      6.577905072398549,
+      12.506542060760909,
+      11.209116300477783,
+      9.923355401847946,
+      0.0,
+      0.0,
+      4.205450214199583,
+      8.4347086118237,
+      8.136090253215265,
+      2.7986760363600154,
+      0.0,
+      0.0,
+      2.663172246601105,
+      7.3795778609465685,
+      1.6604238765535224,
+      2.51581088817132,
+      7.30573176107792,
+      0.0,
+      7.287474954719624,
+      4.419443090361234,
+      7.268120610521825,
+      5.764747925290277,
+      7.268120610521825,
+      7.157837225953699,
+      7.154974294813821,
+      2.4575325900701843,
+      0.0,
+      7.09971198583246,
+      0.0,
+      4.165646172712771,
+      0.0,
+      7.079802288733163,
+      4.009552354788417,
+      0.0,
+      7.0452967843627565,
+      6.969230046558357,
+      0.0
+    ],
+    "budget": 80,
+    "ce": [
+      1.9228515625,
+      2.5546875,
+      5.8515625,
+      0.1749267578125,
+      1.478515625,
+      1.740234375,
+      0.1937255859375,
+      -2.8515625,
+      -3.240234375,
+      -3.369140625,
+      -2.033203125,
+      0.85400390625,
+      0.58154296875,
+      2.21484375,
+      -3.5078125,
+      -1.1572265625,
+      -2.6796875,
+      -4.3828125,
+      -2.34375,
+      -3.17578125,
+      -4.921875,
+      -2.830078125,
+      -2.080078125,
+      -2.1796875,
+      -5.84765625,
+      0.314208984375,
+      -3.3671875,
+      1.298828125,
+      -1.828125,
+      -1.4599609375,
+      -4.578125,
+      -4.62890625,
+      -2.759765625,
+      -6.73828125,
+      -2.888671875,
+      -3.1015625,
+      -4.390625,
+      -4.52734375,
+      -2.65625,
+      -5.4453125,
+      -3.505859375,
+      -2.400390625,
+      -2.466796875,
+      -2.62890625,
+      2.779296875,
+      -5.8046875,
+      -0.24462890625,
+      -7.8203125,
+      -8.6953125,
+      -2.982421875,
+      -7.796875,
+      -5.6171875,
+      -4.25,
+      -7.32421875,
+      -10.4765625,
+      -8.2421875,
+      -4.6796875,
+      -6.26171875,
+      -7.15234375,
+      -2.85546875,
+      -7.18359375,
+      -2.890625,
+      -6.41796875,
+      -5.45703125,
+      -4.0703125,
+      -4.171875,
+      -4.07421875,
+      -5.5,
+      -7.05859375,
+      -7.8046875,
+      -5.4765625,
+      -9.703125,
+      -5.7109375,
+      -5.28515625,
+      -3.771484375,
+      -4.3515625,
+      -9.8828125,
+      -6.01953125,
+      -2.697265625,
+      -9.421875
+    ],
+    "dense": [
+      0.01639344262295082,
+      0.016129032258064516,
+      0.015151515151515152,
+      0.015384615384615385,
+      0.015625,
+      0.014705882352941176,
+      0.015873015873015872,
+      0.014084507042253521,
+      0.014492753623188406,
+      0.013888888888888888,
+      0.013157894736842105,
+      0.014925373134328358,
+      0.01,
+      0.009523809523809525,
+      0.014285714285714285,
+      0.011764705882352941,
+      0.012987012987012988,
+      0.013333333333333334,
+      0.010752688172043012,
+      0.0136986301369863,
+      0.012345679012345678,
+      0.01098901098901099,
+      0.008130081300813009,
+      0.009615384615384616,
+      0.012658227848101266,
+      0.008403361344537815,
+      0.012195121951219513,
+      0.007142857142857143,
+      0.009433962264150943,
+      0.010309278350515464,
+      0.011363636363636364,
+      0.011235955056179775,
+      0.009708737864077669,
+      0.012048192771084338,
+      0.007194244604316547,
+      0.010869565217391304,
+      0.007936507936507936,
+      0.010101010101010102,
+      0.010638297872340425,
+      0.007575757575757576,
+      0.007407407407407408,
+      0.009174311926605505,
+      0.007633587786259542,
+      0.007246376811594203,
+      0.0,
+      0.0,
+      0.0,
+      0.013513513513513514,
+      0.01282051282051282,
+      0.0125,
+      0.0,
+      0.0,
+      0.011904761904761904,
+      0.011627906976744186,
+      0.011494252873563218,
+      0.011111111111111112,
+      0.0,
+      0.010526315789473684,
+      0.010416666666666666,
+      0.0,
+      0.01020408163265306,
+      0.0,
+      0.009900990099009901,
+      0.0,
+      0.00980392156862745,
+      0.0,
+      0.0,
+      0.0,
+      0.009345794392523364,
+      0.009259259259259259,
+      0.0,
+      0.00909090909090909,
+      0.009009009009009009,
+      0.008928571428571428,
+      0.0,
+      0.008849557522123894,
+      0.008771929824561403,
+      0.0,
+      0.0,
+      0.008695652173913044
+    ],
+    "dense_cosine": [
+      0.8316029906272888,
+      0.7589606046676636,
+      0.7294893264770508,
+      0.7384903430938721,
+      0.7430030703544617,
+      0.7014073729515076,
+      0.7434641122817993,
+      0.6662262082099915,
+      0.6997135877609253,
+      0.6577275991439819,
+      0.6064237952232361,
+      0.7061811089515686,
+      0.5465428233146667,
+      0.5426605939865112,
+      0.6879863739013672,
+      0.5737982988357544,
+      0.6007198691368103,
+      0.6070660352706909,
+      0.5589317083358765,
+      0.6431128978729248,
+      0.5839301347732544,
+      0.5687400698661804,
+      0.5230741500854492,
+      0.5429422855377197,
+      0.5887000560760498,
+      0.5257892608642578,
+      0.5838165283203125,
+      0.5020889639854431,
+      0.5408940315246582,
+      0.5534498691558838,
+      0.5717997550964355,
+      0.5714209079742432,
+      0.5438525676727295,
+      0.5803838968276978,
+      0.5025321245193481,
+      0.5671783685684204,
+      0.5225975513458252,
+      0.5474293231964111,
+      0.5564382076263428,
+      0.5117679834365845,
+      0.5082991123199463,
+      0.5362097024917603,
+      0.517607569694519,
+      0.504100501537323,
+      0.49363550543785095,
+      0.4474443793296814,
+      0.4403475522994995,
+      0.6248883008956909,
+      0.5926351547241211,
+      0.5885858535766602,
+      0.2550549805164337,
+      0.407699853181839,
+      0.5765842795372009,
+      0.573246419429779,
+      0.5721052885055542,
+      0.5690266489982605,
+      0.448289155960083,
+      0.5539806485176086,
+      0.5537141561508179,
+      0.4795859754085541,
+      0.5483497977256775,
+      0.4591858983039856,
+      0.5464205741882324,
+      0.41239720582962036,
+      0.5461000204086304,
+      0.48408740758895874,
+      0.4713054299354553,
+      0.42403674125671387,
+      0.5407487154006958,
+      0.5398439764976501,
+      0.41996994614601135,
+      0.5358681678771973,
+      0.5351751446723938,
+      0.5351238250732422,
+      0.3201029300689697,
+      0.5349425077438354,
+      0.531518280506134,
+      0.4107247591018677,
+      0.44142380356788635,
+      0.5281751155853271
+    ],
+    "diagnostics": [
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.5652365295970193,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 1.0
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.5652365295970193,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 1.0
+      },
+      {
+        "facet_gate": 1.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 1.0,
+        "matched_facets": [
+          "local_training"
+        ],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.9589786529541016
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 0.95,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.5652365295970193,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.9769806861877441
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.38746470250496196,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.9860061407089233
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.40887633113391963,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.9028147459030151
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.9869282245635986
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.30878485738960865,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.8324524164199829
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.8994271755218506
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.8154551982879639
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.38746470250496196,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.7128475904464722
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.9123622179031372
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.42876271467831306,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5930856466293335
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.5652365295970193,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5853211879730225
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.8759727478027344
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.38352916296837125,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6475965976715088
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.7014397382736206
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.7141320705413818
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.38352916296837125,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6178634166717529
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.7862257957458496
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6678602695465088
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6374801397323608
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.38352916296837125,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5461483001708984
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.4034155465127647,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5858845710754395
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6774001121520996
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.40887633113391963,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5515785217285156
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.667633056640625
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.38746470250496196,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5041779279708862
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5817880630493164
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6068997383117676
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6435995101928711
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6428418159484863
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.587705135345459
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6607677936553955
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.38352916296837125,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5050642490386963
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 0.95,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6343567371368408
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5451951026916504
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5948586463928223
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6128764152526855
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.523535966873169
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5165982246398926
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5724194049835205
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5352151393890381
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.508201003074646
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.5398893614314709,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.4872710108757019
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.3341320255551571,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.3948887586593628
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.5652365295970193,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.380695104598999
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.7497766017913818
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6852703094482422
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.30878485738960865,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6771717071533203
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.2823388114764717,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.010109961032867432
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.445258672308315,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.315399706363678
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.094630689123156,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6531685590744019
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6464928388595581
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6442105770111084
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15242465892650897,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.638053297996521
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.396578311920166
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.094630689123156,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6079612970352173
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15242465892650897,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.6074283123016357
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.45917195081710815
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.596699595451355
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.4183717966079712
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15242465892650897,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5928411483764648
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.3247944116592407
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.17777182709205738,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5922000408172607
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.4681748151779175
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.44261085987091064
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 0.95,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 0.95,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "title_exact_phrase"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 0.95,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.34807348251342773
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.15242465892650897,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5814974308013916
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5796879529953003
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.3399398922920227
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5717363357543945
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.24705534804966495,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5703502893447876
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5702476501464844
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.14020586013793945
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.30878485738960865,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5698850154876709
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5630365610122681
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.32144951820373535
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [
+          {
+            "canonical_seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "contribution": 1.0,
+            "edges": [],
+            "hops": 0,
+            "label": "query expansion",
+            "paper_alignment": {
+              "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+              "confidence": 1.0,
+              "evidence": "query expansion",
+              "label": "query expansion",
+              "method": "metadata_label"
+            },
+            "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "seed_alignment": "exact_phrase",
+            "weight": 1.0
+          }
+        ],
+        "graph_support": 1.0,
+        "lexical_coverage": 0.23110450404186228,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.3828476071357727
+      },
+      {
+        "facet_gate": 0.0,
+        "graph_paths": [],
+        "graph_support": 0.0,
+        "lexical_coverage": 0.0,
+        "matched_facets": [],
+        "requested_facets": [
+          "local_training"
+        ],
+        "semantic_gate": 0.5563502311706543
+      }
+    ],
+    "eligible": 799,
+    "graph": [
+      0.0,
+      0.0,
+      0.9589786529541016,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ids": [
+      "p_1ae059dcf68780472145",
+      "p_57d428ce30b78e779835",
+      "p_217a540dcfe50fb26d50",
+      "p_e2b7fc4ae5643897ce5c",
+      "p_08d4aefa239f1d014946",
+      "p_98aae8b6f4b64c2c05a2",
+      "p_d727db6b37acede6013c",
+      "p_55869dbfe9e869cb1aff",
+      "p_23f5044758384b885cfe",
+      "p_ca8d12b87dae32c1cd12",
+      "p_0b70244ce81e5d515144",
+      "p_885a1922153613b2d457",
+      "p_e6681fcedeacda7eaf94",
+      "p_b8f85f8304935e6b0e40",
+      "p_5b116254c691969eb43e",
+      "p_064ed99ee9011299a210",
+      "p_c535f05045d7d98a6ff7",
+      "p_4a557b054380bf368c1a",
+      "p_34fd62de040e3b182cde",
+      "p_dd448424c6b754fbc8d2",
+      "p_4265866e5376665e393c",
+      "p_de3a72d5370b58932e22",
+      "p_f1489dec4d4c41e4e361",
+      "p_962e37105ed35b1e167a",
+      "p_a90ec4b057296f5e517f",
+      "p_c5aeffee47d8ad2c8287",
+      "p_ef57d6cd0e867458b87a",
+      "p_d6f9cb0767b86b3d61c2",
+      "p_91bc1fc871326feb7152",
+      "p_9c829891e58029440814",
+      "p_e12128fbfa09a2d7322e",
+      "p_df283953d2df2a802308",
+      "p_9790e8cdfcbcc46b3a4e",
+      "p_3c9fae97e963d7bf43a4",
+      "p_137208fa53bfb03782a5",
+      "p_b3a726cacbb8bf3ec0f6",
+      "p_b9a961a305c7bcadaa80",
+      "p_e88b24031143db1b2a96",
+      "p_93d9bfec314965f86ccb",
+      "p_ef4973ecc4df0c2a3b74",
+      "p_04706bd778b871686915",
+      "p_a232d1a317dd69c978ca",
+      "p_4ef5cbe8519afca35886",
+      "p_5bcc46ed05e8e1a1bfdd",
+      "p_64b908e54f469756a2f8",
+      "p_6e35cdbea18ea9be3f6d",
+      "p_5a9879982a452a218dff",
+      "p_63374f7b6f6ff0448e38",
+      "p_1c6efa026cc7685ce164",
+      "p_192886341eb9c66ac147",
+      "p_8484b22930c38e91e0bf",
+      "p_e0f9aa7834c46f581189",
+      "p_1b76f362af3655d6b9ed",
+      "p_50e56e9886bff0e29b18",
+      "p_9e8028cfd9efe4cc992b",
+      "p_d962598deb38ca73ae5f",
+      "p_94cc64bc846bbb79cfba",
+      "p_2863ba159488c1dc2e78",
+      "p_99c97d36b66b9e3ff158",
+      "p_127519d80b4a92d43af4",
+      "p_6dc065f4711ec1ff4fba",
+      "p_4a93a06c27dbee609106",
+      "p_427139cada3cf523e0e2",
+      "p_943966a9de92268212bc",
+      "p_a6fa060682a7c63c51dd",
+      "p_ba56ab8147cffffe474d",
+      "p_6cb807dde0b66376b939",
+      "p_5a7e7e88cb1debf7eae0",
+      "p_e6e733f8fa42c135e8f4",
+      "p_ddca17cc6c37d557746e",
+      "p_3aa545f4a834d080b1f4",
+      "p_8bf2da63f9f4a5e6a39b",
+      "p_2e6e4edc3cba204af483",
+      "p_55258e928045ae31700c",
+      "p_3b11fa6423382432b401",
+      "p_f4b537eb8deb59f70fd9",
+      "p_6546b3e6211a49b5b260",
+      "p_b7bb8befdb08f210371b",
+      "p_3acedf821a6b2b9e58c3",
+      "p_f74d0764bcfda86da616"
+    ],
+    "intent": {
+      "active": false,
+      "authors": [],
+      "document_type": null,
+      "institutions": [],
+      "limit": null,
+      "notes": [],
+      "original_query": "locally trained word embeddings for query expansion",
+      "parser": "rules+cso_lexicon",
+      "recognized": [],
+      "reference_year": 2026,
+      "retrieval_query": "locally trained word embeddings for query expansion",
+      "sort_by": "relevance",
+      "task": "search",
+      "topic": "locally trained word embeddings for query expansion",
+      "year_from": null,
+      "year_to": null
+    },
+    "lexical": [
+      0.016129032258064516,
+      0.015873015873015872,
+      0.01639344262295082,
+      0.015625,
+      0.014492753623188406,
+      0.015151515151515152,
+      0.011904761904761904,
+      0.013513513513513514,
+      0.011764705882352941,
+      0.012048192771084338,
+      0.012658227848101266,
+      0.010869565217391304,
+      0.014925373134328358,
+      0.015384615384615385,
+      0.010416666666666666,
+      0.01282051282051282,
+      0.011363636363636364,
+      0.01098901098901099,
+      0.013333333333333334,
+      0.009708737864077669,
+      0.010526315789473684,
+      0.011235955056179775,
+      0.013888888888888888,
+      0.012195121951219513,
+      0.009009009009009009,
+      0.013157894736842105,
+      0.009174311926605505,
+      0.014084507042253521,
+      0.011627906976744186,
+      0.010638297872340425,
+      0.009523809523809525,
+      0.009615384615384616,
+      0.011111111111111112,
+      0.00847457627118644,
+      0.012987012987012988,
+      0.008928571428571428,
+      0.011494252873563218,
+      0.009259259259259259,
+      0.008620689655172414,
+      0.010309278350515464,
+      0.010101010101010102,
+      0.008,
+      0.007874015748031496,
+      0.007692307692307693,
+      0.014705882352941176,
+      0.014285714285714285,
+      0.0136986301369863,
+      0.0,
+      0.0,
+      0.0,
+      0.0125,
+      0.012345679012345678,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.010752688172043012,
+      0.0,
+      0.0,
+      0.01020408163265306,
+      0.0,
+      0.01,
+      0.0,
+      0.009900990099009901,
+      0.0,
+      0.00980392156862745,
+      0.009433962264150943,
+      0.009345794392523364,
+      0.0,
+      0.0,
+      0.00909090909090909,
+      0.0,
+      0.0,
+      0.0,
+      0.008849557522123894,
+      0.0,
+      0.0,
+      0.008771929824561403,
+      0.008695652173913044,
+      0.0
+    ],
+    "paths": [
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+        "edges": [],
+        "hops": 0,
+        "label": "query expansion",
+        "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+        "seed_alignment": "exact_phrase",
+        "weight": 1.0
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1742,
+            "target": "https://cso.kmi.open.ac.uk/topics/pseudo_relevance_feedback",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "pseudo relevance feedback",
+        "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      },
+      {
+        "concept_id": "https://cso.kmi.open.ac.uk/topics/query_terms",
+        "edges": [
+          {
+            "relation": "superTopicOf",
+            "source": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+            "source_row": 1741,
+            "target": "https://cso.kmi.open.ac.uk/topics/query_terms",
+            "traversal": "forward"
+          }
+        ],
+        "hops": 1,
+        "label": "query terms",
+        "seed": "https://cso.kmi.open.ac.uk/topics/query_expansion",
+        "seed_alignment": "exact_phrase",
+        "weight": 0.58
+      }
+    ],
+    "query": "locally trained word embeddings for query expansion"
+  },
+  "features_sha256": "bdd13ad7645047ce99577b2b62796f3a39954f6653904402a15b0d6c52e64409"
+}
