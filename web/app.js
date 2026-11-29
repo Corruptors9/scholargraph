@@ -125,7 +125,7 @@ function renderAnswer(result) {
 }
 $("query-form").addEventListener("submit",async event => { event.preventDefault(); const query = $("query").value.trim(); if (!query) return; const mode = currentTab; $("submit").disabled = true; message(mode === "ask" ? "正在检索论文、选择证据并生成带引用的回答…" : "正在检索文献与概念关联路径…"); try { currentResult = await api(mode === "ask" ? "/api/ask" : "/api/search",{query,method:$("method").value,compare:$("compare").checked,saved:$("saved-answer").checked}); if (currentTab === mode) { message(""); (mode === "ask" ? renderAnswer : renderSearch)(currentResult); } } catch(error) { message(error.message,true); } finally { $("submit").disabled = false; } });
 document.querySelectorAll(".export-button").forEach(n => n.addEventListener("click",() => { if (!currentResult) return; const url = URL.createObjectURL(new Blob([JSON.stringify(currentResult,null,2)],{type:"application/json"})); const a = element("a"); a.href = url; a.download = "scholargraph-result.json"; a.click(); URL.revokeObjectURL(url); }));
-async function loadExperiments() { try { currentExperiment = await api("/api/experiments"); renderExperiments(); renderOptimization(); } catch(error) { message(error.message,true); } }
+async function loadExperiments() { try { currentExperiment = await api("/api/experiments"); renderOptimization(); } catch(error) { message(error.message,true); } }
 function renderOptimization() {
   const panel = $("optimization-summary");
   if (!panel) return;
@@ -136,7 +136,7 @@ function renderOptimization() {
   const descriptions = {dev:"开发集用于参数选择，数值包含选择偏差。", regression:"原测试问题已用于错误分析，这里作为回归检查。", confirmation:"新增问题在参数选择前冻结；为自建确认集，尚待独立人工复核。", cisi:"使用 CISI 原始相关性判断，全部 76 个有判断的查询；未用于调参。"};
   panel.append(element("p","",data.queries + " 个查询 · 默认方法：" + names[data.selected_default]), element("p","small-note",descriptions[split]));
   if (data.supported_queries < data.queries) panel.append(element("p","small-note",data.supported_queries + " 个查询可解析；其余包含当前规则不支持的否定表达，保留原问题并对所有方法记零分。"));
-  if (split !== "cisi") panel.append(element("p","small-note","所有方法用同一扩展标注池重算；所有展示的 Top-10 均已评阅。模型建议不是人工金标准，与下方初始实验的绝对数值不直接比较。"));
+  if (split !== "cisi") panel.append(element("p","small-note","所有方法用同一扩展标注池重算；所有展示的 Top-10 均已评阅。模型建议不是人工金标准，与历史初始实验的绝对数值不直接比较。"));
   const table = element("table");
   const head = element("tr"); ["方法","nDCG@10","P@10","MRR@10"].forEach(t => head.append(element("th","",t))); table.append(head);
   ["bm25","dense","hybrid","graph","pool_hybrid","weighted","graph_guarded","cross_encoder","graph_cross_encoder"].forEach(method => {
