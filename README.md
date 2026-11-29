@@ -257,3 +257,7 @@ flowchart LR
 | `tests/` / `scripts/check_all.py` | 算法、引用、来源、缓存与复现检查 |
 
 现场展示步骤及结果解读见 [Demo 指南](docs/DEMO.md)。
+
+“试一试”新增“两跳概念检索”：使用正常优化搜索展示 `text processing → text summarization → automatic summarization → 论文`，两条 CSO 关系的原始记录号为 1012、1014。图中按真实关系逐段绘制，零跳匹配合并为一个概念节点；多条路径可下拉切换。演示记录保存在 `data/research/multihop_demo.json`，不参与既有评估或参数选择。
+
+安装了 Node.js 时，`scripts/check_all.py` 还会执行图路径展示的单元检查，也可单独运行 `node --test tests/test_graph_view.js`。没有 Node.js 时明确跳过这部分检查，本地演示运行本身仍只需 Python。

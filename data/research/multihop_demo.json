@@ -1,0 +1,53 @@
+{
+  "candidate_budget": 80,
+  "encoder": "sbert",
+  "inputs_sha256": {
+    "data/graph.json": "a50501030566ae9486099c33fffffc098c442cca5385eccbbc3272a26df81321",
+    "data/research/corpus_manifest.json": "730eb97bea39229b345ab35ef318345e0f9ca633b9df33c29c0527248f610c57",
+    "optimization_config.json": "f50a9eb3a8d2e8a1315aaa97e80923f2517451f9d1eb878cea24b19b79e2f4f0",
+    "research_config.json": "685919d7764ff18b13e7818264650c9ce381a9c7f72b8be58c74d803ccc74e62",
+    "search_profile.json": "168eacbba86cce766276a2d6a6fb77fef29ad835c76a151c7e98bb147b0af1de"
+  },
+  "method": "optimized",
+  "observed_graph_feature": 0.28035795058039176,
+  "observed_rank": 1,
+  "paper_id": "p_cfc5e5409c0b42ceb87d",
+  "paper_title": "Text document summarization using word embedding",
+  "path": {
+    "canonical_seed": "https://cso.kmi.open.ac.uk/topics/text_processing",
+    "concept_id": "https://cso.kmi.open.ac.uk/topics/automatic_summarization",
+    "contribution": 0.3364,
+    "edges": [
+      {
+        "relation": "superTopicOf",
+        "source": "https://cso.kmi.open.ac.uk/topics/text_processing",
+        "source_row": 1012,
+        "target": "https://cso.kmi.open.ac.uk/topics/text_summarization",
+        "traversal": "forward"
+      },
+      {
+        "relation": "superTopicOf",
+        "source": "https://cso.kmi.open.ac.uk/topics/text_summarization",
+        "source_row": 1014,
+        "target": "https://cso.kmi.open.ac.uk/topics/automatic_summarization",
+        "traversal": "forward"
+      }
+    ],
+    "hops": 2,
+    "label": "automatic summarization",
+    "paper_alignment": {
+      "concept_id": "https://cso.kmi.open.ac.uk/topics/automatic_summarization",
+      "confidence": 1.0,
+      "evidence": "automatic summarization",
+      "label": "automatic summarization",
+      "method": "metadata_label"
+    },
+    "seed": "https://cso.kmi.open.ac.uk/topics/text_processing",
+    "seed_alignment": "exact_phrase",
+    "weight": 0.3364
+  },
+  "query": "text processing for document summarization with word embeddings",
+  "resolved_method": "graph_cross_encoder",
+  "schema_version": 1,
+  "scope": "Illustrative two-hop CSO concept traversal and paper alignment, not a new evaluation query or proof of retrieval gain. The paper remains retrieved by hybrid text candidates; no ranking parameters are changed."
+}

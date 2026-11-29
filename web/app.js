@@ -1,4 +1,34 @@
 "use strict";
+function graphPathModel(link, labels = {}) {
+  const target = link.concept_id || (link.paper_alignment || {}).concept_id;
+  if (!target) throw new Error("路径缺少概念 ID");
+  const edges = link.edges || [], ids = [link.seed || target], steps = [];
+  for (const edge of edges) {
+    if (!["forward", "reverse"].includes(edge.traversal) || !Number.isInteger(edge.source_row) || edge.source_row <= 0) throw new Error("路径缺少方向或来源记录");
+    if (edge.traversal === "reverse" && !["relatedEquivalent", "preferentialEquivalent"].includes(edge.relation)) throw new Error("不支持逆向遍历下位关系");
+    const from = edge.traversal === "reverse" ? edge.target : edge.source;
+    const to = edge.traversal === "reverse" ? edge.source : edge.target;
+    if (from !== ids[ids.length - 1] || ids.includes(to)) throw new Error("概念路径不连续或包含环");
+    ids.push(to); steps.push({...edge, from, to});
+  }
+  if (ids[ids.length - 1] !== target || (link.hops !== undefined && link.hops !== steps.length)) throw new Error("路径终点或跳数与真实关系不符");
+  const label = id => { if (id === target && link.label) return link.label; if (labels[id]) return labels[id]; try { return decodeURIComponent(id.split("/").pop()).replaceAll("_", " "); } catch { return id; } };
+  return {nodes: ids.map(id => ({id, label: label(id)})), edges: steps, hops: steps.length,
+    kind: link.seed ? "query_path" : "paper_alignment", seed_alignment: link.seed_alignment,
+    paper_alignment: link.paper_alignment || link};
+}
+function graphLabelLines(text, limit = 48) {
+  const lines = []; let line = "";
+  for (const word of String(text).split(/\s+/)) {
+    if (line && line.length + word.length + 1 > limit) { lines.push(line); line = ""; }
+    line = line ? line + " " + word : word;
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = {graphPathModel, graphLabelLines};
+} else {
 const $ = (id) => document.getElementById(id);
 const names = {bm25:"BM25", dense:"向量检索", hybrid:"原混合检索", expansion:"一跳概念扩展", graph:"原图谱增强", graph_no_rerank:"移除图重排", graph_no_gate:"移除语义门控", graph_onehop:"仅一跳图检索", pool_hybrid:"共同候选池 · 等权融合", weighted:"开发集选择的融合", graph_guarded:"去重与限定保护的图重排", cross_encoder:"Cross-Encoder", graph_cross_encoder:"Cross-Encoder + 受限图加分", optimized:"优化检索（开发集选择）"};
 let currentTab = "search", currentResult = null, currentExperiment = null;
@@ -23,7 +53,7 @@ function switchTab(tab) {
   if (tab === "experiments") { $("experiments-view").classList.remove("hidden"); loadExperiments(); }
 }
 document.querySelectorAll(".nav-item").forEach(n => n.addEventListener("click", () => switchTab(n.dataset.tab)));
-document.querySelectorAll("[data-query]").forEach(n => n.addEventListener("click", () => { const saved = savedExamples.get(n.dataset.case); $("query").value = currentTab === "ask" && saved ? saved.question : n.dataset.query; $("saved-answer").checked = currentTab === "ask" && Boolean(saved && saved.available); if ($("saved-answer").checked && !["graph","hybrid"].includes($("method").value)) $("method").value = "graph"; $("query").focus(); }));
+document.querySelectorAll("[data-query]").forEach(n => n.addEventListener("click", () => { if (n.dataset.method) { switchTab("search"); $("method").value = n.dataset.method; } const saved = savedExamples.get(n.dataset.case); $("query").value = currentTab === "ask" && saved ? saved.question : n.dataset.query; $("saved-answer").checked = currentTab === "ask" && Boolean(saved && saved.available); if ($("saved-answer").checked && !["graph","hybrid"].includes($("method").value)) $("method").value = "graph"; $("query").focus(); }));
 $("query").addEventListener("input", () => { $("saved-answer").checked = false; });
 function evidenceCard(source, quotes = []) {
   const card = element("article", "evidence-item"); card.id = "source-" + source.citation_id;
@@ -36,18 +66,39 @@ function evidenceCard(source, quotes = []) {
 }
 function svgElement(tag, attrs = {}, text) { const node = document.createElementNS("http://www.w3.org/2000/svg", tag); Object.entries(attrs).forEach(([k,v]) => node.setAttribute(k,v)); if (text !== undefined) node.textContent = text; return node; }
 function drawGraph(paper) {
-  const svg = $("graph"); svg.replaceChildren();
-  const paths = paper.graph_paths || [], links = paths.length ? paths.slice(0,3) : (paper.concept_links || []).slice(0,3);
-  if (!links.length) { svg.append(svgElement("text",{x:40,y:110},"该论文主要由文本匹配取回，未形成概念路径。")); $("graph-detail").textContent = "图谱并不覆盖所有论文；保留文本检索结果。"; return; }
-  links.forEach((link,i) => { const y = 48 + i * 72; const label = link.label || (link.paper_alignment || {}).label || "concept"; const seed = link.seed ? link.seed.split("/").pop().replaceAll("_"," ") : "主题匹配";
-    svg.append(svgElement("line",{x1:92,y1:y,x2:287,y2:y,class:"edge"}),svgElement("line",{x1:305,y1:y,x2:485,y2:120,class:"edge"}));
-    svg.append(svgElement("circle",{cx:80,cy:y,r:10,fill:"#e5f1ed",stroke:"#74aa9d"}),svgElement("circle",{cx:295,cy:y,r:9,fill:"#edf3f6",stroke:"#9bb5c2"}));
-    svg.append(svgElement("text",{x:20,y:y+26,class:"node-title"},seed.slice(0,26)),svgElement("text",{x:225,y:y+26,class:"node-title"},label.slice(0,29)));
-    svg.append(svgElement("text",{x:143,y:y-9,class:"edge-title"},link.hops === undefined ? "标签 / 词组对齐" : link.hops === 0 ? "原概念" : link.hops + " 跳 CSO 关系"));
-  });
-  svg.append(svgElement("circle",{cx:495,cy:120,r:14,fill:"#168477"}),svgElement("text",{x:462,y:154,class:"node-title"},"所选论文"));
-  const rows = paths.flatMap(p => (p.edges || []).map(e => e.source_row));
-  $("graph-detail").textContent = rows.length ? "CSO 原始关系记录：" + [...new Set(rows)].join("、") + "。概念路径解释取回原因；论文中的具体结论以右侧原文为准。" : "论文与概念的关联来自题名、摘要或主题标签匹配，属于检索线索。";
+  const svg = $("graph"), picker = $("graph-path"), detail = $("graph-detail");
+  const paths = paper.graph_paths || [], links = paths.length ? paths : (paper.concept_links || []).slice(0,4);
+  const labels = Object.fromEntries((currentResult.concept_paths || []).map(p => [p.concept_id,p.label]));
+  const models = []; picker.replaceChildren(); picker.onchange=null;
+  links.forEach(link => { try { models.push(graphPathModel(link,labels)); } catch { /* Incomplete records must not become invented graph edges. */ } });
+  picker.disabled = !models.length;
+  if (!models.length) { svg.replaceChildren(svgElement("text",{x:20,y:60},"该论文暂无可展示的完整概念路径。")); svg.setAttribute("viewBox","0 0 580 110"); svg.setAttribute("aria-label","暂无完整概念路径"); detail.textContent = "文本检索仍可能取回该论文；没有概念路径不代表论文不相关。"; return; }
+  models.forEach((model,i) => { const option = element("option","",(i+1) + " · " + (model.kind === "paper_alignment" ? "论文标签对齐" : model.hops === 0 ? "直接匹配（0跳）" : model.hops + "跳 CSO 关系") + " · " + model.nodes[model.nodes.length-1].label); option.value = String(i); picker.append(option); });
+  function renderPath() {
+    const model = models[Number(picker.value) || 0]; svg.replaceChildren(); detail.replaceChildren();
+    const relationNames = {superTopicOf:"下位主题",relatedEquivalent:"近等价",preferentialEquivalent:"首选等价"};
+    const alignmentNames = {metadata_label:"元数据主题对齐",title_exact_phrase:"题名词组对齐",abstract_exact_phrase:"摘要词组对齐"};
+    const nodes = model.nodes.map((node,i) => ({...node,caption:model.kind === "paper_alignment" ? "论文关联概念" : model.hops === 0 ? "查询与论文共同概念" : i === 0 ? "查询种子" : i === model.nodes.length-1 ? "论文关联概念" : "中间概念"}));
+    nodes.push({id:paper.paper_id,label:"所选论文",caption:"论文",paper:true});
+    let y = 34; const positions = nodes.map(node => { const lines = graphLabelLines(node.label); const position = {...node,y,lines}; y += Math.max(102,62+lines.length*20); return position; });
+    svg.setAttribute("viewBox","0 0 580 " + (positions[positions.length-1].y+58));
+    svg.setAttribute("aria-label",model.hops + "跳概念关联：" + model.nodes.map(n=>n.label).join(" → ") + " → 所选论文");
+    const defs=svgElement("defs"), marker=svgElement("marker",{id:"graph-arrow",viewBox:"0 0 10 10",refX:8,refY:5,markerWidth:6,markerHeight:6,orient:"auto-start-reverse"}); marker.append(svgElement("path",{d:"M 0 0 L 10 5 L 0 10 z",fill:"#8ab9ac"})); defs.append(marker); svg.append(defs);
+    positions.forEach((node,i) => {
+      if (i) { const previous=positions[i-1], edge=model.edges[i-1]; let text=alignmentNames[model.paper_alignment.method] || "论文概念对齐";
+        if (edge) text=(relationNames[edge.relation] || edge.relation) + (edge.traversal === "reverse" ? " · 反向遍历" : "") + " · CSO " + edge.source_row;
+        svg.append(svgElement("line",{x1:38,y1:previous.y+14,x2:38,y2:node.y-16,class:"edge","marker-end":"url(#graph-arrow)"}),svgElement("text",{x:78,y:(previous.y+node.y)/2+10,class:"graph-edge-label"},text));
+      }
+      const circle=svgElement("circle",{cx:38,cy:node.y,r:11,fill:node.paper?"#168477":"#e5f1ed",stroke:"#74aa9d"}); circle.append(svgElement("title",{},node.paper?paper.title:node.id));
+      svg.append(circle,svgElement("text",{x:78,y:node.y-12,class:"graph-node-caption"},node.caption));
+      const label=svgElement("text",{x:78,y:node.y+10,class:"graph-node-label"}); node.lines.forEach((line,j)=>label.append(svgElement("tspan",{x:78,dy:j?20:0},line))); svg.append(label);
+    });
+    const count=model.kind === "paper_alignment" ? "仅显示论文标签对齐，没有查询扩展路径。" : model.hops === 0 ? "直接匹配同一概念，0跳 CSO 关系。" : model.hops + "跳 CSO 关系；最后的论文对齐边不计入 CSO 跳数。";
+    detail.append(element("p","graph-path-summary",count));
+    model.edges.forEach((edge,i)=>detail.append(element("p","graph-path-summary",model.nodes[i].label + " → " + model.nodes[i+1].label + "（" + (relationNames[edge.relation] || edge.relation) + (edge.traversal === "reverse" ? "，反向遍历" : "") + "；CSO 第 " + edge.source_row + " 条）")));
+    detail.append(element("p","small-note","概念路径用于解释检索关联；论文结论请核对原文证据。"));
+  }
+  picker.onchange=renderPath; renderPath();
 }
 function renderSearch(result) {
   $("empty").classList.add("hidden"); $("answer-view").classList.add("hidden"); $("search-view").classList.remove("hidden");
@@ -59,7 +110,7 @@ function renderSearch(result) {
   const papers = $("papers"); papers.replaceChildren();
   function select(paper, button) { document.querySelectorAll(".paper-card").forEach(n => n.classList.remove("selected")); button.classList.add("selected"); drawGraph(paper); $("evidence").replaceChildren(); const evidence = result.evidence.filter(s => s.paper_id === paper.paper_id); $("evidence-count").textContent = evidence.length + " 个片段"; evidence.forEach(s => $("evidence").append(evidenceCard(s))); if (!evidence.length) { $("evidence").append(element("p", "small-note", "该论文未进入当前问答证据预算，或只有元数据。")); if (paper.url) $("evidence").append(safeLink(paper.url,"打开论文来源 ↗")); if (paper.fulltext_pages) $("evidence").append(safeLink(location.origin + "/api/paper/" + paper.paper_id + "/pdf","查看保存的全文 ↗")); } }
   result.results.forEach((paper, i) => { const card = element("button","paper-card"); card.type = "button"; const top = element("div","paper-top"); top.append(element("span","rank",String(paper.rank).padStart(2,"0")), element("span","",String(paper.year || "年份未知"))); if (paper.fulltext_pages) top.append(element("span","tag","全文可用")); card.append(top,element("h3","",paper.title)); card.append(element("p","paper-authors",paper.authors.slice(0,4).map(a => a.name).join(" · ") + (paper.authors.length > 4 ? " et al." : ""))); card.append(element("p","paper-snippet",paper.abstract || "原始数据未提供摘要。")); const tags = element("div","paper-tags"); paper.concept_links.slice(0,3).forEach(l => tags.append(element("span","tag secondary-tag",l.label))); if (paper.graph_paths.length) tags.append(element("span","tag","图谱路径 " + paper.graph_paths.length)); card.append(tags); card.addEventListener("click", () => select(paper,card)); papers.append(card); if (i === 0) select(paper,card); });
-  if (!result.results.length) { papers.append(element("div","panel","当前文献库中没有满足所有条件的论文。可检查条件或更换问题。")); $("graph").replaceChildren(); $("evidence").replaceChildren(); }
+  if (!result.results.length) { papers.append(element("div","panel","当前文献库中没有满足所有条件的论文。可检查条件或更换问题。")); $("graph").replaceChildren(); $("graph").setAttribute("aria-label","暂无符合条件的论文路径"); $("graph-path").replaceChildren(); $("graph-path").disabled=true; $("graph-path").onchange=null; $("graph-detail").textContent="当前没有符合条件的论文。"; $("evidence").replaceChildren(); $("evidence-count").textContent="0 个片段"; }
   $("comparison").classList.toggle("hidden",!result.comparison); $("baseline-list").replaceChildren(); if (result.comparison) result.comparison.results.forEach(p => $("baseline-list").append(element("li","",p.title)));
 }
 function renderAnswer(result) {
@@ -105,7 +156,9 @@ $("optimization-split").addEventListener("change",renderOptimization);
 api("/api/status").then(data => {
   $("method").value = data.default_search_method;
   if (data.encoder !== "sbert") ["optimized","weighted","graph_guarded","cross_encoder","graph_cross_encoder"].forEach(value => { const option = $("method").querySelector('option[value="' + value + '"]'); if (option) option.disabled = true; });
+  if (data.encoder !== "sbert") document.querySelectorAll("[data-requires-sbert]").forEach(button => { button.disabled=true; button.title="该示例使用已验证的 MiniLM 优化检索配置"; });
 }).catch(() => {});
 api("/api/status").then(data => { $("stat-papers").textContent=number(data.stats.papers); $("stat-fulltext").textContent=number(data.stats.papers_with_fulltext); $("stat-chunks").textContent=number(data.stats.chunks); $("stat-concepts").textContent=number(data.stats.concepts); $("model-status").textContent=(data.encoder === "sbert" ? "Multilingual MiniLM" : "LSA offline index")+" · "+(data.llm_configured ? data.llm_model+" 已配置" : "问答 API 尚未配置"); }).catch(error => message(error.message,true));
 
 api("/api/examples").then(data => data.examples.forEach(item => savedExamples.set(item.id,item))).catch(() => {});
+}
