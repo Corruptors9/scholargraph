@@ -1,49 +1,181 @@
-# ScholarGraph demonstration guide
+# ScholarGraph 演示指南
 
-The application uses a frozen research corpus. Network/API availability is not required for ordinary local search after the embedding model is cached. `--encoder lsa` provides a model-download-free retrieval alternative. The saved QA JSON files are independently inspectable even without API access.
+本指南用于课堂或项目现场展示。系统基于固定的本地文献库：799 篇论文、571 篇有可用摘要、20 篇开放全文、1,891 个证据片段，以及 362 个 CSO 概念。展示重点是“如何找到相关论文、解释关联，并回到原文核验证据”。
 
-## A five-minute walkthrough
+当前默认文献搜索为开发集选定的 **Cross-Encoder＋受限图加分**。主要检索收益来自语义重排；图谱的额外排序收益仍有限。演示时应同时展示改善、失败案例和评估边界。
 
-1. Start the application with the command in the README and open `http://127.0.0.1:8765`.
-2. In **文献检索**, keep the default optimized search and try `query expansion using large language models and generated pseudo documents`. Compare with the original hybrid ranking. Query2doc should precede generic feedback papers. Select a paper, inspect concept paths and source evidence. The explicit Cross-Encoder option isolates the semantic reranker from graph bonuses.
-3. Try `papers on question answering by Danqi Chen since 2020`. Explain that the conditions operate on this fixed corpus and publication metadata, not an exhaustive author search.
-4. In **证据问答**, use `Query2doc 如何利用大语言模型进行查询扩展？`. Click a citation and inspect the original quote. The method's pseudo-document generation should be grounded in the paper overview, with implementation details supported only when present in the selected passages.
-5. Try `Compare Query2doc and locally trained word embeddings as query expansion methods.`. Show evidence from both papers and any stated limitations. Do not infer universal superiority from different experiments.
-6. Try `What exact accuracy will DPR achieve on our private unpublished campus dataset?`. The assistant should abstain because the corpus contains no evidence about that private dataset.
-7. In **实验对照**, inspect the new confirmation, regression and CISI tables at the top, then the preserved initial experiments below. Show confidence intervals and negative cases as well as successes. Two unsupported confirmation queries are retained and scored zero for every method.
+## 演示前准备
 
-## What changed after the initial prototype
+在仓库根目录启动服务：
 
-- A frozen, deduplicated scholarly corpus and a concept–paper–passage graph replaced per-question live API dependence for the research experiments.
-- BM25 and multilingual dense retrieval are fused under a shared candidate cap. Graph traversal supplies a bounded, auditable reranking feature with relation/hop weights and a semantic gate.
-- Open-paper abstracts are extracted from page one when available; bibliographic strings in the API's abstract field are flagged and excluded as evidence.
-- A JSON-based generation pipeline requires source IDs and exact supporting quotes. Invalid citations or quotes withhold the affected statements. These checks establish traceability, not semantic entailment.
-- Fixed queries, blind pooled assessment, paired bootstrap intervals, graph ablations, external upstream relevance judgments, and source/response checksums make the results reviewable.
+```powershell
+.\.venv\Scripts\python.exe app.py serve --port 8765
+```
 
-## Results to discuss candidly
+也可双击仓库中的 `run_demo.bat`。打开 <http://127.0.0.1:8765>；若服务已经运行，直接刷新页面。安装、模型下载、重建与评估命令集中在 [README 的运行与复现部分](../README.md#运行与复现)。
 
-- The optimized default is selected exclusively on 10 development queries. It improves pooled nDCG from 0.6988 to 0.9093 on the original 20-query regression set and from 0.6089 to 0.8254 on the frozen additional confirmation set, using a common expanded judgment pool. All reported Top10 documents are judged. Do not compare these re-scored baseline numbers across the old and expanded pools.
-- Most gains come from the Cross-Encoder. Adding guarded graph bonuses changes confirmation and CISI nDCG by zero; graph-only rule changes do not consistently beat their matching fusion baseline. The default graph bonus is only 0.02, chosen on dev.
-- On the 76-query CISI collection, mean nDCG rises from 0.3675 to 0.4093; the paired 95% interval for the difference is [-0.0014, 0.0853], so a stable overall gain is not established.
-- Retain the failure on `temporal reasoning and video question answering`: the reranker incorrectly promotes image VQA. Its regression nDCG drops from 0.7155 to 0.5601. Query2doc and MLQA cases improve, but this is not universal relevance correctness.
-- The original graph feature did not establish an overall improvement over hybrid retrieval; its unchanged negative results remain below the new quality tables.
-- The local pool uses LLM-assisted judgments and awaits independent human review. Inspect the review sheet before making stronger relevance claims.
-- The QA judge is the same provider/model family as the generator. Its apparent citation support rate must be interpreted with completeness, withheld claims and direct evidence inspection.
-- The two-hop variant matches the one-hop result in these aggregate runs: increasing graph depth did not produce a measured advantage here.
-- Historical CISI information-science abstracts are a separate transfer benchmark, not a relevance gold standard for the Acemap corpus.
+确认以下项目：
 
-## Material locations
+- 页面的文献、全文、片段和概念数量正常显示。
+- “文献检索”的检索方式为“优化检索（推荐）”，并勾选“同时查看混合检索对照”。
+- 交互式优化检索需要本地缓存的 MiniLM 和 BGE 重排模型，搜索本身不调用 LLM API。
+- 实时生成问答需要本地 `.env` 中配置的 DeepSeek API。展示时不要打开或投屏密钥文件。
+- 没有 API 网络连接时，可以使用“保存的示例回答”。该模式直接读取保存结果，不调用 API。
+- LSA 是无需下载神经模型的备用编码器，使用它时选择兼容的原图谱或混合检索方法；不要将其结果当作已报告的 MiniLM 优化实验。
 
-- `search_profile.json`: frozen development-selected parameters and default.
-- `results/optimization/summary.json`: all four search-quality phases.
-- `results/optimization/case_studies.json`: previously discussed failures plus the best and worst regression changes.
-- `results/optimization/*/human_review_blind.csv`: expanded pools for independent review; this export is separate from the original eight-method import workflow.
-- `data/research/optimization/`: frozen protocol, confirmation queries, model provenance, real pair scores and expanded labels.
-- `results/research/sbert/summary.json`: local retrieval and paired QA summary.
-- `results/research/sbert/human_review.csv`: suggested labels with a blank human-grade column.
-- `results/research/sbert/qa/`: saved answers, source passages and separate judgments.
-- `results/benchmarks/cisi/summary.json`: independent upstream-qrels experiment.
-- `data/research/corpus_manifest.json`: corpus counts and source hashes.
-- `data/research/fulltext_manifest.json`: attribution and PDF checksums.
+## 建议的五至八分钟展示顺序
 
-The repository omits course reports, personal information and API credentials. Keep any course-specific AI-use documentation in a separate local delivery folder.
+### 1. 展示完整问题的相关性检索
+
+进入“文献检索”，输入：
+
+```text
+query expansion using large language models and generated pseudo documents
+```
+
+保持默认优化检索。观察 Query2doc、使用大语言模型提示的查询扩展等论文位于前列，再查看下方的原混合检索对照。可以切换到单独的 `Cross-Encoder`，比较加入图加分前后的结果。
+
+建议讲解：“系统关注完整研究需求中的大语言模型和生成伪文档，避免仅因匹配查询扩展、相关反馈等宽泛主题就排在前面。”这反映当前案例的改善，不代表每个问题都能正确理解。
+
+选择一篇论文，展示概念关联路径、原文证据，以及保存全文的对应页码。图路径解释论文如何与主题关联；论文的具体结论仍需引用原文。
+
+### 2. 展示作者与年份约束
+
+输入：
+
+```text
+papers on question answering by Danqi Chen since 2020
+```
+
+指向页面上的作者、年份条件标签，再检查返回论文。界面只显示部分作者时，可导出 JSON 查看完整作者列表。
+
+建议讲解：“条件作用于当前固定文献库及其元数据。它不是 Acemap 全库的穷尽作者检索，也没有完成作者或机构的身份消歧。”条件不满足时，系统不会自动放宽要求。
+
+### 3. 展示带原文引用的回答
+
+进入“证据问答”，点击“查询扩展问答”示例，使用原问题：
+
+```text
+Query2doc 如何利用大语言模型进行查询扩展？
+```
+
+如需完全使用保存结果，勾选“使用保存的示例回答”，并使用原图谱增强或混合检索。保存示例对应这两种初始方法；示例按钮会选择兼容配置。若要演示新的实时生成，关闭保存模式，再选定检索方法。
+
+生成或载入回答后，点击引用编号，展示来源片段、逐字引句和原 PDF 页码。
+
+建议讲解：“回答由选中的论文证据支撑；程序检查来源编号存在、引句能在原文中找到。引句匹配只能证明可追溯，是否真正支持整句话，还需要阅读语境。”
+
+### 4. 展示比较问题与证据不足
+
+点击“比较两类方法”示例，或输入以下保存问题：
+
+```text
+Compare Query2doc and locally trained word embeddings as query expansion methods.
+```
+
+展示两类方法各自的论文来源，区分生成伪文档和局部训练词嵌入的信息来源。不要根据不同论文、不同实验设置中的数字推断某方法普遍更好。
+
+接着输入下面的保存问题，并在输入完成后勾选保存模式，使用原图谱增强或混合检索：
+
+```text
+What exact accuracy will DPR achieve on our private unpublished campus dataset?
+```
+
+系统应说明证据不足，因为文献库没有该未公开数据集的实验信息。对没有证据的问题，拒绝编造是预期行为。
+
+### 5. 展示实验对照与失败案例
+
+进入“实验对照”，先查看顶部“搜索质量优化”，依次切换“原测试集回归”“新增确认集”和“CISI”。下面保留的是初始研究实验，标注池与优化实验不同。
+
+| 方法 | 原 20 问回归 nDCG@10 | 新增 20 问确认 nDCG@10 | CISI 76 问 nDCG@10 |
+| --- | ---: | ---: | ---: |
+| 原混合检索 | 0.6988 | 0.6089 | 0.3675 |
+| 原图重排 | 0.6946 | 0.6111 | 0.3611 |
+| 共同候选池与术语处理后的等权融合 | 0.7232 | 0.6829 | 0.3675 |
+| Cross-Encoder | 0.9030 | 0.8254 | 0.4093 |
+| Cross-Encoder＋受限图加分 | 0.9093 | 0.8254 | 0.4093 |
+
+建议讲解：“对本地结果，我们扩展相关性判断池，并用同一个池重算所有方法；默认配置只在 10 个开发问题上选择。表中显示的主要提升来自语义重排与共享术语处理，图谱额外收益很小。”
+
+再展示失败问题：
+
+```text
+temporal reasoning and video question answering
+```
+
+新重排错误地提升了图像 VQA 论文，该问题的 nDCG 从原混合检索的 0.7155 降至 0.5601。最好、最差及此前讨论过的案例都保存在 [案例文件](../results/optimization/case_studies.json)。
+
+## 如何准确解释评估
+
+### 查询如何构造
+
+查询是在现有文献主题和论文方法基础上，由 AI 辅助编写的研究需求，不是真实用户日志，也不是随机抽取的独立用户样本。所有本地查询共享同一个固定文献库，未按论文划分训练集和测试集。
+
+| 查询集 | 构成 | 用途 |
+| --- | --- | --- |
+| 原 10 问开发集 `r01–r10` | 6 个术语、2 个组合需求、2 个约束查询 | 选择融合权重、图权重和默认方法 |
+| 原 20 问回归集 `r11–r30` | 14 个组合需求、2 个术语、2 个作者/机构约束、1 个中文、1 个比较查询 | 原先作为测试集，因已用于错误分析，后续按回归检查解释 |
+| 新增 20 问确认集 `c01–c20` | 14 个组合需求、4 个中文、2 个约束查询 | 在开发实验前冻结，配置选定后再评估；不参与参数选择 |
+
+确认集中 `c01` 和 `c08` 含 `without` 否定表达，超出当前共享规则解析器的支持范围。它们没有被改写或删除，对所有方法均记零，因此确认集为 20 问尝试、18 问可解析。
+
+冻结确认问题可以减少针对已见失败案例反复调参的影响，但这些问题仍与已有语料、主题和部分论文密切相关，不能当作新的独立领域或真实用户测试。
+
+### 标签与指标如何计算
+
+本地相关性标签由 DeepSeek 盲化辅助评阅：输入原问题和随机顺序的论文题名、摘要、年份及实体元数据，隐藏检索方法、排名和模型分数。评分标准为：
+
+- **2 分：** 直接相关，实质上回答完整研究需求。
+- **1 分：** 部分相关，或可作为有用背景。
+- **0 分：** 不相关，或不满足必要条件。
+
+正分标签需要提供可在给定文本中找到的逐字引句；缺少摘要不自动意味着不相关。当前共有 1,577 条本地建议标签，包括原先的 518 条；独立人工复核尚未完成。
+
+开发阶段判断完整共同候选池，后续阶段补齐各方法前十结果池中缺少的标签。所有报告的本地前十结果都有判断，不将新出现但未标注的结果直接当成不相关。扩展判断池会改变理想排序的分母，因此不能把本表与初始实验中的绝对 nDCG 数值跨池比较。
+
+主要指标是 **nDCG@10**：2 分论文的收益为 3，1 分为 1，0 分为 0；排名越靠后，收益按对数折扣。实际前十排序与同一判断池中的理想前十排序相比，再对查询取平均。理想收益为零时，该查询记零。
+
+**P@10** 计算前十中 2 分论文的比例；**MRR@10** 计算第一篇 2 分论文排名的倒数；**池化 Recall@10** 只计算已判断池中的 2 分论文覆盖率，不能代表完整文献库的真实召回率。这些指标由 Python 计算，不是 LLM 直接给出的系统评分。
+
+### CISI 是什么
+
+CISI 是经典的信息检索测试集合，原始文档、查询和相关性判断由[格拉斯哥大学公开分发](https://ir.dcs.gla.ac.uk/resources/test_collections/cisi/)。本项目使用其 1,460 篇文档、112 个查询中的全部 76 个有上游判断的查询；不使用 LLM 生成 CISI 标签。
+
+CISI 使用独立文献库。检索索引和图对齐不读取相关性答案，查询使用原始 `.W` 文本，不做本地意图过滤；排除可能泄露相关文档的 `.X` 引用字段。它用于检查跨集合的检索表现，不是 Acemap 全库相关性的金标准。
+
+### 哪些结论可以讲，哪些仍需谨慎
+
+- 原 20 问已经用于错误分析，不能继续称为未接触的独立测试集。
+- 新增确认集仍是自建问题，本地模型标签仍需人工复核。
+- 增加受限图奖励，在确认集和 CISI 上的额外 nDCG 增益均为零；纯规则图优化也没有稳定超过其对应融合基线。
+- CISI 从 0.3675 升至 0.4093，但差值的 95% 配对区间为 `[-0.0014, 0.0853]`，仍跨零，尚不能确立稳定总体优势。
+- 配对区间来自查询级 5,000 次 bootstrap 重采样，反映当前判断下的查询抽样变化，不包含模型标签误差。
+- 初始实验的一跳与两跳聚合结果相同，没有测得增加遍历深度的额外收益。
+- 原 30 份问答仍来自初始图谱/混合两种配置。本次搜索优化没有重新评估问答质量，不能声称问答正确性也随之提升。
+- 问答生成与语义评阅使用同一供应商模型；展示陈述的引文支持率必须结合完整度、被拦截陈述和人工阅读一起解释。
+
+## 方法与 API 调用的讲解口径
+
+主流程的混合召回有两路：BM25 负责词项匹配，多语言 MiniLM 负责向量相似度；RRF 将两路排名融合，形成最多 80 个共同候选。BGE Cross-Encoder 对原问题与候选题名/摘要逐对评分，再做受限图加分，默认展示前十。LSA 是备用编码器，图加分属于后续重排。
+
+受限图加分限制遍历方向、关系类型、跳数和概念数量；合并严格别名、去除重叠种子，同一种子只取最强证据。缺少 LLM、跨语言、对话等已识别查询限定时，关闭图奖励；比较问题允许单篇覆盖一侧。文档语义相似度与词项覆盖率进一步限制奖励。当前默认加分上限为 Cross-Encoder 变换分数的 2%，并不表示准确率提高 2%。
+
+搜索意图解析、中文术语规则、BM25、向量编码、Cross-Encoder、图遍历和指标计算均在本地完成，不调用 DeepSeek。LLM API 用在实时问答生成、离线相关性辅助标注、问答语义评阅，以及必要的有界格式修复。保存示例和精确缓存重放不产生新的 API 调用；完全没有证据片段时，直接返回证据不足。
+
+## 数据与结果位置
+
+| 文件或目录 | 展示和复核用途 |
+| --- | --- |
+| [开发集选定配置](../search_profile.json) | 默认方法、图权重、开发查询及选择依据 |
+| [原查询集](../data/research/retrieval_queries.json) | 原 10 问开发集和原 20 问回归集 |
+| [新增确认查询](../data/research/optimization/confirmation_queries.json) | 冻结的 20 问原文 |
+| [优化汇总](../results/optimization/summary.json) | 四阶段指标和配对比较 |
+| [案例分析](../results/optimization/case_studies.json) | 原排名、新排名、改善与失败 |
+| `results/optimization/*/human_review_blind.csv` | 隐藏方法、排名和建议分数的人工复核表；与原八方法导入流程分开 |
+| `data/research/optimization/` | 协议、模型来源、真实重排分数和扩展标签 |
+| `results/research/sbert/qa/` | 保存回答、原文证据和模型评阅 |
+| [CISI 优化结果](../results/optimization/cisi/summary.json) | 原始上游相关性判断下的外部评估 |
+| [语料来源清单](../data/research/corpus_manifest.json) | 语料数量、来源和哈希 |
+| [全文清单](../data/research/fulltext_manifest.json) | PDF 来源、许可和校验值 |
+
+课程专用报告、个人信息、密钥和提交材料保存在仓库之外。公开学术作者等来源元数据保留，以便追溯与归属说明。
