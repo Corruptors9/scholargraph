@@ -28,11 +28,20 @@ def main(argv=None):
         from .optimization import OPT_METHODS
         command.add_argument("--method", default="optimized" if name == "search" else "graph", choices=METHODS + OPT_METHODS)
         command.add_argument("--output", type=Path)
+        command.add_argument("--intent-mode", choices=("rules", "llm"), default="rules")
+        command.add_argument("--intent-llm-mode", choices=("auto", "live", "replay"),
+                             help="Intent response mode; defaults to ask's --llm-mode or auto for search")
         if name == "search":
             command.add_argument("--top-k", type=int, default=10)
             command.add_argument("--budget", type=int)
         else:
             command.add_argument("--llm-mode", choices=("auto", "live", "replay"), default="auto")
+    intent = commands.add_parser("intent", help="Inspect a rule or LLM search intent without retrieving papers")
+    intent.add_argument("query")
+    intent.add_argument("--mode", choices=("rules", "llm"), default="rules")
+    intent.add_argument("--llm-mode", choices=("auto", "live", "replay"), default="auto")
+    intent.add_argument("--encoder", choices=("sbert", "lsa"), default="lsa")
+    intent.add_argument("--output", type=Path)
     serve = commands.add_parser("serve", help="Start the local research demo")
     serve.add_argument("--port", type=int, default=8765)
     serve.add_argument("--encoder", choices=("sbert", "lsa"), default="sbert")
@@ -61,7 +70,7 @@ def main(argv=None):
         elif args.command == "health":
             from .generation import LLMClient
             result = LLMClient().health()
-        elif args.command in ("search", "ask", "serve", "evaluate"):
+        elif args.command in ("search", "ask", "serve", "evaluate", "intent"):
             from .retrieval import Retriever
             retriever = Retriever(backend=args.encoder)
             if args.command == "serve":
@@ -71,11 +80,18 @@ def main(argv=None):
             if args.command == "evaluate":
                 from .evaluation import run_evaluation
                 result = run_evaluation(retriever, label=args.label, qa=args.qa, llm_mode=args.llm_mode, human_labels=args.human_labels)
-            elif args.command == "search":
-                result = retriever.search(args.query, method=args.method, top_k=args.top_k, candidate_budget=args.budget)
+            elif args.command == "intent":
+                from .intent_understanding import understand
+                result = {"query": args.query, "intent": understand(retriever, args.query, mode=args.mode, llm_mode=args.llm_mode)}
             else:
-                from .generation import ask
-                result = ask(retriever, args.query, method=args.method, llm_mode=args.llm_mode)
+                from .intent_understanding import bind_intent
+                active = bind_intent(retriever, args.query, mode=args.intent_mode,
+                                     llm_mode=args.intent_llm_mode or getattr(args, "llm_mode", "auto"))
+                if args.command == "search":
+                    result = active.search(args.query, method=args.method, top_k=args.top_k, candidate_budget=args.budget)
+                else:
+                    from .generation import ask
+                    result = ask(active, args.query, method=args.method, llm_mode=args.llm_mode)
             if getattr(args, "output", None):
                 write_json(args.output, result)
         else:

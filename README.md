@@ -40,7 +40,26 @@ $taskPython = ".\.venv\Scripts\python.exe"
 
 `ask` 默认优先重放与问题、证据、模型和提示词完全相同的保存响应，缺失时调用 API。`--llm-mode replay` 禁止 API 调用，缺少精确快照时明确报错；`--llm-mode live` 显式重新采集。没有证据时直接返回证据不足。
 
-`search` 默认 `optimized`，实际采用的方法和参数写入 JSON 的 `resolved_method`、`parameters`。可选 `weighted`、`graph_guarded`、`cross_encoder`、`graph_cross_encoder`，原有 `hybrid`、`graph` 等仍可直接比较。搜索在模型下载完成后不调用 LLM API。CLI 的 `ask` 默认仍为原 `graph`，便于复现保存的问答；如需使用新排序选证据，显式传 `--method optimized`，其问答质量尚未重新评估。
+`search` 默认 `optimized`，实际采用的方法和参数写入 JSON 的 `resolved_method`、`parameters`。可选 `weighted`、`graph_guarded`、`cross_encoder`、`graph_cross_encoder`，原有 `hybrid`、`graph` 等仍可直接比较。默认规则意图模式下，搜索在模型下载完成后不调用 LLM API；选择 LLM 意图增强会在缺少精确缓存时调用 API。CLI 的 `ask` 默认仍为原 `graph`，便于复现保存的问答；如需使用新排序选证据，显式传 `--method optimized`，其问答质量尚未重新评估。
+
+### LLM 意图识别
+
+复用现有 `.env` 中的 `LLM_API_KEY`、`LLM_BASE_URL`、`LLM_MODEL`，不需要额外配置。网页“意图理解”可选“规则匹配”或“LLM 增强”；“试一试”中新增 LLM 示例。命令行可以先检查解析，再实际检索或问答：
+
+```powershell
+& $taskPython app.py intent "麻烦找找 2020 年起 Danqi Chen 参与的问答研究，优先看最新的 5 篇" --mode llm
+& $taskPython app.py search "麻烦找找 2020 年起 Danqi Chen 参与的问答研究，优先看最新的 5 篇" --intent-mode llm --output runtime/intent_search.json
+& $taskPython app.py ask "能把 Query2doc 和基于本地训练词向量的查询扩展放在一起讨论一下异同吗？" --method optimized --intent-mode llm
+```
+
+`intent` 只输出解析，不执行检索或回答生成，默认使用 LSA 环境加载本地词表，无需神经模型权重。`--mode rules` 可查看规则对照。以下命令重放已保存的作者示例，不发出 API 请求：
+
+```powershell
+& $taskPython app.py intent "麻烦找找 2020 年起 Danqi Chen 参与的问答研究，优先看最新的 5 篇" --mode llm --llm-mode replay
+& $taskPython app.py search "麻烦找找 2020 年起 Danqi Chen 参与的问答研究，优先看最新的 5 篇" --intent-mode llm --intent-llm-mode replay
+```
+
+意图响应支持 `auto`（优先精确缓存）、`live`（重新请求）、`replay`（只重放）。`search` 用 `--intent-llm-mode` 指定；`ask` 未单独指定时继承其 `--llm-mode`，因此 `ask --intent-mode llm --llm-mode replay` 同时禁止意图解析和回答生成的新请求，任一精确缓存缺失都会报错。保存的网页问答示例固定采用原规则解析；选择 LLM 增强会关闭保存示例模式。
 
 ### 无模型下载的本地检索
 
@@ -188,7 +207,15 @@ flowchart LR
 
 ## 自然语言搜索意图理解
 
-沿用规则式中英文意图解析，并增加任务识别和领域别名，供同一个本地语料检索器使用。支持年份、综述标题启发式、作者/机构元数据条件、数量和排序，以及“检索 / 解释 / 比较”任务。以固定参考年 2026 复现相对年份。
+提供默认的**规则匹配**与可选的 **LLM 增强**两种模式，供同一个本地语料检索器使用。支持主题、年份、综述标题启发式、作者/机构元数据条件、数量和排序，以及“检索 / 解释 / 比较”任务。以固定参考年 2026 复现相对年份。
+
+LLM 增强先读取规则结果，再将口语化输入转换为结构化 JSON，补充规则遗漏的条件，并生成保留关键要求的英文检索主题。程序检查字段类型、年份和数量边界、实体名称是否出现在输入中，以及日期等条件的原文引句。规则已识别的条件继续保留；作者和机构条件补充合并。实体名称从主题检索词中移除，独立执行元数据过滤；只有实体要求、没有剩余主题时保留原检索文本。模型不负责选择论文、执行图遍历或直接生成排名。
+
+一次请求只解析一次，优化方法、混合检索对照和后续问答共用该结构化意图。JSON 的 `intent_resolution` 记录实际使用的解析器、模型、精确响应缓存、条件引句、规则保留项和原始模型检索词。网页展示任务、检索主题及筛选标签，可展开解析细节。API `/api/search`、`/api/ask` 接受 `intent_mode: "llm"`；`POST /api/intent` 可单独预览，使用同样的 `query`、`intent_mode` 和可选 `intent_llm_mode` 字段。
+
+API 不可用或模型输出校验失败时，在规则能够解析的前提下回退，并明确标注原因；`replay` 缺少有效缓存会报错。已知不支持的否定、排除或模型明确识别出的不可执行要求会提示错误。原文引句和结构校验不保证语义理解完全正确，实体名称仍不做身份消歧或名称翻译。
+
+三个真实 API 功能示例与精确响应已保存于 `data/research/llm_intent_examples.json` 及其引用缓存：口语化作者条件补出 `Danqi Chen`，机构表达补出 `Stanford University` 与起始年 2019，“讨论异同”识别为比较任务。这些是功能检查，不是独立意图准确率或搜索质量评估。原有开发、回归、确认及 CISI 实验保持原解析协议；LLM 模式尚未重新做检索质量评估。历史 CLI/HTTP 入口保存在 `data/research/optimization/entrypoints_before_llm_intent/`，入口升级及原始哈希记录在优化结果校验清单中。
 
 条件用于固定语料，无法代表 Acemap 全库；作者/机构匹配不提供身份消歧。中文主题映射和多语言编码不等于任意复杂语言理解。没有满足条件的论文时不会自动放宽条件。CISI 基准使用原始查询文本，不执行这些意图过滤。
 

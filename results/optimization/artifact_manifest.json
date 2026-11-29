@@ -1,4 +1,18 @@
 {
+  "application_source_updates": {
+    "scholargraph/cli.py": {
+      "current_sha256": "a740c345b4d92ddf586132fb0b258783c5fe7831af14526482e3d2dbb1ecdb59",
+      "original_sha256": "497b782aabb0525e89380180b9678c8a7bff18281bb74dd86a9ab4e1e9dc00f9",
+      "preserved_original": "data/research/optimization/entrypoints_before_llm_intent/cli.py",
+      "reason": "Optional LLM intent entry point; original rules and ranking algorithms remain unchanged. Historical source bytes are preserved."
+    },
+    "scholargraph/web.py": {
+      "current_sha256": "e49f01144cdac9a9a53bf62e080f390df8932a8c97c4287d7f10222d004a6830",
+      "original_sha256": "5f286876747e3a792bf702322b2e71f0e68085594dd5e81f34afabd5e2ca2647",
+      "preserved_original": "data/research/optimization/entrypoints_before_llm_intent/web.py",
+      "reason": "Optional LLM intent entry point; original rules and ranking algorithms remain unchanged. Historical source bytes are preserved."
+    }
+  },
   "files_sha256": {
     "data/research/optimization/confirmation_queries.json": "9be8f1876773007c6e6e7b1e5aea836e87300a9baffc7caf200ae7771c929d86",
     "data/research/optimization/cross_encoder_scores/cisi/03b5f681750415e791a98c2d263497118c772c424be40933aeb604e5c48f7bb7.json": "e0b73b0e1bc5467bc791c25ddf432ab802935ea654ee7832a41bb0d1ad8c28f2",
@@ -125,6 +139,8 @@
     "data/research/optimization/cross_encoder_scores/regression/f107ed22e32af164bb5be1b70f78016327ccb34b376922ab50d4ccbf1107b60e.json": "d4653cb3c58833d7d6455182d294d88a756c0aea388110027a6058c74aa6eb49",
     "data/research/optimization/cross_encoder_scores/regression/fb78e54df9333921bee11b296d76c9e72b6974a5bdc9a344ef1f3fd81a279b17.json": "a51bbc92f4a8d1d2c5fda2e393a6830b79b2e78dc4446306a729f11aa5ed743d",
     "data/research/optimization/cross_encoder_scores/regression/fc9599dd1455e3fc6ccffdf1da27dac7738e2d3a8486b94d944db9787c762fb3.json": "597ec43fdcb43870a825079a7c56a2939e18e0ef496d166392c0410fe54e4a24",
+    "data/research/optimization/entrypoints_before_llm_intent/cli.py": "497b782aabb0525e89380180b9678c8a7bff18281bb74dd86a9ab4e1e9dc00f9",
+    "data/research/optimization/entrypoints_before_llm_intent/web.py": "5f286876747e3a792bf702322b2e71f0e68085594dd5e81f34afabd5e2ca2647",
     "data/research/optimization/inference_runtime.json": "747aa17c5f87830a9f963018edc10a73360eefdcd004d1d80d3fd64569d1aa11",
     "data/research/optimization/protocol.json": "2c0ed1a8395408cfedc1ed204d0af804623d221efaa3d35914a7c3c96c8327c6",
     "data/research/optimization/relevance_labels.jsonl": "2e4419daa10b4b59a01aeb8d32a344fae1a99538c9c5267802dd65e98d61d438",
@@ -370,18 +386,19 @@
     "results/optimization/regression/summary.json": "27629553c299850c070075ab081096c7c985986aecdc00b9959a0f732da53103",
     "results/optimization/summary.json": "1f25a23778e6f89490bbc73aa4205347f8756d061b1e03dd76e15568d1f7e781",
     "scholargraph/__init__.py": "f4b22ab33fa1e7e826e3b3a46cb07cd73ce7b191651cc49e54b01acd25dd6a8d",
-    "scholargraph/cli.py": "497b782aabb0525e89380180b9678c8a7bff18281bb74dd86a9ab4e1e9dc00f9",
+    "scholargraph/cli.py": "a740c345b4d92ddf586132fb0b258783c5fe7831af14526482e3d2dbb1ecdb59",
     "scholargraph/common.py": "f3ac55c6ddc782a6f306a4ba1aab14bbebc29044425ac9cabce2f9e8c0e418d6",
     "scholargraph/corpus.py": "e7e7a3644b55f26e614a4ba03709ff51766612b483d21144de8093428258d59a",
     "scholargraph/embeddings.py": "03105cc1d5a135b86b33661a92e99abdcb45ba593274d0c79b07eaa490f6c612",
     "scholargraph/evaluation.py": "0909aa8fb6a9fc832d2d014dd630f9130d3351429c4aec63a98a657a06aefb03",
     "scholargraph/generation.py": "a76340b64d69bd788cd3122fef24b3a0741e6629de9eb882621dec5281d9aac4",
+    "scholargraph/intent_understanding.py": "6bc0d7f6bea1320bb02596345ee989eae0295509b874e5a194ef8c317b3b2528",
     "scholargraph/optimization.py": "de5f143ea8b3fdeda064046affb0e7bbbdd88b05ee98bba83b4c8c3b880693c0",
     "scholargraph/optimization_verification.py": "ad2328495d40a53e58f9d07f1f1669777425cd05cd90a0fbade3c8909ef8dbd9",
     "scholargraph/reranking.py": "19768f2155c0a751fe5fccadf8c3b75e7da8046b35c865a93adce806788a4651",
     "scholargraph/retrieval.py": "b1be219663e46e3354fc47e1177df12bc30e19ad0d68e6727fd1b60fd99e3f88",
     "scholargraph/verification.py": "918091d4bf5e5e2b954a59d78de24c9f72c23063a582bb7c7492fee35ca2d6e3",
-    "scholargraph/web.py": "5f286876747e3a792bf702322b2e71f0e68085594dd5e81f34afabd5e2ca2647",
+    "scholargraph/web.py": "e49f01144cdac9a9a53bf62e080f390df8932a8c97c4287d7f10222d004a6830",
     "scripts/analyze_optimization.py": "e33e8881c803b9a414f53fa381280f519f7ce218fd0e509ebb3630b1337829e0",
     "scripts/optimize_search.py": "8170fb209ec8a2d3268be76ec5230b9f8a5d3b224ca77746b515ee4ce1aef7e3",
     "search_profile.json": "168eacbba86cce766276a2d6a6fb77fef29ad835c76a151c7e98bb147b0af1de"

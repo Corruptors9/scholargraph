@@ -9,6 +9,7 @@ from urllib.parse import unquote, urlsplit
 
 from .common import config, load_env, read_json
 from .generation import ModelError, ask
+from .intent_understanding import bind_intent, understand
 
 
 def allowed_origin(origin, host, port):
@@ -90,16 +91,23 @@ def make_handler(retriever, port):
                     raise ValueError("Enter a question of 1..1000 characters")
                 path = urlsplit(self.path).path
                 with lock:
+                    intent_mode = body.get("intent_mode", "rules")
+                    intent_llm_mode = body.get("intent_llm_mode", "auto")
+                    if intent_mode not in ("rules", "llm") or intent_llm_mode not in ("auto", "live", "replay"):
+                        raise ValueError("Invalid intent mode or intent LLM mode")
                     if path == "/api/search":
                         default = "optimized" if retriever.backend == "sbert" and (root / "search_profile.json").exists() else "graph"
-                        result = retriever.search(body["query"], method=body.get("method", default), top_k=10)
+                        active = bind_intent(retriever, body["query"], mode=intent_mode, llm_mode=intent_llm_mode)
+                        result = active.search(body["query"], method=body.get("method", default), top_k=10)
                         result["evidence"] = retriever.evidence(result)
                         if body.get("compare"):
-                            baseline = retriever.search(body["query"], method="hybrid", top_k=10)
+                            baseline = active.search(body["query"], method="hybrid", top_k=10)
                             result["comparison"] = {k: v for k, v in baseline.items() if k != "all_candidates"}
                         result.pop("all_candidates", None)
                     elif path == "/api/ask":
                         if body.get("saved"):
+                            if intent_mode != "rules":
+                                raise ValueError("保存的问答示例采用规则解析；请切回规则模式，或关闭保存模式后使用 LLM 意图识别。")
                             case = next((c for c in read_json(root / "data/research/qa_queries.json") if c["question"] == body["query"].strip()), None)
                             method = body.get("method", "graph")
                             if not case or method not in ("graph", "hybrid"):
@@ -113,7 +121,11 @@ def make_handler(retriever, port):
                             result["generation"]["replayed"] = True
                             result["generation"]["recorded_demo"] = True
                         else:
-                            result = ask(retriever, body["query"], method=body.get("method", "graph"))
+                            active = bind_intent(retriever, body["query"], mode=intent_mode, llm_mode=intent_llm_mode)
+                            result = ask(active, body["query"], method=body.get("method", "graph"))
+                    elif path == "/api/intent":
+                        result = {"query": body["query"], "intent": understand(retriever, body["query"],
+                                  mode=intent_mode, llm_mode=intent_llm_mode)}
                     else:
                         return self.send({"error": "Not found"}, status=404)
                 return self.send(result)

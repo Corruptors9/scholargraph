@@ -3,3 +3,5 @@
 #external-summary{overflow-x:auto}
 
 .graph-path-control{display:flex;flex-direction:column;gap:6px;margin:4px 0 12px;font-size:10px;color:#718391}.graph-path-control select{width:100%;max-width:100%;font-size:11px;padding:8px 10px}.graph-path-summary{font-size:11px;line-height:1.9;color:#66818b;overflow-wrap:anywhere;margin:7px 0}#graph .graph-node-label{font-size:20px;fill:#315b66}#graph .graph-node-caption{font-size:13px;fill:#899da6}#graph .graph-edge-label{font-size:14px;fill:#72938b}.examples button:disabled{opacity:.5;cursor:default}@media(max-width:850px){.evidence-column{grid-template-columns:1fr}}
+
+.query-controls{flex-wrap:wrap}.intent-json{white-space:pre-wrap;overflow-wrap:anywhere;max-height:340px;overflow:auto;font-size:11px;line-height:1.7;padding:12px;background:#f4f7f8;border-radius:6px}

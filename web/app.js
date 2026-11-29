@@ -53,8 +53,10 @@ function switchTab(tab) {
   if (tab === "experiments") { $("experiments-view").classList.remove("hidden"); loadExperiments(); }
 }
 document.querySelectorAll(".nav-item").forEach(n => n.addEventListener("click", () => switchTab(n.dataset.tab)));
-document.querySelectorAll("[data-query]").forEach(n => n.addEventListener("click", () => { if (n.dataset.method) { switchTab("search"); $("method").value = n.dataset.method; } const saved = savedExamples.get(n.dataset.case); $("query").value = currentTab === "ask" && saved ? saved.question : n.dataset.query; $("saved-answer").checked = currentTab === "ask" && Boolean(saved && saved.available); if ($("saved-answer").checked && !["graph","hybrid"].includes($("method").value)) $("method").value = "graph"; $("query").focus(); }));
+document.querySelectorAll("[data-query]").forEach(n => n.addEventListener("click", () => { if (n.dataset.method) { switchTab("search"); $("method").value = n.dataset.method; } const saved = savedExamples.get(n.dataset.case); $("query").value = currentTab === "ask" && saved ? saved.question : n.dataset.query; $("saved-answer").checked = currentTab === "ask" && Boolean(saved && saved.available); if ($("saved-answer").checked && !["graph","hybrid"].includes($("method").value)) $("method").value = "graph"; $("intent-mode").value = n.dataset.intentMode || "rules"; if (n.dataset.intentMode === "llm") $("saved-answer").checked = false; $("query").focus(); }));
 $("query").addEventListener("input", () => { $("saved-answer").checked = false; });
+$("intent-mode").addEventListener("change", () => { if ($("intent-mode").value === "llm") $("saved-answer").checked = false; });
+$("saved-answer").addEventListener("change", () => { if ($("saved-answer").checked) $("intent-mode").value = "rules"; });
 function evidenceCard(source, quotes = []) {
   const card = element("article", "evidence-item"); card.id = "source-" + source.citation_id;
   const head = element("div", "evidence-head"); head.append(element("span", "source-badge", source.citation_id), element("span", "location", source.source_type === "fulltext" ? "全文 · 第 " + source.page + " 页" : source.page ? "摘要 · 第 " + source.page + " 页" : "摘要"));
@@ -100,13 +102,27 @@ function drawGraph(paper) {
   }
   picker.onchange=renderPath; renderPath();
 }
+function renderIntent(intent, descriptionId, chipsId) {
+  const description = $(descriptionId), chips = $(chipsId); description.replaceChildren(); chips.replaceChildren();
+  if (!intent) return;
+  const resolution = intent.intent_resolution || {}, generation = resolution.generation || {};
+  const source = resolution.used === "llm" ? "LLM 增强 · " + generation.model + (generation.replayed ? " · 保存的解析" : " · 本次识别") : resolution.fallback ? "LLM 暂不可用，已回退规则解析" : "规则匹配";
+  const task = {search:"检索", explain:"解释", compare:"比较"}[intent.task] || intent.task;
+  description.append(element("p","",source + " · 任务：" + task),element("p","","检索主题：" + intent.retrieval_query));
+  if (resolution.message) description.append(element("p","",resolution.message));
+  const details = element("details"); details.append(element("summary","","查看意图解析"));
+  details.append(element("pre","intent-json",JSON.stringify({topic:intent.topic,retrieval_query:intent.retrieval_query,task:intent.task,year_from:intent.year_from,year_to:intent.year_to,authors:intent.authors,institutions:intent.institutions,document_type:intent.document_type,sort_by:intent.sort_by,limit:intent.limit,intent_resolution:intent.intent_resolution},null,2))); description.append(details);
+  if (intent.year_from || intent.year_to) chips.append(element("span","chip", "年份 " + (intent.year_from || "不限") + " — " + (intent.year_to || "不限")));
+  intent.authors.forEach(a => chips.append(element("span","chip","作者 " + a))); intent.institutions.forEach(a => chips.append(element("span","chip","机构 " + a)));
+  if (intent.document_type) chips.append(element("span","chip","综述标题匹配"));
+  if (intent.limit) chips.append(element("span","chip","前 " + intent.limit + " 篇"));
+  if (intent.sort_by !== "relevance") chips.append(element("span","chip",intent.sort_by === "publication_date_desc" ? "按发表时间排序" : "按引用数排序"));
+}
 function renderSearch(result) {
   $("empty").classList.add("hidden"); $("answer-view").classList.add("hidden"); $("search-view").classList.remove("hidden");
   $("result-count").textContent = result.results.length;
   $("search-meta").textContent = names[result.resolved_method || result.method] + " · " + result.candidate_count + " 个候选 · " + result.latency_ms + " ms · " + (result.encoder === "sbert" ? "多语言语义索引" : "LSA 备用索引");
-  const chips = $("intent-chips"); chips.replaceChildren(); const intent = result.intent;
-  if (intent.year_from || intent.year_to) chips.append(element("span","chip", "年份 " + (intent.year_from || "不限") + " — " + (intent.year_to || "不限")));
-  intent.authors.forEach(a => chips.append(element("span","chip","作者 " + a))); intent.institutions.forEach(a => chips.append(element("span","chip","机构 " + a)));
+  renderIntent(result.intent,"intent-description","intent-chips");
   const papers = $("papers"); papers.replaceChildren();
   function select(paper, button) { document.querySelectorAll(".paper-card").forEach(n => n.classList.remove("selected")); button.classList.add("selected"); drawGraph(paper); $("evidence").replaceChildren(); const evidence = result.evidence.filter(s => s.paper_id === paper.paper_id); $("evidence-count").textContent = evidence.length + " 个片段"; evidence.forEach(s => $("evidence").append(evidenceCard(s))); if (!evidence.length) { $("evidence").append(element("p", "small-note", "该论文未进入当前问答证据预算，或只有元数据。")); if (paper.url) $("evidence").append(safeLink(paper.url,"打开论文来源 ↗")); if (paper.fulltext_pages) $("evidence").append(safeLink(location.origin + "/api/paper/" + paper.paper_id + "/pdf","查看保存的全文 ↗")); } }
   result.results.forEach((paper, i) => { const card = element("button","paper-card"); card.type = "button"; const top = element("div","paper-top"); top.append(element("span","rank",String(paper.rank).padStart(2,"0")), element("span","",String(paper.year || "年份未知"))); if (paper.fulltext_pages) top.append(element("span","tag","全文可用")); card.append(top,element("h3","",paper.title)); card.append(element("p","paper-authors",paper.authors.slice(0,4).map(a => a.name).join(" · ") + (paper.authors.length > 4 ? " et al." : ""))); card.append(element("p","paper-snippet",paper.abstract || "原始数据未提供摘要。")); const tags = element("div","paper-tags"); paper.concept_links.slice(0,3).forEach(l => tags.append(element("span","tag secondary-tag",l.label))); if (paper.graph_paths.length) tags.append(element("span","tag","图谱路径 " + paper.graph_paths.length)); card.append(tags); card.addEventListener("click", () => select(paper,card)); papers.append(card); if (i === 0) select(paper,card); });
@@ -116,6 +132,7 @@ function renderSearch(result) {
 function renderAnswer(result) {
   $("empty").classList.add("hidden"); $("search-view").classList.add("hidden"); $("answer-view").classList.remove("hidden");
   $("answer-meta").textContent = names[result.method] + " · " + (result.generation.model || "未调用模型") + " · " + (result.generation.recorded_demo ? "保存的示例 · " + result.encoder : result.generation.replayed ? "保存的模型响应" : "本次生成") + " · " + result.sources.length + " 个证据片段";
+  renderIntent(result.retrieval && result.retrieval.intent,"answer-intent-description","answer-intent-chips");
   $("answer").replaceChildren(); $("sources").replaceChildren(); $("limitations").replaceChildren();
   if (!result.answer.answerable) $("answer").append(element("p","claim","当前证据不足以给出有依据的回答。"));
   result.answer.claims.forEach(claim => { const p = element("p","claim",claim.text + " "); claim.citations.forEach(sid => { const b = element("button","citation","[" + sid + "]"); b.addEventListener("click",() => { document.querySelectorAll(".evidence-item").forEach(n => n.classList.remove("highlight")); const source = $("source-" + sid); if (source) { source.classList.add("highlight"); source.scrollIntoView({behavior:"smooth",block:"center"}); } }); p.append(b); }); $("answer").append(p); });
@@ -123,7 +140,7 @@ function renderAnswer(result) {
   $("citation-count").textContent = result.sources.length + " 个来源片段";
   if (result.answer.limitations.length) { $("limitations").append(element("strong","","证据范围与局限")); const list = element("ul"); result.answer.limitations.forEach(t => list.append(element("li","",t))); $("limitations").append(list); }
 }
-$("query-form").addEventListener("submit",async event => { event.preventDefault(); const query = $("query").value.trim(); if (!query) return; const mode = currentTab; $("submit").disabled = true; message(mode === "ask" ? "正在检索论文、选择证据并生成带引用的回答…" : "正在检索文献与概念关联路径…"); try { currentResult = await api(mode === "ask" ? "/api/ask" : "/api/search",{query,method:$("method").value,compare:$("compare").checked,saved:$("saved-answer").checked}); if (currentTab === mode) { message(""); (mode === "ask" ? renderAnswer : renderSearch)(currentResult); } } catch(error) { message(error.message,true); } finally { $("submit").disabled = false; } });
+$("query-form").addEventListener("submit",async event => { event.preventDefault(); const query = $("query").value.trim(); if (!query) return; const mode = currentTab; $("submit").disabled = true; message(($("intent-mode").value === "llm" ? "正在识别搜索意图；" : "") + (mode === "ask" ? "正在检索论文、选择证据并生成带引用的回答…" : "正在检索文献与概念关联路径…")); try { currentResult = await api(mode === "ask" ? "/api/ask" : "/api/search",{query,method:$("method").value,intent_mode:$("intent-mode").value,compare:$("compare").checked,saved:$("saved-answer").checked}); if (currentTab === mode) { message(""); (mode === "ask" ? renderAnswer : renderSearch)(currentResult); } } catch(error) { message(error.message,true); } finally { $("submit").disabled = false; } });
 document.querySelectorAll(".export-button").forEach(n => n.addEventListener("click",() => { if (!currentResult) return; const url = URL.createObjectURL(new Blob([JSON.stringify(currentResult,null,2)],{type:"application/json"})); const a = element("a"); a.href = url; a.download = "scholargraph-result.json"; a.click(); URL.revokeObjectURL(url); }));
 async function loadExperiments() { try { currentExperiment = await api("/api/experiments"); renderOptimization(); } catch(error) { message(error.message,true); } }
 function renderOptimization() {

@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "prompt_version": "search-intent-v1",
+  "scope": "Three authored functional examples with real API response records; not an independent intent accuracy or retrieval quality benchmark.",
+  "examples": [
+    {
+      "id": "author",
+      "query": "麻烦找找 2020 年起 Danqi Chen 参与的问答研究，优先看最新的 5 篇",
+      "response_cache_key": "6715e78ea1cf6918680dacae6aad32224fed0b2de51cb6b3ee44472c9888b791",
+      "expected": {"task": "search", "authors": ["Danqi Chen"], "year_from": 2020, "year_to": null, "limit": 5, "sort_by": "publication_date_desc"},
+      "required_retrieval_terms": ["question answering"],
+      "rule_gap": "The original rules miss the author in this paraphrase."
+    },
+    {
+      "id": "institution",
+      "query": "想看看出自 Stanford University 的稠密段落检索工作，时间从 2019 年算起",
+      "response_cache_key": "66f4de707ceab415e081edc34dcf62623f745f26aa18aa216373c1acb825d56f",
+      "expected": {"task": "search", "institutions": ["Stanford University"], "year_from": 2019, "year_to": null},
+      "required_retrieval_terms": ["dense passage retrieval"],
+      "rule_gap": "The original rules miss the institution and inclusive starting year."
+    },
+    {
+      "id": "compare",
+      "query": "能把 Query2doc 和基于本地训练词向量的查询扩展放在一起讨论一下异同吗？",
+      "response_cache_key": "35536aee81bb53ac52451b1cb85b5e8cf5c45cae211695096e8936adbdc7223c",
+      "expected": {"task": "compare", "authors": [], "institutions": [], "year_from": null, "year_to": null},
+      "required_retrieval_terms": ["Query2doc", "query expansion", "locally trained", "word embeddings"],
+      "rule_gap": "The original task matcher treats the request for similarities and differences as search."
+    }
+  ]
+}
