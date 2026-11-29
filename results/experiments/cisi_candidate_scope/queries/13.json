@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/0a7ffa88927f46f0df1d39228afc11e530e409c19f6444efd39c413d42bc18ec.json",
+  "additional_score_sha256": "73686cf4b28384d1d46e1ff76fe56f94fcad5d4a2a79a692c6d00f9c6870d734",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/13.json",
+  "input_sha256": "96593b48cbbb70bdcdf4cb10fa973d40fbd294e5754189c608d88eb2343d6080",
+  "query": "What criteria have been developed for the objective evaluation of information retrieval and dissemination systems?",
+  "query_id": "13",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.6043956043956044,
+        "known_relevant_in_pool": 55,
+        "known_relevant_total": 91,
+        "mrr10": 1.0,
+        "ndcg10": 0.5631102580041939,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.054945054945054944
+      },
+      "top10": [
+        "cisi:486",
+        "cisi:611",
+        "cisi:565",
+        "cisi:591",
+        "cisi:137",
+        "cisi:474",
+        "cisi:481",
+        "cisi:829",
+        "cisi:123",
+        "cisi:1120"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.8571428571428571,
+        "known_relevant_in_pool": 78,
+        "known_relevant_total": 91,
+        "mrr10": 1.0,
+        "ndcg10": 0.5631102580041939,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.054945054945054944
+      },
+      "top10": [
+        "cisi:486",
+        "cisi:611",
+        "cisi:565",
+        "cisi:591",
+        "cisi:137",
+        "cisi:474",
+        "cisi:481",
+        "cisi:829",
+        "cisi:123",
+        "cisi:1120"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.31868131868131866,
+        "known_relevant_in_pool": 29,
+        "known_relevant_total": 91,
+        "mrr10": 1.0,
+        "ndcg10": 0.6929852696575347,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.7,
+        "recall10": 0.07692307692307693
+      },
+      "top10": [
+        "cisi:486",
+        "cisi:611",
+        "cisi:565",
+        "cisi:591",
+        "cisi:137",
+        "cisi:474",
+        "cisi:481",
+        "cisi:59",
+        "cisi:827",
+        "cisi:458"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 91,
+        "known_relevant_total": 91,
+        "mrr10": 1.0,
+        "ndcg10": 0.5631102580041939,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.054945054945054944
+      },
+      "top10": [
+        "cisi:486",
+        "cisi:611",
+        "cisi:565",
+        "cisi:591",
+        "cisi:137",
+        "cisi:474",
+        "cisi:481",
+        "cisi:829",
+        "cisi:123",
+        "cisi:1120"
+      ]
+    }
+  }
+}

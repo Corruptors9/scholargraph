@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/9051acb4d39abbb1fada6fd5b72ac76c1df95dd4a999586be3b68f49406fc882.json",
+  "additional_score_sha256": "012a767ef7a3dc1f1cb108a562837d8dd369f24fed12b9ff3bd14acb1e6a7d50",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/10.json",
+  "input_sha256": "3463193c8aa373809c5e0727e7084ed5479af3c32190fd4a896fb8465eb6c592",
+  "query": "The use of abstract mathematics in information retrieval, e.g. group theory.",
+  "query_id": "10",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.5384615384615384,
+        "known_relevant_in_pool": 14,
+        "known_relevant_total": 26,
+        "mrr10": 0.5,
+        "ndcg10": 0.27848058942730364,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.11538461538461539
+      },
+      "top10": [
+        "cisi:1124",
+        "cisi:462",
+        "cisi:1130",
+        "cisi:650",
+        "cisi:1054",
+        "cisi:28",
+        "cisi:829",
+        "cisi:483",
+        "cisi:536",
+        "cisi:630"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7307692307692307,
+        "known_relevant_in_pool": 19,
+        "known_relevant_total": 26,
+        "mrr10": 0.5,
+        "ndcg10": 0.27848058942730364,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.11538461538461539
+      },
+      "top10": [
+        "cisi:1124",
+        "cisi:462",
+        "cisi:1130",
+        "cisi:650",
+        "cisi:1054",
+        "cisi:28",
+        "cisi:829",
+        "cisi:483",
+        "cisi:536",
+        "cisi:630"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.34615384615384615,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 26,
+        "mrr10": 1.0,
+        "ndcg10": 0.2984900352767555,
+        "oracle_ndcg10": 0.9363792118010482,
+        "oracle_precision10": 0.9,
+        "precision10": 0.2,
+        "recall10": 0.07692307692307693
+      },
+      "top10": [
+        "cisi:462",
+        "cisi:1130",
+        "cisi:650",
+        "cisi:1054",
+        "cisi:28",
+        "cisi:536",
+        "cisi:664",
+        "cisi:321",
+        "cisi:575",
+        "cisi:510"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 26,
+        "known_relevant_total": 26,
+        "mrr10": 0.5,
+        "ndcg10": 0.27848058942730364,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.11538461538461539
+      },
+      "top10": [
+        "cisi:1124",
+        "cisi:462",
+        "cisi:1130",
+        "cisi:650",
+        "cisi:1054",
+        "cisi:28",
+        "cisi:829",
+        "cisi:483",
+        "cisi:536",
+        "cisi:630"
+      ]
+    }
+  }
+}

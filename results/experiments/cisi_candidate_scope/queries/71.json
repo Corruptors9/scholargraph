@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/b93266d74446039db84a55ed9ff3e87454502d74eb234ef81c92ce25257916d3.json",
+  "additional_score_sha256": "24588e4045ba1d9a22a5d1d01c9997ea8673b7b116a7de7d71d54baaffe5b530",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/71.json",
+  "input_sha256": "70d1c7f48b1fca1db505ac92b2631a76013bc09eede8d624e64a22fd3bc13641",
+  "query": "A new method is described to extract significant phrases in the title and the abstreact of scientific or technical documents.  The method is based upon a text structure analysis and uses a relatively small dictionary. The dictionary has been constructed based on the knowledge about concepts in the field of science or technology and some lexical knowledge.  For significant phrases and their component items may be used in different meanings among the fields.  A text analysius approach has been applied to select significant phrases as substantial and semantic information carriers of the contents of the abstract.      The results of the experiment for five sets of documents have shown that the significant phrases are effectively extracted in all cases, and the number of them for every document and the processing time is fairly satisfactory.  The information representation of the document, partly using the method, is discussed with relation to the construction of the document information retrieval system.",
+  "query_id": "71",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.6666666666666666,
+        "known_relevant_in_pool": 18,
+        "known_relevant_total": 27,
+        "mrr10": 1.0,
+        "ndcg10": 0.435109895593042,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.14814814814814814
+      },
+      "top10": [
+        "cisi:666",
+        "cisi:1405",
+        "cisi:1162",
+        "cisi:1130",
+        "cisi:1131",
+        "cisi:73",
+        "cisi:1164",
+        "cisi:827",
+        "cisi:1388",
+        "cisi:69"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.8518518518518519,
+        "known_relevant_in_pool": 23,
+        "known_relevant_total": 27,
+        "mrr10": 1.0,
+        "ndcg10": 0.29345568839744024,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.07407407407407407
+      },
+      "top10": [
+        "cisi:666",
+        "cisi:1405",
+        "cisi:1281",
+        "cisi:1307",
+        "cisi:1162",
+        "cisi:1130",
+        "cisi:1131",
+        "cisi:1109",
+        "cisi:73",
+        "cisi:650"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.48148148148148145,
+        "known_relevant_in_pool": 13,
+        "known_relevant_total": 27,
+        "mrr10": 1.0,
+        "ndcg10": 0.5263304097820353,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.18518518518518517
+      },
+      "top10": [
+        "cisi:666",
+        "cisi:1405",
+        "cisi:1130",
+        "cisi:1131",
+        "cisi:1164",
+        "cisi:69",
+        "cisi:746",
+        "cisi:499",
+        "cisi:68",
+        "cisi:1124"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 27,
+        "known_relevant_total": 27,
+        "mrr10": 1.0,
+        "ndcg10": 0.28952298823485745,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.07407407407407407
+      },
+      "top10": [
+        "cisi:666",
+        "cisi:1405",
+        "cisi:1281",
+        "cisi:1307",
+        "cisi:718",
+        "cisi:1162",
+        "cisi:1130",
+        "cisi:1131",
+        "cisi:1109",
+        "cisi:73"
+      ]
+    }
+  }
+}

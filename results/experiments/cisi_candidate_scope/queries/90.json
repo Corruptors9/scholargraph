@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/a09aa50db8dabff4362c2b2af9cf275bc75bdff1bcbe6013e94d7761782a65cf.json",
+  "additional_score_sha256": "34a7b460e8b7ed2b66688522ecc27e46079edbe953c8d58ec36453f71cc68c0f",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/90.json",
+  "input_sha256": "fd22746f08a0b7c00e8494bec299f34d7fe6605157dc6a91fd9fadcc009449c1",
+  "query": "Many information scientists are concerned with the operation of document retrieval systems serving scientists in various fields.  The scientists served by these systems are often members of what have been called invisible colleges, groups of scientists in frequent communication with one another and involved with highly specialized subject matters.  Often such groups are considered to share an intellectual perspective regarding this subject matter, which is sometimes referred to as a paradigm.      The purpose of this paper is to show how it is possible to identify paradigms, using the techniques of citation analysis.  I will operationalize the notion of paradigm as a 'consensual structure of concepts in a field.' Suppose we have obtained a set of papers pertaining to some topic.  Already knowing something about the field, we read each text and mark passages in which certain specific concepts are used or discussed.  For example, we might find that a concept designated 'A' appears in some sub-set of the papers.  Suppose further that we identify those papers in which concepts 'A' and 'B' are used together in the same papers in a certain specified manner. Clearly not all concepts will combine in a natural way, and not all authors combining concepts 'A' and 'B' will do so in the same way, though some predominant mode may emerge.  For a set of n concepts their structure is given by the totality of admissible combinations of concepts taken from two to n at a time.  The frequency with which a given combination occurs in the sample of papers on the topic is a measure of the degree of consensus regarding the particular concept combination within the corpus.  For concepts taken two at a time, the structure can be displayed as a graph with concepts as nodes and the relations between them represented as lines (arcs) connecting the nodes.  This definition of concept structure is similar to the semantic network of artificial intelligence except that in our approach a measure of consensus weights each arc of the graph.",
+  "query_id": "90",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.35714285714285715,
+        "known_relevant_in_pool": 25,
+        "known_relevant_total": 70,
+        "mrr10": 0.3333333333333333,
+        "ndcg10": 0.18844415212771543,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.02857142857142857
+      },
+      "top10": [
+        "cisi:68",
+        "cisi:309",
+        "cisi:439",
+        "cisi:592",
+        "cisi:636",
+        "cisi:105",
+        "cisi:313",
+        "cisi:472",
+        "cisi:595",
+        "cisi:575"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.5714285714285714,
+        "known_relevant_in_pool": 40,
+        "known_relevant_total": 70,
+        "mrr10": 0.25,
+        "ndcg10": 0.24261785528500338,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.04285714285714286
+      },
+      "top10": [
+        "cisi:523",
+        "cisi:68",
+        "cisi:309",
+        "cisi:439",
+        "cisi:592",
+        "cisi:560",
+        "cisi:636",
+        "cisi:105",
+        "cisi:313",
+        "cisi:114"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.22857142857142856,
+        "known_relevant_in_pool": 16,
+        "known_relevant_total": 70,
+        "mrr10": 0.5,
+        "ndcg10": 0.2973694836145356,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.04285714285714286
+      },
+      "top10": [
+        "cisi:68",
+        "cisi:439",
+        "cisi:592",
+        "cisi:636",
+        "cisi:105",
+        "cisi:575",
+        "cisi:1346",
+        "cisi:131",
+        "cisi:1124",
+        "cisi:640"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 70,
+        "known_relevant_total": 70,
+        "mrr10": 0.25,
+        "ndcg10": 0.24261785528500338,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.04285714285714286
+      },
+      "top10": [
+        "cisi:523",
+        "cisi:68",
+        "cisi:309",
+        "cisi:439",
+        "cisi:592",
+        "cisi:560",
+        "cisi:636",
+        "cisi:105",
+        "cisi:718",
+        "cisi:1405"
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/2545e8135731266da06ac397d1e30de1c10175d6e2dd97af272383630e499d41.json",
+  "additional_score_sha256": "dfbec3e7d90cc4dbb1dc71b63a6eb4a4ef5815fa6199bb1f1f15334c86b4aab8",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/67.json",
+  "input_sha256": "8d6f5383b11522dc626dd4406d2abb1b2b202271e1d49097212e25f7fa6591f3",
+  "query": "An experimental computer program has been developed to classify documents according to the 80 sections and five major section groupings of Chemical Abstracts (CA).  The program uses pattern recognition techniques supplemented by heuristics.  During the \"training\" phase, words from pre-classified documents are selected, and the probability of occurrence of each word in each section of CA is computed and stored in a reference dictionary.  The \"classification\" phase matches each word of a document title against the dictionary and assigns a section number to the document using weights derived from the probabilities in the dictionary.  Heuristic techniques are used to normalize word variants such as plurals, past tenses, and gerunds in both the training phase and the classification phase.  The dictionary lookup technique is supplemented by the analysis of chemical nomenclature terms into their component word roots to influence the section to which the documents are assigned.  Program performance and human consistency have been evaluated by comparing the program results against the published sections of CA and by conducting an experiment with people experienced in the assignment of documents to CA sections.  The program assigned approximately 78% of the documents to the correct major section groupings of CA and 67% of the correct sections or cross-references at a rate of 100 documents per second.",
+  "query_id": "67",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.65625,
+        "known_relevant_in_pool": 21,
+        "known_relevant_total": 32,
+        "mrr10": 0.5,
+        "ndcg10": 0.3436966913921454,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.09375
+      },
+      "top10": [
+        "cisi:564",
+        "cisi:663",
+        "cisi:45",
+        "cisi:662",
+        "cisi:1202",
+        "cisi:709",
+        "cisi:522",
+        "cisi:51",
+        "cisi:609",
+        "cisi:485"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.84375,
+        "known_relevant_in_pool": 27,
+        "known_relevant_total": 32,
+        "mrr10": 0.5,
+        "ndcg10": 0.3436966913921454,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.09375
+      },
+      "top10": [
+        "cisi:564",
+        "cisi:663",
+        "cisi:45",
+        "cisi:662",
+        "cisi:1307",
+        "cisi:1202",
+        "cisi:966",
+        "cisi:732",
+        "cisi:709",
+        "cisi:315"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.375,
+        "known_relevant_in_pool": 12,
+        "known_relevant_total": 32,
+        "mrr10": 0.5,
+        "ndcg10": 0.4883491838252098,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.15625
+      },
+      "top10": [
+        "cisi:564",
+        "cisi:663",
+        "cisi:45",
+        "cisi:662",
+        "cisi:522",
+        "cisi:576",
+        "cisi:503",
+        "cisi:1419",
+        "cisi:701",
+        "cisi:692"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 32,
+        "known_relevant_total": 32,
+        "mrr10": 0.3333333333333333,
+        "ndcg10": 0.2735872697693364,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.09375
+      },
+      "top10": [
+        "cisi:718",
+        "cisi:564",
+        "cisi:663",
+        "cisi:1288",
+        "cisi:45",
+        "cisi:662",
+        "cisi:853",
+        "cisi:1307",
+        "cisi:1202",
+        "cisi:966"
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/0ac608242ad4a35a849c1e9d3b990ee110f09b79ea39f7b1f713de20af3446e6.json",
+  "additional_score_sha256": "ecf9112f0ed9040e44453558447430186f28aca00535f262c4eed6c3b37d6877",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/31.json",
+  "input_sha256": "2e4bb27a7b70f32865a81455345ceb80bc5fd7a259e8ba91e9c8fe7320385a5a",
+  "query": "Information systems in the physical sciences.",
+  "query_id": "31",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.3442622950819672,
+        "known_relevant_in_pool": 21,
+        "known_relevant_total": 61,
+        "mrr10": 1.0,
+        "ndcg10": 0.552265477387053,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.08196721311475409
+      },
+      "top10": [
+        "cisi:535",
+        "cisi:1297",
+        "cisi:1370",
+        "cisi:85",
+        "cisi:1299",
+        "cisi:439",
+        "cisi:482",
+        "cisi:545",
+        "cisi:1309",
+        "cisi:889"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.6557377049180327,
+        "known_relevant_in_pool": 40,
+        "known_relevant_total": 61,
+        "mrr10": 1.0,
+        "ndcg10": 0.5727555047321237,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.08196721311475409
+      },
+      "top10": [
+        "cisi:535",
+        "cisi:1297",
+        "cisi:1370",
+        "cisi:1208",
+        "cisi:85",
+        "cisi:1299",
+        "cisi:439",
+        "cisi:482",
+        "cisi:545",
+        "cisi:1309"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.18032786885245902,
+        "known_relevant_in_pool": 11,
+        "known_relevant_total": 61,
+        "mrr10": 1.0,
+        "ndcg10": 0.4815349905431303,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.06557377049180328
+      },
+      "top10": [
+        "cisi:535",
+        "cisi:1297",
+        "cisi:1370",
+        "cisi:85",
+        "cisi:1299",
+        "cisi:439",
+        "cisi:545",
+        "cisi:1309",
+        "cisi:889",
+        "cisi:607"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 61,
+        "known_relevant_total": 61,
+        "mrr10": 1.0,
+        "ndcg10": 0.5727555047321237,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.08196721311475409
+      },
+      "top10": [
+        "cisi:535",
+        "cisi:1297",
+        "cisi:1370",
+        "cisi:1208",
+        "cisi:85",
+        "cisi:1299",
+        "cisi:439",
+        "cisi:482",
+        "cisi:545",
+        "cisi:1309"
+      ]
+    }
+  }
+}

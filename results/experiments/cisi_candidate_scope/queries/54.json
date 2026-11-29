@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/fdd264fe2c32522f5751c322f066603eab1f0c97152f5dc8e511b017e9a96b80.json",
+  "additional_score_sha256": "495235176e92bd18bf26dcfb6560b98142150aa298f1d01048fa4d6dbf141c62",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/54.json",
+  "input_sha256": "1b5f7252a670343672945360b0ceefe0ae0f5acbf28237cdda6657012aa101f5",
+  "query": "What is the effect on librarians of automation?  Note the new types of technology to be used in the library which will have an effect on the status, position, and function of the librarians.  What changes are being contemplated or have been initiated to introduce automation into the education of librarians?",
+  "query_id": "54",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.6666666666666666,
+        "known_relevant_in_pool": 34,
+        "known_relevant_total": 51,
+        "mrr10": 0.25,
+        "ndcg10": 0.38898084950169814,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.09803921568627451
+      },
+      "top10": [
+        "cisi:17",
+        "cisi:141",
+        "cisi:178",
+        "cisi:1457",
+        "cisi:177",
+        "cisi:917",
+        "cisi:22",
+        "cisi:923",
+        "cisi:323",
+        "cisi:916"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.9411764705882353,
+        "known_relevant_in_pool": 48,
+        "known_relevant_total": 51,
+        "mrr10": 0.25,
+        "ndcg10": 0.38898084950169814,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.09803921568627451
+      },
+      "top10": [
+        "cisi:17",
+        "cisi:141",
+        "cisi:178",
+        "cisi:1457",
+        "cisi:177",
+        "cisi:917",
+        "cisi:22",
+        "cisi:923",
+        "cisi:323",
+        "cisi:916"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.4117647058823529,
+        "known_relevant_in_pool": 21,
+        "known_relevant_total": 51,
+        "mrr10": 0.25,
+        "ndcg10": 0.38898084950169814,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.09803921568627451
+      },
+      "top10": [
+        "cisi:17",
+        "cisi:141",
+        "cisi:178",
+        "cisi:1457",
+        "cisi:177",
+        "cisi:917",
+        "cisi:22",
+        "cisi:923",
+        "cisi:323",
+        "cisi:916"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 51,
+        "known_relevant_total": 51,
+        "mrr10": 0.25,
+        "ndcg10": 0.38898084950169814,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.09803921568627451
+      },
+      "top10": [
+        "cisi:17",
+        "cisi:141",
+        "cisi:178",
+        "cisi:1457",
+        "cisi:177",
+        "cisi:917",
+        "cisi:22",
+        "cisi:923",
+        "cisi:323",
+        "cisi:916"
+      ]
+    }
+  }
+}

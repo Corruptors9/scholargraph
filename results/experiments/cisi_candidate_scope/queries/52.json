@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/556d37942709ed29bd54e2cd5aefabaa73ca7108cd2393275a5ba58f106187fa.json",
+  "additional_score_sha256": "2677a592865eec8504c2b348051c16a66188278fbb50c53cb7a741ba63835afa",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/52.json",
+  "input_sha256": "e5d3b2e4e35917abdde3ce7d2a0af62a3c3b489aa6c14197665b989acaa4be2f",
+  "query": "What are the characteristics of MEDLARS (Medical Literature Analysis and Retrieval System) project which has been undertaken by the National Library of Medicine?  How does it index current medical journals and of what relation is this indexing system to Index Medicus? What are the major components of the MEDLARS project and its major operating details?",
+  "query_id": "52",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.9333333333333333,
+        "known_relevant_in_pool": 14,
+        "known_relevant_total": 15,
+        "mrr10": 1.0,
+        "ndcg10": 0.7624164915943118,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.7,
+        "recall10": 0.4666666666666667
+      },
+      "top10": [
+        "cisi:986",
+        "cisi:452",
+        "cisi:382",
+        "cisi:1055",
+        "cisi:883",
+        "cisi:586",
+        "cisi:210",
+        "cisi:624",
+        "cisi:65",
+        "cisi:194"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 15,
+        "known_relevant_total": 15,
+        "mrr10": 1.0,
+        "ndcg10": 0.7624164915943118,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.7,
+        "recall10": 0.4666666666666667
+      },
+      "top10": [
+        "cisi:986",
+        "cisi:452",
+        "cisi:382",
+        "cisi:1055",
+        "cisi:883",
+        "cisi:586",
+        "cisi:210",
+        "cisi:624",
+        "cisi:65",
+        "cisi:194"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.8,
+        "known_relevant_in_pool": 12,
+        "known_relevant_total": 15,
+        "mrr10": 1.0,
+        "ndcg10": 0.7624164915943118,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.7,
+        "recall10": 0.4666666666666667
+      },
+      "top10": [
+        "cisi:986",
+        "cisi:452",
+        "cisi:382",
+        "cisi:1055",
+        "cisi:883",
+        "cisi:586",
+        "cisi:210",
+        "cisi:624",
+        "cisi:65",
+        "cisi:194"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 15,
+        "known_relevant_total": 15,
+        "mrr10": 1.0,
+        "ndcg10": 0.7624164915943118,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.7,
+        "recall10": 0.4666666666666667
+      },
+      "top10": [
+        "cisi:986",
+        "cisi:452",
+        "cisi:382",
+        "cisi:1055",
+        "cisi:883",
+        "cisi:586",
+        "cisi:210",
+        "cisi:624",
+        "cisi:65",
+        "cisi:194"
+      ]
+    }
+  }
+}

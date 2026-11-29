@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/91d6bb6eff8573752c62798f47ec22dff6e5e3adc4e4c60225d9de761ce8d91e.json",
+  "additional_score_sha256": "46f8ab00667f8f077abef58a5ddc58a23635e161d5d83407dc429190ed3baaea",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/33.json",
+  "input_sha256": "b548362fed339fd3fb37132f658758aca44b6efc93403800e03fd6b7d4ad4076",
+  "query": "Retrieval systems which provide for the automated transmission of information to the user from a distance.",
+  "query_id": "33",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.45,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 20,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 0.9363792118010482,
+        "oracle_precision10": 0.9,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:180",
+        "cisi:534",
+        "cisi:175",
+        "cisi:451",
+        "cisi:1078",
+        "cisi:595",
+        "cisi:1327",
+        "cisi:309",
+        "cisi:179",
+        "cisi:986"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.8,
+        "known_relevant_in_pool": 16,
+        "known_relevant_total": 20,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:180",
+        "cisi:534",
+        "cisi:175",
+        "cisi:451",
+        "cisi:1078",
+        "cisi:595",
+        "cisi:1327",
+        "cisi:309",
+        "cisi:179",
+        "cisi:986"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.25,
+        "known_relevant_in_pool": 5,
+        "known_relevant_total": 20,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 0.6489315753318465,
+        "oracle_precision10": 0.5,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:180",
+        "cisi:534",
+        "cisi:175",
+        "cisi:451",
+        "cisi:1078",
+        "cisi:1327",
+        "cisi:309",
+        "cisi:179",
+        "cisi:483",
+        "cisi:1136"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 20,
+        "known_relevant_total": 20,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:180",
+        "cisi:534",
+        "cisi:175",
+        "cisi:451",
+        "cisi:1078",
+        "cisi:595",
+        "cisi:1327",
+        "cisi:309",
+        "cisi:197",
+        "cisi:179"
+      ]
+    }
+  }
+}

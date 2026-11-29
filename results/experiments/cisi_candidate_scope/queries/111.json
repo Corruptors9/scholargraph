@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/4333758f7534f270573c744e60516f37739aa2c88df6521527a49cba05fc547b.json",
+  "additional_score_sha256": "f367987ac709d63affaec296a9d41553ad0a583756d8b4ece02c84196a575baa",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/111.json",
+  "input_sha256": "ca1c2d2f2533d532d10776a85af2dc71a306004e65de36da2e7781bbc7158d44",
+  "query": "An automated document clustering procedure is described which does not require the use of an inter-document similarity matrix and which is independent of the order in which the documents are processed.  The procedure makes use of an initial set of clusters which is derived from certain of the terms in the indexing vocabulary used to characterise the documents in the file.  The retrieval effectiveness obtained using the clustered file is compared with that obtained from serial searching and from use of the single-linkage clustering method.",
+  "query_id": "111",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 6,
+        "mrr10": 1.0,
+        "ndcg10": 0.6159929108925156,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.6,
+        "precision10": 0.4,
+        "recall10": 0.6666666666666666
+      },
+      "top10": [
+        "cisi:448",
+        "cisi:309",
+        "cisi:663",
+        "cisi:72",
+        "cisi:509",
+        "cisi:565",
+        "cisi:485",
+        "cisi:422",
+        "cisi:68",
+        "cisi:662"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 6,
+        "mrr10": 1.0,
+        "ndcg10": 0.6159929108925156,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.6,
+        "precision10": 0.4,
+        "recall10": 0.6666666666666666
+      },
+      "top10": [
+        "cisi:448",
+        "cisi:309",
+        "cisi:663",
+        "cisi:72",
+        "cisi:509",
+        "cisi:565",
+        "cisi:485",
+        "cisi:422",
+        "cisi:68",
+        "cisi:662"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 6,
+        "mrr10": 1.0,
+        "ndcg10": 0.6415828050999663,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.6,
+        "precision10": 0.4,
+        "recall10": 0.6666666666666666
+      },
+      "top10": [
+        "cisi:448",
+        "cisi:309",
+        "cisi:72",
+        "cisi:509",
+        "cisi:565",
+        "cisi:485",
+        "cisi:422",
+        "cisi:68",
+        "cisi:662",
+        "cisi:564"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 6,
+        "mrr10": 1.0,
+        "ndcg10": 0.6159929108925156,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.6,
+        "precision10": 0.4,
+        "recall10": 0.6666666666666666
+      },
+      "top10": [
+        "cisi:448",
+        "cisi:309",
+        "cisi:663",
+        "cisi:72",
+        "cisi:509",
+        "cisi:565",
+        "cisi:485",
+        "cisi:422",
+        "cisi:68",
+        "cisi:662"
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/07bc4669850187a0ae289ad1e34497b18ecd9885654b5a359174f6bf49f634cb.json",
+  "additional_score_sha256": "4b8d10f3f997fa0fa6c78785b3f791ff28899fb8532d748a2d5b6ef59af73c7e",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/102.json",
+  "input_sha256": "dc920276cb69f598f8c831e23c77e618d5f56fae2ae6296ba0fd49da4e7d1486",
+  "query": "The frequency characteristics of terms in the documents of a collection have been used as indicators of term importance for content analysis and indexing purposes.  In particular, very rare or very frequent terms are normally believed to be less effective than medium-frequency terms.  Recently automatic indexing theories have been devised that use not only the term frequency characteristics but also the relevance properties of the terms. The major term-weighting theories are first briefly reviewed.  The term precision and term utility weights that are based on the occurrence characteristics of the terms in the relevant, as opposed to the nonrelevant, documents of a collection are then introduced.  Methods are suggested for estimating the relevance properties of the terms based on their overall occurrence characteristics in the collection.  Finally, experimental evaluation results are shown comparing the weighting systems using the term relevance properties with the more conventional frequency-based methodologies.",
+  "query_id": "102",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.7083333333333334,
+        "known_relevant_in_pool": 17,
+        "known_relevant_total": 24,
+        "mrr10": 1.0,
+        "ndcg10": 0.6332196796270029,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.20833333333333334
+      },
+      "top10": [
+        "cisi:51",
+        "cisi:643",
+        "cisi:824",
+        "cisi:894",
+        "cisi:662",
+        "cisi:565",
+        "cisi:805",
+        "cisi:531",
+        "cisi:35",
+        "cisi:956"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.875,
+        "known_relevant_in_pool": 21,
+        "known_relevant_total": 24,
+        "mrr10": 1.0,
+        "ndcg10": 0.5637884576902256,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.16666666666666666
+      },
+      "top10": [
+        "cisi:51",
+        "cisi:643",
+        "cisi:824",
+        "cisi:894",
+        "cisi:662",
+        "cisi:1281",
+        "cisi:1138",
+        "cisi:565",
+        "cisi:362",
+        "cisi:805"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.5,
+        "known_relevant_in_pool": 12,
+        "known_relevant_total": 24,
+        "mrr10": 1.0,
+        "ndcg10": 0.6332196796270029,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.20833333333333334
+      },
+      "top10": [
+        "cisi:51",
+        "cisi:643",
+        "cisi:824",
+        "cisi:894",
+        "cisi:662",
+        "cisi:565",
+        "cisi:805",
+        "cisi:531",
+        "cisi:35",
+        "cisi:956"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 24,
+        "known_relevant_total": 24,
+        "mrr10": 1.0,
+        "ndcg10": 0.5637884576902256,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.16666666666666666
+      },
+      "top10": [
+        "cisi:51",
+        "cisi:643",
+        "cisi:824",
+        "cisi:894",
+        "cisi:662",
+        "cisi:718",
+        "cisi:1281",
+        "cisi:1138",
+        "cisi:565",
+        "cisi:284"
+      ]
+    }
+  }
+}

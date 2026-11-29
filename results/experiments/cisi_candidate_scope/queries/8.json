@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/ee233fd312fa5d64333940486191af4540175ab4004287601e1b08a35a05bbc2.json",
+  "additional_score_sha256": "e2b4e111aedbb3542a8d2d867aa03ec91fe087c49c8b76ed82b0b07adbabebec",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/8.json",
+  "input_sha256": "290faee68aa98be460abf87fca2f2dfe032b54dbb3d7de4c1a49dce844f1360b",
+  "query": "Describe information retrieval and indexing in other languages. What bearing does it have on the science in general?",
+  "query_id": "8",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.4444444444444444,
+        "known_relevant_in_pool": 8,
+        "known_relevant_total": 18,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 0.8701249883466592,
+        "oracle_precision10": 0.8,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:434",
+        "cisi:796",
+        "cisi:641",
+        "cisi:817",
+        "cisi:1139",
+        "cisi:1124",
+        "cisi:595",
+        "cisi:590",
+        "cisi:966",
+        "cisi:1027"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.6666666666666666,
+        "known_relevant_in_pool": 12,
+        "known_relevant_total": 18,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:434",
+        "cisi:796",
+        "cisi:641",
+        "cisi:817",
+        "cisi:1139",
+        "cisi:1124",
+        "cisi:595",
+        "cisi:590",
+        "cisi:151",
+        "cisi:966"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.1111111111111111,
+        "known_relevant_in_pool": 2,
+        "known_relevant_total": 18,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 0.3589542101716347,
+        "oracle_precision10": 0.2,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:434",
+        "cisi:796",
+        "cisi:641",
+        "cisi:817",
+        "cisi:1139",
+        "cisi:1124",
+        "cisi:595",
+        "cisi:590",
+        "cisi:966",
+        "cisi:1323"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 18,
+        "known_relevant_total": 18,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:434",
+        "cisi:796",
+        "cisi:641",
+        "cisi:817",
+        "cisi:1139",
+        "cisi:1124",
+        "cisi:595",
+        "cisi:590",
+        "cisi:151",
+        "cisi:966"
+      ]
+    }
+  }
+}

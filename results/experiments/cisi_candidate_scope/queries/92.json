@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/bac0a90a5c8cb38192985f031ee2b70ad0c661b2fb0da114fdea3385e9d10613.json",
+  "additional_score_sha256": "e93661d6d258522541d413a94f8ff3ac34e401672b9287b2c5f110dc796aaeb0",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/92.json",
+  "input_sha256": "d7d5a35d0304e338835981dcdb5f4fd5f5a82f4caaf241e91fbb1fd4c5531ffb",
+  "query": "The number of databases, records contained in databases and the online use of databases has increased dramatically over the past several years, bringing the 1979 totals for bibliographic, bioliographic-related, and natural language databases to 528.  These 528 databases contain 148 million records.  Some 4 million online searches were conducted via the major U.S. and Canadian systems in 1979.",
+  "query_id": "92",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.3684210526315789,
+        "known_relevant_in_pool": 14,
+        "known_relevant_total": 38,
+        "mrr10": 0.14285714285714285,
+        "ndcg10": 0.13698471029831175,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.05263157894736842
+      },
+      "top10": [
+        "cisi:1303",
+        "cisi:59",
+        "cisi:1280",
+        "cisi:734",
+        "cisi:871",
+        "cisi:459",
+        "cisi:1396",
+        "cisi:1004",
+        "cisi:743",
+        "cisi:129"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.631578947368421,
+        "known_relevant_in_pool": 24,
+        "known_relevant_total": 38,
+        "mrr10": 0.16666666666666666,
+        "ndcg10": 0.14201905717762703,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.05263157894736842
+      },
+      "top10": [
+        "cisi:1303",
+        "cisi:59",
+        "cisi:764",
+        "cisi:1280",
+        "cisi:734",
+        "cisi:604",
+        "cisi:871",
+        "cisi:830",
+        "cisi:459",
+        "cisi:1396"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.23684210526315788,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 38,
+        "mrr10": 0.16666666666666666,
+        "ndcg10": 0.14465249243306438,
+        "oracle_ndcg10": 0.9363792118010482,
+        "oracle_precision10": 0.9,
+        "precision10": 0.2,
+        "recall10": 0.05263157894736842
+      },
+      "top10": [
+        "cisi:1303",
+        "cisi:59",
+        "cisi:1280",
+        "cisi:871",
+        "cisi:459",
+        "cisi:1396",
+        "cisi:1004",
+        "cisi:743",
+        "cisi:129",
+        "cisi:732"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 38,
+        "known_relevant_total": 38,
+        "mrr10": 0.16666666666666666,
+        "ndcg10": 0.07839826897867534,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.1,
+        "recall10": 0.02631578947368421
+      },
+      "top10": [
+        "cisi:1303",
+        "cisi:59",
+        "cisi:764",
+        "cisi:1280",
+        "cisi:734",
+        "cisi:604",
+        "cisi:791",
+        "cisi:871",
+        "cisi:830",
+        "cisi:459"
+      ]
+    }
+  }
+}

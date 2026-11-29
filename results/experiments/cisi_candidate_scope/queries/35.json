@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/22d2218035fb9a812ffb4bef8f3de8196e64f4228f0aa06345c0452246eaf9f3.json",
+  "additional_score_sha256": "fca85d8ce0ef145276dd59fe14443e8a0642702d7cbdcfe085d16522d58f5ba1",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/35.json",
+  "input_sha256": "46edc6800f0d4e921fbc20499fce5580ab03701731c14d520fd8e0af17e1f7e4",
+  "query": "Government supported agencies and projects dealing with information dissemination.",
+  "query_id": "35",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.6744186046511628,
+        "known_relevant_in_pool": 29,
+        "known_relevant_total": 43,
+        "mrr10": 0.5,
+        "ndcg10": 0.2051166673279436,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.046511627906976744
+      },
+      "top10": [
+        "cisi:375",
+        "cisi:18",
+        "cisi:1362",
+        "cisi:717",
+        "cisi:629",
+        "cisi:611",
+        "cisi:1415",
+        "cisi:866",
+        "cisi:126",
+        "cisi:1368"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7906976744186046,
+        "known_relevant_in_pool": 34,
+        "known_relevant_total": 43,
+        "mrr10": 0.5,
+        "ndcg10": 0.2051166673279436,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.046511627906976744
+      },
+      "top10": [
+        "cisi:375",
+        "cisi:18",
+        "cisi:1362",
+        "cisi:717",
+        "cisi:629",
+        "cisi:611",
+        "cisi:1415",
+        "cisi:866",
+        "cisi:126",
+        "cisi:1368"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.4186046511627907,
+        "known_relevant_in_pool": 18,
+        "known_relevant_total": 43,
+        "mrr10": 0.5,
+        "ndcg10": 0.2051166673279436,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.046511627906976744
+      },
+      "top10": [
+        "cisi:375",
+        "cisi:18",
+        "cisi:1362",
+        "cisi:717",
+        "cisi:629",
+        "cisi:611",
+        "cisi:866",
+        "cisi:1368",
+        "cisi:1080",
+        "cisi:1298"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 43,
+        "known_relevant_total": 43,
+        "mrr10": 0.5,
+        "ndcg10": 0.2051166673279436,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.046511627906976744
+      },
+      "top10": [
+        "cisi:375",
+        "cisi:18",
+        "cisi:1362",
+        "cisi:717",
+        "cisi:629",
+        "cisi:611",
+        "cisi:1415",
+        "cisi:866",
+        "cisi:126",
+        "cisi:1368"
+      ]
+    }
+  }
+}

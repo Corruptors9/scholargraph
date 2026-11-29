@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/f29f7bead98aa7cdb82d0f82c3a5d4da02fbc1ce142054af1962f0abc7de0368.json",
+  "additional_score_sha256": "e1c18a230d9742864d06a939d5c1c7fc90be48a26af85672699d33c5e71d73f3",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/95.json",
+  "input_sha256": "c9beda382b0e7865f8593240e74b10eff292f4c3d3b0558a7d8cfa4346afbcae",
+  "query": "A major deficiency of traditional Boolean systems is their inability to represent the varying degrees to which a document may be written on a subject. In this article we isolate a number of criteria that should be met by any Boolean system generalized to have a weighting capability.  It is proven that only one weighting rule satisfies these conditions--that associated with fuzzy- set theory--and that this weighting scheme satisfies most of the other properties associated with Boolean algebra as well.  Probabilistic weighting is then introduced as an alternative approach and the two systems compared. In the limit of zero/one weights, all systems considered converge to traditional Boolean retrieval.",
+  "query_id": "95",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.8181818181818182,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 11,
+        "mrr10": 0.14285714285714285,
+        "ndcg10": 0.14279514403613733,
+        "oracle_ndcg10": 0.9363792118010482,
+        "oracle_precision10": 0.9,
+        "precision10": 0.2,
+        "recall10": 0.18181818181818182
+      },
+      "top10": [
+        "cisi:25",
+        "cisi:595",
+        "cisi:659",
+        "cisi:746",
+        "cisi:739",
+        "cisi:59",
+        "cisi:455",
+        "cisi:54",
+        "cisi:531",
+        "cisi:68"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 11,
+        "known_relevant_total": 11,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1307",
+        "cisi:827",
+        "cisi:25",
+        "cisi:595",
+        "cisi:659",
+        "cisi:1282",
+        "cisi:746",
+        "cisi:739",
+        "cisi:59",
+        "cisi:851"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.7272727272727273,
+        "known_relevant_in_pool": 8,
+        "known_relevant_total": 11,
+        "mrr10": 0.2,
+        "ndcg10": 0.22716217481924803,
+        "oracle_ndcg10": 0.8701249883466592,
+        "oracle_precision10": 0.8,
+        "precision10": 0.3,
+        "recall10": 0.2727272727272727
+      },
+      "top10": [
+        "cisi:25",
+        "cisi:659",
+        "cisi:739",
+        "cisi:59",
+        "cisi:455",
+        "cisi:54",
+        "cisi:531",
+        "cisi:291",
+        "cisi:523",
+        "cisi:319"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 11,
+        "known_relevant_total": 11,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1307",
+        "cisi:827",
+        "cisi:25",
+        "cisi:595",
+        "cisi:718",
+        "cisi:659",
+        "cisi:1282",
+        "cisi:746",
+        "cisi:739",
+        "cisi:59"
+      ]
+    }
+  }
+}

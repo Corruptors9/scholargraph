@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/28d3c12419e2605204224ddb5241560ff69df89ea9a30c8f1a3deda1980cf3b6.json",
+  "additional_score_sha256": "933546d726952716643be2487cbfe2b7e26ccd677b73017c984c9da2361084ac",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/16.json",
+  "input_sha256": "b40c3497903288ff13204d07767efe894bcf624e0dc5e89b331ed924810e07b6",
+  "query": "What systems incorporate multiprogramming or remote stations in information retrieval?  What will be the extent of their use in the future?",
+  "query_id": "16",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.5769230769230769,
+        "known_relevant_in_pool": 15,
+        "known_relevant_total": 26,
+        "mrr10": 0.25,
+        "ndcg10": 0.1799314820111718,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.07692307692307693
+      },
+      "top10": [
+        "cisi:883",
+        "cisi:459",
+        "cisi:594",
+        "cisi:481",
+        "cisi:123",
+        "cisi:180",
+        "cisi:648",
+        "cisi:664",
+        "cisi:611",
+        "cisi:595"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.8846153846153846,
+        "known_relevant_in_pool": 23,
+        "known_relevant_total": 26,
+        "mrr10": 0.25,
+        "ndcg10": 0.24618570546556082,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.11538461538461539
+      },
+      "top10": [
+        "cisi:883",
+        "cisi:459",
+        "cisi:594",
+        "cisi:481",
+        "cisi:123",
+        "cisi:180",
+        "cisi:648",
+        "cisi:664",
+        "cisi:126",
+        "cisi:611"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.3076923076923077,
+        "known_relevant_in_pool": 8,
+        "known_relevant_total": 26,
+        "mrr10": 0.3333333333333333,
+        "ndcg10": 0.1736666713479918,
+        "oracle_ndcg10": 0.8701249883466592,
+        "oracle_precision10": 0.8,
+        "precision10": 0.2,
+        "recall10": 0.07692307692307693
+      },
+      "top10": [
+        "cisi:883",
+        "cisi:459",
+        "cisi:481",
+        "cisi:180",
+        "cisi:648",
+        "cisi:611",
+        "cisi:595",
+        "cisi:630",
+        "cisi:631",
+        "cisi:375"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 26,
+        "known_relevant_total": 26,
+        "mrr10": 0.25,
+        "ndcg10": 0.24618570546556082,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.11538461538461539
+      },
+      "top10": [
+        "cisi:883",
+        "cisi:459",
+        "cisi:594",
+        "cisi:481",
+        "cisi:123",
+        "cisi:180",
+        "cisi:648",
+        "cisi:664",
+        "cisi:126",
+        "cisi:611"
+      ]
+    }
+  }
+}

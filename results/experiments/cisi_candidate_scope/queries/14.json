@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/a89b3488241e595766e37f195a97fe3ea36a00eb079e929a592ce9593d722553.json",
+  "additional_score_sha256": "aee98a226b8a9451e95d142c7eb6034cbdd8939333e22f931f285904da45272a",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/14.json",
+  "input_sha256": "266db5eba7bcb39b30baadae63b052744d0043ead582491064a213cef6dee84c",
+  "query": "What future is there for automatic medical diagnosis?",
+  "query_id": "14",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.6666666666666666,
+        "known_relevant_in_pool": 2,
+        "known_relevant_total": 3,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 0.7653606369886218,
+        "oracle_precision10": 0.2,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:72",
+        "cisi:1294",
+        "cisi:661",
+        "cisi:423",
+        "cisi:1144",
+        "cisi:636",
+        "cisi:491",
+        "cisi:986",
+        "cisi:400",
+        "cisi:315"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 3,
+        "known_relevant_total": 3,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.3,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:72",
+        "cisi:1294",
+        "cisi:1415",
+        "cisi:661",
+        "cisi:423",
+        "cisi:1144",
+        "cisi:17",
+        "cisi:1417",
+        "cisi:636",
+        "cisi:491"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.0,
+        "known_relevant_in_pool": 0,
+        "known_relevant_total": 3,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 0.0,
+        "oracle_precision10": 0.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:72",
+        "cisi:1294",
+        "cisi:661",
+        "cisi:1144",
+        "cisi:986",
+        "cisi:315",
+        "cisi:814",
+        "cisi:488",
+        "cisi:659",
+        "cisi:790"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 3,
+        "known_relevant_total": 3,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.3,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:72",
+        "cisi:1294",
+        "cisi:1418",
+        "cisi:1415",
+        "cisi:661",
+        "cisi:423",
+        "cisi:1144",
+        "cisi:17",
+        "cisi:1417",
+        "cisi:636"
+      ]
+    }
+  }
+}

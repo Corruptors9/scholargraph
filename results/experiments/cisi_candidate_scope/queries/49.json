@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/3e47ab1c80cb2e1e4c094e2d5ee8447804dd4f0874f4a2dbcd3bbcd878ed54b4.json",
+  "additional_score_sha256": "482c84a7a1f3c4fd301e2838231c834ce4155936fdee3f5db6164abb2da8baa0",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/49.json",
+  "input_sha256": "183b77954ea72941a1f0180012826a13b4644af42a9070ab65e1fbfbf0279429",
+  "query": "Most resources have been spent on applying information retrieval techniques to the physical and medical sciences.  But, has information retrieval been used at all in the natural sciences, social sciences, and humanities?  If so, what have been some of the problems which have been encountered with these subject areas and how have they been solved, if at all?  Have the characteristics of these subject areas necessitated the development of new information retrieval techniques? What are the prospcts for future machine control in these areas?",
+  "query_id": "49",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.38235294117647056,
+        "known_relevant_in_pool": 13,
+        "known_relevant_total": 34,
+        "mrr10": 1.0,
+        "ndcg10": 0.5481540639795447,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.14705882352941177
+      },
+      "top10": [
+        "cisi:545",
+        "cisi:636",
+        "cisi:123",
+        "cisi:1405",
+        "cisi:1422",
+        "cisi:456",
+        "cisi:1297",
+        "cisi:1081",
+        "cisi:496",
+        "cisi:755"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7058823529411765,
+        "known_relevant_in_pool": 24,
+        "known_relevant_total": 34,
+        "mrr10": 1.0,
+        "ndcg10": 0.48189984052515566,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.11764705882352941
+      },
+      "top10": [
+        "cisi:545",
+        "cisi:636",
+        "cisi:123",
+        "cisi:1405",
+        "cisi:1422",
+        "cisi:456",
+        "cisi:1297",
+        "cisi:1178",
+        "cisi:461",
+        "cisi:1081"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.29411764705882354,
+        "known_relevant_in_pool": 10,
+        "known_relevant_total": 34,
+        "mrr10": 1.0,
+        "ndcg10": 0.551331062461933,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.14705882352941177
+      },
+      "top10": [
+        "cisi:545",
+        "cisi:636",
+        "cisi:123",
+        "cisi:1405",
+        "cisi:1422",
+        "cisi:456",
+        "cisi:1297",
+        "cisi:496",
+        "cisi:314",
+        "cisi:459"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 34,
+        "known_relevant_total": 34,
+        "mrr10": 1.0,
+        "ndcg10": 0.4576752747037683,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.11764705882352941
+      },
+      "top10": [
+        "cisi:545",
+        "cisi:636",
+        "cisi:718",
+        "cisi:123",
+        "cisi:1405",
+        "cisi:1422",
+        "cisi:456",
+        "cisi:1297",
+        "cisi:1178",
+        "cisi:461"
+      ]
+    }
+  }
+}

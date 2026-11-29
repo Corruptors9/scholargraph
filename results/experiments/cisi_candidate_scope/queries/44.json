@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/b84e6ce4d9ff3c33d5cd1ebe3ede7ff2e7b6765c003966cb22458f2b3d0986f5.json",
+  "additional_score_sha256": "ed4fa88cdeb0c4a7b50acca783f982e0312daa7849a5b5e76082b2a76f2f184b",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/44.json",
+  "input_sha256": "b69ef8593a53dcaadf314b2df859d8dc9e04b989fe6dae779d8a87d606cb6be5",
+  "query": "There are presently fifty to one hundred technical journals being published.  On the average, two new journals appear every day.  In the many journals published, one to two million articles appear every year.  What attempts have been made to cope with this amount of scientific and technical publication in terms of analysis, control, storage, and retrieval?",
+  "query_id": "44",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.45161290322580644,
+        "known_relevant_in_pool": 70,
+        "known_relevant_total": 155,
+        "mrr10": 1.0,
+        "ndcg10": 0.933745776545611,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.05806451612903226
+      },
+      "top10": [
+        "cisi:777",
+        "cisi:1460",
+        "cisi:770",
+        "cisi:1167",
+        "cisi:560",
+        "cisi:782",
+        "cisi:1432",
+        "cisi:977",
+        "cisi:686",
+        "cisi:63"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7225806451612903,
+        "known_relevant_in_pool": 112,
+        "known_relevant_total": 155,
+        "mrr10": 1.0,
+        "ndcg10": 0.933745776545611,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.05806451612903226
+      },
+      "top10": [
+        "cisi:777",
+        "cisi:1460",
+        "cisi:770",
+        "cisi:1167",
+        "cisi:560",
+        "cisi:782",
+        "cisi:1432",
+        "cisi:977",
+        "cisi:686",
+        "cisi:63"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.22580645161290322,
+        "known_relevant_in_pool": 35,
+        "known_relevant_total": 155,
+        "mrr10": 1.0,
+        "ndcg10": 0.933745776545611,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.05806451612903226
+      },
+      "top10": [
+        "cisi:777",
+        "cisi:1460",
+        "cisi:770",
+        "cisi:1167",
+        "cisi:560",
+        "cisi:782",
+        "cisi:1432",
+        "cisi:977",
+        "cisi:686",
+        "cisi:116"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 155,
+        "known_relevant_total": 155,
+        "mrr10": 1.0,
+        "ndcg10": 0.933745776545611,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.05806451612903226
+      },
+      "top10": [
+        "cisi:777",
+        "cisi:1460",
+        "cisi:770",
+        "cisi:1167",
+        "cisi:560",
+        "cisi:782",
+        "cisi:1432",
+        "cisi:977",
+        "cisi:686",
+        "cisi:63"
+      ]
+    }
+  }
+}

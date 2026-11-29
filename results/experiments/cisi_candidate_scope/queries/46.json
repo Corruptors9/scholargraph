@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/f713e0b144ae33a6b6a7d1d331005716e437c60d33f143ac82ceb4f4767597d0.json",
+  "additional_score_sha256": "64f3b586c5b786b3bb5c0e21b251e8d4cc8458e71d9fa624b66887868a29a253",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/46.json",
+  "input_sha256": "bdce1f8d0189b7431acecc376e04a79673462a66c6b4e100f08c7cab1036180a",
+  "query": "I am seeking information on the use of data processing in libraries and the mechanization of routine library processes and procedures.  I would like descriptions of both general and specific applications of automation in such areas as circulation, cataloging, acquisitions, serial records, and other record-keeping.  Examples should be based on the operation of a conventional public or university library, or practices in a special library which could also be applied in a public or university library.  Give descriptions of equipment and operations, both present and projected.",
+  "query_id": "46",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.46551724137931033,
+        "known_relevant_in_pool": 54,
+        "known_relevant_total": 116,
+        "mrr10": 1.0,
+        "ndcg10": 1.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 1.0,
+        "recall10": 0.08620689655172414
+      },
+      "top10": [
+        "cisi:177",
+        "cisi:17",
+        "cisi:374",
+        "cisi:917",
+        "cisi:178",
+        "cisi:408",
+        "cisi:409",
+        "cisi:916",
+        "cisi:200",
+        "cisi:849"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7586206896551724,
+        "known_relevant_in_pool": 88,
+        "known_relevant_total": 116,
+        "mrr10": 1.0,
+        "ndcg10": 1.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 1.0,
+        "recall10": 0.08620689655172414
+      },
+      "top10": [
+        "cisi:177",
+        "cisi:17",
+        "cisi:374",
+        "cisi:917",
+        "cisi:178",
+        "cisi:408",
+        "cisi:409",
+        "cisi:916",
+        "cisi:200",
+        "cisi:849"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.29310344827586204,
+        "known_relevant_in_pool": 34,
+        "known_relevant_total": 116,
+        "mrr10": 1.0,
+        "ndcg10": 1.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 1.0,
+        "recall10": 0.08620689655172414
+      },
+      "top10": [
+        "cisi:177",
+        "cisi:17",
+        "cisi:374",
+        "cisi:917",
+        "cisi:178",
+        "cisi:408",
+        "cisi:409",
+        "cisi:200",
+        "cisi:849",
+        "cisi:990"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 116,
+        "known_relevant_total": 116,
+        "mrr10": 1.0,
+        "ndcg10": 1.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 1.0,
+        "recall10": 0.08620689655172414
+      },
+      "top10": [
+        "cisi:177",
+        "cisi:17",
+        "cisi:374",
+        "cisi:917",
+        "cisi:178",
+        "cisi:408",
+        "cisi:409",
+        "cisi:916",
+        "cisi:200",
+        "cisi:849"
+      ]
+    }
+  }
+}

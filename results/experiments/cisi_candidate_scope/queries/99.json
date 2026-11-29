@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/7620281dc2d8d6100227c54a952e179196497202943d9dabcf3c4712754b1bac.json",
+  "additional_score_sha256": "026b4b491755111a1f367c6c00afead4943efc74ecf144574b91c5bddf3e8880",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/99.json",
+  "input_sha256": "60513a6d87c21ba6013111e86e5bda160b40f808d3b65bcd7c095ef1c127d08f",
+  "query": "The evaluation of the concept of a translating compuyter interface for simplifying operation of multiple, heterogenous online bibliographic retrieval systems has been undertaken.  An experimental retrieval system, named CONIT, was built and tested under controlled conditions with inexperienced end users.  A detailed analysis of the experimental usages showed that users were able to master interface operation sufficiently well to find relevant document references.  Success was attributed, in part, to a simple command language, adequate online instruction, and a simplified natural-language, keyword/stem approach to searching.  It is concluded that operational interfaces of the type studied can provide for increased usability of existing system in a cost effective manner, especially for searchers. Furthermore, more advanced interfaces based on improved instruction and automated search strategy techniques could further enhance retrieval effectiveness for a wide class of users.",
+  "query_id": "99",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.5588235294117647,
+        "known_relevant_in_pool": 19,
+        "known_relevant_total": 34,
+        "mrr10": 0.5,
+        "ndcg10": 0.21222636597291458,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.058823529411764705
+      },
+      "top10": [
+        "cisi:827",
+        "cisi:626",
+        "cisi:728",
+        "cisi:197",
+        "cisi:523",
+        "cisi:1280",
+        "cisi:606",
+        "cisi:826",
+        "cisi:514",
+        "cisi:1139"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7647058823529411,
+        "known_relevant_in_pool": 26,
+        "known_relevant_total": 34,
+        "mrr10": 0.5,
+        "ndcg10": 0.21222636597291458,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.058823529411764705
+      },
+      "top10": [
+        "cisi:827",
+        "cisi:626",
+        "cisi:728",
+        "cisi:197",
+        "cisi:523",
+        "cisi:1280",
+        "cisi:606",
+        "cisi:826",
+        "cisi:1307",
+        "cisi:871"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.3235294117647059,
+        "known_relevant_in_pool": 11,
+        "known_relevant_total": 34,
+        "mrr10": 0.5,
+        "ndcg10": 0.29025978496956456,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.08823529411764706
+      },
+      "top10": [
+        "cisi:827",
+        "cisi:626",
+        "cisi:728",
+        "cisi:523",
+        "cisi:606",
+        "cisi:514",
+        "cisi:1139",
+        "cisi:1164",
+        "cisi:1375",
+        "cisi:1162"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 34,
+        "known_relevant_total": 34,
+        "mrr10": 0.25,
+        "ndcg10": 0.16104258782393982,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.058823529411764705
+      },
+      "top10": [
+        "cisi:827",
+        "cisi:851",
+        "cisi:718",
+        "cisi:626",
+        "cisi:728",
+        "cisi:197",
+        "cisi:523",
+        "cisi:1280",
+        "cisi:606",
+        "cisi:826"
+      ]
+    }
+  }
+}

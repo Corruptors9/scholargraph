@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/3cd06d199b9571ad4c926f4616b0555b23681f67bf8cfe85d7b4e0f6bb77ecfd.json",
+  "additional_score_sha256": "fbed45f5b74ea971b3cbce41b7dfb3a384b205b5e395f2d326d1adc274ee4181",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/12.json",
+  "input_sha256": "3c284fbd6f71d87b34123212369f59701911ac57263769e934e73910bdc6b844",
+  "query": "Give methods for high speed publication, printing, and distribution of scientific journals.",
+  "query_id": "12",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.5384615384615384,
+        "known_relevant_in_pool": 7,
+        "known_relevant_total": 13,
+        "mrr10": 0.14285714285714285,
+        "ndcg10": 0.07336392209936006,
+        "oracle_ndcg10": 0.8006937664098819,
+        "oracle_precision10": 0.7,
+        "precision10": 0.1,
+        "recall10": 0.07692307692307693
+      },
+      "top10": [
+        "cisi:1167",
+        "cisi:560",
+        "cisi:686",
+        "cisi:725",
+        "cisi:1418",
+        "cisi:1109",
+        "cisi:1209",
+        "cisi:1098",
+        "cisi:889",
+        "cisi:721"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.9230769230769231,
+        "known_relevant_in_pool": 12,
+        "known_relevant_total": 13,
+        "mrr10": 0.14285714285714285,
+        "ndcg10": 0.07336392209936006,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.1,
+        "recall10": 0.07692307692307693
+      },
+      "top10": [
+        "cisi:1167",
+        "cisi:560",
+        "cisi:686",
+        "cisi:725",
+        "cisi:1418",
+        "cisi:1109",
+        "cisi:1209",
+        "cisi:1098",
+        "cisi:889",
+        "cisi:721"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.23076923076923078,
+        "known_relevant_in_pool": 3,
+        "known_relevant_total": 13,
+        "mrr10": 0.16666666666666666,
+        "ndcg10": 0.14201905717762703,
+        "oracle_ndcg10": 0.46900009332067477,
+        "oracle_precision10": 0.3,
+        "precision10": 0.2,
+        "recall10": 0.15384615384615385
+      },
+      "top10": [
+        "cisi:1167",
+        "cisi:560",
+        "cisi:686",
+        "cisi:725",
+        "cisi:1109",
+        "cisi:1209",
+        "cisi:1098",
+        "cisi:889",
+        "cisi:721",
+        "cisi:1290"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 13,
+        "known_relevant_total": 13,
+        "mrr10": 0.14285714285714285,
+        "ndcg10": 0.07336392209936006,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.1,
+        "recall10": 0.07692307692307693
+      },
+      "top10": [
+        "cisi:1167",
+        "cisi:560",
+        "cisi:686",
+        "cisi:725",
+        "cisi:1418",
+        "cisi:1109",
+        "cisi:1209",
+        "cisi:1098",
+        "cisi:889",
+        "cisi:721"
+      ]
+    }
+  }
+}

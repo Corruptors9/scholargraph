@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/6e56121930e746f9b38f42b69e3cd42b6245a8ac3382e4efe860f11382dda6e9.json",
+  "additional_score_sha256": "ef387172c17b06f3e0b7466b8affea73b18cac72a3259a286c85023eaf9417fb",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/81.json",
+  "input_sha256": "a18180657209078b865afdfcd5383df8f16c01bc31c53ee8c2a8becd50a2e2d6",
+  "query": "The lexical problems in large information systems are created by the necessity of handling a great number of names and their interrelations. Such lexical problems are not covered completely by the concept data dictionaries, which are mostly concerned with database scheme design rather than the execution of operations.  In this paper we introduce our view of a lexical subsystem as a separate component in an information system architecture, to deal with linguistic and control functions concerning the lexical problems in local and network environments.  The lexical suybsystem is a special efficiently organized program package, which plays the role of a \"linguistic filter\" in a broad sense for lexically incorrect queries, promotes integration of databases and information retrieval systems, and facilitates the creation of local information systems.  We hope that lexical subsystems can become productive for any large, especially distributed, information system.",
+  "query_id": "81",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.7272727272727273,
+        "known_relevant_in_pool": 8,
+        "known_relevant_total": 11,
+        "mrr10": 0.25,
+        "ndcg10": 0.09478836436955079,
+        "oracle_ndcg10": 0.8701249883466592,
+        "oracle_precision10": 0.8,
+        "precision10": 0.1,
+        "recall10": 0.09090909090909091
+      },
+      "top10": [
+        "cisi:1223",
+        "cisi:114",
+        "cisi:1053",
+        "cisi:1323",
+        "cisi:1139",
+        "cisi:516",
+        "cisi:538",
+        "cisi:1136",
+        "cisi:458",
+        "cisi:1171"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.8181818181818182,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 11,
+        "mrr10": 0.16666666666666666,
+        "ndcg10": 0.07839826897867534,
+        "oracle_ndcg10": 0.9363792118010482,
+        "oracle_precision10": 0.9,
+        "precision10": 0.1,
+        "recall10": 0.09090909090909091
+      },
+      "top10": [
+        "cisi:1223",
+        "cisi:114",
+        "cisi:1053",
+        "cisi:1161",
+        "cisi:346",
+        "cisi:1323",
+        "cisi:1282",
+        "cisi:1139",
+        "cisi:1405",
+        "cisi:516"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.5454545454545454,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 11,
+        "mrr10": 0.5,
+        "ndcg10": 0.2082936658103318,
+        "oracle_ndcg10": 0.7273298443105218,
+        "oracle_precision10": 0.6,
+        "precision10": 0.2,
+        "recall10": 0.18181818181818182
+      },
+      "top10": [
+        "cisi:114",
+        "cisi:1323",
+        "cisi:516",
+        "cisi:538",
+        "cisi:1136",
+        "cisi:458",
+        "cisi:1171",
+        "cisi:135",
+        "cisi:1027",
+        "cisi:617"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 11,
+        "known_relevant_total": 11,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:718",
+        "cisi:1223",
+        "cisi:1307",
+        "cisi:114",
+        "cisi:1053",
+        "cisi:462",
+        "cisi:1161",
+        "cisi:344",
+        "cisi:346",
+        "cisi:827"
+      ]
+    }
+  }
+}

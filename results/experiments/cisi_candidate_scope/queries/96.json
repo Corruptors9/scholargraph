@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/fc12ccb1beb71ae0080ec6084f3e93352947b4e115590c013df205c00a16f5e4.json",
+  "additional_score_sha256": "d71408a0793bd1fb57a9c564f391c3052e6ada5c356a651925845fb4eaffea1f",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/96.json",
+  "input_sha256": "0fce01cb0a461587f4fa4bc4ef4e13e850e061e876464a2090ce40ea569e8a0f",
+  "query": "Several papers have appeared that have analyzed recent developments in the problem of processing, in a document retrieval system, queries expressed as Boolean expressions.  The purpose of this paper is to continue that analysis. We shall show that the concept of threshold values resolves the problems inherent with relevance weights.  Moreover, we shall explore possible evaluation mechanisms for retrieval of documents, based on fuzzy-set-theoretic considerations.",
+  "query_id": "96",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 9,
+        "mrr10": 0.25,
+        "ndcg10": 0.17537722349737475,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.9,
+        "precision10": 0.2,
+        "recall10": 0.2222222222222222
+      },
+      "top10": [
+        "cisi:523",
+        "cisi:827",
+        "cisi:636",
+        "cisi:319",
+        "cisi:486",
+        "cisi:68",
+        "cisi:659",
+        "cisi:455",
+        "cisi:956",
+        "cisi:826"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 9,
+        "mrr10": 0.25,
+        "ndcg10": 0.17537722349737475,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.9,
+        "precision10": 0.2,
+        "recall10": 0.2222222222222222
+      },
+      "top10": [
+        "cisi:523",
+        "cisi:827",
+        "cisi:636",
+        "cisi:319",
+        "cisi:486",
+        "cisi:68",
+        "cisi:659",
+        "cisi:455",
+        "cisi:956",
+        "cisi:826"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.7777777777777778,
+        "known_relevant_in_pool": 7,
+        "known_relevant_total": 9,
+        "mrr10": 0.3333333333333333,
+        "ndcg10": 0.18827853542832332,
+        "oracle_ndcg10": 0.8550956239938448,
+        "oracle_precision10": 0.7,
+        "precision10": 0.2,
+        "recall10": 0.2222222222222222
+      },
+      "top10": [
+        "cisi:523",
+        "cisi:827",
+        "cisi:319",
+        "cisi:486",
+        "cisi:68",
+        "cisi:659",
+        "cisi:956",
+        "cisi:826",
+        "cisi:745",
+        "cisi:575"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 9,
+        "mrr10": 0.25,
+        "ndcg10": 0.17537722349737475,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.9,
+        "precision10": 0.2,
+        "recall10": 0.2222222222222222
+      },
+      "top10": [
+        "cisi:523",
+        "cisi:827",
+        "cisi:636",
+        "cisi:319",
+        "cisi:486",
+        "cisi:68",
+        "cisi:659",
+        "cisi:455",
+        "cisi:956",
+        "cisi:826"
+      ]
+    }
+  }
+}

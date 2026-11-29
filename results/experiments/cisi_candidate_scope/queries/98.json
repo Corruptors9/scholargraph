@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/824890fb9d4325fa59d88bf7d943a6cb236b9c576842c3568c909db8b4511b3a.json",
+  "additional_score_sha256": "160652a1f9100cce349b685dd535146cb36ff1fb9fd835b61fb31de9e2443b26",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/98.json",
+  "input_sha256": "309cea3c29b339be925d74e73d1f744bfd4a087a6194fba6439440509ff248e7",
+  "query": "Online retrieval systems may be difficult to use, especially by end users, because of heterogeneity and complexity.  Investigations have concerned the concept of a translating computer interface as a means to simplify access to, and operation of, heterogeneous bibliographic retrieval systems and databases.  The interface allows users to make requests in a common language. These requests are translated by the interface into the appropriate commands for whatever system is being interrogated.  System responses may also be transformed by the interface into a common form before being given to the users.  Thus, the network of different systems is made to look like a single \"virtual\" system to the user.  The interface also provides instruction and other search aids for the user.  The philosophy, design, and implementation of an experimental interface named CONIT are described.",
+  "query_id": "98",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.7931034482758621,
+        "known_relevant_in_pool": 23,
+        "known_relevant_total": 29,
+        "mrr10": 1.0,
+        "ndcg10": 0.38824405276699103,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.10344827586206896
+      },
+      "top10": [
+        "cisi:606",
+        "cisi:648",
+        "cisi:459",
+        "cisi:626",
+        "cisi:1307",
+        "cisi:523",
+        "cisi:528",
+        "cisi:534",
+        "cisi:538",
+        "cisi:728"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.896551724137931,
+        "known_relevant_in_pool": 26,
+        "known_relevant_total": 29,
+        "mrr10": 1.0,
+        "ndcg10": 0.38113435412202,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.10344827586206896
+      },
+      "top10": [
+        "cisi:606",
+        "cisi:648",
+        "cisi:459",
+        "cisi:626",
+        "cisi:851",
+        "cisi:1307",
+        "cisi:523",
+        "cisi:595",
+        "cisi:528",
+        "cisi:534"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.5172413793103449,
+        "known_relevant_in_pool": 15,
+        "known_relevant_total": 29,
+        "mrr10": 1.0,
+        "ndcg10": 0.523153411299647,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.1724137931034483
+      },
+      "top10": [
+        "cisi:606",
+        "cisi:648",
+        "cisi:459",
+        "cisi:626",
+        "cisi:523",
+        "cisi:528",
+        "cisi:534",
+        "cisi:728",
+        "cisi:451",
+        "cisi:546"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 29,
+        "known_relevant_total": 29,
+        "mrr10": 1.0,
+        "ndcg10": 0.38113435412202,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.10344827586206896
+      },
+      "top10": [
+        "cisi:606",
+        "cisi:648",
+        "cisi:459",
+        "cisi:626",
+        "cisi:851",
+        "cisi:1307",
+        "cisi:523",
+        "cisi:595",
+        "cisi:528",
+        "cisi:534"
+      ]
+    }
+  }
+}

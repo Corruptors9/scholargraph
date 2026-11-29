@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/5fbe5174a0b0a40a4957e84ac11fb8d8b48af25910f2f8b99eeaa3cccc5cc8b3.json",
+  "additional_score_sha256": "910dcdc462a92141b36c895d5b96726f728a175fcd11bd57dce16878d88f9004",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/26.json",
+  "input_sha256": "c1adb7b9337d5e783985ae06bb0aeb700dab43b1cdb11c879a9ec0d4aca79685",
+  "query": "Cost and determination of cost associated with systems of automated information.",
+  "query_id": "26",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.6785714285714286,
+        "known_relevant_in_pool": 38,
+        "known_relevant_total": 56,
+        "mrr10": 1.0,
+        "ndcg10": 0.92663607790064,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.16071428571428573
+      },
+      "top10": [
+        "cisi:865",
+        "cisi:822",
+        "cisi:860",
+        "cisi:158",
+        "cisi:615",
+        "cisi:497",
+        "cisi:180",
+        "cisi:591",
+        "cisi:639",
+        "cisi:490"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.9285714285714286,
+        "known_relevant_in_pool": 52,
+        "known_relevant_total": 56,
+        "mrr10": 1.0,
+        "ndcg10": 0.92663607790064,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.16071428571428573
+      },
+      "top10": [
+        "cisi:865",
+        "cisi:822",
+        "cisi:860",
+        "cisi:158",
+        "cisi:615",
+        "cisi:497",
+        "cisi:180",
+        "cisi:591",
+        "cisi:639",
+        "cisi:490"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.4642857142857143,
+        "known_relevant_in_pool": 26,
+        "known_relevant_total": 56,
+        "mrr10": 1.0,
+        "ndcg10": 0.92663607790064,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.16071428571428573
+      },
+      "top10": [
+        "cisi:865",
+        "cisi:822",
+        "cisi:860",
+        "cisi:158",
+        "cisi:615",
+        "cisi:497",
+        "cisi:180",
+        "cisi:591",
+        "cisi:639",
+        "cisi:490"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 56,
+        "known_relevant_total": 56,
+        "mrr10": 1.0,
+        "ndcg10": 0.92663607790064,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.16071428571428573
+      },
+      "top10": [
+        "cisi:865",
+        "cisi:822",
+        "cisi:860",
+        "cisi:158",
+        "cisi:615",
+        "cisi:497",
+        "cisi:180",
+        "cisi:591",
+        "cisi:639",
+        "cisi:490"
+      ]
+    }
+  }
+}

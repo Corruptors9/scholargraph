@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/ba96cda29e48976827a63a7c40a616bffdbdec165f2296303167e95012afe459.json",
+  "additional_score_sha256": "6f56db726139815cdfd52381c94dce6ce98bf72e18ccc6c695f944f3646743ff",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/28.json",
+  "input_sha256": "0883500cb9617160e579962399a83c4123955a5ec126dde2d6aea9a03e09202a",
+  "query": "Computerized information systems in fields related to chemistry.",
+  "query_id": "28",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.55,
+        "known_relevant_in_pool": 33,
+        "known_relevant_total": 60,
+        "mrr10": 1.0,
+        "ndcg10": 0.8611375561264454,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.15
+      },
+      "top10": [
+        "cisi:696",
+        "cisi:254",
+        "cisi:1460",
+        "cisi:156",
+        "cisi:683",
+        "cisi:252",
+        "cisi:150",
+        "cisi:707",
+        "cisi:690",
+        "cisi:1089"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.8,
+        "known_relevant_in_pool": 48,
+        "known_relevant_total": 60,
+        "mrr10": 1.0,
+        "ndcg10": 0.8611375561264454,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.15
+      },
+      "top10": [
+        "cisi:696",
+        "cisi:254",
+        "cisi:1460",
+        "cisi:156",
+        "cisi:683",
+        "cisi:671",
+        "cisi:252",
+        "cisi:150",
+        "cisi:707",
+        "cisi:690"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.38333333333333336,
+        "known_relevant_in_pool": 23,
+        "known_relevant_total": 60,
+        "mrr10": 1.0,
+        "ndcg10": 0.7975167679274938,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.8,
+        "recall10": 0.13333333333333333
+      },
+      "top10": [
+        "cisi:696",
+        "cisi:254",
+        "cisi:1460",
+        "cisi:156",
+        "cisi:252",
+        "cisi:150",
+        "cisi:690",
+        "cisi:1089",
+        "cisi:676",
+        "cisi:682"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 60,
+        "known_relevant_total": 60,
+        "mrr10": 1.0,
+        "ndcg10": 0.8611375561264454,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.15
+      },
+      "top10": [
+        "cisi:696",
+        "cisi:254",
+        "cisi:1460",
+        "cisi:156",
+        "cisi:683",
+        "cisi:671",
+        "cisi:252",
+        "cisi:150",
+        "cisi:707",
+        "cisi:690"
+      ]
+    }
+  }
+}

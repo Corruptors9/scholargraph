@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/0fd3b865c600776d71e85f68ab8ab083d534b20cf8dc0cf11171f50666744079.json",
+  "additional_score_sha256": "1c2716ff92efb4536f43dea8923aae7f3c7fcef12d37a2cf3d33d32245b7214e",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/32.json",
+  "input_sha256": "f5e8d95170f66c372d49157a76775d4eb9fd81204af3734b4e80e2c84f7ea9f3",
+  "query": "Attempts at computerized and mechanized systems for general libraries. Problems and methods of automated general author and title indexing systems.",
+  "query_id": "32",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.39316239316239315,
+        "known_relevant_in_pool": 46,
+        "known_relevant_total": 117,
+        "mrr10": 1.0,
+        "ndcg10": 0.6758704024811182,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.05128205128205128
+      },
+      "top10": [
+        "cisi:916",
+        "cisi:849",
+        "cisi:1421",
+        "cisi:917",
+        "cisi:1280",
+        "cisi:489",
+        "cisi:17",
+        "cisi:177",
+        "cisi:1013",
+        "cisi:409"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.6837606837606838,
+        "known_relevant_in_pool": 80,
+        "known_relevant_total": 117,
+        "mrr10": 1.0,
+        "ndcg10": 0.6758704024811182,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.05128205128205128
+      },
+      "top10": [
+        "cisi:916",
+        "cisi:849",
+        "cisi:1421",
+        "cisi:917",
+        "cisi:1280",
+        "cisi:489",
+        "cisi:17",
+        "cisi:177",
+        "cisi:1013",
+        "cisi:409"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.15384615384615385,
+        "known_relevant_in_pool": 18,
+        "known_relevant_total": 117,
+        "mrr10": 1.0,
+        "ndcg10": 0.5388856921828065,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.03418803418803419
+      },
+      "top10": [
+        "cisi:916",
+        "cisi:849",
+        "cisi:1421",
+        "cisi:917",
+        "cisi:1280",
+        "cisi:177",
+        "cisi:1013",
+        "cisi:52",
+        "cisi:565",
+        "cisi:1419"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 117,
+        "known_relevant_total": 117,
+        "mrr10": 1.0,
+        "ndcg10": 0.6758704024811182,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.05128205128205128
+      },
+      "top10": [
+        "cisi:916",
+        "cisi:849",
+        "cisi:1421",
+        "cisi:917",
+        "cisi:1280",
+        "cisi:489",
+        "cisi:17",
+        "cisi:177",
+        "cisi:1013",
+        "cisi:409"
+      ]
+    }
+  }
+}

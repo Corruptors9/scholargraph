@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/271440556e876297466a70c98295c02d8d5a254be537c1b45403488537bcdd34.json",
+  "additional_score_sha256": "517b79eb15cc6be1b72e2fb7d422bfea1f04c67b22c19c6dcaa0642fb7c2a217",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/45.json",
+  "input_sha256": "5726636793e7e09992b04385a9d2646082884b3a5b6e4c188ebf03a1c4dda7e9",
+  "query": "I am looking for information about the impact of automation on libraries and its significance for libraries in general.  This includes the increasing importance of automation in view of the proliferation of information today, and how automation can help libraries cope with this problem.  How will automation affect libraries and how should they react to the idea of automation?",
+  "query_id": "45",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.4805194805194805,
+        "known_relevant_in_pool": 37,
+        "known_relevant_total": 77,
+        "mrr10": 1.0,
+        "ndcg10": 0.7222954974312066,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.07792207792207792
+      },
+      "top10": [
+        "cisi:177",
+        "cisi:178",
+        "cisi:141",
+        "cisi:916",
+        "cisi:17",
+        "cisi:849",
+        "cisi:136",
+        "cisi:917",
+        "cisi:1013",
+        "cisi:281"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7532467532467533,
+        "known_relevant_in_pool": 58,
+        "known_relevant_total": 77,
+        "mrr10": 1.0,
+        "ndcg10": 0.7222954974312066,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.07792207792207792
+      },
+      "top10": [
+        "cisi:177",
+        "cisi:178",
+        "cisi:141",
+        "cisi:916",
+        "cisi:17",
+        "cisi:849",
+        "cisi:136",
+        "cisi:917",
+        "cisi:1013",
+        "cisi:281"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.2727272727272727,
+        "known_relevant_in_pool": 21,
+        "known_relevant_total": 77,
+        "mrr10": 1.0,
+        "ndcg10": 0.7222954974312066,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.07792207792207792
+      },
+      "top10": [
+        "cisi:177",
+        "cisi:178",
+        "cisi:141",
+        "cisi:916",
+        "cisi:17",
+        "cisi:849",
+        "cisi:136",
+        "cisi:917",
+        "cisi:281",
+        "cisi:287"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 77,
+        "known_relevant_total": 77,
+        "mrr10": 1.0,
+        "ndcg10": 0.7222954974312066,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.07792207792207792
+      },
+      "top10": [
+        "cisi:177",
+        "cisi:178",
+        "cisi:141",
+        "cisi:916",
+        "cisi:17",
+        "cisi:849",
+        "cisi:136",
+        "cisi:917",
+        "cisi:1013",
+        "cisi:281"
+      ]
+    }
+  }
+}

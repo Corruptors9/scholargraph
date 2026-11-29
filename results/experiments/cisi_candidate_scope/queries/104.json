@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/a5e960db563d5a89dcf02f1b23a9151e10d04bd19db529fe48ec0494340ced4f.json",
+  "additional_score_sha256": "fb0c802920fee355d93de886c72455eb79332d8d4bb656e2e9ade8cfdd80c028",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/104.json",
+  "input_sha256": "504c03701f7fa46eb6a2916096fab500eacc6040791a03baea0f3ccc74a492c8",
+  "query": "This paper tackles the problem of how one might select further search terms, using relevance feedback, given the search terms in the query.  These search terms are extracted from a maximum spanning tree connecting all the terms in the index term vocabulary.  A number of different spanning trees are generated from a variety of association measures.  The retrieval effectiveness for the different spanning trees is shown to be approximately the same.  Effectiveness is measured in terms of precision and recall, and the retrieval tests are done on three different test collections.",
+  "query_id": "104",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.6363636363636364,
+        "known_relevant_in_pool": 7,
+        "known_relevant_total": 11,
+        "mrr10": 0.3333333333333333,
+        "ndcg10": 0.11004588314904008,
+        "oracle_ndcg10": 0.8006937664098819,
+        "oracle_precision10": 0.7,
+        "precision10": 0.1,
+        "recall10": 0.09090909090909091
+      },
+      "top10": [
+        "cisi:444",
+        "cisi:486",
+        "cisi:562",
+        "cisi:1124",
+        "cisi:829",
+        "cisi:660",
+        "cisi:826",
+        "cisi:1091",
+        "cisi:1230",
+        "cisi:636"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.9090909090909091,
+        "known_relevant_in_pool": 10,
+        "known_relevant_total": 11,
+        "mrr10": 0.3333333333333333,
+        "ndcg10": 0.11004588314904008,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.1,
+        "recall10": 0.09090909090909091
+      },
+      "top10": [
+        "cisi:444",
+        "cisi:486",
+        "cisi:562",
+        "cisi:1124",
+        "cisi:829",
+        "cisi:660",
+        "cisi:826",
+        "cisi:1091",
+        "cisi:1230",
+        "cisi:636"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.45454545454545453,
+        "known_relevant_in_pool": 5,
+        "known_relevant_total": 11,
+        "mrr10": 0.5,
+        "ndcg10": 0.13886244387355454,
+        "oracle_ndcg10": 0.6489315753318465,
+        "oracle_precision10": 0.5,
+        "precision10": 0.1,
+        "recall10": 0.09090909090909091
+      },
+      "top10": [
+        "cisi:486",
+        "cisi:562",
+        "cisi:1124",
+        "cisi:829",
+        "cisi:660",
+        "cisi:1091",
+        "cisi:1230",
+        "cisi:636",
+        "cisi:566",
+        "cisi:820"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 11,
+        "known_relevant_total": 11,
+        "mrr10": 0.3333333333333333,
+        "ndcg10": 0.11004588314904008,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.1,
+        "recall10": 0.09090909090909091
+      },
+      "top10": [
+        "cisi:444",
+        "cisi:486",
+        "cisi:562",
+        "cisi:1124",
+        "cisi:829",
+        "cisi:660",
+        "cisi:826",
+        "cisi:1091",
+        "cisi:1230",
+        "cisi:636"
+      ]
+    }
+  }
+}

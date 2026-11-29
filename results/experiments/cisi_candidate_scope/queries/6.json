@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/f399e2ee91de96c57482962f34054e7d86a60d2978739d59e5bfe26fa1a3a4db.json",
+  "additional_score_sha256": "83fdbb67af3b8c29763e76a824340641a72497b826ded8b853a014deddf043ea",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/6.json",
+  "input_sha256": "40bcb42efee5e895ddb3f6ccb5fff7b4b8b39c1876f9eb0b70da57418bffea6f",
+  "query": "What possibilities are there for verbal communication between computers and humans, that is, communication via the spoken word?",
+  "query_id": "6",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 1,
+        "known_relevant_total": 1,
+        "mrr10": 1.0,
+        "ndcg10": 1.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.1,
+        "precision10": 0.1,
+        "recall10": 1.0
+      },
+      "top10": [
+        "cisi:400",
+        "cisi:606",
+        "cisi:386",
+        "cisi:1045",
+        "cisi:1027",
+        "cisi:572",
+        "cisi:1035",
+        "cisi:49",
+        "cisi:967",
+        "cisi:1263"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 1,
+        "known_relevant_total": 1,
+        "mrr10": 1.0,
+        "ndcg10": 1.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.1,
+        "precision10": 0.1,
+        "recall10": 1.0
+      },
+      "top10": [
+        "cisi:400",
+        "cisi:606",
+        "cisi:386",
+        "cisi:1045",
+        "cisi:1027",
+        "cisi:572",
+        "cisi:1035",
+        "cisi:49",
+        "cisi:967",
+        "cisi:1263"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 1,
+        "known_relevant_total": 1,
+        "mrr10": 1.0,
+        "ndcg10": 1.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.1,
+        "precision10": 0.1,
+        "recall10": 1.0
+      },
+      "top10": [
+        "cisi:400",
+        "cisi:386",
+        "cisi:1045",
+        "cisi:1027",
+        "cisi:572",
+        "cisi:1035",
+        "cisi:967",
+        "cisi:1263",
+        "cisi:312",
+        "cisi:1077"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 1,
+        "known_relevant_total": 1,
+        "mrr10": 1.0,
+        "ndcg10": 1.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.1,
+        "precision10": 0.1,
+        "recall10": 1.0
+      },
+      "top10": [
+        "cisi:400",
+        "cisi:606",
+        "cisi:386",
+        "cisi:1045",
+        "cisi:1027",
+        "cisi:572",
+        "cisi:1035",
+        "cisi:49",
+        "cisi:967",
+        "cisi:1263"
+      ]
+    }
+  }
+}

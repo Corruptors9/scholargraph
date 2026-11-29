@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/9c247ab9c31179e15b74e7fa0e09395afc2f788e6a2ccacd8d62bbf9191f5e5a.json",
+  "additional_score_sha256": "17e8cd2d171b695d19b474e173e0647623264b28c3dbdf3118bac7a3a580990d",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/66.json",
+  "input_sha256": "c2a62581c69981d4b7900d983b5e9167c4702dc96c7837f900c207a88995e6a0",
+  "query": "Current online library network technology is described, including the physical and functional aspects of networks.  Three types of networks are distinguished:  search service (e.g., SDC, Lockheed), customized service that provide bibliographic files (e.g., OCLC, Inc., RLIN), and service center (e.g., NELINET, INCOLSA).  It is predicted that as technology evolves more services will be provided outside the library directly to the user through his home or office.",
+  "query_id": "66",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.8571428571428571,
+        "known_relevant_in_pool": 30,
+        "known_relevant_total": 35,
+        "mrr10": 1.0,
+        "ndcg10": 0.8701249883466592,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.8,
+        "recall10": 0.22857142857142856
+      },
+      "top10": [
+        "cisi:947",
+        "cisi:24",
+        "cisi:1303",
+        "cisi:885",
+        "cisi:1198",
+        "cisi:854",
+        "cisi:654",
+        "cisi:140",
+        "cisi:916",
+        "cisi:123"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.9714285714285714,
+        "known_relevant_in_pool": 34,
+        "known_relevant_total": 35,
+        "mrr10": 1.0,
+        "ndcg10": 0.8701249883466592,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.8,
+        "recall10": 0.22857142857142856
+      },
+      "top10": [
+        "cisi:947",
+        "cisi:24",
+        "cisi:1303",
+        "cisi:885",
+        "cisi:1198",
+        "cisi:854",
+        "cisi:654",
+        "cisi:140",
+        "cisi:916",
+        "cisi:123"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.5714285714285714,
+        "known_relevant_in_pool": 20,
+        "known_relevant_total": 35,
+        "mrr10": 1.0,
+        "ndcg10": 0.8701249883466592,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.8,
+        "recall10": 0.22857142857142856
+      },
+      "top10": [
+        "cisi:947",
+        "cisi:24",
+        "cisi:1303",
+        "cisi:885",
+        "cisi:1198",
+        "cisi:854",
+        "cisi:654",
+        "cisi:1013",
+        "cisi:972",
+        "cisi:267"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 35,
+        "known_relevant_total": 35,
+        "mrr10": 1.0,
+        "ndcg10": 0.8701249883466592,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.8,
+        "recall10": 0.22857142857142856
+      },
+      "top10": [
+        "cisi:947",
+        "cisi:24",
+        "cisi:1303",
+        "cisi:885",
+        "cisi:1198",
+        "cisi:854",
+        "cisi:654",
+        "cisi:140",
+        "cisi:916",
+        "cisi:123"
+      ]
+    }
+  }
+}

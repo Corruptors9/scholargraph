@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/811f9bbbf4bd7e3961f4879b6ce4717500edcfbdb4125299a147f25e49ff5689.json",
+  "additional_score_sha256": "57992b90c1914d854e645cf564da7299573c10811c11ea61dbd130e50d2008d3",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/65.json",
+  "input_sha256": "f3bd0965bef0f904e41c26196209312eba82998176aa3bebf8f991ee70215f5a",
+  "query": "The use of document clusters has been suggested as an efficient file organization for a document retrieval system.  It is possible that by using this information about the relationships between documents that the effectiveness of the system (i.e., its ability to distinguish relevant from non-relevant documents) may also be improved.  In this paper a probabilistic model of cluster searching  based on query classification is described.  This model is tested with retrieval experiments which indicate that it can be more effective than heuristic cluster searches and cluster searches based on other models.  It can also be more effective than a full search in which every document is compared to the query.  The efficiency aspects of the implementation of the model are discussed.",
+  "query_id": "65",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.6923076923076923,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 13,
+        "mrr10": 0.5,
+        "ndcg10": 0.2934367834519528,
+        "oracle_ndcg10": 0.9363792118010482,
+        "oracle_precision10": 0.9,
+        "precision10": 0.3,
+        "recall10": 0.23076923076923078
+      },
+      "top10": [
+        "cisi:754",
+        "cisi:509",
+        "cisi:73",
+        "cisi:62",
+        "cisi:448",
+        "cisi:68",
+        "cisi:595",
+        "cisi:485",
+        "cisi:820",
+        "cisi:1282"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 13,
+        "known_relevant_total": 13,
+        "mrr10": 0.5,
+        "ndcg10": 0.29025978496956456,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.23076923076923078
+      },
+      "top10": [
+        "cisi:754",
+        "cisi:509",
+        "cisi:73",
+        "cisi:62",
+        "cisi:448",
+        "cisi:1307",
+        "cisi:68",
+        "cisi:595",
+        "cisi:485",
+        "cisi:820"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.46153846153846156,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 13,
+        "mrr10": 0.5,
+        "ndcg10": 0.22400556151517553,
+        "oracle_ndcg10": 0.7273298443105218,
+        "oracle_precision10": 0.6,
+        "precision10": 0.2,
+        "recall10": 0.15384615384615385
+      },
+      "top10": [
+        "cisi:754",
+        "cisi:509",
+        "cisi:73",
+        "cisi:62",
+        "cisi:448",
+        "cisi:820",
+        "cisi:1282",
+        "cisi:1124",
+        "cisi:659",
+        "cisi:309"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 13,
+        "known_relevant_total": 13,
+        "mrr10": 0.5,
+        "ndcg10": 0.29025978496956456,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.23076923076923078
+      },
+      "top10": [
+        "cisi:754",
+        "cisi:509",
+        "cisi:73",
+        "cisi:62",
+        "cisi:448",
+        "cisi:1307",
+        "cisi:68",
+        "cisi:595",
+        "cisi:485",
+        "cisi:820"
+      ]
+    }
+  }
+}

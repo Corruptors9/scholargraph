@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/238fc7be2857d0256ccd8d923e3f6a6e7b2f7b3d43aaddfe615f8d174f3892d2.json",
+  "additional_score_sha256": "afb5a23f8930053e8c55c5ab3a752164b28ca017316c7665d863586231f6eb3e",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/15.json",
+  "input_sha256": "587c2b8d36a88f6e978c2e34288ecfc8e2d8c17dfd5a4cae1fae80fb5afc80b2",
+  "query": "How much do information retrieval and dissemination systems, as well as automated libraries, cost? Are they worth it to the researcher and to industry?",
+  "query_id": "15",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.5487804878048781,
+        "known_relevant_in_pool": 45,
+        "known_relevant_total": 82,
+        "mrr10": 1.0,
+        "ndcg10": 0.6830838076905165,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.07317073170731707
+      },
+      "top10": [
+        "cisi:490",
+        "cisi:591",
+        "cisi:126",
+        "cisi:123",
+        "cisi:496",
+        "cisi:1368",
+        "cisi:327",
+        "cisi:594",
+        "cisi:381",
+        "cisi:1264"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7926829268292683,
+        "known_relevant_in_pool": 65,
+        "known_relevant_total": 82,
+        "mrr10": 1.0,
+        "ndcg10": 0.6722390270733756,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.07317073170731707
+      },
+      "top10": [
+        "cisi:490",
+        "cisi:591",
+        "cisi:126",
+        "cisi:123",
+        "cisi:496",
+        "cisi:17",
+        "cisi:1368",
+        "cisi:327",
+        "cisi:594",
+        "cisi:381"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.24390243902439024,
+        "known_relevant_in_pool": 20,
+        "known_relevant_total": 82,
+        "mrr10": 1.0,
+        "ndcg10": 0.46900009332067477,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.036585365853658534
+      },
+      "top10": [
+        "cisi:490",
+        "cisi:591",
+        "cisi:126",
+        "cisi:496",
+        "cisi:327",
+        "cisi:1264",
+        "cisi:1078",
+        "cisi:860",
+        "cisi:611",
+        "cisi:1009"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 82,
+        "known_relevant_total": 82,
+        "mrr10": 1.0,
+        "ndcg10": 0.6722390270733756,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.07317073170731707
+      },
+      "top10": [
+        "cisi:490",
+        "cisi:591",
+        "cisi:126",
+        "cisi:123",
+        "cisi:496",
+        "cisi:17",
+        "cisi:1368",
+        "cisi:327",
+        "cisi:594",
+        "cisi:381"
+      ]
+    }
+  }
+}

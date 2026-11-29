@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/a96a065e4fe0c9022eabc2f6e6225d33e5d2883042cf20b97d66c4c3cb469fda.json",
+  "additional_score_sha256": "5b1822edf636e140623de2de9638f86741baf312328e016fb2d25a5e908e7308",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/7.json",
+  "input_sha256": "fa789a47d55e86cc9e29ccabf1e2121e5684519a627d964cce17f4a06a60df87",
+  "query": "Describe presently working and planned systems for publishing and printing original papers by computer, and then saving the byproduct, articles coded in data-processing form, for further use in retrieval.",
+  "query_id": "7",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.625,
+        "known_relevant_in_pool": 5,
+        "known_relevant_total": 8,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 0.7457912185292984,
+        "oracle_precision10": 0.5,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1290",
+        "cisi:461",
+        "cisi:140",
+        "cisi:408",
+        "cisi:180",
+        "cisi:637",
+        "cisi:406",
+        "cisi:381",
+        "cisi:664",
+        "cisi:917"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 8,
+        "known_relevant_total": 8,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.8,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1290",
+        "cisi:461",
+        "cisi:140",
+        "cisi:408",
+        "cisi:123",
+        "cisi:180",
+        "cisi:637",
+        "cisi:406",
+        "cisi:381",
+        "cisi:664"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.375,
+        "known_relevant_in_pool": 3,
+        "known_relevant_total": 8,
+        "mrr10": 0.16666666666666666,
+        "ndcg10": 0.16321684709627762,
+        "oracle_ndcg10": 0.5390031312763821,
+        "oracle_precision10": 0.3,
+        "precision10": 0.2,
+        "recall10": 0.25
+      },
+      "top10": [
+        "cisi:1290",
+        "cisi:461",
+        "cisi:180",
+        "cisi:637",
+        "cisi:406",
+        "cisi:725",
+        "cisi:484",
+        "cisi:446",
+        "cisi:175",
+        "cisi:376"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 8,
+        "known_relevant_total": 8,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.8,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1290",
+        "cisi:461",
+        "cisi:126",
+        "cisi:140",
+        "cisi:408",
+        "cisi:123",
+        "cisi:180",
+        "cisi:637",
+        "cisi:406",
+        "cisi:381"
+      ]
+    }
+  }
+}

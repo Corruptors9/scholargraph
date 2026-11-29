@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/15c30986b3eabb6e94906fb8c76e66bad626c1232309f5c3a710a2a1141b2a80.json",
+  "additional_score_sha256": "b6c465e0097dd5621acda9830d7faf79647c90682467e06c4981827a2b25904e",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/1.json",
+  "input_sha256": "a8373b7051c1de02e6c2bdb6afde185c592cdcb117a57e35e3415967daa7f89d",
+  "query": "What problems and concerns are there in making up descriptive titles? What difficulties are involved in automatically retrieving articles from approximate titles? What is the usual relevance of the content of articles to their titles?",
+  "query_id": "1",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.5434782608695652,
+        "known_relevant_in_pool": 25,
+        "known_relevant_total": 46,
+        "mrr10": 1.0,
+        "ndcg10": 0.2984900352767555,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.043478260869565216
+      },
+      "top10": [
+        "cisi:429",
+        "cisi:746",
+        "cisi:1124",
+        "cisi:666",
+        "cisi:17",
+        "cisi:483",
+        "cisi:503",
+        "cisi:1419",
+        "cisi:1323",
+        "cisi:1421"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.8913043478260869,
+        "known_relevant_in_pool": 41,
+        "known_relevant_total": 46,
+        "mrr10": 1.0,
+        "ndcg10": 0.29345568839744024,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.043478260869565216
+      },
+      "top10": [
+        "cisi:429",
+        "cisi:746",
+        "cisi:176",
+        "cisi:1124",
+        "cisi:666",
+        "cisi:17",
+        "cisi:483",
+        "cisi:503",
+        "cisi:1419",
+        "cisi:1323"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.30434782608695654,
+        "known_relevant_in_pool": 14,
+        "known_relevant_total": 46,
+        "mrr10": 1.0,
+        "ndcg10": 0.4193979998881982,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.08695652173913043
+      },
+      "top10": [
+        "cisi:429",
+        "cisi:746",
+        "cisi:1124",
+        "cisi:666",
+        "cisi:503",
+        "cisi:1323",
+        "cisi:489",
+        "cisi:650",
+        "cisi:722",
+        "cisi:65"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 46,
+        "known_relevant_total": 46,
+        "mrr10": 1.0,
+        "ndcg10": 0.28952298823485745,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.043478260869565216
+      },
+      "top10": [
+        "cisi:429",
+        "cisi:746",
+        "cisi:176",
+        "cisi:1124",
+        "cisi:666",
+        "cisi:17",
+        "cisi:661",
+        "cisi:483",
+        "cisi:503",
+        "cisi:1419"
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/2dde417992c13634edad247366c2bea37e55e0b8bea4d0cde4d5d2a7749bbb40.json",
+  "additional_score_sha256": "8239a6c04a3f105580135647b42ed72662c23024eeadb67b9560cff3c866d946",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/5.json",
+  "input_sha256": "5f4fde51f70433a6f35f43ff73263e9d450ba8a09a13d45251d8e492432d0c0b",
+  "query": "What special training will ordinary researchers and businessmen need for proper information management and unobstructed use of information retrieval systems? What problems are they likely to encounter?",
+  "query_id": "5",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.4166666666666667,
+        "known_relevant_in_pool": 10,
+        "known_relevant_total": 24,
+        "mrr10": 0.5,
+        "ndcg10": 0.13886244387355454,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.1,
+        "recall10": 0.041666666666666664
+      },
+      "top10": [
+        "cisi:839",
+        "cisi:648",
+        "cisi:664",
+        "cisi:560",
+        "cisi:1136",
+        "cisi:594",
+        "cisi:151",
+        "cisi:126",
+        "cisi:458",
+        "cisi:1419"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.75,
+        "known_relevant_in_pool": 18,
+        "known_relevant_total": 24,
+        "mrr10": 0.5,
+        "ndcg10": 0.13886244387355454,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.1,
+        "recall10": 0.041666666666666664
+      },
+      "top10": [
+        "cisi:839",
+        "cisi:648",
+        "cisi:664",
+        "cisi:560",
+        "cisi:1136",
+        "cisi:594",
+        "cisi:151",
+        "cisi:606",
+        "cisi:126",
+        "cisi:458"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.3333333333333333,
+        "known_relevant_in_pool": 8,
+        "known_relevant_total": 24,
+        "mrr10": 0.5,
+        "ndcg10": 0.13886244387355454,
+        "oracle_ndcg10": 0.8701249883466592,
+        "oracle_precision10": 0.8,
+        "precision10": 0.1,
+        "recall10": 0.041666666666666664
+      },
+      "top10": [
+        "cisi:839",
+        "cisi:648",
+        "cisi:664",
+        "cisi:560",
+        "cisi:1136",
+        "cisi:594",
+        "cisi:458",
+        "cisi:1419",
+        "cisi:538",
+        "cisi:1081"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 24,
+        "known_relevant_total": 24,
+        "mrr10": 0.5,
+        "ndcg10": 0.13886244387355454,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.1,
+        "recall10": 0.041666666666666664
+      },
+      "top10": [
+        "cisi:839",
+        "cisi:648",
+        "cisi:664",
+        "cisi:560",
+        "cisi:1136",
+        "cisi:594",
+        "cisi:151",
+        "cisi:606",
+        "cisi:126",
+        "cisi:458"
+      ]
+    }
+  }
+}

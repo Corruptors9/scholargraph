@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/325979eae59c67e42c6a98d159c5d239f5b104313f9334b8d7c9f62570ea2267.json",
+  "additional_score_sha256": "921ae4a18f15ffb12755b25cc2d7eb3589c43ca45e9c8ff6900d24b130914dc3",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/11.json",
+  "input_sha256": "ce31673a743d8ba7554bb386447d9f0a1ac5355b7c5f39f82987b31494b66156",
+  "query": "What is the need for information consolidation, evaluation, and retrieval in scientific research?",
+  "query_id": "11",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.4094488188976378,
+        "known_relevant_in_pool": 52,
+        "known_relevant_total": 127,
+        "mrr10": 0.5,
+        "ndcg10": 0.49246059723271807,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.03937007874015748
+      },
+      "top10": [
+        "cisi:474",
+        "cisi:965",
+        "cisi:381",
+        "cisi:719",
+        "cisi:560",
+        "cisi:525",
+        "cisi:137",
+        "cisi:259",
+        "cisi:592",
+        "cisi:160"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7244094488188977,
+        "known_relevant_in_pool": 92,
+        "known_relevant_total": 127,
+        "mrr10": 0.5,
+        "ndcg10": 0.49246059723271807,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.03937007874015748
+      },
+      "top10": [
+        "cisi:474",
+        "cisi:965",
+        "cisi:381",
+        "cisi:719",
+        "cisi:560",
+        "cisi:525",
+        "cisi:137",
+        "cisi:259",
+        "cisi:592",
+        "cisi:160"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.1968503937007874,
+        "known_relevant_in_pool": 25,
+        "known_relevant_total": 127,
+        "mrr10": 0.5,
+        "ndcg10": 0.5645252544249327,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.6,
+        "recall10": 0.047244094488188976
+      },
+      "top10": [
+        "cisi:474",
+        "cisi:965",
+        "cisi:381",
+        "cisi:719",
+        "cisi:560",
+        "cisi:525",
+        "cisi:137",
+        "cisi:771",
+        "cisi:1446",
+        "cisi:460"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 127,
+        "known_relevant_total": 127,
+        "mrr10": 0.5,
+        "ndcg10": 0.49246059723271807,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.5,
+        "recall10": 0.03937007874015748
+      },
+      "top10": [
+        "cisi:474",
+        "cisi:965",
+        "cisi:381",
+        "cisi:719",
+        "cisi:560",
+        "cisi:525",
+        "cisi:137",
+        "cisi:259",
+        "cisi:592",
+        "cisi:160"
+      ]
+    }
+  }
+}

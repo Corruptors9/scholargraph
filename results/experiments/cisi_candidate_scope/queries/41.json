@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/f441ed43989e9878a351f63765da687e256f6dce6b6d5c1b24c2f6313f5e7b5e.json",
+  "additional_score_sha256": "1a5b6f97dee314d8e03cc626d2a900f6497279b4c0f20e70ef21e23e77dc3f74",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/41.json",
+  "input_sha256": "4ac824069b1d2d0762e0b2d20eab27b5684d884d3c012a9f04d2251d1f4bcfd3",
+  "query": "Is alphabetical ordering of material considered to be a useful tool in information retrieval?  What studies have been done to compare the effectiveness of alphabetical order with other organization schemes? Is there a generally accepted form of arranging material in alphabetical order, and is there an easy way of achieving this form without going to a great amount of effort?",
+  "query_id": "41",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.5454545454545454,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 11,
+        "mrr10": 1.0,
+        "ndcg10": 0.2863459897524692,
+        "oracle_ndcg10": 0.7273298443105218,
+        "oracle_precision10": 0.6,
+        "precision10": 0.2,
+        "recall10": 0.18181818181818182
+      },
+      "top10": [
+        "cisi:388",
+        "cisi:478",
+        "cisi:73",
+        "cisi:1405",
+        "cisi:630",
+        "cisi:1153",
+        "cisi:461",
+        "cisi:562",
+        "cisi:1066",
+        "cisi:175"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7272727272727273,
+        "known_relevant_in_pool": 8,
+        "known_relevant_total": 11,
+        "mrr10": 1.0,
+        "ndcg10": 0.2863459897524692,
+        "oracle_ndcg10": 0.8701249883466592,
+        "oracle_precision10": 0.8,
+        "precision10": 0.2,
+        "recall10": 0.18181818181818182
+      },
+      "top10": [
+        "cisi:388",
+        "cisi:478",
+        "cisi:73",
+        "cisi:1405",
+        "cisi:630",
+        "cisi:1153",
+        "cisi:461",
+        "cisi:562",
+        "cisi:1066",
+        "cisi:175"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.18181818181818182,
+        "known_relevant_in_pool": 2,
+        "known_relevant_total": 11,
+        "mrr10": 1.0,
+        "ndcg10": 0.22009176629808017,
+        "oracle_ndcg10": 0.3589542101716347,
+        "oracle_precision10": 0.2,
+        "precision10": 0.1,
+        "recall10": 0.09090909090909091
+      },
+      "top10": [
+        "cisi:388",
+        "cisi:478",
+        "cisi:73",
+        "cisi:1405",
+        "cisi:630",
+        "cisi:1153",
+        "cisi:461",
+        "cisi:562",
+        "cisi:175",
+        "cisi:259"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 11,
+        "known_relevant_total": 11,
+        "mrr10": 1.0,
+        "ndcg10": 0.2863459897524692,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.18181818181818182
+      },
+      "top10": [
+        "cisi:388",
+        "cisi:478",
+        "cisi:73",
+        "cisi:1405",
+        "cisi:630",
+        "cisi:1153",
+        "cisi:461",
+        "cisi:562",
+        "cisi:1066",
+        "cisi:175"
+      ]
+    }
+  }
+}

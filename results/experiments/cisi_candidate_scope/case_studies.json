@@ -1,0 +1,311 @@
+{
+  "cases": [
+    {
+      "delta_ndcg10": -0.23680742154717782,
+      "query": "A new method is described to extract significant phrases in the title and the abstreact of scientific or technical documents.  The method is based upon a text structure analysis and uses a relatively small dictionary. The dictionary has been constructed based on the knowledge about concepts in the field of science or technology and some lexical knowledge.  For significant phrases and their component items may be used in different meanings among the fields.  A text analysius approach has been applied to select significant phrases as substantial and semantic information carriers of the contents of the abstract.      The results of the experiment for five sets of documents have shown that the significant phrases are effectively extracted in all cases, and the number of them for every document and the processing time is fairly satisfactory.  The information representation of the document, partly using the method, is discussed with relation to the construction of the document information retrieval system.",
+      "query_id": "71",
+      "results": {
+        "ce_80": [
+          {
+            "paper_id": "cisi:666",
+            "title": "New Methods in Automatic Extracting"
+          },
+          {
+            "paper_id": "cisi:1405",
+            "title": "Techniques of Information Retrieval"
+          },
+          {
+            "paper_id": "cisi:1130",
+            "title": "Aspect Abstracting:  A New Technique"
+          },
+          {
+            "paper_id": "cisi:1131",
+            "title": "Algorithmic Procedure for Compiling a List of Keywords and Key Phrases by the Abstracts in \"Fizika\" Abstract Journal"
+          },
+          {
+            "paper_id": "cisi:1164",
+            "title": "On basic features of information retrieval language for information retrieval by title."
+          }
+        ],
+        "ce_all": [
+          {
+            "paper_id": "cisi:666",
+            "title": "New Methods in Automatic Extracting"
+          },
+          {
+            "paper_id": "cisi:1405",
+            "title": "Techniques of Information Retrieval"
+          },
+          {
+            "paper_id": "cisi:1281",
+            "title": "Relative Effectiveness of Document Titles and Abstracts for Determining Relevance of Documents"
+          },
+          {
+            "paper_id": "cisi:1307",
+            "title": "Information Retrieval Systems"
+          },
+          {
+            "paper_id": "cisi:718",
+            "title": "Critical Reviews: Introductory Remarks"
+          }
+        ]
+      }
+    },
+    {
+      "delta_ndcg10": -0.22716217481924803,
+      "query": "A major deficiency of traditional Boolean systems is their inability to represent the varying degrees to which a document may be written on a subject. In this article we isolate a number of criteria that should be met by any Boolean system generalized to have a weighting capability.  It is proven that only one weighting rule satisfies these conditions--that associated with fuzzy- set theory--and that this weighting scheme satisfies most of the other properties associated with Boolean algebra as well.  Probabilistic weighting is then introduced as an alternative approach and the two systems compared. In the limit of zero/one weights, all systems considered converge to traditional Boolean retrieval.",
+      "query_id": "95",
+      "results": {
+        "ce_80": [
+          {
+            "paper_id": "cisi:25",
+            "title": "Algebraic Systems"
+          },
+          {
+            "paper_id": "cisi:659",
+            "title": "A Highly Associative Document Retrieval System"
+          },
+          {
+            "paper_id": "cisi:739",
+            "title": "A Rapid Generalized Minicomputer Text Search System Incorporating Algebraic Entry of Boolean Strategies"
+          },
+          {
+            "paper_id": "cisi:59",
+            "title": "Opinion Paper"
+          },
+          {
+            "paper_id": "cisi:455",
+            "title": "Fuzzy Sets"
+          }
+        ],
+        "ce_all": [
+          {
+            "paper_id": "cisi:1307",
+            "title": "Information Retrieval Systems"
+          },
+          {
+            "paper_id": "cisi:827",
+            "title": "The Evaluation of Information Retrieval Systems"
+          },
+          {
+            "paper_id": "cisi:25",
+            "title": "Algebraic Systems"
+          },
+          {
+            "paper_id": "cisi:595",
+            "title": "Selected Results From An Inquiry Into Testing of Information Retrieval Systems"
+          },
+          {
+            "paper_id": "cisi:718",
+            "title": "Critical Reviews: Introductory Remarks"
+          }
+        ]
+      }
+    },
+    {
+      "delta_ndcg10": -0.21476191405587342,
+      "query": "An experimental computer program has been developed to classify documents according to the 80 sections and five major section groupings of Chemical Abstracts (CA).  The program uses pattern recognition techniques supplemented by heuristics.  During the \"training\" phase, words from pre-classified documents are selected, and the probability of occurrence of each word in each section of CA is computed and stored in a reference dictionary.  The \"classification\" phase matches each word of a document title against the dictionary and assigns a section number to the document using weights derived from the probabilities in the dictionary.  Heuristic techniques are used to normalize word variants such as plurals, past tenses, and gerunds in both the training phase and the classification phase.  The dictionary lookup technique is supplemented by the analysis of chemical nomenclature terms into their component word roots to influence the section to which the documents are assigned.  Program performance and human consistency have been evaluated by comparing the program results against the published sections of CA and by conducting an experiment with people experienced in the assignment of documents to CA sections.  The program assigned approximately 78% of the documents to the correct major section groupings of CA and 67% of the correct sections or cross-references at a rate of 100 documents per second.",
+      "query_id": "67",
+      "results": {
+        "ce_80": [
+          {
+            "paper_id": "cisi:564",
+            "title": "Automatic Document Classification"
+          },
+          {
+            "paper_id": "cisi:663",
+            "title": "Automatic Document Classification   Part II. Additional Experiments"
+          },
+          {
+            "paper_id": "cisi:45",
+            "title": "Measuring the Reliability of Subject Classification by Men and Machines"
+          },
+          {
+            "paper_id": "cisi:662",
+            "title": "Automatic Indexing: An Experimental Inquiry"
+          },
+          {
+            "paper_id": "cisi:522",
+            "title": "Automatic Indexing and Generation of Classification Systems by Algorithm"
+          }
+        ],
+        "ce_all": [
+          {
+            "paper_id": "cisi:718",
+            "title": "Critical Reviews: Introductory Remarks"
+          },
+          {
+            "paper_id": "cisi:564",
+            "title": "Automatic Document Classification"
+          },
+          {
+            "paper_id": "cisi:663",
+            "title": "Automatic Document Classification   Part II. Additional Experiments"
+          },
+          {
+            "paper_id": "cisi:1288",
+            "title": "Project Hindsight"
+          },
+          {
+            "paper_id": "cisi:45",
+            "title": "Measuring the Reliability of Subject Classification by Men and Machines"
+          }
+        ]
+      }
+    },
+    {
+      "delta_ndcg10": 0.0943339874441963,
+      "query": "Amount of use of books in libraries. Relation to need for automated information systems .",
+      "query_id": "23",
+      "results": {
+        "ce_80": [
+          {
+            "paper_id": "cisi:177",
+            "title": "Automation in Libraries"
+          },
+          {
+            "paper_id": "cisi:917",
+            "title": "Library Automation Systems"
+          },
+          {
+            "paper_id": "cisi:406",
+            "title": "Guidelines for Library Automation; a Handbook for Federal and Other Libraries"
+          },
+          {
+            "paper_id": "cisi:267",
+            "title": "System Analysis in University Libraries"
+          },
+          {
+            "paper_id": "cisi:433",
+            "title": "Improving Access to Library Resources"
+          }
+        ],
+        "ce_all": [
+          {
+            "paper_id": "cisi:202",
+            "title": "Medical Libraries and the Assessment of User Needs"
+          },
+          {
+            "paper_id": "cisi:916",
+            "title": "Library Automation:  Experience, Methodology, and Technology of the Library  as an Information System"
+          },
+          {
+            "paper_id": "cisi:177",
+            "title": "Automation in Libraries"
+          },
+          {
+            "paper_id": "cisi:287",
+            "title": "Major Decision Points in Labrary Automation"
+          },
+          {
+            "paper_id": "cisi:178",
+            "title": "The Automation Survey: Background and Conclusions"
+          }
+        ]
+      }
+    },
+    {
+      "delta_ndcg10": 0.13698471029831172,
+      "query": "Attempts at computerized and mechanized systems for general libraries. Problems and methods of automated general author and title indexing systems.",
+      "query_id": "32",
+      "results": {
+        "ce_80": [
+          {
+            "paper_id": "cisi:916",
+            "title": "Library Automation:  Experience, Methodology, and Technology of the Library  as an Information System"
+          },
+          {
+            "paper_id": "cisi:849",
+            "title": "The Development and Administration of automated systems  in Academic Libraries"
+          },
+          {
+            "paper_id": "cisi:1421",
+            "title": "Title Derivative Indexing Techniques; a comparative study"
+          },
+          {
+            "paper_id": "cisi:917",
+            "title": "Library Automation Systems"
+          },
+          {
+            "paper_id": "cisi:1280",
+            "title": "Searching Natural Language Text by computer"
+          }
+        ],
+        "ce_all": [
+          {
+            "paper_id": "cisi:916",
+            "title": "Library Automation:  Experience, Methodology, and Technology of the Library  as an Information System"
+          },
+          {
+            "paper_id": "cisi:849",
+            "title": "The Development and Administration of automated systems  in Academic Libraries"
+          },
+          {
+            "paper_id": "cisi:1421",
+            "title": "Title Derivative Indexing Techniques; a comparative study"
+          },
+          {
+            "paper_id": "cisi:917",
+            "title": "Library Automation Systems"
+          },
+          {
+            "paper_id": "cisi:1280",
+            "title": "Searching Natural Language Text by computer"
+          }
+        ]
+      }
+    },
+    {
+      "delta_ndcg10": 0.2032389337527008,
+      "query": "How much do information retrieval and dissemination systems, as well as automated libraries, cost? Are they worth it to the researcher and to industry?",
+      "query_id": "15",
+      "results": {
+        "ce_80": [
+          {
+            "paper_id": "cisi:490",
+            "title": "Computer Use in Information and Data Handling:    an Appraisal of Its Economic Aspects"
+          },
+          {
+            "paper_id": "cisi:591",
+            "title": "The Cost-Effectiveness Analysis of Information Retrieval and Dissemination Systems"
+          },
+          {
+            "paper_id": "cisi:126",
+            "title": "Annual Reviews of Information Science and Technology"
+          },
+          {
+            "paper_id": "cisi:496",
+            "title": "The Cost and Costing of Information Storage and Retrieval"
+          },
+          {
+            "paper_id": "cisi:327",
+            "title": "Computer Handling of Chemical Structure Information"
+          }
+        ],
+        "ce_all": [
+          {
+            "paper_id": "cisi:490",
+            "title": "Computer Use in Information and Data Handling:    an Appraisal of Its Economic Aspects"
+          },
+          {
+            "paper_id": "cisi:591",
+            "title": "The Cost-Effectiveness Analysis of Information Retrieval and Dissemination Systems"
+          },
+          {
+            "paper_id": "cisi:126",
+            "title": "Annual Reviews of Information Science and Technology"
+          },
+          {
+            "paper_id": "cisi:123",
+            "title": "Annual Reviews of Information Science and Technology"
+          },
+          {
+            "paper_id": "cisi:496",
+            "title": "The Cost and Costing of Information Storage and Retrieval"
+          }
+        ]
+      }
+    }
+  ],
+  "policy": "Three worst and three best full-pool changes; not selected for positive-only presentation"
+}

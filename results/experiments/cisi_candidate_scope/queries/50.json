@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/c3a1e5369002952ee179b57ceda3173c2353eab3ca18e810ac3e8dca4c164284.json",
+  "additional_score_sha256": "2b6b2c600a42779b7d92940d95ff558f436b1fbbb39e489141d54f0756a0f6f5",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/50.json",
+  "input_sha256": "d1e779921c02933871132bee9990583ee4893b038578bb4d2ee7e2596eea0771",
+  "query": "Is there any use for traditional classification schemes - DDC, UDC, LC, etc. - in information retrieval systems?  If there is, which scheme appears most suited to machine use and where has it been applied? If there is not, why are these classification schemes irrelevant? Has research shown that a subject classification of knowledge is completely unnecessary in machine systems? Or, have new schemes been devised which appear to be more suited to machine use?",
+  "query_id": "50",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.651685393258427,
+        "known_relevant_in_pool": 58,
+        "known_relevant_total": 89,
+        "mrr10": 1.0,
+        "ndcg10": 0.772837825180752,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.7,
+        "recall10": 0.07865168539325842
+      },
+      "top10": [
+        "cisi:388",
+        "cisi:838",
+        "cisi:1259",
+        "cisi:257",
+        "cisi:261",
+        "cisi:151",
+        "cisi:966",
+        "cisi:1430",
+        "cisi:1419",
+        "cisi:478"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7865168539325843,
+        "known_relevant_in_pool": 70,
+        "known_relevant_total": 89,
+        "mrr10": 1.0,
+        "ndcg10": 0.772837825180752,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.7,
+        "recall10": 0.07865168539325842
+      },
+      "top10": [
+        "cisi:388",
+        "cisi:838",
+        "cisi:1259",
+        "cisi:257",
+        "cisi:261",
+        "cisi:151",
+        "cisi:966",
+        "cisi:1430",
+        "cisi:1419",
+        "cisi:478"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.39325842696629215,
+        "known_relevant_in_pool": 35,
+        "known_relevant_total": 89,
+        "mrr10": 1.0,
+        "ndcg10": 0.772837825180752,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.7,
+        "recall10": 0.07865168539325842
+      },
+      "top10": [
+        "cisi:388",
+        "cisi:838",
+        "cisi:1259",
+        "cisi:257",
+        "cisi:261",
+        "cisi:151",
+        "cisi:966",
+        "cisi:1430",
+        "cisi:1419",
+        "cisi:478"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 89,
+        "known_relevant_total": 89,
+        "mrr10": 1.0,
+        "ndcg10": 0.772837825180752,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.7,
+        "recall10": 0.07865168539325842
+      },
+      "top10": [
+        "cisi:388",
+        "cisi:838",
+        "cisi:1259",
+        "cisi:257",
+        "cisi:261",
+        "cisi:151",
+        "cisi:966",
+        "cisi:1430",
+        "cisi:1419",
+        "cisi:478"
+      ]
+    }
+  }
+}

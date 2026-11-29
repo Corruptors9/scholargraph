@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/0e845cf59c44e89747263db9b6984541ed6bf0545a3b419f588e6d24c6a23830.json",
+  "additional_score_sha256": "3c87cce328c3026f494bafe42cea31c34a498247a461b82b5c2c77421df5a26e",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/82.json",
+  "input_sha256": "8e3b768b81baa4293047fea593b5389665bea094b392ec3ababd66da68e928af",
+  "query": "The relational model has received increasing attention during the past decade.  Its advantages include simplicity, consistency, and a sound theoretical basis.  In this article, the naturalness of viewing information retrieval relationally is demonstrated.  The relational model is presented, and the relational organization of a bibliographical database is shown. The notion of normalization is introduced and first, second, third, and fourth normal forms are demonstrated.  Relational languages are discussed, including the relational calculus, relational algebra, and SEQUEL. Numerous examples pertinent to information retrieval are presented in these relational languages.  Advantages of the relational approach to information retrieval are noted.",
+  "query_id": "82",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.6,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 10,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 0.7273298443105218,
+        "oracle_precision10": 0.6,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1405",
+        "cisi:1164",
+        "cisi:1162",
+        "cisi:539",
+        "cisi:1307",
+        "cisi:461",
+        "cisi:310",
+        "cisi:459",
+        "cisi:454",
+        "cisi:73"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 10,
+        "known_relevant_total": 10,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1405",
+        "cisi:1164",
+        "cisi:1162",
+        "cisi:539",
+        "cisi:1307",
+        "cisi:462",
+        "cisi:114",
+        "cisi:1282",
+        "cisi:461",
+        "cisi:310"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.3,
+        "known_relevant_in_pool": 3,
+        "known_relevant_total": 10,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 0.46900009332067477,
+        "oracle_precision10": 0.3,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1405",
+        "cisi:1164",
+        "cisi:1162",
+        "cisi:539",
+        "cisi:461",
+        "cisi:310",
+        "cisi:454",
+        "cisi:73",
+        "cisi:321",
+        "cisi:631"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 10,
+        "known_relevant_total": 10,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1405",
+        "cisi:1164",
+        "cisi:1162",
+        "cisi:851",
+        "cisi:539",
+        "cisi:1307",
+        "cisi:462",
+        "cisi:114",
+        "cisi:1282",
+        "cisi:461"
+      ]
+    }
+  }
+}

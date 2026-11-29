@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/731a703c07952dbe8b8cfb888cac3687e5e6b1836defaae3985e5b02fbce630f.json",
+  "additional_score_sha256": "df7b27449d76927870f85bdea2affb1f0ea88ab28313b1ec937d18331c83b1c5",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/21.json",
+  "input_sha256": "19dae6c0fc8fa0760983ff838665383b7f104eb053dc138901d130bd302e359c",
+  "query": "The need to provide personnel for the information field.",
+  "query_id": "21",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.64,
+        "known_relevant_in_pool": 16,
+        "known_relevant_total": 25,
+        "mrr10": 1.0,
+        "ndcg10": 0.4035015715464803,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.12
+      },
+      "top10": [
+        "cisi:339",
+        "cisi:216",
+        "cisi:453",
+        "cisi:1102",
+        "cisi:373",
+        "cisi:29",
+        "cisi:1206",
+        "cisi:1094",
+        "cisi:1166",
+        "cisi:471"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.72,
+        "known_relevant_in_pool": 18,
+        "known_relevant_total": 25,
+        "mrr10": 1.0,
+        "ndcg10": 0.4035015715464803,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.12
+      },
+      "top10": [
+        "cisi:339",
+        "cisi:216",
+        "cisi:453",
+        "cisi:1102",
+        "cisi:373",
+        "cisi:29",
+        "cisi:1206",
+        "cisi:1094",
+        "cisi:1166",
+        "cisi:471"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.32,
+        "known_relevant_in_pool": 8,
+        "known_relevant_total": 25,
+        "mrr10": 1.0,
+        "ndcg10": 0.4035015715464803,
+        "oracle_ndcg10": 0.8701249883466592,
+        "oracle_precision10": 0.8,
+        "precision10": 0.3,
+        "recall10": 0.12
+      },
+      "top10": [
+        "cisi:339",
+        "cisi:216",
+        "cisi:453",
+        "cisi:1102",
+        "cisi:373",
+        "cisi:29",
+        "cisi:1206",
+        "cisi:1094",
+        "cisi:1166",
+        "cisi:471"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 25,
+        "known_relevant_total": 25,
+        "mrr10": 1.0,
+        "ndcg10": 0.4035015715464803,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.12
+      },
+      "top10": [
+        "cisi:339",
+        "cisi:216",
+        "cisi:453",
+        "cisi:1102",
+        "cisi:373",
+        "cisi:29",
+        "cisi:1206",
+        "cisi:1094",
+        "cisi:1166",
+        "cisi:471"
+      ]
+    }
+  }
+}

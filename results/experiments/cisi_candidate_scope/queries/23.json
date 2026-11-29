@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/ce9983796f765190dec91a91896501f5c98891a53c11756c0968ce012366d2b3.json",
+  "additional_score_sha256": "a3775f301c8f6d886d603d716e679677be4dd5817a9476a4a1d7c05a73329a4f",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/23.json",
+  "input_sha256": "f8ee496fc6f94ee518b0aa7295bcefd9ceffc1f8c15bfdfa9d8df49c75f8b7c9",
+  "query": "Amount of use of books in libraries. Relation to need for automated information systems .",
+  "query_id": "23",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.5625,
+        "known_relevant_in_pool": 27,
+        "known_relevant_total": 48,
+        "mrr10": 1.0,
+        "ndcg10": 0.5009732673492617,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.08333333333333333
+      },
+      "top10": [
+        "cisi:202",
+        "cisi:916",
+        "cisi:177",
+        "cisi:178",
+        "cisi:917",
+        "cisi:406",
+        "cisi:267",
+        "cisi:1018",
+        "cisi:135",
+        "cisi:433"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.8333333333333334,
+        "known_relevant_in_pool": 40,
+        "known_relevant_total": 48,
+        "mrr10": 1.0,
+        "ndcg10": 0.43231813227099475,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.0625
+      },
+      "top10": [
+        "cisi:202",
+        "cisi:916",
+        "cisi:177",
+        "cisi:287",
+        "cisi:178",
+        "cisi:917",
+        "cisi:406",
+        "cisi:267",
+        "cisi:1018",
+        "cisi:135"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.3125,
+        "known_relevant_in_pool": 15,
+        "known_relevant_total": 48,
+        "mrr10": 0.3333333333333333,
+        "ndcg10": 0.33798414482679845,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.08333333333333333
+      },
+      "top10": [
+        "cisi:177",
+        "cisi:917",
+        "cisi:406",
+        "cisi:267",
+        "cisi:433",
+        "cisi:849",
+        "cisi:2",
+        "cisi:930",
+        "cisi:180",
+        "cisi:1013"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 48,
+        "known_relevant_total": 48,
+        "mrr10": 1.0,
+        "ndcg10": 0.43231813227099475,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.0625
+      },
+      "top10": [
+        "cisi:202",
+        "cisi:916",
+        "cisi:177",
+        "cisi:287",
+        "cisi:178",
+        "cisi:917",
+        "cisi:406",
+        "cisi:267",
+        "cisi:1018",
+        "cisi:135"
+      ]
+    }
+  }
+}

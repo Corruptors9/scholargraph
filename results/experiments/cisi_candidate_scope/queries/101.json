@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/65d796725bdabd0d760de00daa29e96be2830f850705b18a4c7f0eb8cd7eb760.json",
+  "additional_score_sha256": "91a637a2a77cc0b8cce7b8ed028682d1ecada680f9d17eedeb6cb27324d9b261",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/101.json",
+  "input_sha256": "fbaedb8e6ee08e3f6ffd87c1adf7e6cc2cc9f762e6053ebb38a466d15070f1f0",
+  "query": "Conventional information retrieval processes are largely based on data movement, pointer manipulations and integer arithmetic; more refined retrieval algorithms may in addition benefit from substantial computational power.      In the present study a number of parallel processing methods are described that serve to enhance retrieval services.  In conventional retrieval environments parallel list processing and parallel search facilities are of greatest interest.  In more advanced systems, the use of array processors also proves beneficial.  Various information retrieval processes are examined and evidence is given to demonstrate the usefulness of parallel processing and fast computational facilities in information retrieval.",
+  "query_id": "101",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 1,
+        "known_relevant_total": 1,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.1,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1405",
+        "cisi:309",
+        "cisi:1307",
+        "cisi:608",
+        "cisi:461",
+        "cisi:73",
+        "cisi:827",
+        "cisi:1282",
+        "cisi:733",
+        "cisi:853"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 1,
+        "known_relevant_total": 1,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.1,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1405",
+        "cisi:309",
+        "cisi:1307",
+        "cisi:608",
+        "cisi:461",
+        "cisi:73",
+        "cisi:827",
+        "cisi:1282",
+        "cisi:733",
+        "cisi:1162"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 1,
+        "known_relevant_total": 1,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.1,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1405",
+        "cisi:309",
+        "cisi:1307",
+        "cisi:608",
+        "cisi:73",
+        "cisi:827",
+        "cisi:1282",
+        "cisi:595",
+        "cisi:636",
+        "cisi:1078"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 1,
+        "known_relevant_total": 1,
+        "mrr10": 0.0,
+        "ndcg10": 0.0,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.1,
+        "precision10": 0.0,
+        "recall10": 0.0
+      },
+      "top10": [
+        "cisi:1405",
+        "cisi:718",
+        "cisi:309",
+        "cisi:1307",
+        "cisi:608",
+        "cisi:461",
+        "cisi:73",
+        "cisi:827",
+        "cisi:1282",
+        "cisi:733"
+      ]
+    }
+  }
+}

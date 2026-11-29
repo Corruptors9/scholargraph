@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/a999893c83682dfb615dc992b6652c4203169339d7fe68a2f76750e146a9c197.json",
+  "additional_score_sha256": "5c89566f5e479110e94f14d19496ce4c98bf4e6ff297d832c715214aba104e8c",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/55.json",
+  "input_sha256": "0eb77d3aee26db551c3ce0faad0a8df88def8ad81e289e4dc2c9d67bd7646365",
+  "query": "What are the aims and objectives of the medical literature analysis and retrieval system (MEDLARS)?  How does MEDLARS operate?  What are the possible applications of MEDLARS to future information retrieval systems?",
+  "query_id": "55",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.8888888888888888,
+        "known_relevant_in_pool": 16,
+        "known_relevant_total": 18,
+        "mrr10": 1.0,
+        "ndcg10": 0.933745776545611,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.5
+      },
+      "top10": [
+        "cisi:986",
+        "cisi:883",
+        "cisi:382",
+        "cisi:452",
+        "cisi:1051",
+        "cisi:806",
+        "cisi:608",
+        "cisi:75",
+        "cisi:526",
+        "cisi:190"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 18,
+        "known_relevant_total": 18,
+        "mrr10": 1.0,
+        "ndcg10": 0.933745776545611,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.5
+      },
+      "top10": [
+        "cisi:986",
+        "cisi:883",
+        "cisi:382",
+        "cisi:452",
+        "cisi:1051",
+        "cisi:806",
+        "cisi:608",
+        "cisi:75",
+        "cisi:526",
+        "cisi:190"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.6111111111111112,
+        "known_relevant_in_pool": 11,
+        "known_relevant_total": 18,
+        "mrr10": 1.0,
+        "ndcg10": 0.933745776545611,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.5
+      },
+      "top10": [
+        "cisi:986",
+        "cisi:883",
+        "cisi:382",
+        "cisi:452",
+        "cisi:1051",
+        "cisi:806",
+        "cisi:608",
+        "cisi:75",
+        "cisi:526",
+        "cisi:72"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 18,
+        "known_relevant_total": 18,
+        "mrr10": 1.0,
+        "ndcg10": 0.933745776545611,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.9,
+        "recall10": 0.5
+      },
+      "top10": [
+        "cisi:986",
+        "cisi:883",
+        "cisi:382",
+        "cisi:452",
+        "cisi:1051",
+        "cisi:806",
+        "cisi:608",
+        "cisi:75",
+        "cisi:526",
+        "cisi:190"
+      ]
+    }
+  }
+}

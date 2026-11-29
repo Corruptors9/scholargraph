@@ -1,0 +1,220 @@
+{
+  "aggregates": {
+    "ce_200": {
+      "candidate_recall": 0.6168142758962084,
+      "mrr10": 0.6356829573934837,
+      "ndcg10": 0.395750142619905,
+      "oracle_ndcg10": 0.9607251533983421,
+      "oracle_precision10": 0.8960526315789473,
+      "precision10": 0.34868421052631576,
+      "recall10": 0.12357137834820145
+    },
+    "ce_500": {
+      "candidate_recall": 0.8299931032406593,
+      "mrr10": 0.6298558897243108,
+      "ndcg10": 0.38855172287837375,
+      "oracle_ndcg10": 0.9947298432261495,
+      "oracle_precision10": 0.9421052631578947,
+      "precision10": 0.33947368421052626,
+      "recall10": 0.11985438181841046
+    },
+    "ce_80": {
+      "candidate_recall": 0.3945554044355036,
+      "mrr10": 0.662844611528822,
+      "ndcg10": 0.4092823859089554,
+      "oracle_ndcg10": 0.8582401117372603,
+      "oracle_precision10": 0.775,
+      "precision10": 0.35789473684210527,
+      "recall10": 0.13086552074394328
+    },
+    "ce_all": {
+      "candidate_recall": 1.0,
+      "mrr10": 0.6156015037593985,
+      "ndcg10": 0.37771766130214934,
+      "oracle_ndcg10": 1.0,
+      "oracle_precision10": 0.9499999999999998,
+      "precision10": 0.3302631578947368,
+      "recall10": 0.11538063129737175
+    }
+  },
+  "application_default_changed": false,
+  "baseline_ranking_exactly_replayed": true,
+  "baseline_score_source": "Archived pure-CE 80-candidate logits, shared unchanged across all scopes",
+  "candidate_policy": "Retain the exact archived 80 candidates, append remaining positive-vote full-corpus equal-RRF candidates, then any remaining corpus IDs. Prefixes of 80/200/500/all are strictly nested.",
+  "dataset": "CISI",
+  "graph_weight": 0.0,
+  "judgments": "Original upstream positive CISI qrels; unlisted documents score zero under the collection protocol",
+  "new_scored_pairs": 104880,
+  "paired_vs_80": {
+    "ce_200_vs_ce_80": {
+      "ndcg10": {
+        "ci95": [
+          -0.02861596354964396,
+          0.0016577612965214083
+        ],
+        "losses": 32,
+        "mean_delta": -0.013532243289050361,
+        "queries": 76,
+        "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+        "ties": 30,
+        "wins": 14
+      },
+      "precision10": {
+        "ci95": [
+          -0.028947368421052628,
+          0.010526315789473677
+        ],
+        "losses": 17,
+        "mean_delta": -0.009210526315789473,
+        "queries": 76,
+        "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+        "ties": 47,
+        "wins": 12
+      }
+    },
+    "ce_500_vs_ce_80": {
+      "ndcg10": {
+        "ci95": [
+          -0.03826583754042868,
+          -0.0037229258278604614
+        ],
+        "losses": 33,
+        "mean_delta": -0.0207306630305816,
+        "queries": 76,
+        "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+        "ties": 29,
+        "wins": 14
+      },
+      "precision10": {
+        "ci95": [
+          -0.040789473684210535,
+          0.003947368421052628
+        ],
+        "losses": 21,
+        "mean_delta": -0.018421052631578946,
+        "queries": 76,
+        "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+        "ties": 43,
+        "wins": 12
+      }
+    },
+    "ce_all_vs_ce_80": {
+      "ndcg10": {
+        "ci95": [
+          -0.050380814214824064,
+          -0.01356005544068664
+        ],
+        "losses": 36,
+        "mean_delta": -0.03156472460680601,
+        "queries": 76,
+        "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+        "ties": 28,
+        "wins": 12
+      },
+      "precision10": {
+        "ci95": [
+          -0.05,
+          -0.005263157894736847
+        ],
+        "losses": 25,
+        "mean_delta": -0.027631578947368424,
+        "queries": 76,
+        "scope": "Paired query-level bootstrap conditional on the available labels; does not measure label uncertainty.",
+        "ties": 40,
+        "wins": 11
+      }
+    }
+  },
+  "papers": 1460,
+  "protocol_sha256": "e70ccdf8ab67f0e19dbe89982ec57e378e61f254432198398d4b90bc2a2f5977",
+  "queries": 76,
+  "query_output_sha256": {
+    "1": "87319855fe7b0353908c98d3bab433165e943b76864833ab2ac2ff475c870ae4",
+    "10": "be9d0cd4270c03d3cbebd31558f41e1aaa4158cb26773ca549872dfd093ce511",
+    "100": "f2d8d0772b13b78b77d78efa5b5b5209d033a41a88e274c7cad5169fc9335f7a",
+    "101": "61550c435b7ac6f5a358825fb3ef1b6ed1bc4bc447c3a2aea0e0ae774706292e",
+    "102": "872b891cb1288e136406c537dd7278265721d30d7b386a4e7820e790d50561cf",
+    "104": "d7951d316d3cfa236b29b4265a227b3e893535de13e7b4ad3a7c1a2ba07e69e3",
+    "109": "97522657391b1564aa31585696b85c6f0a685195a5320765deb7bf6ad64ca2a9",
+    "11": "dbaa07c901d6b128fae0af7ad48c671808f59ab2a42d39b85dfd5407e1c5a11f",
+    "111": "c5132e0842c5d0de6ea77d32118dff67200c40e1794a1bb0b68e169276cdbaa8",
+    "12": "9c656463ef4a84bad88c71da0ba368153795ab44de62166a04b42f2420465d9a",
+    "13": "43cd3c0776edbf7882c6df2ba64aa7185dcf60071d1b2fde0cfa7fe75da2c4ce",
+    "14": "585b0f7d4729dc8111dfb14d883eb5f79c12e467a94f349286b1e4926136a2ce",
+    "15": "41de6ed2aa36b40127bd2f8820d51b60d2cef6e7e6ad070b089550934f15dae7",
+    "16": "417398772da3b7380cea5ee49f88e6e35fac25ea4373be54a395defaae8c3a29",
+    "17": "a30441f30503e54bd67d4fb387dd1549ac1fca479db64a72c859ff23d29d3492",
+    "18": "8919f5f7c44f17fc44bace93b5f337cfa1ad99bd9f9430da73a9a93f41d76cc3",
+    "19": "17b684b95a181bd6d37627f2b8980c26c51477fe7b92224f0b42e3c914b91dc2",
+    "2": "b1c189691153d9b53bfea61c84b0f5e997df627153cd9249b9000ef53598225d",
+    "20": "ea7ec0fc0cd6c53affa392cd0b94bb4b2d3e4aed912ca4d43e403dd0859c0e72",
+    "21": "44e3e8e88258c17a6d77ab07b1d7e47f0dfed340c794bdeabffb86a4d009a37b",
+    "22": "8b85f14393832a61b8c3389f6683d0a5ae1981f97ddd67e5107d3a17d0a6876e",
+    "23": "17c29a47afd8f1e99ba52fc5546f95d2df4fb99eb7067b88008ce91947a00fcf",
+    "24": "63900d7b4d61d434a64709ef0accd2fe2ef55a7e853b4c3fc4bb84d19e97886d",
+    "25": "b964f6cc729670477b4e347914cc5bd02decc6b5cbf490abb7afaa8fbdcdf8fa",
+    "26": "e52498146a440774fcd12c702a160e26c9ea68adee8426362f37f0faf8c7882c",
+    "27": "83b233d39aed53a054bfd97dec79991c5a5421a94c4c6b2c7e14aaab620ae2c6",
+    "28": "b4e6ce3d02f909dc4aabe5d5ceaa059f15edb7abb1455020ea2bcb13a5db68fa",
+    "29": "1bb47ac5d06526cc6787e5acce3854b3ddb98c78bf021a3d55b554cbd6ddfda2",
+    "3": "f6670807cb6197608e6cacb3d9138963220ff5ee8f5c2522f18e2a8e278d61da",
+    "30": "6ca69e93ae47b0030512e5cb00516ad5fb9f681b598240f83177ea1b469f2f82",
+    "31": "8c858347fc3c3128cbe53061ae566ce3018b2ca6e4b1abceee545027f3766fb0",
+    "32": "ad1aee6ee1109b2354232b2d0100e9c9e9211aca88f8ae59ac3d216cadd4bbca",
+    "33": "b4565ab9fe965b63fc521edf5db5d7e07954a73082cb05b26148025948e04a13",
+    "34": "98fb0fdc22468dcc166d6ede756b8195435f55c1efc84a0f7f820a014a9eccfc",
+    "35": "054541d334ea37570861e26e04b8130a9ca45312a0c2168f3fc3c7d67560d3c0",
+    "37": "0c3725b9f2cd4e818e4ef70158f1479885c08d6bbff7477e57d36023f08176d2",
+    "39": "85e2360548b98e2159e3c3f4a43da50c01a345c7a4617f4c949296ff361a0796",
+    "4": "82c73f7ce66a61aed72b2fecbab94d732583b148f44d195641e4c3a908974685",
+    "41": "ace6fd4b2c160dac19593c4ba439353042cccfcbb1b7dda92944c9d7d78f8a0c",
+    "42": "27486185979f6875b54bcbeb8dc7b6d9c48402673e28ef4e748266bb3b71ea8b",
+    "43": "35779dba0c995c8232ce75cd5769f11c39d9c27b6d054db2a24af40aeedb1a43",
+    "44": "cc20cc48a66119e87b05a5ba6f5a3b4afe34fed440c79ed1fed2e77bd44a83b8",
+    "45": "9d0c2b688b43b41ca6f034b669661ffe929d6067e0a8c1d704f9c495b85f530d",
+    "46": "e61020dd3c3f75523ebf04a9c75e22b77eb3ca3ab3939e0a4b583900e2592242",
+    "49": "c77139beef0951895b71810d78019911b6df0b94b2a9c693015f155608e0eb11",
+    "5": "76be28f962209309ed68331661c6dd7c2fb8f53ab5a9ce4823ac920723e7c9fb",
+    "50": "6b07c4c5d7b9de3e922c88eddfb0bc27b31b30f082f761d17e5e068842240323",
+    "52": "7a5c5190cd2af9598611477a4b223f194d5b8701017ff55a05c621cb9f355929",
+    "54": "c4f50ab325280f7ec03ae835c08d69add38fb48deaccaed3f9a0557dbc343eac",
+    "55": "145c803adfa66da382e3a3d0cb8bb2e9e6e01736ac325540288f2cf295b0397c",
+    "56": "205ecee13f18c7d843dd5e341d2f2658f0b128769a04484e86b34323f3f476a9",
+    "57": "d635c9f57150d5b8dc407b51aba58da0ef729e240d82129f15b2153cf8701388",
+    "58": "32859fa5990111fb773a5838b8e49dc4c36f7953be6e29d56416a23ac4a835b8",
+    "6": "16a571124ab19da6f15b4fc81ff374a4db05099365e8258b88ee9badf088529a",
+    "61": "03488dd8686e31a9c43d3460d13da881d71fa1afe509b21aced6bfbfae57a28c",
+    "62": "cdfb0c9e61317ab991cee8f34f163cce86538a34a4af9dfcfef2c433d41e1318",
+    "65": "30c4485a5a21e9cc243dca2e0f76f7dee5c340dce41445f93c9e185f05058228",
+    "66": "1d560d6c6f2b8daa4c2d82dec08160ff834773e7e973e2a8278ada160b45dce7",
+    "67": "45bd50a579b90abe1d72f119659730e42fd4135d9ace21d1e7fff033c4c47435",
+    "69": "aa19ecd698de1e1786cb61ccac3f79866e9a763b171587386f952538af52e900",
+    "7": "0509fb9b6df226da0982ce72b62a9951c97e3a231cd0ab8f9a616c18683b784a",
+    "71": "07794fae0f3290da0d6776aec6e1182ed028b1ce73b65b246a27d97c4d3a1676",
+    "76": "b05465f369c68d1c60f4d42cbaf2450c4bf39a2734f948e327d43cd65397b3d5",
+    "79": "35548ebd986d5ebb83cc6105283047fd824efb5be5f5a5c8485756f5187fad40",
+    "8": "51f112bc6d4d70b00c1c187ef944f237bba362bd6ace174d2f14b8a1edd2fc67",
+    "81": "8b8b057fdad1c5dd5c90af748cb8e810868c6e5191b711ef4f92a2eb7373972f",
+    "82": "110e002485a452f6de2cf04d940ce27736125cf349644577702fd454631fe004",
+    "84": "7bf21557b3c99c418d9c5cfcb20b06191319194d7e60dc647661c89dc120523e",
+    "9": "7d5979b0432b144be76fbd333af5f3963893b7c2c2f473997e41e9455c4a8017",
+    "90": "535fe81010e1ee920e1f8e0c1f7541a0da7fd30e124ad2c6925d45b0934cbe5f",
+    "92": "d370cc5c0a326f72590fbc3ea198a195dd7cc6eb71810a22f3640835fb6ea670",
+    "95": "aa6151955d16bc44d52e941bf8c696d711631de13bf69529f3f9e68b4ce828f1",
+    "96": "3e69cdc4478e4d0eb1781a5d29c6c7fafcf46eb4df3bf321694aa47e3aacd41e",
+    "97": "d67b581be8c2d0fec5c6f49aa755a3996f84cecbd6f2597bd286a7f9f8ab20f3",
+    "98": "feef92b88539574049c64fb067909c791a69c993d5f137306600e2e0debc52c8",
+    "99": "c573a2d0e2eea38497c66ee5ea5a8a07888e36bccf11622dffd30a1886060895"
+  },
+  "reranker": {
+    "dtype": "float16_on_cuda_float32_on_cpu",
+    "max_length": 1024,
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "score": "raw_single_logit"
+  },
+  "schema_version": 1,
+  "scope": "Already inspected external collection; candidate-scope diagnosis, not independent validation or parameter selection",
+  "script_sha256": "c865ed46805d707dba4058bd9752c50827dba410c8d92396a098e0398ca54572",
+  "total_unique_pairs": 110960
+}

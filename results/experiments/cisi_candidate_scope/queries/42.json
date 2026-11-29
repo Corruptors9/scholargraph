@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/01853426310948b9a4fde1d846692f044b73daf844478e43d2985038aee93306.json",
+  "additional_score_sha256": "c3b7b69c6c3af5467ed30594b2249480fc84c7878f47142c2071ae87b1786432",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/42.json",
+  "input_sha256": "17db86dd071b9444f89f5fe558093b91ced45f03931f300c814d7d41f78ddd87",
+  "query": "The average student or researcher has difficulty in comprehending the vocabulary of information retrieval.  It appears important that this new field be understood before it is to be fully accepted.  What basic articles would provide an understanding of the various important aspects of the information storage and retrieval?",
+  "query_id": "42",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.54,
+        "known_relevant_in_pool": 27,
+        "known_relevant_total": 50,
+        "mrr10": 1.0,
+        "ndcg10": 0.5173633627401372,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.08
+      },
+      "top10": [
+        "cisi:461",
+        "cisi:460",
+        "cisi:630",
+        "cisi:131",
+        "cisi:1323",
+        "cisi:472",
+        "cisi:458",
+        "cisi:471",
+        "cisi:590",
+        "cisi:174"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.78,
+        "known_relevant_in_pool": 39,
+        "known_relevant_total": 50,
+        "mrr10": 1.0,
+        "ndcg10": 0.5173633627401372,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.08
+      },
+      "top10": [
+        "cisi:461",
+        "cisi:460",
+        "cisi:630",
+        "cisi:131",
+        "cisi:1323",
+        "cisi:472",
+        "cisi:458",
+        "cisi:471",
+        "cisi:590",
+        "cisi:174"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.26,
+        "known_relevant_in_pool": 13,
+        "known_relevant_total": 50,
+        "mrr10": 1.0,
+        "ndcg10": 0.4537425745411855,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.06
+      },
+      "top10": [
+        "cisi:461",
+        "cisi:460",
+        "cisi:630",
+        "cisi:131",
+        "cisi:1323",
+        "cisi:472",
+        "cisi:458",
+        "cisi:471",
+        "cisi:590",
+        "cisi:761"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 50,
+        "known_relevant_total": 50,
+        "mrr10": 1.0,
+        "ndcg10": 0.5173633627401372,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.08
+      },
+      "top10": [
+        "cisi:461",
+        "cisi:460",
+        "cisi:630",
+        "cisi:131",
+        "cisi:1323",
+        "cisi:472",
+        "cisi:458",
+        "cisi:471",
+        "cisi:590",
+        "cisi:174"
+      ]
+    }
+  }
+}

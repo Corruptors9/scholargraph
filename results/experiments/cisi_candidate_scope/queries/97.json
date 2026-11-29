@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/d50db7454414db95b715725008b830c9545537b8e8f736d004cd92ed8a4cd17d.json",
+  "additional_score_sha256": "e081c42b9715c0ba08bbc52800a62d996a102aad5fa16c545100564ec37cad6b",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/97.json",
+  "input_sha256": "9ef9b5a559c3c5bc455c92d4f1bf4aa587021a8ca7d00eabc7374e7de300d9d1",
+  "query": "There has been a good deal of work on information retrieval systems that have continuous weights assigned to the index terms that describe the records in the database, and/or to the query terms that describe the user queries. Recent articles have analyzed retrieval systems with continuous weights of either type and/or with a Boolean structure for the queries.  They have also suggested criteria which such systems ought to satisfy and record evaluation mechanisms which partially satisfy these criteria.  We offer a more careful analysis, based on a generalization of the discrete weights.  We also look at the weights from an entirely different approach involving thresholds, and we generate an improved evaluation mechanism which seems to fulfill a larger subset of the desired criteria than previous mechanisms.  This new mechanism allows the user to attach a \"threshold\" to the query term.",
+  "query_id": "97",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 6,
+        "mrr10": 0.5,
+        "ndcg10": 0.286381299268402,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.6,
+        "precision10": 0.2,
+        "recall10": 0.3333333333333333
+      },
+      "top10": [
+        "cisi:827",
+        "cisi:531",
+        "cisi:1307",
+        "cisi:595",
+        "cisi:826",
+        "cisi:986",
+        "cisi:820",
+        "cisi:54",
+        "cisi:446",
+        "cisi:1124"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 6,
+        "mrr10": 0.5,
+        "ndcg10": 0.27839258028034286,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.6,
+        "precision10": 0.2,
+        "recall10": 0.3333333333333333
+      },
+      "top10": [
+        "cisi:827",
+        "cisi:531",
+        "cisi:1307",
+        "cisi:595",
+        "cisi:826",
+        "cisi:986",
+        "cisi:820",
+        "cisi:1405",
+        "cisi:474",
+        "cisi:54"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.8333333333333334,
+        "known_relevant_in_pool": 5,
+        "known_relevant_total": 6,
+        "mrr10": 1.0,
+        "ndcg10": 0.40346988466508465,
+        "oracle_ndcg10": 0.892210845475489,
+        "oracle_precision10": 0.5,
+        "precision10": 0.2,
+        "recall10": 0.3333333333333333
+      },
+      "top10": [
+        "cisi:531",
+        "cisi:1307",
+        "cisi:595",
+        "cisi:826",
+        "cisi:986",
+        "cisi:820",
+        "cisi:54",
+        "cisi:446",
+        "cisi:73",
+        "cisi:120"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 6,
+        "known_relevant_total": 6,
+        "mrr10": 0.5,
+        "ndcg10": 0.27839258028034286,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 0.6,
+        "precision10": 0.2,
+        "recall10": 0.3333333333333333
+      },
+      "top10": [
+        "cisi:827",
+        "cisi:531",
+        "cisi:1307",
+        "cisi:595",
+        "cisi:826",
+        "cisi:986",
+        "cisi:820",
+        "cisi:1405",
+        "cisi:474",
+        "cisi:54"
+      ]
+    }
+  }
+}

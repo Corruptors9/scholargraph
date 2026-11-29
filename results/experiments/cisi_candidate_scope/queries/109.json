@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/b166545ee7459fe261479e1454a9e6622801b8f8c478566db622cb33cb7dddd8.json",
+  "additional_score_sha256": "ac31750aa4f9249055606f17af6e150dd78a3b8235e94b33fc54a2e546bd7629",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/109.json",
+  "input_sha256": "e0690fa70bc1d98de38a338d39c75fa2a9e8b595e4acb22d4bfe13b4580a9da0",
+  "query": "It is shown that the mapping of a particular area of science, in this case information science, can be done using authors as units of analysis and the cocitations of pairs of authors as the variable that indicates their \"distances\" from each other.  The analysis assumes that the more two authors are cited together, the closer the relationship between them.  The raw data are cocitation counts drawn online from Social Scisearch (Social Sciences Citation Index) over the period 1972-1979.  GThe resulting map shows (1) identifiable author groups (akin to \"schools\") of information science, (2) locations of these groups with respect to each other, (3) the degree of centrality and peripherality of authors within groups, (4) proximities of authors within group and across group boundaries (\"border authors\" who seem to connect various areas of research), and (5) positions of authors with respect to the map's axes, which were arbitrarily set spanning the most divergent groups in order to aid interpretation.  Cocitation analysis of authors offers a new technique that might contribute to the understanding of intellectual structure in the sciences and possibly in other areas to the extent that those areas rely on serial publications.  The technique establishes authors, as well as documents, as an effective unit in analyzing subject specialties.",
+  "query_id": "109",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.5070422535211268,
+        "known_relevant_in_pool": 36,
+        "known_relevant_total": 71,
+        "mrr10": 1.0,
+        "ndcg10": 0.45306437485515383,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.056338028169014086
+      },
+      "top10": [
+        "cisi:1274",
+        "cisi:616",
+        "cisi:537",
+        "cisi:1090",
+        "cisi:439",
+        "cisi:1304",
+        "cisi:123",
+        "cisi:632",
+        "cisi:145",
+        "cisi:131"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.7323943661971831,
+        "known_relevant_in_pool": 52,
+        "known_relevant_total": 71,
+        "mrr10": 1.0,
+        "ndcg10": 0.49857235572538383,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.056338028169014086
+      },
+      "top10": [
+        "cisi:1338",
+        "cisi:1274",
+        "cisi:640",
+        "cisi:616",
+        "cisi:537",
+        "cisi:1090",
+        "cisi:439",
+        "cisi:554",
+        "cisi:1304",
+        "cisi:123"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.29577464788732394,
+        "known_relevant_in_pool": 21,
+        "known_relevant_total": 71,
+        "mrr10": 1.0,
+        "ndcg10": 0.4982899359160311,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.4,
+        "recall10": 0.056338028169014086
+      },
+      "top10": [
+        "cisi:1274",
+        "cisi:1090",
+        "cisi:1304",
+        "cisi:632",
+        "cisi:598",
+        "cisi:552",
+        "cisi:155",
+        "cisi:50",
+        "cisi:545",
+        "cisi:1255"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 71,
+        "known_relevant_total": 71,
+        "mrr10": 1.0,
+        "ndcg10": 0.3963918729015093,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.3,
+        "recall10": 0.04225352112676056
+      },
+      "top10": [
+        "cisi:1338",
+        "cisi:60",
+        "cisi:1274",
+        "cisi:640",
+        "cisi:616",
+        "cisi:599",
+        "cisi:537",
+        "cisi:1090",
+        "cisi:439",
+        "cisi:1326"
+      ]
+    }
+  }
+}

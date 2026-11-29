@@ -1,0 +1,114 @@
+{
+  "additional_score_cache": "data/experiments/cisi_candidate_scope/scores/0a6e0ca37153e9e2709b3620beeb1c21f6b1dc4ecc8b7cae0ddd5088d070b7ed.json",
+  "additional_score_sha256": "39eaf3038ea1e4a3586f11e443e618ff96b37a7a823c90c4703f5cb64b7648cc",
+  "input_file": "data/experiments/cisi_candidate_scope/inputs/18.json",
+  "input_sha256": "a4baf1639b6afd34a33da13a1f9a6162d479087198692b676b4a4abc9df3ef61",
+  "query": "What methods are there for encoding, automatically matching, and automatically drawing structures extended in two dimensions, like the structural formulas for chemical compounds?",
+  "query_id": "18",
+  "scopes": {
+    "ce_200": {
+      "metrics": {
+        "candidate_count": 200,
+        "candidate_recall": 0.8181818181818182,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 11,
+        "mrr10": 0.5,
+        "ndcg10": 0.2489083270225946,
+        "oracle_ndcg10": 0.9363792118010482,
+        "oracle_precision10": 0.9,
+        "precision10": 0.2,
+        "recall10": 0.18181818181818182
+      },
+      "top10": [
+        "cisi:668",
+        "cisi:1092",
+        "cisi:1452",
+        "cisi:690",
+        "cisi:671",
+        "cisi:706",
+        "cisi:705",
+        "cisi:707",
+        "cisi:669",
+        "cisi:704"
+      ]
+    },
+    "ce_500": {
+      "metrics": {
+        "candidate_count": 500,
+        "candidate_recall": 0.8181818181818182,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 11,
+        "mrr10": 0.5,
+        "ndcg10": 0.2489083270225946,
+        "oracle_ndcg10": 0.9363792118010482,
+        "oracle_precision10": 0.9,
+        "precision10": 0.2,
+        "recall10": 0.18181818181818182
+      },
+      "top10": [
+        "cisi:668",
+        "cisi:1092",
+        "cisi:1452",
+        "cisi:690",
+        "cisi:671",
+        "cisi:706",
+        "cisi:705",
+        "cisi:707",
+        "cisi:669",
+        "cisi:704"
+      ]
+    },
+    "ce_80": {
+      "metrics": {
+        "candidate_count": 80,
+        "candidate_recall": 0.8181818181818182,
+        "known_relevant_in_pool": 9,
+        "known_relevant_total": 11,
+        "mrr10": 0.5,
+        "ndcg10": 0.2489083270225946,
+        "oracle_ndcg10": 0.9363792118010482,
+        "oracle_precision10": 0.9,
+        "precision10": 0.2,
+        "recall10": 0.18181818181818182
+      },
+      "top10": [
+        "cisi:668",
+        "cisi:1092",
+        "cisi:1452",
+        "cisi:690",
+        "cisi:671",
+        "cisi:706",
+        "cisi:705",
+        "cisi:707",
+        "cisi:669",
+        "cisi:704"
+      ]
+    },
+    "ce_all": {
+      "metrics": {
+        "candidate_count": 1460,
+        "candidate_recall": 1.0,
+        "known_relevant_in_pool": 11,
+        "known_relevant_total": 11,
+        "mrr10": 0.5,
+        "ndcg10": 0.2489083270225946,
+        "oracle_ndcg10": 1.0,
+        "oracle_precision10": 1.0,
+        "precision10": 0.2,
+        "recall10": 0.18181818181818182
+      },
+      "top10": [
+        "cisi:668",
+        "cisi:1092",
+        "cisi:1452",
+        "cisi:690",
+        "cisi:671",
+        "cisi:706",
+        "cisi:705",
+        "cisi:707",
+        "cisi:669",
+        "cisi:704"
+      ]
+    }
+  }
+}
