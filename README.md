@@ -1,5 +1,7 @@
 # ScholarGraph
 
+SJTU AI3602 2026 open project
+
 **Graph-Enhanced Retrieval and Question Answering for Scientific Literature**
 
 面向科研文献的知识图谱增强检索与可溯源问答系统。基于 CSO、真实 Acemap 快照和开放论文全文，支持中英文问题、混合召回、图路径解释、年份及实体约束，以及带原文引用的 DeepSeek RAG。检索实验使用固定语料；生成结果和模型评阅均保存可校验的响应。
